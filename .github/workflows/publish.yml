@@ -3,7 +3,7 @@ name: Build & Publish Keymaps Index
 on:
   push:
     branches: [main]
-    paths: ["keymaps/**", "schema/**", "scripts/**"]
+    paths: ["keymaps/**", "schema/**", "scripts/**", ".github/workflows/publish.yml"]
   workflow_dispatch:
 
 permissions:
@@ -31,8 +31,22 @@ jobs:
             git commit -m "chore(dist): rebuild keymaps index and distribution bundle"
             git push
           fi
-      - name: Sync to mirror with dedicated restricted account (when secrets configured)
-        if: ${{ secrets.MIRROR_SSH_KEY != '' && secrets.MIRROR_HOST != '' && secrets.MIRROR_USER != '' && secrets.MIRROR_BASE_DIR != '' }}
+      - name: Check mirror sync configuration
+        id: mirror_check
+        env:
+          MIRROR_HOST: ${{ secrets.MIRROR_HOST }}
+          MIRROR_USER: ${{ secrets.MIRROR_USER }}
+          MIRROR_SSH_KEY: ${{ secrets.MIRROR_SSH_KEY }}
+          MIRROR_BASE_DIR: ${{ secrets.MIRROR_BASE_DIR }}
+        run: |
+          if [ -n "$MIRROR_HOST" ] && [ -n "$MIRROR_USER" ] && [ -n "$MIRROR_SSH_KEY" ] && [ -n "$MIRROR_BASE_DIR" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=Mirror sync skipped::Mirror sync secrets are not fully configured; dist/ built OK, domestic mirror was NOT updated."
+          fi
+      - name: Sync to mirror with dedicated restricted account
+        if: steps.mirror_check.outputs.enabled == 'true'
         env:
           MIRROR_HOST: ${{ secrets.MIRROR_HOST }}
           MIRROR_USER: ${{ secrets.MIRROR_USER }}

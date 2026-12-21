@@ -6,6 +6,10 @@ on:
     paths: ["keymaps/**", "schema/**", "scripts/**", ".github/workflows/publish.yml"]
   workflow_dispatch:
 
+concurrency:
+  group: publish-keymaps-main
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -15,22 +19,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Validate and build dist/
+      - name: Validate, build dist/, and push to main (bounded retry)
         run: |
-          node scripts/validate.mjs
-          node scripts/build-index.mjs
-      - name: Commit updated dist/ if changed
-        run: |
-          if [ -n "$(git status --porcelain dist/)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add dist/
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          MAX_ATTEMPTS=3
+          for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
+            echo "Build & push attempt ${attempt}/${MAX_ATTEMPTS}"
+            node scripts/validate.mjs
+            node scripts/build-index.mjs
+            if [ -z "$(git status --porcelain dist/)" ]; then
+              echo "dist/ is already up to date."
+              break
+            fi
+            git add -A dist/
             git commit -m "chore(dist): rebuild keymaps index and distribution bundle"
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "Pushed updated dist/ to main."
+              break
+            fi
+            if [ "$attempt" -eq "$MAX_ATTEMPTS" ]; then
+              echo "ERROR: git push rejected after ${MAX_ATTEMPTS} attempts." >&2
+              exit 1
+            fi
+            echo "Push rejected; resetting to latest origin/main and rebuilding..."
+            git fetch origin main
+            git reset --hard origin/main
+          done
       - name: Check mirror sync configuration
         id: mirror_check
         env:
@@ -53,9 +75,10 @@ jobs:
           MIRROR_SSH_KEY: ${{ secrets.MIRROR_SSH_KEY }}
           MIRROR_BASE_DIR: ${{ secrets.MIRROR_BASE_DIR }}
         run: |
+          set -euo pipefail
           case "$MIRROR_USER" in
             root|admin)
-              echo "ERROR: MIRROR_USER must be a dedicated restricted sync account (not root or admin)." >&2
+              echo "ERROR: MIRROR_USER must be a dedicated restricted account (not root/admin)." >&2
               exit 1
               ;;
           esac
@@ -65,7 +88,10 @@ jobs:
           ssh-keyscan -H "$MIRROR_HOST" >> ~/.ssh/known_hosts
           TS=$(date -u +%Y%m%d%H%M%S)
           tar -czf /tmp/keymaps-dist.tar.gz -C dist .
-          ssh -i ~/.ssh/mirror_key "$MIRROR_USER@$MIRROR_HOST" "set -euo pipefail; mkdir -p "$MIRROR_BASE_DIR/.incoming" "$MIRROR_BASE_DIR/releases""
+          ssh -i ~/.ssh/mirror_key "$MIRROR_USER@$MIRROR_HOST" bash -s -- "$MIRROR_BASE_DIR" <<'PREP'
+          set -euo pipefail
+          mkdir -p "$1/.incoming" "$1/releases"
+          PREP
           scp -i ~/.ssh/mirror_key /tmp/keymaps-dist.tar.gz "$MIRROR_USER@$MIRROR_HOST:$MIRROR_BASE_DIR/.incoming/keymaps-dist-$TS.tar.gz"
           ssh -i ~/.ssh/mirror_key "$MIRROR_USER@$MIRROR_HOST" bash -s -- "$MIRROR_BASE_DIR" "$TS" <<'REMOTE'
           set -euo pipefail
@@ -79,4 +105,14 @@ jobs:
           test -s "$REL/index.json"
           ln -sfn "$REL" "$BASE/current"
           rm -f "$TAR"
+          CURRENT_REAL="$(readlink -f "$BASE/current")"
+          KEEP=5
+          COUNT=0
+          for dir in $(ls -1dt "$BASE/releases"/*/ 2>/dev/null || true); do
+            dir_real="$(readlink -f "${dir%/}")"
+            COUNT=$((COUNT + 1))
+            if [ "$COUNT" -gt "$KEEP" ] && [ "$dir_real" != "$CURRENT_REAL" ]; then
+              rm -rf "$dir_real"
+            fi
+          done
           REMOTE

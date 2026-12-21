@@ -84,8 +84,8 @@ if (CHECK_ONLY) {
   process.exit(0);
 }
 
-fs.rmSync(DIST_DIR, { recursive: true, force: true });
 fs.mkdirSync(DIST_DIR, { recursive: true });
+fs.rmSync(path.join(DIST_DIR, "keymaps"), { recursive: true, force: true });
 for (const { distRelPath, serialized } of distFiles) {
   const outPath = path.join(DIST_DIR, distRelPath);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });

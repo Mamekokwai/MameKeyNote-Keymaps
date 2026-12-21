@@ -70,8 +70,14 @@ for (const { data } of results) {
 }
 
 entries.sort((a, b) => a.category.localeCompare(b.category) || a.id.localeCompare(b.id));
-const latestUpdatedAt = entries.map((e) => e.updatedAt).sort().at(-1) || new Date().toISOString();
-const indexPayload = { schemaVersion: "1.0", generatedAt: latestUpdatedAt, keymaps: entries };
+const existingIndexPath = path.join(DIST_DIR, "index.json");
+const latestEntryMs = entries.reduce((m, e) => { const t = Date.parse(e.updatedAt); return Number.isNaN(t) ? m : Math.max(m, t); }, 0);
+let prev = null;
+if (fs.existsSync(existingIndexPath)) { try { prev = JSON.parse(fs.readFileSync(existingIndexPath, "utf8")); } catch {} }
+const prevMs = prev && typeof prev.generatedAt === "string" && !Number.isNaN(Date.parse(prev.generatedAt)) ? Date.parse(prev.generatedAt) : 0;
+const sameData = prev && prev.schemaVersion === "1.0" && prevMs > 0 && JSON.stringify(prev.keymaps) === JSON.stringify(entries);
+const generatedAt = sameData ? prev.generatedAt : new Date(Math.max(Date.now(), latestEntryMs, prevMs ? prevMs + 1000 : 0)).toISOString();
+const indexPayload = { schemaVersion: "1.0", generatedAt, keymaps: entries };
 
 if (CHECK_ONLY) {
   console.log(`[build-index] Dry-run OK: ${entries.length} keymap(s) ready.`);

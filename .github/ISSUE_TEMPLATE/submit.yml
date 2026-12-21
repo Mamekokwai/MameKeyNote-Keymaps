@@ -1,0 +1,54 @@
+name: 快捷键配置投稿（免 Git）
+description: 不熟悉 Git / Pull Request？直接粘贴 MameKeyNote 导出 JSON 投稿到商店！
+title: "[投稿] <软件名> <版本> 快捷键配置"
+labels: ["keymap-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: 感谢参与共建 MameKeyNote 开放快捷键知识库！提交前请确认内容愿意以 CC BY 4.0 协议开放共享。
+  - type: input
+    id: software
+    attributes:
+      label: 软件名称与版本
+      placeholder: 例如：DaVinci Resolve 19 / 剪映专业版 6.x
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属分类
+      options:
+        - video（视频剪辑）
+        - design（平面设计/绘画）
+        - 3d-cad（3D / CAD）
+        - dev（开发工具）
+        - notes（笔记效率）
+        - office（办公套件）
+        - audio（音频宿主）
+        - other（其他）
+    validations:
+      required: true
+  - type: dropdown
+    id: preset_type
+    attributes:
+      label: 配置定位
+      options:
+        - official_default（官方默认）
+        - community_recommended（社区推荐）
+        - personal（个人高效方案）
+    validations:
+      required: true
+  - type: input
+    id: source_note
+    attributes:
+      label: 来源与核对说明
+      placeholder: 例如：基于 Windows 11 下实测核对的默认键位
+    validations:
+      required: true
+  - type: textarea
+    id: keymap_json
+    attributes:
+      label: MameKeyNote 导出的 JSON 内容
+      render: json
+    validations:
+      required: true

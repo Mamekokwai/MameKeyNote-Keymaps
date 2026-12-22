@@ -38,6 +38,11 @@ for (const { data } of results) {
     if (b.category && b.category.trim()) catSet.add(b.category.trim());
   }
 
+  const categories = Array.from(catSet);
+  const categoriesEn = categories
+    .map((c) => data.categoryLabels?.[c]?.en?.trim())
+    .filter((v) => Boolean(v));
+
   entries.push({
     id: meta.id,
     app: data.app.trim(),
@@ -48,17 +53,20 @@ for (const { data } of results) {
     category: meta.category,
     aliases: meta.aliases || [],
     tags: meta.tags || [],
+    ...(Array.isArray(meta.tagsEn) && meta.tagsEn.length > 0 ? { tagsEn: meta.tagsEn } : {}),
     platforms: meta.platforms,
     basePlatform: meta.basePlatform,
     presetType: meta.presetType,
     sourceType: meta.sourceType,
     maintainerType: meta.maintainerType,
     sourceNote: meta.sourceNote,
+    ...(typeof meta.sourceNoteEn === "string" && meta.sourceNoteEn.trim() ? { sourceNoteEn: meta.sourceNoteEn.trim() } : {}),
     author: meta.author,
     layout: data.layout,
     entryCount: data.bindings.length,
     layerCount: layerSet.size,
-    categories: Array.from(catSet),
+    categories,
+    ...(categoriesEn.length === categories.length && categoriesEn.length > 0 ? { categoriesEn } : {}),
     revision: meta.revision,
     updatedAt: meta.updatedAt,
     contentHash: `sha256:${hash}`,

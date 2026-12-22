@@ -59,6 +59,18 @@ export function validateSingleFile(filePath) {
   if (typeof data.app !== "string" || !data.app.trim()) issues.push("app required");
   if (typeof data.layout !== "string" || !data.layout.trim()) issues.push("layout required");
 
+  if (data.defaultLocale !== undefined && data.defaultLocale !== "zh" && data.defaultLocale !== "en") {
+    issues.push('defaultLocale must be "zh" or "en"');
+  }
+  if (data.categoryLabels !== undefined) {
+    if (!data.categoryLabels || typeof data.categoryLabels !== "object" || Array.isArray(data.categoryLabels)) {
+      issues.push("categoryLabels must be object");
+    } else for (const [k, v] of Object.entries(data.categoryLabels)) {
+      if (!v || typeof v !== "object" || Array.isArray(v)) {
+        issues.push(`categoryLabels["${k}"] must be object`);
+      }
+    }
+  }
   const customMods = new Set();
   if (data.customModifiers !== undefined) {
     if (!Array.isArray(data.customModifiers)) issues.push("customModifiers must be array");
@@ -93,6 +105,25 @@ export function validateSingleFile(filePath) {
       if (typeof b.action !== "string" || !b.action.trim()) issues.push(`bindings[${i}].action required`);
       if (typeof b.note !== "string") issues.push(`bindings[${i}].note must be string`);
       if (typeof b.category !== "string") issues.push(`bindings[${i}].category must be string`);
+      if (b.i18n !== undefined) {
+        if (!b.i18n || typeof b.i18n !== "object" || Array.isArray(b.i18n)) {
+          issues.push(`bindings[${i}].i18n must be object`);
+        } else {
+          for (const loc of ["zh", "en"]) {
+            const entry = b.i18n[loc];
+            if (entry === undefined) continue;
+            if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+              issues.push(`bindings[${i}].i18n.${loc} must be object`);
+              continue;
+            }
+            for (const f of ["action", "short", "note"]) {
+              if (entry[f] !== undefined && typeof entry[f] !== "string") {
+                issues.push(`bindings[${i}].i18n.${loc}.${f} must be string`);
+              }
+            }
+          }
+        }
+      }
       const id = bid(b.mods, b.code);
       if (bMap.has(id)) issues.push(`Duplicate binding: ${id}`);
       else bMap.set(id, b);

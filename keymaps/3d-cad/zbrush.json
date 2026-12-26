@@ -1,0 +1,811 @@
+{
+  "version": 1,
+  "app": "ZBrush",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与画布": "#475569",
+    "笔刷与雕刻": "#ea580c",
+    "变换与模式": "#2563eb",
+    "网格与细分": "#7c3aed",
+    "遮罩与分组": "#db2777",
+    "视图与界面": "#0d9488"
+  },
+  "categoryLabels": {
+    "文件与画布": {
+      "zh": "文件与画布",
+      "en": "File & Canvas"
+    },
+    "笔刷与雕刻": {
+      "zh": "笔刷与雕刻",
+      "en": "Brush & Sculpt"
+    },
+    "变换与模式": {
+      "zh": "变换与模式",
+      "en": "Transform & Mode"
+    },
+    "网格与细分": {
+      "zh": "网格与细分",
+      "en": "Mesh & Subdiv"
+    },
+    "遮罩与分组": {
+      "zh": "遮罩与分组",
+      "en": "Mask & Polygroup"
+    },
+    "视图与界面": {
+      "zh": "视图与界面",
+      "en": "View & UI"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换 3D 编辑模式",
+      "note": "拖拽创建模型后按 T 进入三维雕刻编辑（Edit）",
+      "category": "变换与模式",
+      "i18n": {
+        "zh": {
+          "short": "编辑模式"
+        },
+        "en": {
+          "action": "Toggle Edit Mode",
+          "short": "Edit Mode",
+          "note": "Enter or exit 3D Edit sculpting mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "绘制/雕刻模式",
+      "note": "从 Gizmo 变换切回笔刷雕刻状态（Draw）",
+      "category": "变换与模式",
+      "i18n": {
+        "zh": {
+          "short": "雕刻模式"
+        },
+        "en": {
+          "action": "Draw Mode",
+          "short": "Draw",
+          "note": "Return to brush sculpting mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "移动 / Gizmo 3D",
+      "note": "激活 Gizmo 3D 位移或 Transpose 移动线",
+      "category": "变换与模式",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move / Gizmo 3D",
+          "short": "Move",
+          "note": "Activate Move mode or Gizmo 3D"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "缩放模式",
+      "note": "激活 Gizmo 3D 或 Transpose 缩放模式",
+      "category": "变换与模式",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale Mode",
+          "short": "Scale",
+          "note": "Activate Scale transform mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转模式",
+      "note": "激活 Gizmo 3D 或 Transpose 旋转模式",
+      "category": "变换与模式",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Mode",
+          "short": "Rotate",
+          "note": "Activate Rotate transform mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换对称雕刻",
+      "note": "开启或关闭 X 轴镜像对称雕刻（Activate Symmetry）",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "对称雕刻"
+        },
+        "en": {
+          "action": "Toggle Symmetry",
+          "short": "Symmetry",
+          "note": "Turn X-axis sculpting symmetry on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "打开笔刷面板",
+      "note": "弹出完整笔刷选择库，可接首字母快速筛选",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "笔刷库"
+        },
+        "en": {
+          "action": "Open Brush Palette",
+          "short": "Brushes",
+          "note": "Open Brush selection popup palette"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "调整笔刷大小",
+      "note": "在光标处呼出 Draw Size 滑块",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "笔刷大小"
+        },
+        "en": {
+          "action": "Draw Size Slider",
+          "short": "Brush Sz",
+          "note": "Popup Draw Size slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "调整 Z 雕刻强度",
+      "note": "在光标处呼出 Z Intensity 滑块",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "雕刻强度"
+        },
+        "en": {
+          "action": "Z Intensity Slider",
+          "short": "Z Intens",
+          "note": "Popup Z Intensity slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "调整笔刷焦点衰减",
+      "note": "在光标处呼出 Focal Shift 滑块",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "焦点衰减"
+        },
+        "en": {
+          "action": "Focal Shift Slider",
+          "short": "Focal Shf",
+          "note": "Popup Focal Shift falloff slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "调整 RGB 上色强度",
+      "note": "在光标处呼出 RGB Intensity 滑块",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "上色强度"
+        },
+        "en": {
+          "action": "RGB Intensity Slider",
+          "short": "RGB Int",
+          "note": "Popup RGB Intensity slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换延迟鼠标",
+      "note": "开关 LazyMouse 以绘制平滑流畅的线条",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "延迟鼠标"
+        },
+        "en": {
+          "action": "Toggle LazyMouse",
+          "short": "LazyMouse",
+          "note": "Toggle LazyMouse stroke smoothing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "缩小笔刷尺寸",
+      "note": "按步长减小当前笔刷半径",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "缩小笔刷"
+        },
+        "en": {
+          "action": "Decrease Draw Size",
+          "short": "Brush -",
+          "note": "Decrease brush size incrementally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷尺寸",
+      "note": "按步长增大当前笔刷半径",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "增大笔刷"
+        },
+        "en": {
+          "action": "Increase Draw Size",
+          "short": "Brush +",
+          "note": "Increase brush size incrementally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "重放上一笔触",
+      "note": "重复最后一次雕刻笔触以加深细节（Replay Last Stroke）",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "重放笔触"
+        },
+        "en": {
+          "action": "Replay Last Stroke",
+          "short": "Replay",
+          "note": "Repeat the last sculpting stroke"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "吸取画布颜色",
+      "note": "从光标悬停处吸取 PolyPaint 颜色",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "吸取颜色"
+        },
+        "en": {
+          "action": "Pick Color Under Cursor",
+          "short": "Pick Col",
+          "note": "Sample color beneath cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换主/副颜色",
+      "note": "在主色与副色之间快速交换",
+      "category": "笔刷与雕刻",
+      "i18n": {
+        "zh": {
+          "short": "切换颜色"
+        },
+        "en": {
+          "action": "Switch Main / Secondary Color",
+          "short": "Swap Col",
+          "note": "Swap Main and Secondary colors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "升高细分级别",
+      "note": "切换至更高一级的细分曲面层级",
+      "category": "网格与细分",
+      "i18n": {
+        "zh": {
+          "short": "升高细分"
+        },
+        "en": {
+          "action": "Higher Subdivision Level",
+          "short": "Subdiv +",
+          "note": "Step up to higher subdivision level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "居中适配模型",
+      "note": "将当前 SubTool 缩放并居中显示于画布（Frame）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "居中适配"
+        },
+        "en": {
+          "action": "Frame Mesh",
+          "short": "Frame",
+          "note": "Center and fit active mesh in canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换透视/正交视图",
+      "note": "开启或关闭真实透视畸变（Perspective）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "透视切换"
+        },
+        "en": {
+          "action": "Toggle Perspective",
+          "short": "Persp",
+          "note": "Switch between Perspective and Orthographic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "快捷绘图设置浮窗",
+      "note": "按住 Space 在光标旁快速调节笔刷、强度与颜色",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "快捷浮窗"
+        },
+        "en": {
+          "action": "Quick Draw Popup",
+          "short": "Quick UI",
+          "note": "Hold to access brush, size, and color popup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示/隐藏界面菜单栏",
+      "note": "隐藏左右停靠面板以获得最大雕刻画布",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "隐藏界面"
+        },
+        "en": {
+          "action": "Toggle Floating UI Panels",
+          "short": "Toggle UI",
+          "note": "Show or hide side palettes and menus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "显示/隐藏 LightBox 资产库",
+      "note": "快速打开或关闭底部项目/笔刷/材质浏览器",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "LightBox"
+        },
+        "en": {
+          "action": "Toggle LightBox",
+          "short": "LightBox",
+          "note": "Show or hide LightBox asset browser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "快速保存",
+      "note": "立即执行 QuickSave 保存增量工程备份",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "快速保存"
+        },
+        "en": {
+          "action": "QuickSave",
+          "short": "QuickSave",
+          "note": "Save incremental QuickSave project backup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "切换线框与多边形组显示",
+      "note": "显示网格布线与 Polygroup 分组颜色（Polyframe）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "线框分组"
+        },
+        "en": {
+          "action": "Toggle Polyframe",
+          "short": "Polyframe",
+          "note": "Show wireframe and Polygroup shading"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "切换地面网格",
+      "note": "显示或隐藏参考地面网格（Floor Grid）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "地面网格"
+        },
+        "en": {
+          "action": "Toggle Floor Grid",
+          "short": "Floor",
+          "note": "Show or hide reference floor grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "降低细分级别",
+      "note": "切换至更低一级的细分曲面层级",
+      "category": "网格与细分",
+      "i18n": {
+        "zh": {
+          "short": "降低细分"
+        },
+        "en": {
+          "action": "Lower Subdivision Level",
+          "short": "Subdiv -",
+          "note": "Step down to lower subdivision level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "画布快照",
+      "note": "将当前模型投影烘焙为 2.5D 画布快照（Snapshot）",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "画布快照"
+        },
+        "en": {
+          "action": "Snapshot to Canvas",
+          "short": "Snapshot",
+          "note": "Drop a 2.5D snapshot of active mesh onto canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "执行 BPR 最佳预览渲染",
+      "note": "渲染高质量阴影、AO 与纤维效果（Best Preview Render）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "BPR渲染"
+        },
+        "en": {
+          "action": "Best Preview Render (BPR)",
+          "short": "BPR",
+          "note": "Run high-quality Best Preview Render"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存项目（ZPR）",
+      "note": "保存包含模型、材质、灯光与撤销历史的完整项目",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "保存项目"
+        },
+        "en": {
+          "action": "Save Project (.zpr)",
+          "short": "Save Proj",
+          "note": "Save full ZBrush project file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目（ZPR）",
+      "note": "加载现有 ZBrush 项目文件",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "打开项目"
+        },
+        "en": {
+          "action": "Open Project (.zpr)",
+          "short": "Open Proj",
+          "note": "Open an existing ZBrush project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "清空画布",
+      "note": "清除 2.5D 画布上的快照残留（Clear Canvas）",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "清空画布"
+        },
+        "en": {
+          "action": "Clear Canvas",
+          "short": "Clear",
+          "note": "Clear 2.5D strokes and snapshots from canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "沿当前 SubTool 的历史时间轴撤销一步",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last sculpting action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "细分网格",
+      "note": "增加一级几何体细分以提升面数与细节（Divide）",
+      "category": "网格与细分",
+      "i18n": {
+        "zh": {
+          "short": "细分网格"
+        },
+        "en": {
+          "action": "Divide Mesh",
+          "short": "Divide",
+          "note": "Add a new subdivision level to mesh"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "从遮罩/可见部分创建分组",
+      "note": "将当前遮罩区域或可见网格设为独立 Polygroup",
+      "category": "遮罩与分组",
+      "i18n": {
+        "zh": {
+          "short": "创建分组"
+        },
+        "en": {
+          "action": "Polygroup from Mask / Visible",
+          "short": "Polygroup",
+          "note": "Assign new Polygroup to masked or visible mesh"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全部遮罩",
+      "note": "遮罩当前模型所有面片（Mask All）",
+      "category": "遮罩与分组",
+      "i18n": {
+        "zh": {
+          "short": "全部遮罩"
+        },
+        "en": {
+          "action": "Mask All",
+          "short": "Mask All",
+          "note": "Apply mask to entire active mesh"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反转遮罩",
+      "note": "将已遮罩与未遮罩区域互换（Inverse Mask）",
+      "category": "遮罩与分组",
+      "i18n": {
+        "zh": {
+          "short": "反转遮罩"
+        },
+        "en": {
+          "action": "Invert Mask",
+          "short": "Inv Mask",
+          "note": "Invert current mesh mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏遮罩显示",
+      "note": "隐藏遮罩阴影显示但保持遮罩保护生效",
+      "category": "遮罩与分组",
+      "i18n": {
+        "zh": {
+          "short": "隐显遮罩"
+        },
+        "en": {
+          "action": "Toggle View Mask",
+          "short": "View Mask",
+          "note": "Hide or show mask shading while keeping mask active"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的雕刻步骤",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "保存工具（ZTL）",
+      "note": "仅保存模型几何体与 SubTool 列表，文件体积更小",
+      "category": "文件与画布",
+      "i18n": {
+        "zh": {
+          "short": "保存ZTL"
+        },
+        "en": {
+          "action": "Save Tool (.ztl)",
+          "short": "Save ZTL",
+          "note": "Save active ZTool mesh and SubTools"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "zbrush",
+    "appId": "zbrush",
+    "appVersion": "2024 / 2025",
+    "name": "ZBrush 默认键位",
+    "nameEn": "ZBrush Default",
+    "category": "3d-cad",
+    "aliases": [
+      "ZBrush",
+      "ZB",
+      "Maxon ZBrush",
+      "Pixologic ZBrush"
+    ],
+    "tags": [
+      "数字雕刻",
+      "角色建模",
+      "高模",
+      "概念设计"
+    ],
+    "tagsEn": [
+      "Digital Sculpting",
+      "Character Art",
+      "3D Sculpt",
+      "Maxon"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS",
+      "Ctrl::KeyO",
+      "Ctrl::KeyN",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyD",
+      "Ctrl::KeyW",
+      "Ctrl::KeyA",
+      "Ctrl::KeyI",
+      "Ctrl::KeyH",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl+Shift::KeyT"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Maxon ZBrush 官方默认快捷键文档（US ANSI 布局）整理；macOS 端 Ctrl 组合键统一映射为 Cmd。",
+    "sourceNoteEn": "Verified against Maxon ZBrush official default keyboard shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

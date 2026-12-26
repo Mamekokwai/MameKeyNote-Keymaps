@@ -1,0 +1,813 @@
+{
+  "version": 1,
+  "app": "GitHub Desktop",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "仓库管理": "#2563eb",
+    "分支管理": "#7c3aed",
+    "变更与提交": "#059669",
+    "同步与远程": "#ea580c",
+    "视图与工具": "#0d9488",
+    "编辑": "#0284c7"
+  },
+  "categoryLabels": {
+    "仓库管理": {
+      "zh": "仓库管理",
+      "en": "Repository"
+    },
+    "分支管理": {
+      "zh": "分支管理",
+      "en": "Branch"
+    },
+    "变更与提交": {
+      "zh": "变更与提交",
+      "en": "Changes & Commit"
+    },
+    "同步与远程": {
+      "zh": "同步与远程",
+      "en": "Sync & Remote"
+    },
+    "视图与工具": {
+      "zh": "视图与工具",
+      "en": "View & Tools"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏模式",
+      "note": "进入或退出全屏窗口视图",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen window mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建本地仓库",
+      "note": "初始化一个新的本地 Git 仓库",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "新建仓库"
+        },
+        "en": {
+          "action": "New Repository",
+          "short": "New Repo",
+          "note": "Create a new local Git repository"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "添加本地仓库",
+      "note": "将磁盘上已有的 Git 仓库导入列表",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "添加仓库"
+        },
+        "en": {
+          "action": "Add Local Repository",
+          "short": "Add Repo",
+          "note": "Add an existing local Git repository"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换仓库列表",
+      "note": "打开仓库下拉列表并搜索切换仓库",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "切换仓库"
+        },
+        "en": {
+          "action": "Show Repository List",
+          "short": "Repos",
+          "note": "Open repository switcher list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "在终端中打开",
+      "note": "在当前仓库根目录启动终端（macOS 仍为 Ctrl+`）",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open in Terminal",
+          "short": "Terminal",
+          "note": "Open shell in repository root folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换分支列表",
+      "note": "打开分支下拉菜单快速搜索与检出分支",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "切换分支"
+        },
+        "en": {
+          "action": "Show Branch List",
+          "short": "Branches",
+          "note": "Open branch switcher dropdown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "创建 Pull Request",
+      "note": "在浏览器中为当前分支发起 PR",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "发起PR"
+        },
+        "en": {
+          "action": "Create Pull Request",
+          "short": "Create PR",
+          "note": "Open Pull Request creation page on GitHub"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换到变更视图",
+      "note": "查看当前工作区已修改文件与差异",
+      "category": "变更与提交",
+      "i18n": {
+        "zh": {
+          "short": "变更视图"
+        },
+        "en": {
+          "action": "Show Changes View",
+          "short": "Changes",
+          "note": "Switch sidebar to uncommitted changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "切换到提交历史",
+      "note": "浏览当前分支的 Commit 历史记录",
+      "category": "变更与提交",
+      "i18n": {
+        "zh": {
+          "short": "提交历史"
+        },
+        "en": {
+          "action": "Show History View",
+          "short": "History",
+          "note": "Switch sidebar to commit history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "提交已选中更改",
+      "note": "在填写提交说明后快速执行 Commit",
+      "category": "变更与提交",
+      "i18n": {
+        "zh": {
+          "short": "提交更改"
+        },
+        "en": {
+          "action": "Commit Selected Changes",
+          "short": "Commit",
+          "note": "Commit staged changes with summary"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "推送到远程",
+      "note": "将本地新提交推送到 Origin 远端仓库",
+      "category": "同步与远程",
+      "i18n": {
+        "zh": {
+          "short": "推送"
+        },
+        "en": {
+          "action": "Push Origin",
+          "short": "Push",
+          "note": "Push local commits to remote origin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "在差异中查找",
+      "note": "在当前文件 Diff 视图中搜索文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in Diff",
+          "short": "Find",
+          "note": "Search text inside diff viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销输入框中的上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last text edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复上一步撤销（macOS 为 Cmd+Shift+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的差异代码或提交信息",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected diff lines or text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前列表或输入框的全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items or text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大界面",
+      "note": "增大字体与界面缩放比例",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase interface zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小界面",
+      "note": "减小字体与界面缩放比例",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease interface zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "恢复界面缩放至 100%",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zoom",
+          "note": "Reset interface zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开选项设置",
+      "note": "配置账号、Git 身份、外部编辑器与外观",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "选项设置"
+        },
+        "en": {
+          "action": "Open Options / Settings",
+          "short": "Settings",
+          "note": "Configure accounts, Git, editor, and theme"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "克隆远程仓库",
+      "note": "从 GitHub 或 URL 克隆仓库到本地",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "克隆仓库"
+        },
+        "en": {
+          "action": "Clone Repository",
+          "short": "Clone",
+          "note": "Clone remote repository to local disk"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "在文件管理器中打开",
+      "note": "在资源管理器或 Finder 中显示仓库目录",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "打开目录"
+        },
+        "en": {
+          "action": "Show in Explorer / Finder",
+          "short": "Reveal",
+          "note": "Reveal repository folder in file manager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "在 GitHub 网页查看",
+      "note": "用浏览器打开当前仓库的 GitHub 主页",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "网页查看"
+        },
+        "en": {
+          "action": "View on GitHub",
+          "short": "Web Repo",
+          "note": "Open repository page on GitHub"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "在外部编辑器打开",
+      "note": "使用配置的 VS Code 等外部编辑器打开仓库",
+      "category": "仓库管理",
+      "i18n": {
+        "zh": {
+          "short": "外置编辑"
+        },
+        "en": {
+          "action": "Open in External Editor",
+          "short": "Open IDE",
+          "note": "Open repository in configured editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建分支",
+      "note": "基于当前或默认分支创建新分支",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "新建分支"
+        },
+        "en": {
+          "action": "New Branch",
+          "short": "New Branch",
+          "note": "Create a new Git branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重命名当前分支",
+      "note": "修改当前所在分支的名称",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "改分支名"
+        },
+        "en": {
+          "action": "Rename Current Branch",
+          "short": "Rename Br",
+          "note": "Rename the active Git branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "删除当前分支",
+      "note": "删除当前分支并可选择同步删除远程分支",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "删除分支"
+        },
+        "en": {
+          "action": "Delete Current Branch",
+          "short": "Del Branch",
+          "note": "Delete active branch locally or remotely"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "从默认分支更新",
+      "note": "将 main/master 的最新提交合并到当前分支",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "主干更新"
+        },
+        "en": {
+          "action": "Update from Default Branch",
+          "short": "Update Br",
+          "note": "Merge default branch into current branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "比较分支差异",
+      "note": "对比当前分支与另一分支的提交差异",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "比较分支"
+        },
+        "en": {
+          "action": "Compare to Branch",
+          "short": "Compare",
+          "note": "Compare commits against another branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "合并分支到当前分支",
+      "note": "选择目标分支并合并进当前检出分支",
+      "category": "分支管理",
+      "i18n": {
+        "zh": {
+          "short": "合并分支"
+        },
+        "en": {
+          "action": "Merge into Current Branch",
+          "short": "Merge",
+          "note": "Merge another branch into active branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "从远程拉取",
+      "note": "拉取并合并远端 Origin 最新更改",
+      "category": "同步与远程",
+      "i18n": {
+        "zh": {
+          "short": "拉取"
+        },
+        "en": {
+          "action": "Pull Origin",
+          "short": "Pull",
+          "note": "Pull latest changes from remote origin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "获取远端状态 (Fetch)",
+      "note": "同步远端分支与提交状态而不修改工作区",
+      "category": "同步与远程",
+      "i18n": {
+        "zh": {
+          "short": "Fetch同步"
+        },
+        "en": {
+          "action": "Fetch Origin",
+          "short": "Fetch",
+          "note": "Fetch remote updates without merging"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "贮藏全部变更 (Stash)",
+      "note": "临时保存未提交改动以便切换分支",
+      "category": "变更与提交",
+      "i18n": {
+        "zh": {
+          "short": "贮藏变更"
+        },
+        "en": {
+          "action": "Stash All Changes",
+          "short": "Stash",
+          "note": "Temporarily stash uncommitted changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "切换开发者工具",
+      "note": "打开 Electron DevTools 排查客户端问题（macOS 为 Cmd+Opt+I）",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "开发工具"
+        },
+        "en": {
+          "action": "Toggle Developer Tools",
+          "short": "DevTools",
+          "note": "Open Electron Developer Tools"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "github-desktop",
+    "appId": "github-desktop",
+    "appVersion": "3.4+",
+    "name": "GitHub Desktop 默认键位",
+    "nameEn": "GitHub Desktop Default",
+    "category": "dev",
+    "aliases": [
+      "GitHub Desktop",
+      "GitHub",
+      "Git GUI"
+    ],
+    "tags": [
+      "Git",
+      "版本控制",
+      "GitHub",
+      "代码托管"
+    ],
+    "tagsEn": [
+      "Git",
+      "Version Control",
+      "GitHub",
+      "GUI"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyT",
+      "Ctrl::KeyB",
+      "Ctrl::KeyR",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Enter",
+      "Ctrl::KeyP",
+      "Ctrl::KeyF",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::Comma",
+      "Ctrl+Shift::KeyO",
+      "Ctrl+Shift::KeyF",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyA",
+      "Ctrl+Shift::KeyN",
+      "Ctrl+Shift::KeyR",
+      "Ctrl+Shift::KeyD",
+      "Ctrl+Shift::KeyU",
+      "Ctrl+Shift::KeyB",
+      "Ctrl+Shift::KeyM",
+      "Ctrl+Shift::KeyP",
+      "Ctrl+Shift::KeyT",
+      "Ctrl+Shift::KeyS"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 GitHub Desktop 官方快捷键文档核对；Ctrl+`（终端）、Ctrl+Y（重做）与 Ctrl+Shift+I（DevTools）等 macOS 非直接 Cmd 映射项已排除出 macEquivalents。",
+    "sourceNoteEn": "Verified against GitHub Desktop official keyboard shortcuts documentation; Ctrl+`, Ctrl+Y, and Ctrl+Shift+I are excluded from macEquivalents.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

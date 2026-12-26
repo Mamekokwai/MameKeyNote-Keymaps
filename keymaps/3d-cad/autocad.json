@@ -1,0 +1,889 @@
+{
+  "version": 1,
+  "app": "AutoCAD",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件": "#475569",
+    "编辑": "#0284c7",
+    "绘图辅助": "#0d9488",
+    "面板与界面": "#7c3aed",
+    "导航与视图": "#2563eb"
+  },
+  "categoryLabels": {
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "绘图辅助": {
+      "zh": "绘图辅助",
+      "en": "Drafting Aids"
+    },
+    "面板与界面": {
+      "zh": "面板与界面",
+      "en": "Palettes & UI"
+    },
+    "导航与视图": {
+      "zh": "导航与视图",
+      "en": "Navigation"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消当前命令",
+      "note": "中断正在执行的命令并清除选择集",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消命令"
+        },
+        "en": {
+          "action": "Cancel Current Command",
+          "short": "Cancel",
+          "note": "Cancel active command and clear selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "确认或重复上一命令",
+      "note": "等效于 Enter，命令行外可重复上一指令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认重复"
+        },
+        "en": {
+          "action": "Confirm / Repeat Command",
+          "short": "Repeat",
+          "note": "Confirm input or repeat last command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "执行或重复命令",
+      "note": "提交命令行参数或重复上一操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "执行命令"
+        },
+        "en": {
+          "action": "Execute / Repeat Command",
+          "short": "Execute",
+          "note": "Submit command input or repeat previous command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "等效于 ERASE 命令删除所选图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除图元"
+        },
+        "en": {
+          "action": "Erase Selected Objects",
+          "short": "Erase",
+          "note": "Delete selected drawing objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "显示帮助",
+      "note": "打开 AutoCAD 联机帮助文档",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Display Help",
+          "short": "Help",
+          "note": "Open AutoCAD Help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "切换文本窗口",
+      "note": "展开或收起命令历史记录窗口",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "文本窗口"
+        },
+        "en": {
+          "action": "Toggle Text Screen",
+          "short": "Text Win",
+          "note": "Expand or collapse command history window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "切换对象捕捉",
+      "note": "开关 OSNAP 端点/中点/圆心捕捉",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "对象捕捉"
+        },
+        "en": {
+          "action": "Toggle Object Snap",
+          "short": "OSNAP",
+          "note": "Turn running Object Snap on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "切换三维对象捕捉",
+      "note": "开关 3D OSNAP 捕捉模式",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "三维捕捉"
+        },
+        "en": {
+          "action": "Toggle 3D Object Snap",
+          "short": "3D OSNAP",
+          "note": "Turn 3D Object Snap on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换等轴测平面",
+      "note": "在左/上/右等轴测绘图平面间循环切换",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "等轴平面"
+        },
+        "en": {
+          "action": "Toggle Isoplane",
+          "short": "Isoplane",
+          "note": "Cycle between Left, Top, and Right isoplanes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换动态 UCS",
+      "note": "在三维实体面上自动对齐坐标系",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "动态UCS"
+        },
+        "en": {
+          "action": "Toggle Dynamic UCS",
+          "short": "Dyn UCS",
+          "note": "Auto-align UCS with 3D solid faces"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "切换栅格显示",
+      "note": "显示或隐藏背景参考栅格",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "栅格显示"
+        },
+        "en": {
+          "action": "Toggle Grid Display",
+          "short": "Grid",
+          "note": "Show or hide background reference grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "切换正交模式",
+      "note": "锁定光标仅沿水平或垂直方向移动",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "正交模式"
+        },
+        "en": {
+          "action": "Toggle Ortho Mode",
+          "short": "Ortho",
+          "note": "Restrict cursor to horizontal or vertical movement"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换栅格捕捉",
+      "note": "锁定光标按固定栅格间距步进",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "栅格捕捉"
+        },
+        "en": {
+          "action": "Toggle Grid Snap",
+          "short": "Snap",
+          "note": "Snap cursor movement to grid increments"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "切换极轴追踪",
+      "note": "按指定角度增量显示引导虚线",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "极轴追踪"
+        },
+        "en": {
+          "action": "Toggle Polar Tracking",
+          "short": "Polar",
+          "note": "Display alignment paths at specified angles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换对象捕捉追踪",
+      "note": "基于捕捉点延伸水平/垂直追踪线",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "捕捉追踪"
+        },
+        "en": {
+          "action": "Toggle Object Snap Tracking",
+          "short": "OTRACK",
+          "note": "Track along alignment paths from snap points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "切换动态输入",
+      "note": "在光标旁显示实时尺寸与命令输入框",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "动态输入"
+        },
+        "en": {
+          "action": "Toggle Dynamic Input",
+          "short": "Dyn Input",
+          "note": "Show dimension and command prompts near cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建图形",
+      "note": "基于样板创建新 DWG 图纸",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建图纸"
+        },
+        "en": {
+          "action": "New Drawing",
+          "short": "New",
+          "note": "Create a new DWG drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开图形",
+      "note": "打开现有 DWG/DXF 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开图纸"
+        },
+        "en": {
+          "action": "Open Drawing",
+          "short": "Open",
+          "note": "Open an existing drawing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存图形",
+      "note": "快速保存当前图纸",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Drawing",
+          "short": "Save",
+          "note": "Save current drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印对话框",
+      "note": "打开 Plot 打印与出图设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印出图"
+        },
+        "en": {
+          "action": "Plot Dialog",
+          "short": "Plot",
+          "note": "Open Plot / Print dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 AutoCAD",
+      "note": "保存提示并关闭程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit AutoCAD",
+          "short": "Quit",
+          "note": "Exit AutoCAD application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步绘图或修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切对象",
+      "note": "剪切所选图元到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Objects",
+          "short": "Cut",
+          "note": "Cut selected objects to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制对象",
+      "note": "复制所选图元到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Objects",
+          "short": "Copy",
+          "note": "Copy selected objects to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴对象",
+      "note": "将剪贴板中的图元粘贴到当前图纸",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Objects",
+          "short": "Paste",
+          "note": "Paste objects from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中当前空间中的所有图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Objects",
+          "short": "Select All",
+          "note": "Select all objects in current space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "切换全屏显示",
+      "note": "Clean Screen 模式隐藏功能区以扩大画布",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "全屏画布"
+        },
+        "en": {
+          "action": "Toggle Clean Screen",
+          "short": "Clean Scr",
+          "note": "Hide ribbon and toolbars for larger canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换特性选项板",
+      "note": "打开或关闭对象属性检查器（Properties）",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "特性面板"
+        },
+        "en": {
+          "action": "Toggle Properties Palette",
+          "short": "Properties",
+          "note": "Show or hide Properties palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "切换设计中心",
+      "note": "打开或关闭 DesignCenter 图块与样式管理器",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "设计中心"
+        },
+        "en": {
+          "action": "Toggle DesignCenter",
+          "short": "DesignCtr",
+          "note": "Show or hide DesignCenter palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "切换工具选项板",
+      "note": "打开或关闭 Tool Palettes 常用图块与填充面板",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "工具面板"
+        },
+        "en": {
+          "action": "Toggle Tool Palettes",
+          "short": "Tool Pal",
+          "note": "Show or hide Tool Palettes window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "切换图纸集管理器",
+      "note": "打开或关闭 Sheet Set Manager",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "图纸集"
+        },
+        "en": {
+          "action": "Toggle Sheet Set Manager",
+          "short": "Sheet Set",
+          "note": "Show or hide Sheet Set Manager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "切换快速计算器",
+      "note": "打开或关闭 QuickCalc 工程计算器",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "计算器"
+        },
+        "en": {
+          "action": "Toggle QuickCalc",
+          "short": "QuickCalc",
+          "note": "Show or hide QuickCalc calculator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "切换命令行窗口",
+      "note": "显示或隐藏底部命令行输入栏",
+      "category": "面板与界面",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Toggle Command Line",
+          "short": "Cmd Line",
+          "note": "Show or hide Command Line window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "切换栅格",
+      "note": "等效于 F7 开关背景栅格",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "开关栅格"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Toggle grid display on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "切换正交",
+      "note": "等效于 F8 开关正交模式",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "开关正交"
+        },
+        "en": {
+          "action": "Toggle Ortho",
+          "short": "Ortho",
+          "note": "Toggle Ortho mode on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换打开的图纸",
+      "note": "在多个已打开的 DWG 文件标签间切换",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "切换图纸"
+        },
+        "en": {
+          "action": "Switch Open Drawings",
+          "short": "Next File",
+          "note": "Cycle through open drawing tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "切换至前一布局选项卡",
+      "note": "在模型空间与布局选项卡间向左切换",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "上个布局"
+        },
+        "en": {
+          "action": "Previous Layout Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous Model or Layout tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "切换至下一布局选项卡",
+      "note": "在模型空间与布局选项卡间向右切换",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "下个布局"
+        },
+        "en": {
+          "action": "Next Layout Tab",
+          "short": "Next Tab",
+          "note": "Switch to next Model or Layout tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为图形",
+      "note": "以新文件名或旧版本 DWG 格式保存",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save Drawing As",
+          "short": "Save As",
+          "note": "Save drawing with a new name or format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "带基点复制",
+      "note": "指定参考基点以便精确粘贴定位",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "基点复制"
+        },
+        "en": {
+          "action": "Copy with Base Point",
+          "short": "Copy Base",
+          "note": "Copy selected objects using a base point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴为块",
+      "note": "将剪贴板内容作为匿名图块粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴为块"
+        },
+        "en": {
+          "action": "Paste as Block",
+          "short": "Paste Blk",
+          "note": "Paste clipboard contents as a block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "切换组选择",
+      "note": "开启或关闭对象编组（Group）整体选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换编组"
+        },
+        "en": {
+          "action": "Toggle Pickstyle / Groups",
+          "short": "Groups",
+          "note": "Toggle group selection on or off"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "autocad",
+    "appId": "autocad",
+    "appVersion": "2024 / 2025",
+    "name": "AutoCAD 默认键位",
+    "nameEn": "AutoCAD Default",
+    "category": "3d-cad",
+    "aliases": [
+      "AutoCAD",
+      "CAD",
+      "Autodesk AutoCAD"
+    ],
+    "tags": [
+      "CAD",
+      "工程制图",
+      "建筑设计",
+      "机械制图"
+    ],
+    "tagsEn": [
+      "CAD",
+      "Drafting",
+      "Architecture",
+      "Autodesk"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyP",
+      "Ctrl::KeyQ",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::Digit0",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Digit3",
+      "Ctrl::Digit8",
+      "Ctrl::Digit9",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyV"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Autodesk AutoCAD 官方快捷键指南（US ANSI 布局）整理；macOS 端保留 Ctrl 的绘图辅助切换（如 Ctrl+G/Ctrl+L/Ctrl+Tab）未列入 macEquivalents。",
+    "sourceNoteEn": "Verified against Autodesk AutoCAD official shortcut guide (US ANSI layout). Drafting toggles that remain Ctrl on macOS are excluded from macEquivalents.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

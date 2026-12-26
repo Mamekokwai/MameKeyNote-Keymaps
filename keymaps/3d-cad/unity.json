@@ -1,0 +1,933 @@
+{
+  "version": 1,
+  "app": "Unity Editor",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "变换": "#2563eb",
+    "视口": "#0d9488",
+    "层级": "#d97706",
+    "播放": "#059669",
+    "窗口": "#7c3aed",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "变换": {
+      "zh": "变换",
+      "en": "Transform"
+    },
+    "视口": {
+      "zh": "视口",
+      "en": "Scene View"
+    },
+    "层级": {
+      "zh": "层级",
+      "en": "Hierarchy"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Play Mode"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Windows"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "抓手视图工具",
+      "note": "在 Scene 视图中平移浏览画面",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "抓手工具"
+        },
+        "en": {
+          "action": "Hand / View Tool",
+          "short": "Hand",
+          "note": "Pan around the Scene view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "移动工具",
+      "note": "沿坐标轴平移选中 GameObject",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Translate selected GameObject along axes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "旋转工具",
+      "note": "旋转选中的 GameObject",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Rotate selected GameObject"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "缩放工具",
+      "note": "缩放选中的 GameObject",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "Scale selected GameObject"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "矩形变换工具",
+      "note": "用于 2D Sprite 与 UI RectTransform 编辑",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "矩形工具"
+        },
+        "en": {
+          "action": "Rect Tool",
+          "short": "Rect",
+          "note": "Edit 2D sprites and UI RectTransform bounds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "综合变换工具",
+      "note": "同时显示移动、旋转与缩放操纵手柄",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "综合变换"
+        },
+        "en": {
+          "action": "Transform Tool",
+          "short": "Transform",
+          "note": "Combined Move, Rotate, and Scale gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "切换枢轴/中心模式",
+      "note": "切换变换手柄位于对象枢轴还是几何中心",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "枢轴中心"
+        },
+        "en": {
+          "action": "Toggle Pivot / Center",
+          "short": "Pivot/Ctr",
+          "note": "Switch handle position between Pivot and Center"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换本地/世界坐标",
+      "note": "切换变换手柄遵循 Local 还是 Global 方向",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "本地世界"
+        },
+        "en": {
+          "action": "Toggle Local / Global",
+          "short": "Loc/Glob",
+          "note": "Switch gizmo orientation between Local and Global"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中对象",
+      "note": "将 Scene 视图摄像机拉近并居中显示选中物体",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Frame Selected",
+          "short": "Frame",
+          "note": "Center Scene camera on selected GameObject"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "顶点吸附模式",
+      "note": "按住 V 拖动网格顶点以精准对齐其他网格顶点",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "顶点吸附"
+        },
+        "en": {
+          "action": "Vertex Snapping",
+          "short": "Vert Snap",
+          "note": "Hold to snap mesh vertices to another mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "切换 2D/3D 视图",
+      "note": "在正交 2D 模式与 3D 透视模式间切换",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "2D/3D切换"
+        },
+        "en": {
+          "action": "Toggle 2D View",
+          "short": "2D View",
+          "note": "Switch Scene view between 2D and 3D mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名对象",
+      "note": "在 Hierarchy 或 Project 面板中重命名选中项",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Selected",
+          "short": "Rename",
+          "note": "Rename selected GameObject or asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "删除选中的 GameObject 或资源",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "删除对象"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected GameObject or asset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "锁定跟踪选中对象",
+      "note": "Scene 视图持续跟随移动中的选中物体",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "锁定跟踪"
+        },
+        "en": {
+          "action": "Lock View to Selected",
+          "short": "Lock View",
+          "note": "Follow selected GameObject in Scene view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "最大化当前窗口",
+      "note": "切换鼠标悬停面板的全窗口最大化状态",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "最大化窗"
+        },
+        "en": {
+          "action": "Maximize Window",
+          "short": "Maximize",
+          "note": "Maximize or restore hovered editor panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建场景",
+      "note": "创建一个新的空白或模板场景",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建场景"
+        },
+        "en": {
+          "action": "New Scene",
+          "short": "New Scene",
+          "note": "Create a new Unity scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开场景",
+      "note": "打开磁盘上的 .unity 场景文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开场景"
+        },
+        "en": {
+          "action": "Open Scene",
+          "short": "Open",
+          "note": "Open an existing .unity scene file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存场景",
+      "note": "保存当前活动场景的修改",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存场景"
+        },
+        "en": {
+          "action": "Save Scene",
+          "short": "Save",
+          "note": "Save changes to the active scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作（macOS 为 Cmd+Shift+Z）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action (Cmd+Shift+Z on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象或文本",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected object or value"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中 GameObject 或字段",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected GameObject or field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "在同层级快速克隆选中对象或资源",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "复制副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected GameObject or asset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前面板中的所有对象",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items in active panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "播放/停止运行",
+      "note": "进入或退出编辑器 Play Mode",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Play / Stop",
+          "short": "Play/Stop",
+          "note": "Enter or exit editor Play Mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新资源数据库",
+      "note": "重新扫描并导入项目目录中的外部资源变更",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "刷新资源"
+        },
+        "en": {
+          "action": "Refresh Assets",
+          "short": "Refresh",
+          "note": "Re-scan and import updated project assets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "全局快速搜索",
+      "note": "打开 Unity Search 搜索资源、场景对象与菜单",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "快速搜索"
+        },
+        "en": {
+          "action": "Quick Search",
+          "short": "Search",
+          "note": "Open Unity Search for assets, objects, and menus"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "打开场景窗口",
+      "note": "聚焦或打开 Scene 视图面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "场景窗口"
+        },
+        "en": {
+          "action": "Scene Window",
+          "short": "Scene",
+          "note": "Focus or open the Scene view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "打开游戏窗口",
+      "note": "聚焦或打开 Game 运行画面面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "游戏窗口"
+        },
+        "en": {
+          "action": "Game Window",
+          "short": "Game",
+          "note": "Focus or open the Game view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "打开检视窗口",
+      "note": "聚焦或打开 Inspector 属性面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "检视窗口"
+        },
+        "en": {
+          "action": "Inspector Window",
+          "short": "Inspector",
+          "note": "Focus or open the Inspector panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "打开层级窗口",
+      "note": "聚焦或打开 Hierarchy 场景树面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "层级窗口"
+        },
+        "en": {
+          "action": "Hierarchy Window",
+          "short": "Hierarchy",
+          "note": "Focus or open the Hierarchy panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "打开项目窗口",
+      "note": "聚焦或打开 Project 资源浏览器",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "项目窗口"
+        },
+        "en": {
+          "action": "Project Window",
+          "short": "Project",
+          "note": "Focus or open the Project browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "打开动画窗口",
+      "note": "聚焦或打开 Animation 关键帧编辑器",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "动画窗口"
+        },
+        "en": {
+          "action": "Animation Window",
+          "short": "Animation",
+          "note": "Focus or open the Animation editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "打开性能分析器",
+      "note": "聚焦或打开 Profiler 实时性能监控",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "性能分析"
+        },
+        "en": {
+          "action": "Profiler Window",
+          "short": "Profiler",
+          "note": "Focus or open the Unity Profiler"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "打开资源商店",
+      "note": "打开 Asset Store 面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "资源商店"
+        },
+        "en": {
+          "action": "Asset Store Window",
+          "short": "Store",
+          "note": "Open the Asset Store window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "场景另存为",
+      "note": "将当前场景保存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save Scene As",
+          "short": "Save As",
+          "note": "Save active scene to a new file path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "构建设置",
+      "note": "打开 Build Settings / Build Profiles 打包窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "构建设置"
+        },
+        "en": {
+          "action": "Build Settings",
+          "short": "Build Set",
+          "note": "Open Build Settings / Build Profiles dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建空对象",
+      "note": "在当前场景中创建空白 GameObject",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "新建空体"
+        },
+        "en": {
+          "action": "New Empty GameObject",
+          "short": "New Empty",
+          "note": "Create an empty GameObject in Hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "暂停/继续运行",
+      "note": "在 Play Mode 中暂停或恢复模拟",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停运行"
+        },
+        "en": {
+          "action": "Pause Play Mode",
+          "short": "Pause",
+          "note": "Pause or resume active Play Mode session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "打开控制台窗口",
+      "note": "聚焦或打开 Console 日志输出面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "控制台"
+        },
+        "en": {
+          "action": "Console Window",
+          "short": "Console",
+          "note": "Focus or open the Console log window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "对象对齐当前视图",
+      "note": "将选中对象（常用于摄像机）位姿对齐当前 Scene 视角",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "对齐视图"
+        },
+        "en": {
+          "action": "Align With View",
+          "short": "Align View",
+          "note": "Match selected object transform to Scene camera"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "单帧步进",
+      "note": "在暂停状态下向前推进一帧便于调试",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "单帧步进"
+        },
+        "en": {
+          "action": "Step Frame",
+          "short": "Step",
+          "note": "Advance one frame while paused in Play Mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "移至视图中心",
+      "note": "将选中对象平移到当前 Scene 视图焦点处",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "移至视心"
+        },
+        "en": {
+          "action": "Move to View",
+          "short": "Move View",
+          "note": "Move selected object to Scene view center"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unity",
+    "appId": "unity",
+    "appVersion": "2022 / Unity 6",
+    "name": "Unity Editor 默认键位",
+    "nameEn": "Unity Editor Default",
+    "category": "3d-cad",
+    "aliases": [
+      "Unity",
+      "Unity3D",
+      "Unity6",
+      "U3D"
+    ],
+    "tags": [
+      "游戏引擎",
+      "3D开发",
+      "2D游戏",
+      "C#"
+    ],
+    "tagsEn": [
+      "Game Engine",
+      "3D Development",
+      "2D Games",
+      "Real-time"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyD",
+      "Ctrl::KeyA",
+      "Ctrl::KeyP",
+      "Ctrl::KeyR",
+      "Ctrl::KeyK",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Digit3",
+      "Ctrl::Digit4",
+      "Ctrl::Digit5",
+      "Ctrl::Digit6",
+      "Ctrl::Digit7",
+      "Ctrl::Digit9",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyB",
+      "Ctrl+Shift::KeyN",
+      "Ctrl+Shift::KeyP",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyF",
+      "Ctrl+Alt::KeyP",
+      "Ctrl+Alt::KeyF"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Unity 官方 Shortcuts Manager 默认配置（US ANSI 布局）整理。",
+    "sourceNoteEn": "Compiled from Unity official Shortcuts Manager default profile (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,892 @@
+{
+  "version": 1,
+  "app": "Windows Terminal",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "标签页": "#2563eb",
+    "窗格分屏": "#7c3aed",
+    "剪贴板与搜索": "#0284c7",
+    "视图与缩放": "#0d9488",
+    "滚动导航": "#059669",
+    "设置与命令": "#475569"
+  },
+  "categoryLabels": {
+    "标签页": {
+      "zh": "标签页",
+      "en": "Tabs"
+    },
+    "窗格分屏": {
+      "zh": "窗格分屏",
+      "en": "Panes"
+    },
+    "剪贴板与搜索": {
+      "zh": "剪贴板与搜索",
+      "en": "Clipboard & Search"
+    },
+    "视图与缩放": {
+      "zh": "视图与缩放",
+      "en": "View & Zoom"
+    },
+    "滚动导航": {
+      "zh": "滚动导航",
+      "en": "Scrolling"
+    },
+    "设置与命令": {
+      "zh": "设置与命令",
+      "en": "Settings & Commands"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏显示",
+      "note": "隐藏标题栏与任务栏进入全屏终端",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen terminal window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏模式",
+      "note": "经典控制台全屏切换快捷键",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "全屏切换"
+        },
+        "en": {
+          "action": "Toggle Fullscreen (Alt)",
+          "short": "Alt Full",
+          "note": "Classic console fullscreen toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "聚焦上方窗格",
+      "note": "将输入焦点移动到上方的拆分窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "上窗格"
+        },
+        "en": {
+          "action": "Move Focus Up",
+          "short": "Pane Up",
+          "note": "Move focus to pane above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "聚焦下方窗格",
+      "note": "将输入焦点移动到下方的拆分窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "下窗格"
+        },
+        "en": {
+          "action": "Move Focus Down",
+          "short": "Pane Down",
+          "note": "Move focus to pane below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "聚焦左侧窗格",
+      "note": "将输入焦点移动到左侧的拆分窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "左窗格"
+        },
+        "en": {
+          "action": "Move Focus Left",
+          "short": "Pane Left",
+          "note": "Move focus to pane on left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "聚焦右侧窗格",
+      "note": "将输入焦点移动到右侧的拆分窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "右窗格"
+        },
+        "en": {
+          "action": "Move Focus Right",
+          "short": "Pane Right",
+          "note": "Move focus to pane on right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "垂直拆分窗格",
+      "note": "在右侧新建一个垂直分屏窗格 (Alt+Shift++)",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "垂直分屏"
+        },
+        "en": {
+          "action": "Split Pane Vertically",
+          "short": "Split V",
+          "note": "Split current pane vertically (left/right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "水平拆分窗格",
+      "note": "在下方新建一个水平分屏窗格 (Alt+Shift+-)",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "水平分屏"
+        },
+        "en": {
+          "action": "Split Pane Horizontally",
+          "short": "Split H",
+          "note": "Split current pane horizontally (top/bottom)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "自动方向拆分窗格",
+      "note": "沿当前窗格较长边自动拆分并复制配置文件",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "自动分屏"
+        },
+        "en": {
+          "action": "Duplicate Pane (Auto Split)",
+          "short": "Auto Split",
+          "note": "Split along longer axis using current profile"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "向上调整窗格尺寸",
+      "note": "向上拉伸或收缩当前窗格边界",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "调高窗格"
+        },
+        "en": {
+          "action": "Resize Pane Up",
+          "short": "Size Up",
+          "note": "Resize active pane upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下调整窗格尺寸",
+      "note": "向下拉伸或收缩当前窗格边界",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "调矮窗格"
+        },
+        "en": {
+          "action": "Resize Pane Down",
+          "short": "Size Down",
+          "note": "Resize active pane downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左调整窗格尺寸",
+      "note": "向左拉伸或收缩当前窗格边界",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "左调宽度"
+        },
+        "en": {
+          "action": "Resize Pane Left",
+          "short": "Size Left",
+          "note": "Resize active pane leftward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "向右调整窗格尺寸",
+      "note": "向右拉伸或收缩当前窗格边界",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "右调宽度"
+        },
+        "en": {
+          "action": "Resize Pane Right",
+          "short": "Size Right",
+          "note": "Resize active pane rightward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一个标签页",
+      "note": "向右切换到下一个终端标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next terminal tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大字体",
+      "note": "增大当前终端字号",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大字体"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Zoom In",
+          "note": "Increase terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小字体",
+      "note": "减小当前终端字号",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小字体"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Zoom Out",
+          "note": "Decrease terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置字体大小",
+      "note": "恢复为配置文件默认字号",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Reset Zoom",
+          "note": "Reset font size to profile default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置界面",
+      "note": "打开图形化 Settings 配置页",
+      "category": "设置与命令",
+      "i18n": {
+        "zh": {
+          "short": "打开设置"
+        },
+        "en": {
+          "action": "Open Settings UI",
+          "short": "Settings",
+          "note": "Open graphical Settings tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "新建默认标签页",
+      "note": "使用默认配置文件打开新标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Default Tab",
+          "short": "New Tab",
+          "note": "Open a new tab with default profile"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制当前标签页",
+      "note": "以相同 Shell 配置新建标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "复制标签"
+        },
+        "en": {
+          "action": "Duplicate Tab",
+          "short": "Dup Tab",
+          "note": "Open duplicate of active tab profile"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗格或标签页",
+      "note": "关闭活动窗格，若仅剩一个则关闭标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗格"
+        },
+        "en": {
+          "action": "Close Pane or Tab",
+          "short": "Close Pane",
+          "note": "Close active pane or tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建终端窗口",
+      "note": "启动一个新的 Windows Terminal 窗口",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Win",
+          "note": "Open a new Windows Terminal window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个标签页",
+      "note": "向左切换到上一个终端标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous terminal tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "打开配置下拉菜单",
+      "note": "选择 PowerShell、CMD、WSL 等 Shell 配置文件",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "配置菜单"
+        },
+        "en": {
+          "action": "Open New Tab Dropdown",
+          "short": "Profiles",
+          "note": "Choose shell profile from dropdown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "打开第 1 号配置文件",
+      "note": "快速启动列表中第 1 个 Shell 配置（1-9 类推）",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "配置1"
+        },
+        "en": {
+          "action": "Open Profile 1",
+          "short": "Profile 1",
+          "note": "Launch 1st shell profile in new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "打开第 2 号配置文件",
+      "note": "快速启动列表中第 2 个 Shell 配置",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "配置2"
+        },
+        "en": {
+          "action": "Open Profile 2",
+          "short": "Profile 2",
+          "note": "Launch 2nd shell profile in new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制选中文本",
+      "note": "复制终端选区（不触发 Ctrl+C 中断信号）",
+      "category": "剪贴板与搜索",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selection",
+          "short": "Copy",
+          "note": "Copy selected text without sending SIGINT"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴文本",
+      "note": "将剪贴板内容粘贴到终端命令行",
+      "category": "剪贴板与搜索",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content into terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "缓冲区查找",
+      "note": "在终端输出历史中搜索关键字",
+      "category": "剪贴板与搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找输出"
+        },
+        "en": {
+          "action": "Find in Buffer",
+          "short": "Find",
+          "note": "Search terminal scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换标记模式",
+      "note": "使用键盘方向键选择并复制终端输出",
+      "category": "剪贴板与搜索",
+      "i18n": {
+        "zh": {
+          "short": "标记模式"
+        },
+        "en": {
+          "action": "Toggle Mark Mode",
+          "short": "Mark Mode",
+          "note": "Select terminal output with keyboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "搜索并执行所有终端操作与主题切换",
+      "category": "设置与命令",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Search and run any terminal action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "编辑 settings.json",
+      "note": "用默认文本编辑器直接打开 JSON 配置文件",
+      "category": "设置与命令",
+      "i18n": {
+        "zh": {
+          "short": "JSON配置"
+        },
+        "en": {
+          "action": "Open settings.json",
+          "short": "JSON Cfg",
+          "note": "Edit raw settings.json configuration file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "切换窗格最大化",
+      "note": "临时将当前拆分窗格放大占满整个标签页",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": {
+          "short": "放大窗格"
+        },
+        "en": {
+          "action": "Toggle Pane Zoom",
+          "short": "Zoom Pane",
+          "note": "Temporarily maximize active pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上滚动一行",
+      "note": "将终端历史输出向上回滚一行",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "上滚一行"
+        },
+        "en": {
+          "action": "Scroll Up One Line",
+          "short": "Scroll Up",
+          "note": "Scroll output history up one line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下滚动一行",
+      "note": "将终端历史输出向下滚动一行",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "下滚一行"
+        },
+        "en": {
+          "action": "Scroll Down One Line",
+          "short": "Scroll Dn",
+          "note": "Scroll output history down one line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "向上翻页滚动",
+      "note": "向上回滚一整页输出历史",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "上滚一页"
+        },
+        "en": {
+          "action": "Scroll Up Page",
+          "short": "Page Up",
+          "note": "Scroll output history up one page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "向下翻页滚动",
+      "note": "向下滚动一整页输出历史",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "下滚一页"
+        },
+        "en": {
+          "action": "Scroll Down Page",
+          "short": "Page Down",
+          "note": "Scroll output history down one page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "滚动到缓冲区顶部",
+      "note": "直接跳转到终端历史输出最顶端",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "滚到顶部"
+        },
+        "en": {
+          "action": "Scroll to Top",
+          "short": "Scroll Top",
+          "note": "Jump to top of scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "End",
+      "action": "滚动到缓冲区底部",
+      "note": "快速返回最新命令提示符位置",
+      "category": "滚动导航",
+      "i18n": {
+        "zh": {
+          "short": "滚到底部"
+        },
+        "en": {
+          "action": "Scroll to Bottom",
+          "short": "Scroll End",
+          "note": "Jump to bottom of scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换到第 1 个标签页",
+      "note": "按序号直接切换标签（1-8 对应前 8 个，9 为末尾）",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "第1标签"
+        },
+        "en": {
+          "action": "Switch to Tab 1",
+          "short": "Tab 1",
+          "note": "Jump directly to first tab (1-8)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "切换到最后一个标签页",
+      "note": "快速跳转到最右侧的标签页",
+      "category": "标签页",
+      "i18n": {
+        "zh": {
+          "short": "末尾标签"
+        },
+        "en": {
+          "action": "Switch to Last Tab",
+          "short": "Last Tab",
+          "note": "Jump directly to rightmost tab"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "windows-terminal",
+    "appId": "windows-terminal",
+    "appVersion": "1.21+",
+    "name": "Windows Terminal 默认键位",
+    "nameEn": "Windows Terminal Default",
+    "category": "dev",
+    "aliases": [
+      "WT",
+      "Windows Terminal",
+      "WinTerm",
+      "终端"
+    ],
+    "tags": [
+      "终端",
+      "命令行",
+      "PowerShell",
+      "WSL",
+      "Windows"
+    ],
+    "tagsEn": [
+      "Terminal",
+      "CLI",
+      "PowerShell",
+      "WSL",
+      "Windows"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Microsoft Windows Terminal 官方 defaults.json 默认快捷键表核对（仅 Windows 平台）。",
+    "sourceNoteEn": "Verified against Microsoft Windows Terminal official defaults.json keybindings (Windows only).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

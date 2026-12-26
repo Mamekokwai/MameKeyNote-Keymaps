@@ -1,0 +1,982 @@
+{
+  "version": 1,
+  "app": "Rhino 8",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件": "#475569",
+    "编辑": "#0284c7",
+    "建模与对象": "#ea580c",
+    "视图与显示": "#0d9488",
+    "绘图辅助": "#7c3aed"
+  },
+  "categoryLabels": {
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "建模与对象": {
+      "zh": "建模与对象",
+      "en": "Modeling & Objects"
+    },
+    "视图与显示": {
+      "zh": "视图与显示",
+      "en": "View & Display"
+    },
+    "绘图辅助": {
+      "zh": "绘图辅助",
+      "en": "Modeling Aids"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消命令并清除选择",
+      "note": "中断当前命令、取消选区或关闭控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel / Deselect",
+          "short": "Cancel",
+          "note": "Cancel active command or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "确认或重复上一命令",
+      "note": "命令行确认或快速重复上一指令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复命令"
+        },
+        "en": {
+          "action": "Confirm / Repeat Command",
+          "short": "Repeat",
+          "note": "Confirm input or repeat last command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "删除所选曲线、曲面或网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开帮助文档",
+      "note": "打开 Rhino 8 命令帮助",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Open Help",
+          "short": "Help",
+          "note": "Open Rhino 8 Help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "显示命令历史",
+      "note": "打开 CommandHistory 历史命令窗口",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "命令历史"
+        },
+        "en": {
+          "action": "Show Command History",
+          "short": "History",
+          "note": "Display Command History window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开对象属性",
+      "note": "显示选中对象的属性面板",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "对象属性"
+        },
+        "en": {
+          "action": "Object Properties",
+          "short": "Properties",
+          "note": "Open Properties panel for selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "显示/隐藏视口相机",
+      "note": "在其它视口中显示当前视口的相机锥体",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "切换相机"
+        },
+        "en": {
+          "action": "Toggle Viewport Camera",
+          "short": "Camera",
+          "note": "Show or hide active viewport camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "显示/隐藏工作平面网格",
+      "note": "切换当前视口 CPlane 网格可见性",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "切换网格"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Show or hide construction plane grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "切换正交模式",
+      "note": "限制光标按正交角度移动",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "正交模式"
+        },
+        "en": {
+          "action": "Toggle Ortho",
+          "short": "Ortho",
+          "note": "Restrict cursor to orthogonal angles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换网格捕捉",
+      "note": "开启或关闭 Grid Snap 网格对齐",
+      "category": "绘图辅助",
+      "i18n": {
+        "zh": {
+          "short": "网格捕捉"
+        },
+        "en": {
+          "action": "Toggle Grid Snap",
+          "short": "Grid Snap",
+          "note": "Turn Grid Snap on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "开启控制点",
+      "note": "显示所选曲线或曲面的控制点（PointsOn）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "开控制点"
+        },
+        "en": {
+          "action": "Control Points On",
+          "short": "Pts On",
+          "note": "Turn on control points for selected geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "关闭控制点",
+      "note": "隐藏已开启的控制点（PointsOff）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "关控制点"
+        },
+        "en": {
+          "action": "Control Points Off",
+          "short": "Pts Off",
+          "note": "Turn off control points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "撤销视图更改",
+      "note": "返回上一次视口视角（UndoView）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "撤销视图"
+        },
+        "en": {
+          "action": "Undo View Change",
+          "short": "Undo View",
+          "note": "Revert to previous viewport camera view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "重做视图更改",
+      "note": "恢复撤销的视口视角（RedoView）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "重做视图"
+        },
+        "en": {
+          "action": "Redo View Change",
+          "short": "Redo View",
+          "note": "Redo viewport camera change"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "放大视口",
+      "note": "在当前活动视口中逐步放大",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "放大视口"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in active viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "缩小视口",
+      "note": "在当前活动视口中逐步缩小",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "缩小视口"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out active viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建模型",
+      "note": "从模板新建 3DM 模型文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Model",
+          "short": "New",
+          "note": "Create a new Rhino model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开模型",
+      "note": "打开现有 3DM 或其他三维格式文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Model",
+          "short": "Open",
+          "note": "Open an existing model file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存模型",
+      "note": "保存当前 3DM 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Model",
+          "short": "Save",
+          "note": "Save current Rhino file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开视口打印与 PDF 导出设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open Print dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步建模操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中全部未锁定且可见的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all unlocked visible objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "组合对象",
+      "note": "将相连的曲线或曲面组合为多重曲线/多重曲面（Join）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "组合"
+        },
+        "en": {
+          "action": "Join Objects",
+          "short": "Join",
+          "note": "Join touching curves or surfaces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "修剪对象",
+      "note": "使用切割对象修剪多余曲线或曲面（Trim）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "修剪"
+        },
+        "en": {
+          "action": "Trim Objects",
+          "short": "Trim",
+          "note": "Trim curves or surfaces with cutting objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "群组",
+      "note": "将所选对象编为一个群组（Group）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "群组"
+        },
+        "en": {
+          "action": "Group Objects",
+          "short": "Group",
+          "note": "Group selected objects together"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏选中对象",
+      "note": "暂时隐藏所选对象（Hide）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "隐藏对象"
+        },
+        "en": {
+          "action": "Hide Objects",
+          "short": "Hide",
+          "note": "Hide selected objects from view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定选中对象",
+      "note": "锁定对象使其可见但不可编辑（Lock）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "锁定对象"
+        },
+        "en": {
+          "action": "Lock Objects",
+          "short": "Lock",
+          "note": "Lock selected objects against editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "定义图块",
+      "note": "从所选对象创建可复用图块（Block）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "定义图块"
+        },
+        "en": {
+          "action": "Create Block",
+          "short": "Block",
+          "note": "Define a reusable block instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "插入图块或文件",
+      "note": "将外部模型或图块插入当前文件（Insert）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "插入图块"
+        },
+        "en": {
+          "action": "Insert Block / File",
+          "short": "Insert",
+          "note": "Insert block definition or external file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "最大化/还原视口",
+      "note": "在单视口与四视口布局间切换（MaxViewport）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "最大视口"
+        },
+        "en": {
+          "action": "Maximize / Restore Viewport",
+          "short": "Max View",
+          "note": "Toggle active viewport between maximized and 4-view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换至下一视口",
+      "note": "按顺序激活下一个视图窗口",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "切换视口"
+        },
+        "en": {
+          "action": "Next Viewport",
+          "short": "Next View",
+          "note": "Cycle focus to next viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "解散群组",
+      "note": "取消所选对象的群组关系（Ungroup）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "解散群组"
+        },
+        "en": {
+          "action": "Ungroup Objects",
+          "short": "Ungroup",
+          "note": "Remove objects from group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "分割对象",
+      "note": "使用切割对象将曲线或曲面分割为多段（Split）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "分割对象"
+        },
+        "en": {
+          "action": "Split Objects",
+          "short": "Split",
+          "note": "Split curves or surfaces using cutting objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "显示选取的隐藏对象",
+      "note": "仅恢复用户挑选的已隐藏对象（ShowSelected）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "选显对象"
+        },
+        "en": {
+          "action": "Show Selected Hidden Objects",
+          "short": "Show Sel",
+          "note": "Select specific hidden objects to unhide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "解锁选取对象",
+      "note": "仅解锁用户挑选的锁定对象（UnlockSelected）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "选解锁定"
+        },
+        "en": {
+          "action": "Unlock Selected Objects",
+          "short": "Unlock Sel",
+          "note": "Select specific locked objects to unlock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "全部视口缩放至最大范围",
+      "note": "在所有视口中适配显示全部模型（Zoom Extents All）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "全视适配"
+        },
+        "en": {
+          "action": "Zoom Extents All Viewports",
+          "short": "Fit All",
+          "note": "Zoom all viewports to show entire model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示全部隐藏对象",
+      "note": "恢复所有已隐藏的对象（Show）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "显示全部"
+        },
+        "en": {
+          "action": "Show All Hidden Objects",
+          "short": "Show All",
+          "note": "Unhide all hidden objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "解锁全部对象",
+      "note": "解除所有对象的锁定状态（Unlock）",
+      "category": "建模与对象",
+      "i18n": {
+        "zh": {
+          "short": "全部解锁"
+        },
+        "en": {
+          "action": "Unlock All Objects",
+          "short": "Unlock All",
+          "note": "Unlock all locked objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "当前视口缩放至最大范围",
+      "note": "仅将活动视口适配显示全部模型（Zoom Extents）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "缩放全图"
+        },
+        "en": {
+          "action": "Zoom Extents",
+          "short": "Zoom Fit",
+          "note": "Zoom active viewport to show all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "缩放至选中对象",
+      "note": "将活动视口聚焦到所选对象（Zoom Selected）",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Zoom Selected",
+          "short": "Zoom Sel",
+          "note": "Focus active viewport on selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "线框显示模式",
+      "note": "将当前视口切换为 Wireframe 线框模式",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "线框模式"
+        },
+        "en": {
+          "action": "Wireframe Display Mode",
+          "short": "Wireframe",
+          "note": "Set active viewport to Wireframe mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "半透明显示模式",
+      "note": "将当前视口切换为 Ghosted 半透明模式",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "半透模式"
+        },
+        "en": {
+          "action": "Ghosted Display Mode",
+          "short": "Ghosted",
+          "note": "Set active viewport to Ghosted mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "渲染显示模式",
+      "note": "将当前视口切换为 Rendered 实时渲染预览",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "Rendered Display Mode",
+          "short": "Rendered",
+          "note": "Set active viewport to Rendered mode"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "rhino-8",
+    "appId": "rhino",
+    "appVersion": "8",
+    "name": "Rhino 8 / 犀牛 8 默认键位",
+    "nameEn": "Rhino 8 Default",
+    "category": "3d-cad",
+    "aliases": [
+      "Rhino",
+      "Rhino 8",
+      "Rhinoceros",
+      "犀牛",
+      "犀牛8"
+    ],
+    "tags": [
+      "曲面建模",
+      "NURBS",
+      "工业设计",
+      "建筑参数化"
+    ],
+    "tagsEn": [
+      "NURBS",
+      "Industrial Design",
+      "3D Modeling",
+      "McNeel"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyP",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::KeyJ",
+      "Ctrl::KeyG",
+      "Ctrl::KeyH",
+      "Ctrl::KeyL",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyH",
+      "Ctrl+Shift::KeyL",
+      "Ctrl+Shift::KeyE",
+      "Ctrl+Alt::KeyH",
+      "Ctrl+Alt::KeyL",
+      "Ctrl+Alt::KeyE",
+      "Ctrl+Alt::KeyS",
+      "Ctrl+Alt::KeyW",
+      "Ctrl+Alt::KeyG",
+      "Ctrl+Alt::KeyR"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 McNeel Rhinoceros 8 官方默认快捷键（US ANSI 布局）整理；macOS 端通过 Cmd 映射的常用建模与显示操作已列入 macEquivalents。",
+    "sourceNoteEn": "Verified against McNeel Rhinoceros 8 official default keyboard shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

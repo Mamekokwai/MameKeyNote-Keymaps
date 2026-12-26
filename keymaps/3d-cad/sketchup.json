@@ -1,0 +1,807 @@
+{
+  "version": 1,
+  "app": "SketchUp",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "绘图": "#7c3aed",
+    "编辑": "#2563eb",
+    "视图": "#0d9488",
+    "选择": "#db2777",
+    "测量": "#d97706",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "绘图": {
+      "zh": "绘图",
+      "en": "Drawing"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Modify"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "Camera"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "Selection"
+    },
+    "测量": {
+      "zh": "测量",
+      "en": "Inference"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "选择工具",
+      "note": "随时快速返回默认选择箭头工具",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Return immediately to the Select pointer tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "直线工具",
+      "note": "绘制边线，闭合共面边线自动生成面",
+      "category": "绘图",
+      "i18n": {
+        "zh": {
+          "short": "直线工具"
+        },
+        "en": {
+          "action": "Line Tool",
+          "short": "Line",
+          "note": "Draw edges and close coplanar loops into faces"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形工具",
+      "note": "按对角点绘制矩形平面，可输入长宽数值",
+      "category": "绘图",
+      "i18n": {
+        "zh": {
+          "short": "矩形工具"
+        },
+        "en": {
+          "action": "Rectangle Tool",
+          "short": "Rectangle",
+          "note": "Draw rectangular faces by corners or dimensions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "圆工具",
+      "note": "绘制正圆，绘制前可输入段数调整平滑度",
+      "category": "绘图",
+      "i18n": {
+        "zh": {
+          "short": "圆工具"
+        },
+        "en": {
+          "action": "Circle Tool",
+          "short": "Circle",
+          "note": "Draw circles; type sides before clicking to adjust"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "两点圆弧工具",
+      "note": "依次指定起点、终点与凸起高度绘制圆弧",
+      "category": "绘图",
+      "i18n": {
+        "zh": {
+          "short": "两点圆弧"
+        },
+        "en": {
+          "action": "2 Point Arc Tool",
+          "short": "2-Pt Arc",
+          "note": "Draw an arc using start, end, and bulge"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "推/拉工具",
+      "note": "沿法线方向推拉平面生成体块或开洞",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "推拉工具"
+        },
+        "en": {
+          "action": "Push / Pull Tool",
+          "short": "Push/Pull",
+          "note": "Extrude flat faces to add or subtract volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动工具",
+      "note": "平移对象；配合 Ctrl（macOS Option）复制阵列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Move entities; tap Ctrl/Option to toggle Copy"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "旋转工具",
+      "note": "绕指定轴心与参考边旋转选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Rotate selection around a protractor pivot"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "缩放工具",
+      "note": "通过边界控制点缩放或镜像（输入 -1）选中项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "Resize or mirror selected geometry via grips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "偏移工具",
+      "note": "将选定平面的外轮廓向内或向外等距偏移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "偏移工具"
+        },
+        "en": {
+          "action": "Offset Tool",
+          "short": "Offset",
+          "note": "Create parallel inset or outset edges on a face"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦工具",
+      "note": "擦除边线；配合 Shift 隐藏、Ctrl 柔化平滑边线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Eraser Tool",
+          "short": "Eraser",
+          "note": "Erase edges; Shift hides, Ctrl softens edges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "油漆桶材质工具",
+      "note": "为面或组件赋予材质；按住 Alt 吸取材质",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "油漆桶"
+        },
+        "en": {
+          "action": "Paint Bucket Tool",
+          "short": "Paint",
+          "note": "Apply materials; hold Alt to sample material"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "卷尺测量工具",
+      "note": "测量距离、创建辅助参考线或全局缩放模型",
+      "category": "测量",
+      "i18n": {
+        "zh": {
+          "short": "卷尺工具"
+        },
+        "en": {
+          "action": "Tape Measure Tool",
+          "short": "Tape",
+          "note": "Measure distances, place guides, or rescale model"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "创建组件",
+      "note": "将选中几何体打包为可复用关联的 Component",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "创建组件"
+        },
+        "en": {
+          "action": "Make Component",
+          "short": "Component",
+          "note": "Convert selected geometry into a reusable Component"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "环绕观察工具",
+      "note": "围绕模型旋转视角观察（亦可用鼠标中键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "环绕观察"
+        },
+        "en": {
+          "action": "Orbit Tool",
+          "short": "Orbit",
+          "note": "Orbit camera around model (or middle-mouse drag)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "平移视图工具",
+      "note": "平行移动相机视角（亦可用 Shift+中键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移视图"
+        },
+        "en": {
+          "action": "Pan Tool",
+          "short": "Pan",
+          "note": "Pan camera horizontally or vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放视图工具",
+      "note": "上下拖动缩放视图，或输入视角 FOV 角度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放视图"
+        },
+        "en": {
+          "action": "Zoom Tool",
+          "short": "Zoom",
+          "note": "Drag to zoom camera or type Field of View"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "切换背面边线",
+      "note": "以虚线透视显示被模型遮挡的背面轮廓线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "背面边线"
+        },
+        "en": {
+          "action": "Toggle Back Edges",
+          "short": "Back Edge",
+          "note": "Display occluded back edges as dashed lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "锁定蓝轴 (Z 轴)",
+      "note": "绘图或移动时锁定垂直蓝色坐标轴方向",
+      "category": "测量",
+      "i18n": {
+        "zh": {
+          "short": "锁蓝轴"
+        },
+        "en": {
+          "action": "Lock Blue Axis (Z)",
+          "short": "Blue Axis",
+          "note": "Constrain drawing or movement to vertical Z axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "锁定红轴 (X 轴)",
+      "note": "绘图或移动时锁定红色 X 坐标轴方向",
+      "category": "测量",
+      "i18n": {
+        "zh": {
+          "short": "锁红轴"
+        },
+        "en": {
+          "action": "Lock Red Axis (X)",
+          "short": "Red Axis",
+          "note": "Constrain drawing or movement to Red X axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "锁定绿轴 (Y 轴)",
+      "note": "绘图或移动时锁定绿色 Y 坐标轴方向",
+      "category": "测量",
+      "i18n": {
+        "zh": {
+          "short": "锁绿轴"
+        },
+        "en": {
+          "action": "Lock Green Axis (Y)",
+          "short": "Green Ax",
+          "note": "Constrain drawing or movement to Green Y axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "锁定平行/垂直推理",
+      "note": "锁定洋红色平行或垂直于参考边的推理方向",
+      "category": "测量",
+      "i18n": {
+        "zh": {
+          "short": "平行垂直"
+        },
+        "en": {
+          "action": "Lock Parallel / Perpendicular",
+          "short": "Para/Perp",
+          "note": "Lock magenta parallel or perpendicular inference"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中元素",
+      "note": "删除当前选中的边、面、群组或组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除选中"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "Delete selected edges, faces, groups, or components"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消当前操作",
+      "note": "中断正在绘制的线条或退出组件编辑层级",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "取消操作"
+        },
+        "en": {
+          "action": "Cancel Operation",
+          "short": "Cancel",
+          "note": "Abort active drawing or close component edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上一场景标签",
+      "note": "切换至前一个已保存的 Scene 视图标签",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一场景"
+        },
+        "en": {
+          "action": "Previous Scene",
+          "short": "Prev Scn",
+          "note": "Switch to the previous Scene tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下一场景标签",
+      "note": "切换至下一个已保存的 Scene 视图标签",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一场景"
+        },
+        "en": {
+          "action": "Next Scene",
+          "short": "Next Scn",
+          "note": "Switch to the next Scene tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "充满视窗缩放",
+      "note": "Zoom Extents：将完整模型适配居中显示在视口中",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "充满视窗"
+        },
+        "en": {
+          "action": "Zoom Extents",
+          "short": "Zoom All",
+          "note": "Fit entire model cleanly inside viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建模型",
+      "note": "基于默认模板新建空白 .skp 模型",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建模型"
+        },
+        "en": {
+          "action": "New Model",
+          "short": "New",
+          "note": "Create a new empty .skp model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开模型",
+      "note": "打开现有 .skp 模型文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开模型"
+        },
+        "en": {
+          "action": "Open Model",
+          "short": "Open",
+          "note": "Open an existing .skp file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存模型",
+      "note": "保存当前 SketchUp 模型修改",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存模型"
+        },
+        "en": {
+          "action": "Save Model",
+          "short": "Save",
+          "note": "Save changes to current model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印模型视图",
+      "note": "打开打印设置对话框输出当前视图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印视图"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open Print dialog for current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步建模操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last modeling step"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作（macOS 为 Cmd+Shift+Z）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone step (Cmd+Shift+Z on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中几何体或组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected entities to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中几何体或组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected entities to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的几何体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste entities from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前编辑层级中的所有可见元素",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all visible entities in active context"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "取消全选",
+      "note": "清空当前所有选中状态",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Select None",
+          "short": "Deselect",
+          "note": "Clear current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选中与未选中的几何元素",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert Sel",
+          "note": "Invert current selection in active context"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "窗选缩放工具",
+      "note": "拖选矩形区域将其放大至充满视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "窗选缩放"
+        },
+        "en": {
+          "action": "Zoom Window",
+          "short": "Zoom Win",
+          "note": "Drag a marquee region to zoom into"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "sketchup",
+    "appId": "sketchup",
+    "appVersion": "2024",
+    "name": "SketchUp 默认键位",
+    "nameEn": "SketchUp Default",
+    "category": "3d-cad",
+    "aliases": [
+      "SU",
+      "SketchUp Pro",
+      "草图大师"
+    ],
+    "tags": [
+      "建筑设计",
+      "室内设计",
+      "3D建模",
+      "景观"
+    ],
+    "tagsEn": [
+      "Architecture",
+      "Interior Design",
+      "3D Modeling",
+      "CAD"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyP",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::KeyT",
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyW"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Trimble SketchUp 官方默认快捷参考卡（US ANSI 布局）整理。",
+    "sourceNoteEn": "Compiled from Trimble SketchUp official Quick Reference Card (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

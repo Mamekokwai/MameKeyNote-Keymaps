@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "app": "Numbers",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "表格与行列": "#2563eb",
+    "公式与单元格": "#7c3aed",
+    "导航与选择": "#0284c7",
+    "文本与格式": "#0d9488",
+    "视图与对象": "#ea580c",
+    "编辑与文件": "#475569"
+  },
+  "categoryLabels": {
+    "表格与行列": {
+      "zh": "表格与行列",
+      "en": "Tables, Rows & Columns"
+    },
+    "公式与单元格": {
+      "zh": "公式与单元格",
+      "en": "Formulas & Cells"
+    },
+    "导航与选择": {
+      "zh": "导航与选择",
+      "en": "Navigation & Selection"
+    },
+    "文本与格式": {
+      "zh": "文本与格式",
+      "en": "Text & Formatting"
+    },
+    "视图与对象": {
+      "zh": "视图与对象",
+      "en": "View & Objects"
+    },
+    "编辑与文件": {
+      "zh": "编辑与文件",
+      "en": "Edit & File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "在上方添加行",
+      "note": "Option+↑ 在当前选中行上方插入新行",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "上方加行"
+        },
+        "en": {
+          "action": "Add Row Above",
+          "short": "Row Above",
+          "note": "Insert a new row above selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "在下方添加行",
+      "note": "Option+↓ 在当前选中行下方插入新行",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "下方加行"
+        },
+        "en": {
+          "action": "Add Row Below",
+          "short": "Row Below",
+          "note": "Insert a new row below selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "在左侧添加列",
+      "note": "Option+← 在当前选中列左侧插入新列",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "左侧加列"
+        },
+        "en": {
+          "action": "Add Column Before",
+          "short": "Col Left",
+          "note": "Insert a new column to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "在右侧添加列",
+      "note": "Option+→ 在当前选中列右侧插入新列",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "右侧加列"
+        },
+        "en": {
+          "action": "Add Column After",
+          "short": "Col Right",
+          "note": "Insert a new column to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Backspace",
+      "action": "删除所选行",
+      "note": "Option+Cmd+Delete 删除当前选中的整行",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Selected Rows",
+          "short": "Del Rows",
+          "note": "Delete all rows in selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "Backspace",
+      "action": "删除所选列",
+      "note": "Control+Cmd+Delete 删除当前选中的整列",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "删除列"
+        },
+        "en": {
+          "action": "Delete Selected Columns",
+          "short": "Del Cols",
+          "note": "Delete all columns in selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建工作表",
+      "note": "Shift+Cmd+N 添加新的顶部工作表标签页",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "新工作表"
+        },
+        "en": {
+          "action": "New Sheet",
+          "short": "New Sheet",
+          "note": "Add a new sheet tab to document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "下一个工作表",
+      "note": "Shift+Cmd+] 切换到右侧工作表",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "下个表格"
+        },
+        "en": {
+          "action": "Next Sheet",
+          "short": "Next Sht",
+          "note": "Switch to next sheet tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "上一个工作表",
+      "note": "Shift+Cmd+[ 切换到左侧工作表",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "上个表格"
+        },
+        "en": {
+          "action": "Previous Sheet",
+          "short": "Prev Sht",
+          "note": "Switch to previous sheet tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "退出编辑并选中表格",
+      "note": "Cmd+Return 结束单元格输入并选中整个表格对象",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "选中表格"
+        },
+        "en": {
+          "action": "Select Entire Table",
+          "short": "Sel Table",
+          "note": "Stop cell editing and select the table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "单元格内换行",
+      "note": "Option+Return 在当前单元格中插入段落换行",
+      "category": "表格与行列",
+      "i18n": {
+        "zh": {
+          "short": "格内换行"
+        },
+        "en": {
+          "action": "Insert Line Break in Cell",
+          "short": "Cell Break",
+          "note": "Insert a line break inside active cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "打开公式编辑器",
+      "note": "在选中单元格中直接输入等号启动公式编辑栏",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "公式编辑"
+        },
+        "en": {
+          "action": "Open Formula Editor",
+          "short": "Formula",
+          "note": "Start entering a formula in selected cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认输入并下移",
+      "note": "提交当前单元格或公式并移动到下方单元格",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "确认下移"
+        },
+        "en": {
+          "action": "Commit and Move Down",
+          "short": "Commit Dn",
+          "note": "Save cell input and move down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消单元格编辑",
+      "note": "放弃当前正在编辑的单元格数值或公式",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "取消编辑"
+        },
+        "en": {
+          "action": "Cancel Cell Edit",
+          "short": "Cancel",
+          "note": "Discard current cell or formula edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "移至右侧单元格",
+      "note": "确认输入并向右移动一格",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "右移一格"
+        },
+        "en": {
+          "action": "Move to Next Cell Right",
+          "short": "Next Cell",
+          "note": "Commit input and move right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "移至左侧单元格",
+      "note": "确认输入并向左移动一格",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "左移一格"
+        },
+        "en": {
+          "action": "Move to Previous Cell Left",
+          "short": "Prev Cell",
+          "note": "Commit input and move left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴公式结果",
+      "note": "Shift+Cmd+V 仅粘贴公式计算后的静态数值",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "粘贴结果"
+        },
+        "en": {
+          "action": "Paste Formula Results",
+          "short": "Paste Val",
+          "note": "Paste calculated values without formulas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝单元格样式",
+      "note": "Option+Cmd+C 复制选中单元格的字体与填充样式",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "拷贝样式"
+        },
+        "en": {
+          "action": "Copy Cell Style",
+          "short": "Copy Sty",
+          "note": "Copy visual style of selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴单元格样式",
+      "note": "Option+Cmd+V 将已拷贝的样式应用到目标单元格",
+      "category": "公式与单元格",
+      "i18n": {
+        "zh": {
+          "short": "粘贴样式"
+        },
+        "en": {
+          "action": "Paste Cell Style",
+          "short": "Paste Sty",
+          "note": "Apply copied style to target cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "跳至当前列顶部",
+      "note": "Cmd+↑ 移动到当前列最顶端的单元格",
+      "category": "导航与选择",
+      "i18n": {
+        "zh": {
+          "short": "列顶部"
+        },
+        "en": {
+          "action": "Jump to Top of Column",
+          "short": "Col Top",
+          "note": "Move to top cell in current column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "跳至当前列底部",
+      "note": "Cmd+↓ 移动到当前列最底端的单元格",
+      "category": "导航与选择",
+      "i18n": {
+        "zh": {
+          "short": "列底部"
+        },
+        "en": {
+          "action": "Jump to Bottom of Column",
+          "short": "Col Bot",
+          "note": "Move to bottom cell in current column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳至当前行最左",
+      "note": "Cmd+← 移动到当前行最左侧的单元格",
+      "category": "导航与选择",
+      "i18n": {
+        "zh": {
+          "short": "行最左"
+        },
+        "en": {
+          "action": "Jump to Start of Row",
+          "short": "Row Left",
+          "note": "Move to leftmost cell in current row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "跳至当前行最右",
+      "note": "Cmd+→ 移动到当前行最右侧的单元格",
+      "category": "导航与选择",
+      "i18n": {
+        "zh": {
+          "short": "行最右"
+        },
+        "en": {
+          "action": "Jump to End of Row",
+          "short": "Row Right",
+          "note": "Move to rightmost cell in current row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "Cmd+A 全选当前表格所有单元格或画布对象",
+      "category": "导航与选择",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all cells in table or objects on sheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "Cmd+B 切换选中单元格文本加粗",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "Cmd+I 切换选中单元格文本斜体",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "Cmd+U 切换选中单元格文本下划线",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "增大字号",
+      "note": "Cmd++ 增大所选单元格文本字号",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Font +",
+          "note": "Increase selected text size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Minus",
+      "action": "减小字号",
+      "note": "Cmd+- 减小所选单元格文本字号",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Font -",
+          "note": "Decrease selected text size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "添加链接",
+      "note": "Cmd+K 为选中内容添加网页或工作表链接",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "添加链接"
+        },
+        "en": {
+          "action": "Add Link",
+          "short": "Add Link",
+          "note": "Add hyperlink to selected cell or text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴并匹配样式",
+      "note": "Shift+Option+Cmd+V 按目标单元格样式粘贴文本",
+      "category": "文本与格式",
+      "i18n": {
+        "zh": {
+          "short": "匹配粘贴"
+        },
+        "en": {
+          "action": "Paste and Match Style",
+          "short": "Paste Match",
+          "note": "Paste text matching target cell style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "显示/隐藏检查器",
+      "note": "Option+Cmd+I 切换右侧格式与整理检查器面板",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "检查器"
+        },
+        "en": {
+          "action": "Toggle Inspector",
+          "short": "Inspector",
+          "note": "Show or hide right Inspector sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "Period",
+      "action": "放大工作表",
+      "note": "Shift+Cmd+. 放大画布显示比例",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "放大画布"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in on spreadsheet canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "缩小工作表",
+      "note": "Shift+Cmd+, 缩小画布显示比例",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "缩小画布"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out on spreadsheet canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit0",
+      "action": "缩放至实际大小",
+      "note": "Cmd+0 将工作表缩放恢复至 100%",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "实际大小"
+        },
+        "en": {
+          "action": "Actual Size (100%)",
+          "short": "Zoom 100%",
+          "note": "Reset sheet zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "组合所选对象",
+      "note": "Option+Cmd+G 将多个表格或图表组合",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "组合对象"
+        },
+        "en": {
+          "action": "Group Objects",
+          "short": "Group",
+          "note": "Group selected tables or charts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "取消组合对象",
+      "note": "Shift+Option+Cmd+G 拆分已组合的对象",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "取消组合"
+        },
+        "en": {
+          "action": "Ungroup Objects",
+          "short": "Ungroup",
+          "note": "Ungroup selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "复制所选对象",
+      "note": "Cmd+D 创建选中表格、图表或图形的副本",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制副本"
+        },
+        "en": {
+          "action": "Duplicate Object",
+          "short": "Duplicate",
+          "note": "Duplicate selected table, chart, or shape"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "添加批注",
+      "note": "Shift+Cmd+K 为当前单元格添加协作批注",
+      "category": "视图与对象",
+      "i18n": {
+        "zh": {
+          "short": "添加批注"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Comment",
+          "note": "Add a comment to selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Cmd+Z 撤销上一步操作",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "Shift+Cmd+Z 恢复上一步撤销的操作",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝",
+      "note": "Cmd+C 拷贝选中单元格或对象",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected cells or objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "Cmd+V 粘贴剪贴板内容",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Cmd+X 剪切选中单元格或对象",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected cells or objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "查找与替换",
+      "note": "Cmd+F 打开查找与替换面板",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Find",
+          "note": "Open Find & Replace dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "保存电子表格",
+      "note": "Cmd+S 保存当前 Numbers 文档",
+      "category": "编辑与文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Spreadsheet",
+          "short": "Save",
+          "note": "Save current Numbers document"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "numbers",
+    "appId": "numbers",
+    "appVersion": "14.x",
+    "name": "Apple Numbers",
+    "nameEn": "Apple Numbers",
+    "category": "office",
+    "aliases": [
+      "Numbers",
+      "Numbers 表格",
+      "iWork Numbers"
+    ],
+    "tags": [
+      "电子表格",
+      "数据分析",
+      "macOS",
+      "Apple"
+    ],
+    "tagsEn": [
+      "Spreadsheet",
+      "Tables",
+      "macOS",
+      "Apple"
+    ],
+    "platforms": [
+      "mac"
+    ],
+    "basePlatform": "mac",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Apple Numbers for Mac 官方快捷键指南（US ANSI 布局，macOS 专属）整理。",
+    "sourceNoteEn": "Verified against Apple Numbers for Mac official keyboard shortcuts guide (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

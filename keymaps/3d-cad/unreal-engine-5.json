@@ -1,0 +1,969 @@
+{
+  "version": 1,
+  "app": "Unreal Engine 5",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "变换": "#2563eb",
+    "视口": "#0d9488",
+    "模式": "#7c3aed",
+    "场景": "#d97706",
+    "播放": "#059669",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "变换": {
+      "zh": "变换",
+      "en": "Transform"
+    },
+    "视口": {
+      "zh": "视口",
+      "en": "Viewport"
+    },
+    "模式": {
+      "zh": "模式",
+      "en": "Modes"
+    },
+    "场景": {
+      "zh": "场景",
+      "en": "Level"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Play"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "选择工具",
+      "note": "切换为纯选择模式，隐藏变换坐标轴",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Switch to selection mode without transform gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "移动工具",
+      "note": "显示平移坐标轴以移动选中 Actor",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Translate Tool",
+          "short": "Move",
+          "note": "Activate translation gizmo for selected actors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "旋转工具",
+      "note": "显示旋转球以旋转选中 Actor",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Activate rotation gizmo for selected actors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "缩放工具",
+      "note": "显示缩放手柄以调整选中 Actor 尺寸",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "Activate scale gizmo for selected actors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "循环切换变换工具",
+      "note": "在移动、旋转、缩放坐标轴之间循环切换",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "切换变换"
+        },
+        "en": {
+          "action": "Cycle Transform Gizmo",
+          "short": "Cycle Giz",
+          "note": "Cycle between Translate, Rotate, and Scale"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中对象",
+      "note": "将视口摄像机对准并拉近至选中 Actor",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Focus Selected",
+          "short": "Focus",
+          "note": "Frame and center camera on selected actor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "切换游戏视图",
+      "note": "隐藏编辑器图标与辅助线，预览运行效果",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "游戏视图"
+        },
+        "en": {
+          "action": "Toggle Game View",
+          "short": "Game View",
+          "note": "Hide editor icons and helpers in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏选中对象",
+      "note": "在当前编辑器视图中暂时隐藏选中 Actor",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "隐藏选中"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "Temporarily hide selected actors in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "贴合地面",
+      "note": "将选中 Actor 沿垂直方向落至下方表面",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "贴合地面"
+        },
+        "en": {
+          "action": "Snap Actor to Floor",
+          "short": "Snap Floor",
+          "note": "Drop selected actor onto the surface below"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "从当前关卡中移除选中 Actor",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "删除对象"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Remove selected actors from the level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名对象",
+      "note": "在大纲或内容浏览器中重命名选中项",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Selected",
+          "short": "Rename",
+          "note": "Rename selected actor or asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "沉浸式全屏视口",
+      "note": "将活动视口最大化至全屏显示",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "全屏视口"
+        },
+        "en": {
+          "action": "Immersive Mode",
+          "short": "Immersive",
+          "note": "Expand active viewport to full screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小网格吸附步长",
+      "note": "降低平移网格吸附间距",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "减小网格"
+        },
+        "en": {
+          "action": "Decrease Grid Size",
+          "short": "Grid -",
+          "note": "Decrease translation grid snap increment"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大网格吸附步长",
+      "note": "提高平移网格吸附间距",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "增大网格"
+        },
+        "en": {
+          "action": "Increase Grid Size",
+          "short": "Grid +",
+          "note": "Increase translation grid snap increment"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "停止运行预览",
+      "note": "退出 Play In Editor (PIE) 运行状态",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止运行"
+        },
+        "en": {
+          "action": "Stop PIE",
+          "short": "Stop",
+          "note": "Exit Play In Editor session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "选择编辑模式",
+      "note": "切换回默认场景选择模式",
+      "category": "模式",
+      "i18n": {
+        "zh": {
+          "short": "选择模式"
+        },
+        "en": {
+          "action": "Selection Mode",
+          "short": "Select Md",
+          "note": "Switch editor to default Selection Mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "地形编辑模式",
+      "note": "进入 Landscape 地形雕刻与绘制模式",
+      "category": "模式",
+      "i18n": {
+        "zh": {
+          "short": "地形模式"
+        },
+        "en": {
+          "action": "Landscape Mode",
+          "short": "Landscape",
+          "note": "Enter Landscape sculpting and painting mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "植被编辑模式",
+      "note": "进入 Foliage 植被刷涂与分布模式",
+      "category": "模式",
+      "i18n": {
+        "zh": {
+          "short": "植被模式"
+        },
+        "en": {
+          "action": "Foliage Mode",
+          "short": "Foliage",
+          "note": "Enter Foliage painting mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "网格绘制模式",
+      "note": "进入 Mesh Paint 顶点色绘制模式",
+      "category": "模式",
+      "i18n": {
+        "zh": {
+          "short": "网格绘制"
+        },
+        "en": {
+          "action": "Mesh Paint Mode",
+          "short": "Mesh Paint",
+          "note": "Enter Mesh Paint vertex color mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "建模模式",
+      "note": "进入内置 Modeling 几何建模工具模式",
+      "category": "模式",
+      "i18n": {
+        "zh": {
+          "short": "建模模式"
+        },
+        "en": {
+          "action": "Modeling Mode",
+          "short": "Modeling",
+          "note": "Enter built-in Modeling Tools mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "选择同类全部对象",
+      "note": "选中关卡内与当前 Actor 相同类型的所有对象",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "选同类项"
+        },
+        "en": {
+          "action": "Select All of Same Class",
+          "short": "Same Class",
+          "note": "Select all actors matching the active class"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "释放鼠标光标",
+      "note": "在 PIE 运行期间解除鼠标锁定以操作编辑器",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "释放鼠标"
+        },
+        "en": {
+          "action": "Release Mouse Cursor",
+          "short": "Free Mouse",
+          "note": "Regain mouse cursor control during PIE"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "线框着色视图",
+      "note": "以线框模式显示场景网格",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "线框视图"
+        },
+        "en": {
+          "action": "Wireframe View Mode",
+          "short": "Wireframe",
+          "note": "Display viewport geometry as wireframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "无光照视图",
+      "note": "忽略场景光照，仅显示基础材质颜色",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "无光照"
+        },
+        "en": {
+          "action": "Unlit View Mode",
+          "short": "Unlit",
+          "note": "Show base colors without scene lighting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "光照视图",
+      "note": "切回默认完整光照渲染视图",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "光照视图"
+        },
+        "en": {
+          "action": "Lit View Mode",
+          "short": "Lit",
+          "note": "Switch to standard lit viewport rendering"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "光照细节视图",
+      "note": "仅显示光照与法线细节，排除贴图干扰",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "光照细节"
+        },
+        "en": {
+          "action": "Detail Lighting Mode",
+          "short": "Detail Lit",
+          "note": "Inspect lighting and normals with neutral material"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "透视视图",
+      "note": "将活动视口切换为 3D 透视视角",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "透视视图"
+        },
+        "en": {
+          "action": "Perspective View",
+          "short": "Persp",
+          "note": "Switch active viewport to perspective camera"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "前视图",
+      "note": "将活动视口切换为正交前视图",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "前视图"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Switch active viewport to orthographic front"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "顶视图",
+      "note": "将活动视口切换为正交顶视图",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "顶视图"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Switch active viewport to orthographic top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "侧视图",
+      "note": "将活动视口切换为正交侧视图",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "侧视图"
+        },
+        "en": {
+          "action": "Side View",
+          "short": "Side",
+          "note": "Switch active viewport to orthographic side"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "在当前视口运行",
+      "note": "启动 Play In Editor (PIE) 实时预览",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "运行预览"
+        },
+        "en": {
+          "action": "Play in Viewport (PIE)",
+          "short": "Play PIE",
+          "note": "Start Play In Editor in active viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "模拟运行",
+      "note": "在不接管玩家控制器的情况下运行物理与逻辑",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "模拟运行"
+        },
+        "en": {
+          "action": "Simulate in Editor",
+          "short": "Simulate",
+          "note": "Run simulation while keeping editor camera"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存当前关卡",
+      "note": "保存当前正在编辑的 Level 或资产",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存关卡"
+        },
+        "en": {
+          "action": "Save Current Level",
+          "short": "Save",
+          "note": "Save active level or asset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建关卡",
+      "note": "打开新建关卡模板对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建关卡"
+        },
+        "en": {
+          "action": "New Level",
+          "short": "New Level",
+          "note": "Open New Level template dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开关卡",
+      "note": "浏览并打开项目中的现有关卡",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开关卡"
+        },
+        "en": {
+          "action": "Open Level",
+          "short": "Open",
+          "note": "Open an existing level in project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑器操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last editor action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑器操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中 Actor 或蓝图节点",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected actors or nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的 Actor 或节点",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste actors or nodes from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "原地复制副本",
+      "note": "Duplicate 选中的 Actor 或资产",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "复制副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected actors or assets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组对象",
+      "note": "将多个选中 Actor 合并为一个组",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "编组对象"
+        },
+        "en": {
+          "action": "Group Actors",
+          "short": "Group",
+          "note": "Group selected actors together"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示全部隐藏对象",
+      "note": "恢复显示关卡中所有被隐藏的 Actor",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "全部显示"
+        },
+        "en": {
+          "action": "Unhide All Actors",
+          "short": "Unhide All",
+          "note": "Reveal all hidden actors in the level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "切换内容侧栏",
+      "note": "弹出或收起 UE5 底部 Content Drawer",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "内容侧栏"
+        },
+        "en": {
+          "action": "Toggle Content Drawer",
+          "short": "Content",
+          "note": "Open or close the Content Drawer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "快速打开资产",
+      "note": "弹出全局资产搜索框快速定位资源",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开资产"
+        },
+        "en": {
+          "action": "Open Asset",
+          "short": "Open Asset",
+          "note": "Quickly search and open any project asset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存全部",
+      "note": "保存所有已修改的关卡与项目资产",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存全部"
+        },
+        "en": {
+          "action": "Save All",
+          "short": "Save All",
+          "note": "Save all modified levels and assets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散当前选中的 Actor 组",
+      "category": "场景",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Actors",
+          "short": "Ungroup",
+          "note": "Dissolve the selected actor group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "切换帧率显示",
+      "note": "在视口右上角显示或隐藏实时 FPS 统计",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "显示帧率"
+        },
+        "en": {
+          "action": "Toggle FPS Display",
+          "short": "Show FPS",
+          "note": "Show or hide real-time viewport FPS counter"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unreal-engine-5",
+    "appId": "unreal-engine",
+    "appVersion": "5.x",
+    "name": "Unreal Engine 5 默认键位",
+    "nameEn": "Unreal Engine 5 Default",
+    "category": "3d-cad",
+    "aliases": [
+      "UE5",
+      "UE",
+      "Unreal",
+      "虚幻引擎",
+      "虚幻5"
+    ],
+    "tags": [
+      "游戏引擎",
+      "3D渲染",
+      "实时渲染",
+      "关卡编辑"
+    ],
+    "tagsEn": [
+      "Game Engine",
+      "Real-time 3D",
+      "Level Editor",
+      "VFX"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS",
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyD",
+      "Ctrl::KeyG",
+      "Ctrl::KeyH",
+      "Ctrl::Space",
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyH"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Epic Games Unreal Engine 5 官方默认编辑器快捷键文档（US ANSI 布局）整理。",
+    "sourceNoteEn": "Compiled from Epic Games Unreal Engine 5 official editor shortcut documentation (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

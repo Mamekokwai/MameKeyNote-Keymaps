@@ -1,0 +1,909 @@
+{
+  "version": 1,
+  "app": "mpv Player",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放": "#059669",
+    "进度": "#2563eb",
+    "音频": "#d97706",
+    "字幕": "#7c3aed",
+    "画面": "#0d9488",
+    "窗口": "#475569"
+  },
+  "categoryLabels": {
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "进度": {
+      "zh": "进度",
+      "en": "Seeking"
+    },
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
+    },
+    "字幕": {
+      "zh": "字幕",
+      "en": "Subtitles"
+    },
+    "画面": {
+      "zh": "画面",
+      "en": "Video"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "切换当前视频的播放与暂停状态",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Toggle video playback pause state"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停/继续",
+      "note": "与空格键等效的暂停切换快捷键",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停切换"
+        },
+        "en": {
+          "action": "Toggle Pause",
+          "short": "Pause",
+          "note": "Alternate key to toggle playback pause"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出播放器",
+      "note": "立即关闭 mpv 窗口（不保存续播进度）",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "退出播放"
+        },
+        "en": {
+          "action": "Quit Player",
+          "short": "Quit",
+          "note": "Exit mpv immediately without saving position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换全屏模式",
+      "note": "在窗口模式与全屏显示之间切换",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "切换全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Switch between windowed and fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏",
+      "note": "从全屏模式恢复为窗口显示",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "退出全屏"
+        },
+        "en": {
+          "action": "Exit Fullscreen",
+          "short": "Exit Full",
+          "note": "Leave fullscreen mode and return to window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "快退 5 秒",
+      "note": "向后跳转 5 秒进度",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "快退5秒"
+        },
+        "en": {
+          "action": "Seek Backward 5s",
+          "short": "Back 5s",
+          "note": "Seek backward by 5 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "快进 5 秒",
+      "note": "向前跳转 5 秒进度",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "快进5秒"
+        },
+        "en": {
+          "action": "Seek Forward 5s",
+          "short": "Fwd 5s",
+          "note": "Seek forward by 5 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "快进 60 秒",
+      "note": "向前跳转 1 分钟进度",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "快进60秒"
+        },
+        "en": {
+          "action": "Seek Forward 60s",
+          "short": "Fwd 60s",
+          "note": "Seek forward by 1 minute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "快退 60 秒",
+      "note": "向后跳转 1 分钟进度",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "快退60秒"
+        },
+        "en": {
+          "action": "Seek Backward 60s",
+          "short": "Back 60s",
+          "note": "Seek backward by 1 minute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "逐帧前进",
+      "note": "暂停并向前精确推进一帧画面",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Frame Step Forward",
+          "short": "Next Frm",
+          "note": "Pause and step forward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "逐帧后退",
+      "note": "暂停并向后精确回退一帧画面",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Frame Step Backward",
+          "short": "Prev Frm",
+          "note": "Pause and step backward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "降低播放速度 10%",
+      "note": "将当前倍速乘以 0.9091 减慢播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减速10%"
+        },
+        "en": {
+          "action": "Decrease Speed 10%",
+          "short": "Speed -",
+          "note": "Decrease playback speed by 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "提高播放速度 10%",
+      "note": "将当前倍速乘以 1.1 加快播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加速10%"
+        },
+        "en": {
+          "action": "Increase Speed 10%",
+          "short": "Speed +",
+          "note": "Increase playback speed by 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "重置播放速度",
+      "note": "将倍速立即恢复为正常 1.0x",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "重置倍速"
+        },
+        "en": {
+          "action": "Reset Speed to 1.0x",
+          "short": "Speed 1x",
+          "note": "Reset playback speed back to normal 1.0x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "设置 A-B 区间循环",
+      "note": "依次按下设定起点 A、终点 B 并清除循环区间",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "AB循环"
+        },
+        "en": {
+          "action": "Set / Clear A-B Loop",
+          "short": "A-B Loop",
+          "note": "Cycle setting A point, B point, and clearing loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "降低音量",
+      "note": "按步长减小当前音频输出音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量减小"
+        },
+        "en": {
+          "action": "Volume Down",
+          "short": "Vol -",
+          "note": "Decrease audio output volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "提高音量",
+      "note": "按步长增大当前音频输出音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量增大"
+        },
+        "en": {
+          "action": "Volume Up",
+          "short": "Vol +",
+          "note": "Increase audio output volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "快速静音或恢复声音输出",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音切换"
+        },
+        "en": {
+          "action": "Toggle Mute",
+          "short": "Mute",
+          "note": "Mute or unmute audio output"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "显示/隐藏字幕",
+      "note": "快速切换当前字幕轨道可见性",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "开关字幕"
+        },
+        "en": {
+          "action": "Toggle Subtitles",
+          "short": "Sub Vis",
+          "note": "Show or hide active subtitle track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "切换下一条字幕轨",
+      "note": "循环切换内封或外挂的多语言字幕流",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "下条字幕"
+        },
+        "en": {
+          "action": "Next Subtitle Track",
+          "short": "Next Sub",
+          "note": "Cycle forward through available subtitle tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "字幕提前 0.1 秒",
+      "note": "微调字幕时间轴偏移减少 100ms",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕提前"
+        },
+        "en": {
+          "action": "Subtitle Delay -0.1s",
+          "short": "Sub -0.1s",
+          "note": "Shift subtitle timing earlier by 0.1 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "字幕延迟 0.1 秒",
+      "note": "微调字幕时间轴偏移增加 100ms",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕延迟"
+        },
+        "en": {
+          "action": "Subtitle Delay +0.1s",
+          "short": "Sub +0.1s",
+          "note": "Shift subtitle timing later by 0.1 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "上移字幕位置",
+      "note": "将字幕垂直显示位置向上调整",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕上移"
+        },
+        "en": {
+          "action": "Move Subtitles Up",
+          "short": "Sub Up",
+          "note": "Shift subtitle vertical position upward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "下移字幕位置",
+      "note": "将字幕垂直显示位置向下调整",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕下移"
+        },
+        "en": {
+          "action": "Move Subtitles Down",
+          "short": "Sub Down",
+          "note": "Shift subtitle vertical position downward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "截取带字幕画面",
+      "note": "保存当前播放帧与渲染字幕的截图",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "带字幕截"
+        },
+        "en": {
+          "action": "Screenshot (With Subtitles)",
+          "short": "Shot Sub",
+          "note": "Take screenshot including rendered subtitles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "临时显示统计信息",
+      "note": "短时展示编码格式、帧率、渲染器与丢帧统计",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "统计信息"
+        },
+        "en": {
+          "action": "Show Stats Overlay",
+          "short": "Stats",
+          "note": "Flash codec, FPS, and frame-drop statistics"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "显示播放进度 OSD",
+      "note": "临时显示当前时间码与进度条",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "显示进度"
+        },
+        "en": {
+          "action": "Show Progress OSD",
+          "short": "Show OSD",
+          "note": "Briefly display timecode and progress bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "切换反交错滤波",
+      "note": "开启或关闭隔行扫描视频的 Deinterlace 去拉丝",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "反交错"
+        },
+        "en": {
+          "action": "Toggle Deinterlace",
+          "short": "Deinterl",
+          "note": "Enable or disable video deinterlacing filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "降低画面对比度",
+      "note": "实时调低视频输出对比度",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "对比度-"
+        },
+        "en": {
+          "action": "Decrease Contrast",
+          "short": "Contr -",
+          "note": "Decrease video output contrast"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "提高画面对比度",
+      "note": "实时调高视频输出对比度",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "对比度+"
+        },
+        "en": {
+          "action": "Increase Contrast",
+          "short": "Contr +",
+          "note": "Increase video output contrast"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "降低画面亮度",
+      "note": "实时调低视频输出亮度",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "亮度-"
+        },
+        "en": {
+          "action": "Decrease Brightness",
+          "short": "Bright -",
+          "note": "Decrease video output brightness"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "提高画面亮度",
+      "note": "实时调高视频输出亮度",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "亮度+"
+        },
+        "en": {
+          "action": "Increase Brightness",
+          "short": "Bright +",
+          "note": "Increase video output brightness"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "跳至下一章节",
+      "note": "在 MKV/MP4 内嵌章节标记中前进至下一章",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "下一章节"
+        },
+        "en": {
+          "action": "Next Chapter",
+          "short": "Next Chp",
+          "note": "Jump forward to the next media chapter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "跳至上一章节",
+      "note": "在 MKV/MP4 内嵌章节标记中退回上一章",
+      "category": "进度",
+      "i18n": {
+        "zh": {
+          "short": "上一章节"
+        },
+        "en": {
+          "action": "Previous Chapter",
+          "short": "Prev Chp",
+          "note": "Jump backward to the previous media chapter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "保存进度并退出",
+      "note": "记录 watch-later 断点续播状态后退出 mpv",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "存进退出"
+        },
+        "en": {
+          "action": "Quit & Save Position",
+          "short": "Quit Save",
+          "note": "Save watch-later playback position and quit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "截取无字幕原始画面",
+      "note": "仅截取纯净视频帧，不包含字幕与 OSD",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "纯净截图"
+        },
+        "en": {
+          "action": "Screenshot (Video Only)",
+          "short": "Shot Raw",
+          "note": "Capture clean video frame without subtitles"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "常驻切换统计面板",
+      "note": "保持实时性能与解码信息面板持续显示",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "常驻统计"
+        },
+        "en": {
+          "action": "Toggle Persistent Stats",
+          "short": "Pin Stats",
+          "note": "Keep live playback statistics overlay visible"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "循环常驻 OSD 模式",
+      "note": "在自动隐藏、常驻时间码与总时长显示间切换",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "常驻OSD"
+        },
+        "en": {
+          "action": "Cycle Persistent OSD",
+          "short": "Cycle OSD",
+          "note": "Toggle persistent timecode display on screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换单曲循环",
+      "note": "开启或关闭当前视频文件的无限循环播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "单曲循环"
+        },
+        "en": {
+          "action": "Toggle File Loop",
+          "short": "Loop File",
+          "note": "Toggle infinite looping of current media file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "切换上一条字幕轨",
+      "note": "反向循环选择可用字幕流",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "上条字幕"
+        },
+        "en": {
+          "action": "Previous Subtitle Track",
+          "short": "Prev Sub",
+          "note": "Cycle backward through available subtitle tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "循环切换画面比例",
+      "note": "在原始比例、16:9、4:3 与 2.35:1 间切换",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "画面比例"
+        },
+        "en": {
+          "action": "Cycle Aspect Ratio",
+          "short": "Aspect",
+          "note": "Cycle video aspect ratio override presets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "切换音频轨道 (#)",
+      "note": "循环切换多语言或不同声道封装的音轨",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "切换音轨"
+        },
+        "en": {
+          "action": "Cycle Audio Track (#)",
+          "short": "Audio Trk",
+          "note": "Switch between embedded or external audio tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "播放列表上一项 (<)",
+      "note": "跳转至当前播放队列中的上一个文件",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一文件"
+        },
+        "en": {
+          "action": "Previous Playlist Item (<)",
+          "short": "Prev File",
+          "note": "Jump to previous item in playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "播放列表下一项 (>)",
+      "note": "跳转至当前播放队列中的下一个文件",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一文件"
+        },
+        "en": {
+          "action": "Next Playlist Item (>)",
+          "short": "Next File",
+          "note": "Jump to next item in playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳至上一句字幕",
+      "note": "精确定位到前一条字幕出现的时间点（适合语言学习）",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "上句字幕"
+        },
+        "en": {
+          "action": "Seek to Previous Subtitle",
+          "short": "Prev Line",
+          "note": "Jump playback to the previous subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "跳至下一句字幕",
+      "note": "精确定位到下一条字幕出现的时间点",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "下句字幕"
+        },
+        "en": {
+          "action": "Seek to Next Subtitle",
+          "short": "Next Line",
+          "note": "Jump playback to the next subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "切换硬件解码",
+      "note": "实时在硬解（auto/nvdec/videotoolbox）与软解间切换",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "硬件解码"
+        },
+        "en": {
+          "action": "Toggle Hardware Decoding",
+          "short": "HW Decode",
+          "note": "Toggle between hardware and software decoding"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "mpv",
+    "appId": "mpv",
+    "appVersion": "0.38 / 0.39",
+    "name": "mpv 播放器默认键位",
+    "nameEn": "mpv Player Default",
+    "category": "video",
+    "aliases": [
+      "mpv",
+      "mpv.io",
+      "MPlayer"
+    ],
+    "tags": [
+      "视频播放",
+      "开源",
+      "硬解",
+      "极客播放器"
+    ],
+    "tagsEn": [
+      "Media Player",
+      "Video",
+      "Open Source",
+      "CLI"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 mpv 官方默认 input.conf 键位表（US ANSI 布局）整理；mpv 跨平台统一保留 Ctrl 组合键。",
+    "sourceNoteEn": "Compiled from mpv official default input.conf bindings (US ANSI layout); Ctrl bindings remain Ctrl across platforms.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

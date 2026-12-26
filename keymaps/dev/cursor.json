@@ -1,0 +1,930 @@
+{
+  "version": 1,
+  "app": "Cursor",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "AI 编程": "#7c3aed",
+    "编辑": "#0284c7",
+    "导航": "#2563eb",
+    "搜索": "#db2777",
+    "视图": "#0d9488",
+    "文件": "#475569",
+    "终端": "#059669"
+  },
+  "categoryLabels": {
+    "AI 编程": {
+      "zh": "AI 编程",
+      "en": "AI Coding"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "终端": {
+      "zh": "终端",
+      "en": "Terminal"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "接受 AI 补全建议",
+      "note": "一键接受 Cursor Tab 预测的多行代码补全",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "接受补全"
+        },
+        "en": {
+          "action": "Accept Cursor Tab",
+          "short": "Accept AI",
+          "note": "Accept predicted Cursor Tab completion"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "拒绝 AI 建议",
+      "note": "取消当前幽灵文本补全或关闭 AI 浮窗",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "拒绝建议"
+        },
+        "en": {
+          "action": "Reject AI Suggestion",
+          "short": "Reject AI",
+          "note": "Dismiss ghost text completion or AI popup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名符号",
+      "note": "跨文件重命名变量、函数或类",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Symbol",
+          "short": "Rename",
+          "note": "Rename symbol across project files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "转到定义",
+      "note": "跳转到符号声明位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "转到定义"
+        },
+        "en": {
+          "action": "Go to Definition",
+          "short": "Go Def",
+          "note": "Jump to symbol definition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "行内 AI 编辑与生成",
+      "note": "在光标或选区处呼出 Inline Edit 输入指令",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "行内AI"
+        },
+        "en": {
+          "action": "Inline AI Edit",
+          "short": "Inline AI",
+          "note": "Open inline AI prompt to edit or generate code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "打开 AI 对话面板",
+      "note": "聚焦右侧 AI Chat 侧边栏并带入当前选区",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "AI对话"
+        },
+        "en": {
+          "action": "Open AI Chat",
+          "short": "AI Chat",
+          "note": "Focus AI Chat sidebar with current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "打开 Agent / Composer",
+      "note": "启动跨文件自主编写与修改的 Agent 面板",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "Agent"
+        },
+        "en": {
+          "action": "Open Agent / Composer",
+          "short": "Agent",
+          "note": "Open multi-file AI Agent / Composer panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "接受全部修改 / 结合代码库提问",
+      "note": "在 Diff 中接受全部变更，或在对话中检索整个代码库",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "全盘接受"
+        },
+        "en": {
+          "action": "Accept All / Codebase Chat",
+          "short": "Accept All",
+          "note": "Accept all AI diffs or query entire codebase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "拒绝行内 AI 修改",
+      "note": "撤销当前 Inline Edit 生成的改动",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "撤回AI改"
+        },
+        "en": {
+          "action": "Reject Inline Edit",
+          "short": "Reject Diff",
+          "note": "Discard current inline AI edit changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "逐词接受 AI 补全",
+      "note": "仅接受 Cursor Tab 建议中的下一个词",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "逐词接受"
+        },
+        "en": {
+          "action": "Accept Next Word",
+          "short": "Next Word",
+          "note": "Partially accept next word of AI completion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "切换 AI 模式",
+      "note": "在 Agent / Ask / Manual 等模式间循环切换",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "切换模式"
+        },
+        "en": {
+          "action": "Switch AI Mode",
+          "short": "AI Mode",
+          "note": "Cycle between Agent, Ask, and Manual modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前活动编辑器文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前打开的编辑器标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Editor Tab",
+          "short": "Close Tab",
+          "note": "Close active editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "快速打开文件",
+      "note": "按文件名模糊搜索并打开项目文件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "快速打开"
+        },
+        "en": {
+          "action": "Quick Open File",
+          "short": "Quick Open",
+          "note": "Fuzzy search and open project file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选区或当前整行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection or current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选区或当前整行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection or current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "文件内查找",
+      "note": "在当前文件中查找文本",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in File",
+          "short": "Find",
+          "note": "Search within active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "文件内替换",
+      "note": "在当前文件中查找并替换",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace in File",
+          "short": "Replace",
+          "note": "Find and replace in active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "选中下一个匹配词",
+      "note": "为下一个相同词添加多光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选下匹配"
+        },
+        "en": {
+          "action": "Add Selection to Next Match",
+          "short": "Next Match",
+          "note": "Add multi-cursor to next occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换行注释",
+      "note": "注释或取消注释当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行注释"
+        },
+        "en": {
+          "action": "Toggle Line Comment",
+          "short": "Comment",
+          "note": "Toggle line comment on selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换主侧边栏",
+      "note": "显示或隐藏左侧资源管理器侧边栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "主侧栏"
+        },
+        "en": {
+          "action": "Toggle Primary Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "拆分编辑器",
+      "note": "向右分栏打开当前文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分屏编辑"
+        },
+        "en": {
+          "action": "Split Editor",
+          "short": "Split",
+          "note": "Split active editor into columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开编辑器设置",
+      "note": "打开 VS Code 基础偏好设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "偏好设置"
+        },
+        "en": {
+          "action": "Open Editor Settings",
+          "short": "Settings",
+          "note": "Open base editor settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "切换集成终端",
+      "note": "显示或隐藏底部终端面板（macOS 仍为 Ctrl+`）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "集成终端"
+        },
+        "en": {
+          "action": "Toggle Integrated Terminal",
+          "short": "Terminal",
+          "note": "Show or hide integrated terminal panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "将选区添加到对话",
+      "note": "把选中的代码片段作为上下文附加到 AI 对话",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "选区入聊"
+        },
+        "en": {
+          "action": "Add Selection to Chat",
+          "short": "Add Chat",
+          "note": "Attach selected code block to AI Chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "全屏打开 Composer",
+      "note": "以独立大视图模式打开 Agent/Composer",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "全屏Agent"
+        },
+        "en": {
+          "action": "Open Fullscreen Composer",
+          "short": "Full Agent",
+          "note": "Open Composer in expanded view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "打开 Cursor 设置",
+      "note": "管理模型选择、Cursor Rules、MCP 与隐私模式",
+      "category": "AI 编程",
+      "i18n": {
+        "zh": {
+          "short": "AI设置"
+        },
+        "en": {
+          "action": "Open Cursor Settings",
+          "short": "AI Config",
+          "note": "Configure models, rules, and MCP servers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "搜索并执行所有编辑器与 AI 命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Run any editor or AI command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "在整个工作区文件中搜索内容",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Search in Files",
+          "short": "Find All",
+          "note": "Search across all workspace files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "全局替换",
+      "note": "在整个工作区文件中批量替换",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全局替换"
+        },
+        "en": {
+          "action": "Replace in Files",
+          "short": "Repl All",
+          "note": "Replace matches across workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复上一步被撤销的修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "资源管理器",
+      "note": "聚焦左侧文件树面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文件树"
+        },
+        "en": {
+          "action": "Show Explorer",
+          "short": "Explorer",
+          "note": "Focus file explorer sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "源代码管理",
+      "note": "聚焦 Git 版本控制面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Git面板"
+        },
+        "en": {
+          "action": "Show Source Control",
+          "short": "Git Panel",
+          "note": "Focus Git source control view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "转到文件符号",
+      "note": "列出并跳转到当前文件的函数与类",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "文件符号"
+        },
+        "en": {
+          "action": "Go to Symbol in Editor",
+          "short": "Symbols",
+          "note": "Jump to function or class in file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "恢复关闭标签页",
+      "note": "重新打开最近关闭的编辑器标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Reopen Closed Editor",
+          "short": "Reopen Tab",
+          "note": "Reopen last closed editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backquote",
+      "action": "新建集成终端",
+      "note": "创建一个新的终端实例（macOS 仍为 Ctrl+Shift+`）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新建终端"
+        },
+        "en": {
+          "action": "Create New Terminal",
+          "short": "New Term",
+          "note": "Open a new integrated terminal instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "切换辅助 AI 侧边栏",
+      "note": "显示或隐藏右侧 AI 辅助侧边栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "辅助侧栏"
+        },
+        "en": {
+          "action": "Toggle Secondary Sidebar",
+          "short": "AI Sidebar",
+          "note": "Show or hide right AI sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "向上移动行",
+      "note": "将当前行或选区向上移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Move Up",
+          "note": "Move current line or selection up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下移动行",
+      "note": "将当前行或选区向下移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Move Down",
+          "note": "Move current line or selection down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "格式化文档",
+      "note": "使用配置的格式化工具排版当前文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Format Document",
+          "short": "Format",
+          "note": "Auto-format active document"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "cursor",
+    "appId": "cursor",
+    "appVersion": "0.4x / 1.x",
+    "name": "Cursor AI 编辑器默认键位",
+    "nameEn": "Cursor Default",
+    "category": "dev",
+    "aliases": [
+      "Cursor",
+      "Cursor IDE",
+      "Cursor AI"
+    ],
+    "tags": [
+      "AI编程",
+      "代码编辑器",
+      "IDE",
+      "开发",
+      "Agent"
+    ],
+    "tagsEn": [
+      "AI Coding",
+      "Code Editor",
+      "IDE",
+      "Agent",
+      "Programming"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyK",
+      "Ctrl::KeyL",
+      "Ctrl::KeyI",
+      "Ctrl::Enter",
+      "Ctrl::Backspace",
+      "Ctrl::ArrowRight",
+      "Ctrl::Period",
+      "Ctrl::KeyS",
+      "Ctrl::KeyW",
+      "Ctrl::KeyP",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyF",
+      "Ctrl::KeyH",
+      "Ctrl::KeyD",
+      "Ctrl::Slash",
+      "Ctrl::KeyB",
+      "Ctrl::Backslash",
+      "Ctrl::Comma",
+      "Ctrl+Shift::KeyL",
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyJ",
+      "Ctrl+Shift::KeyP",
+      "Ctrl+Shift::KeyF",
+      "Ctrl+Shift::KeyH",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl+Shift::KeyE",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyO",
+      "Ctrl+Shift::KeyT",
+      "Ctrl+Alt::KeyB"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Cursor 官方默认快捷键文档核对，覆盖 Cursor Tab、Inline Edit (Ctrl+K)、AI Chat (Ctrl+L)、Agent/Composer (Ctrl+I) 及核心编辑器键位；终端 Ctrl+`/Ctrl+Shift+` 保留 Ctrl 已排除出 macEquivalents。",
+    "sourceNoteEn": "Verified against Cursor official default keyboard shortcuts including Cursor Tab, Inline Edit (Ctrl+K), AI Chat (Ctrl+L), and Agent/Composer (Ctrl+I); terminal Ctrl+` shortcuts remain Ctrl on macOS.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

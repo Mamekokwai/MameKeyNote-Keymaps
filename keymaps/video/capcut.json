@@ -1,0 +1,880 @@
+{
+  "version": 1,
+  "app": "剪映专业版",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放": "#0284c7",
+    "工具": "#2563eb",
+    "剪辑": "#db2777",
+    "轨道": "#7c3aed",
+    "视图": "#0d9488",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
+    },
+    "轨道": {
+      "zh": "轨道",
+      "en": "Tracks"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "控制时间轴预览播放与暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Start or pause timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放/加速倒退",
+      "note": "连续按下可提高倒放倍速",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Reverse / Shuttle Left",
+          "short": "Reverse",
+          "note": "Press repeatedly to increase reverse speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停播放",
+      "note": "配合 J/L 进行变速穿梭预览",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause Playback",
+          "short": "Pause",
+          "note": "Stop playback when shuttling with J/L"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正放/加速前进",
+      "note": "连续按下可提高正向倍速",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倍速播放"
+        },
+        "en": {
+          "action": "Forward / Shuttle Right",
+          "short": "Forward",
+          "note": "Press repeatedly to increase forward speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放头向左微调一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step playhead backward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放头向右微调一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step playhead forward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一个剪辑点",
+      "note": "跳转到前一个片段切点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上个切点"
+        },
+        "en": {
+          "action": "Previous Edit Point",
+          "short": "Prev Cut",
+          "note": "Jump playhead to previous clip boundary"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一个剪辑点",
+      "note": "跳转到后一个片段切点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下个切点"
+        },
+        "en": {
+          "action": "Next Edit Point",
+          "short": "Next Cut",
+          "note": "Jump playhead to next clip boundary"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至时间轴开头",
+      "note": "播放头移动至第一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "跳至开头"
+        },
+        "en": {
+          "action": "Go to Start",
+          "short": "Start",
+          "note": "Move playhead to beginning of timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至时间轴结尾",
+      "note": "播放头移动至最后一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "跳至结尾"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "End",
+          "note": "Move playhead to end of timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "选择工具",
+      "note": "切换回默认指针选择模式",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Switch to default pointer selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "分割工具",
+      "note": "点击时间轴片段即可切分",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "分割工具"
+        },
+        "en": {
+          "action": "Split Tool",
+          "short": "Split",
+          "note": "Click clips on timeline to split"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记入点",
+      "note": "在预览窗口或时间轴设置入点",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "标入点"
+        },
+        "en": {
+          "action": "Mark In",
+          "short": "Mark In",
+          "note": "Set in-point in preview or timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标记出点",
+      "note": "在预览窗口或时间轴设置出点",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "标出点"
+        },
+        "en": {
+          "action": "Mark Out",
+          "short": "Mark Out",
+          "note": "Set out-point in preview or timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "裁剪左侧至播放头",
+      "note": "波纹删除当前片段播放头左侧部分",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "左裁剪"
+        },
+        "en": {
+          "action": "Trim Start to Playhead",
+          "short": "Trim Left",
+          "note": "Ripple trim clip start up to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "裁剪右侧至播放头",
+      "note": "波纹删除当前片段播放头右侧部分",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "右裁剪"
+        },
+        "en": {
+          "action": "Trim End to Playhead",
+          "short": "Trim Right",
+          "note": "Ripple trim clip end from playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加标记",
+      "note": "在当前播放头位置添加时间轴标记",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Marker",
+          "note": "Add a marker at current playhead position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "启用/停用片段",
+      "note": "临时隐藏或恢复所选片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "启停片段"
+        },
+        "en": {
+          "action": "Enable / Disable Clip",
+          "short": "Toggle",
+          "note": "Temporarily mute or restore selected clip"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选片段",
+      "note": "从时间轴移除选中素材",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected Clip",
+          "short": "Delete",
+          "note": "Remove selected clip from timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "开关自动吸附",
+      "note": "拖动片段时自动对齐切点与播放头",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "自动吸附"
+        },
+        "en": {
+          "action": "Toggle Auto Snapping",
+          "short": "Snap",
+          "note": "Toggle magnetic snapping to cuts and playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "开关联动模式",
+      "note": "控制副轨与主轨片段是否联动移动",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "轨道联动"
+        },
+        "en": {
+          "action": "Toggle Linkage",
+          "short": "Linkage",
+          "note": "Keep overlay tracks linked with main track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "开关主轨磁吸",
+      "note": "开启后删除主轨片段自动补齐空隙",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "主轨磁吸"
+        },
+        "en": {
+          "action": "Toggle Main Track Magnet",
+          "short": "Magnet",
+          "note": "Auto-close gaps on main video track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "缩放至适应时间轴",
+      "note": "一键完整展示全部时间轴内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适应视图"
+        },
+        "en": {
+          "action": "Zoom to Fit Timeline",
+          "short": "Zoom Fit",
+          "note": "Fit entire timeline into viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退多帧",
+      "note": "快速向后步进多帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后退多帧"
+        },
+        "en": {
+          "action": "Step Back Multiple Frames",
+          "short": "Back Fast",
+          "note": "Jump playhead backward by multiple frames"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "前进多帧",
+      "note": "快速向前步进多帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进多帧"
+        },
+        "en": {
+          "action": "Step Forward Multiple Frames",
+          "short": "Fwd Fast",
+          "note": "Jump playhead forward by multiple frames"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "在播放头处分割",
+      "note": "直接切分当前选中的片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "快速分割"
+        },
+        "en": {
+          "action": "Split at Playhead",
+          "short": "Split",
+          "note": "Split selected clip at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "分割全部轨道",
+      "note": "在播放头位置同时切分所有未锁定轨道",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨分割"
+        },
+        "en": {
+          "action": "Split All Tracks",
+          "short": "Split All",
+          "note": "Split all unlocked tracks at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步剪辑操作",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last editing action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制片段",
+      "note": "复制选中的片段或字幕",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected clips or captions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴片段",
+      "note": "粘贴到播放头位置",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切片段",
+      "note": "剪切选中片段至剪贴板",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected clips to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选片段",
+      "note": "选中时间轴上所有未锁定片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Clips",
+          "short": "Select All",
+          "note": "Select all unlocked clips on timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "组合片段",
+      "note": "将多个选中片段成组同步移动",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "组合"
+        },
+        "en": {
+          "action": "Group Clips",
+          "short": "Group",
+          "note": "Group selected clips to move together"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消组合",
+      "note": "解除所选片段的成组状态",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "取消组合"
+        },
+        "en": {
+          "action": "Ungroup Clips",
+          "short": "Ungroup",
+          "note": "Ungroup selected clip group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "新建复合片段",
+      "note": "将多轨片段打包为独立复合片段",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "复合片段"
+        },
+        "en": {
+          "action": "Create Compound Clip",
+          "short": "Compound",
+          "note": "Nest selected clips into a compound clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "分离音频",
+      "note": "将视频片段的音频轨独立拆分",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "分离音频"
+        },
+        "en": {
+          "action": "Separate Audio",
+          "short": "Sep Audio",
+          "note": "Extract audio track from selected video clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大时间轴",
+      "note": "放大时间轴刻度便于精细剪辑",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大时间轴"
+        },
+        "en": {
+          "action": "Zoom In Timeline",
+          "short": "Zoom In",
+          "note": "Zoom in on timeline for precise edits"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小时间轴",
+      "note": "缩小时间轴刻度查看全局结构",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小时间轴"
+        },
+        "en": {
+          "action": "Zoom Out Timeline",
+          "short": "Zoom Out",
+          "note": "Zoom out to see more of timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "切换播放器全屏",
+      "note": "全屏预览当前画面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏预览"
+        },
+        "en": {
+          "action": "Toggle Fullscreen Preview",
+          "short": "Fullscreen",
+          "note": "Enter or exit fullscreen video preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入媒体素材",
+      "note": "打开文件选择器导入视频/音频/图片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入素材"
+        },
+        "en": {
+          "action": "Import Media",
+          "short": "Import",
+          "note": "Import video, audio, or image assets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出视频",
+      "note": "打开导出设置面板渲染成片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出视频"
+        },
+        "en": {
+          "action": "Export Video",
+          "short": "Export",
+          "note": "Open export dialog to render project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建草稿",
+      "note": "创建新的空白视频项目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建项目"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New Proj",
+          "note": "Create a new empty draft project"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "capcut",
+    "appId": "capcut",
+    "appVersion": "6.x",
+    "name": "剪映专业版 / CapCut Desktop",
+    "nameEn": "CapCut Desktop",
+    "category": "video",
+    "aliases": [
+      "剪映",
+      "剪映专业版",
+      "CapCut",
+      "Jianying"
+    ],
+    "tags": [
+      "视频剪辑",
+      "短视频",
+      "字节跳动",
+      "剪辑软件"
+    ],
+    "tagsEn": [
+      "Video Editing",
+      "Short Video",
+      "NLE",
+      "ByteDance"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyB",
+      "Ctrl+Shift::KeyB",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyA",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::KeyF",
+      "Ctrl::KeyI",
+      "Ctrl::KeyE",
+      "Ctrl::KeyN"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据剪映专业版 / CapCut Desktop 官方默认快捷键（US ANSI 布局）整理。",
+    "sourceNoteEn": "Verified against CapCut Desktop official default shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

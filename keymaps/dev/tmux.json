@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "app": "tmux",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "会话管理": "#2563eb",
+    "窗口管理": "#7c3aed",
+    "窗格分屏": "#0284c7",
+    "窗格调整": "#0d9488",
+    "复制与命令": "#db2777"
+  },
+  "categoryLabels": {
+    "会话管理": { "zh": "会话管理", "en": "Sessions" },
+    "窗口管理": { "zh": "窗口管理", "en": "Windows" },
+    "窗格分屏": { "zh": "窗格分屏", "en": "Panes" },
+    "窗格调整": { "zh": "窗格调整", "en": "Resize & Layout" },
+    "复制与命令": { "zh": "复制与命令", "en": "Copy & Command" }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "触发 Prefix 前缀键",
+      "note": "默认命令前缀键，按下后松开再按对应功能键",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "前缀键" },
+        "en": { "action": "Trigger Prefix Key", "short": "Prefix", "note": "Default tmux prefix key before command keys" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "分离当前会话",
+      "note": "Prefix 后按 d，保持后台运行并退出客户端",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "分离会话" },
+        "en": { "action": "Detach Client", "short": "Detach", "note": "Prefix + d: detach from current session" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切换会话列表",
+      "note": "Prefix 后按 s，打开交互式会话树预览并切换",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "会话列表" },
+        "en": { "action": "Choose Session Tree", "short": "Sessions", "note": "Prefix + s: interactively browse and switch sessions" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit4",
+      "action": "重命名当前会话",
+      "note": "Prefix 后按 $，修改当前会话名称",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "重命名会话" },
+        "en": { "action": "Rename Session", "short": "Rename Ssn", "note": "Prefix + $: rename current session" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit9",
+      "action": "切换到上一会话",
+      "note": "Prefix 后按 (，跳转至上一个活动会话",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "上一会话" },
+        "en": { "action": "Previous Session", "short": "Prev Ssn", "note": "Prefix + (: switch to previous session" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit0",
+      "action": "切换到下一会话",
+      "note": "Prefix 后按 )，跳转至下一个活动会话",
+      "category": "会话管理",
+      "i18n": {
+        "zh": { "short": "下一会话" },
+        "en": { "action": "Next Session", "short": "Next Ssn", "note": "Prefix + ): switch to next session" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "新建窗口",
+      "note": "Prefix 后按 c，在当前会话中创建新窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "新建窗口" },
+        "en": { "action": "Create Window", "short": "New Win", "note": "Prefix + c: create a new window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一个窗口",
+      "note": "Prefix 后按 n，切换至编号递增的下一个窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "下一窗口" },
+        "en": { "action": "Next Window", "short": "Next Win", "note": "Prefix + n: switch to next window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一个窗口",
+      "note": "Prefix 后按 p，切换至编号递减的上一个窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "上一窗口" },
+        "en": { "action": "Previous Window", "short": "Prev Win", "note": "Prefix + p: switch to previous window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "返回上次窗口",
+      "note": "Prefix 后按 l，在最近两个窗口间快速来回切换",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "上次窗口" },
+        "en": { "action": "Last Active Window", "short": "Last Win", "note": "Prefix + l: toggle last active window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "交互选择窗口",
+      "note": "Prefix 后按 w，打开窗口树视图预览并选择",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "窗口列表" },
+        "en": { "action": "Choose Window Tree", "short": "Win List", "note": "Prefix + w: browse and select window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "重命名当前窗口",
+      "note": "Prefix 后按 ,，修改状态栏中的窗口名",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "重命名窗" },
+        "en": { "action": "Rename Window", "short": "Rename Win", "note": "Prefix + ,: rename current window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "移动窗口编号",
+      "note": "Prefix 后按 .，输入目标索引重新编号当前窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "移窗口号" },
+        "en": { "action": "Move Window Index", "short": "Move Win", "note": "Prefix + .: move window to another index" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit7",
+      "action": "关闭当前窗口",
+      "note": "Prefix 后按 &，确认后销毁当前窗口及其中所有窗格",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "关闭窗口" },
+        "en": { "action": "Kill Window", "short": "Kill Win", "note": "Prefix + &: close current window after prompt" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "按关键字找窗口",
+      "note": "Prefix 后按 f，搜索窗口标题与内容中的关键词",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "查找窗口" },
+        "en": { "action": "Find Window", "short": "Find Win", "note": "Prefix + f: find window by text pattern" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "切换到 0 号窗口",
+      "note": "Prefix 后按 0-9，按索引编号直接跳转对应窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "0号窗口" },
+        "en": { "action": "Select Window 0", "short": "Win 0", "note": "Prefix + 0: jump to window index 0" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "切换到 1 号窗口",
+      "note": "Prefix 后按 1，直接跳转 1 号窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "1号窗口" },
+        "en": { "action": "Select Window 1", "short": "Win 1", "note": "Prefix + 1: jump to window index 1" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "切换到 2 号窗口",
+      "note": "Prefix 后按 2，直接跳转 2 号窗口",
+      "category": "窗口管理",
+      "i18n": {
+        "zh": { "short": "2号窗口" },
+        "en": { "action": "Select Window 2", "short": "Win 2", "note": "Prefix + 2: jump to window index 2" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit5",
+      "action": "左右垂直分屏",
+      "note": "Prefix 后按 %，将当前窗格拆分为左右两个窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "左右分屏" },
+        "en": { "action": "Split Pane Horizontally", "short": "Split L/R", "note": "Prefix + %: split pane left and right" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Quote",
+      "action": "上下水平分屏",
+      "note": "Prefix 后按 \"，将当前窗格拆分为上下两个窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "上下分屏" },
+        "en": { "action": "Split Pane Vertically", "short": "Split T/B", "note": "Prefix + \": split pane top and bottom" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "切换到下一窗格",
+      "note": "Prefix 后按 o，按顺序轮换焦点到下一个窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "下一窗格" },
+        "en": { "action": "Next Pane", "short": "Next Pane", "note": "Prefix + o: cycle focus to next pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "返回上次窗格",
+      "note": "Prefix 后按 ;，在最近两个窗格间切换焦点",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "上次窗格" },
+        "en": { "action": "Last Active Pane", "short": "Last Pane", "note": "Prefix + ;: toggle last active pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "关闭当前窗格",
+      "note": "Prefix 后按 x，确认后关闭当前活动窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "关闭窗格" },
+        "en": { "action": "Kill Current Pane", "short": "Kill Pane", "note": "Prefix + x: close active pane after prompt" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "最大化/还原窗格",
+      "note": "Prefix 后按 z，临时全屏放大或恢复当前窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "缩放窗格" },
+        "en": { "action": "Toggle Pane Zoom", "short": "Zoom Pane", "note": "Prefix + z: zoom or unzoom active pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "显示窗格编号",
+      "note": "Prefix 后按 q，显示各窗格序号，按对应数字快速跳转",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "窗格编号" },
+        "en": { "action": "Display Pane Numbers", "short": "Pane Nums", "note": "Prefix + q: show pane numbers to jump" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "窗格拆分为窗口",
+      "note": "Prefix 后按 !，将当前窗格独立转换为新窗口",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "拆为窗口" },
+        "en": { "action": "Break Pane to Window", "short": "Break Pane", "note": "Prefix + !: convert active pane into a window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "焦点移至上方窗格",
+      "note": "Prefix 后按 ↑，切换焦点到上方相邻窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "上方窗格" },
+        "en": { "action": "Select Pane Above", "short": "Pane Up", "note": "Prefix + Up: move focus to pane above" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "焦点移至下方窗格",
+      "note": "Prefix 后按 ↓，切换焦点到下方相邻窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "下方窗格" },
+        "en": { "action": "Select Pane Below", "short": "Pane Down", "note": "Prefix + Down: move focus to pane below" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "焦点移至左侧窗格",
+      "note": "Prefix 后按 ←，切换焦点到左侧相邻窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "左侧窗格" },
+        "en": { "action": "Select Pane Left", "short": "Pane Left", "note": "Prefix + Left: move focus to pane on left" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "焦点移至右侧窗格",
+      "note": "Prefix 后按 →，切换焦点到右侧相邻窗格",
+      "category": "窗格分屏",
+      "i18n": {
+        "zh": { "short": "右侧窗格" },
+        "en": { "action": "Select Pane Right", "short": "Pane Right", "note": "Prefix + Right: move focus to pane on right" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "BracketLeft",
+      "action": "向前交换窗格",
+      "note": "Prefix 后按 {，与前一个窗格互换位置",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "前移窗格" },
+        "en": { "action": "Swap Pane Up", "short": "Swap Prev", "note": "Prefix + {: swap current pane with previous" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "BracketRight",
+      "action": "向后交换窗格",
+      "note": "Prefix 后按 }，与后一个窗格互换位置",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "后移窗格" },
+        "en": { "action": "Swap Pane Down", "short": "Swap Next", "note": "Prefix + }: swap current pane with next" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "轮换预设布局",
+      "note": "Prefix 后按 Space，在平铺、均分等内置布局间切换",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "轮换布局" },
+        "en": { "action": "Next Pane Layout", "short": "Next Lyo", "note": "Prefix + Space: cycle through preset pane layouts" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowUp",
+      "action": "向上微调窗格",
+      "note": "Prefix 后按 Ctrl+↑，将边界向上调整 1 格",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "上调一格" },
+        "en": { "action": "Resize Pane Up (1)", "short": "Size Up", "note": "Prefix + Ctrl+Up: resize pane upward by 1 cell" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowDown",
+      "action": "向下微调窗格",
+      "note": "Prefix 后按 Ctrl+↓，将边界向下调整 1 格",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "下调一格" },
+        "en": { "action": "Resize Pane Down (1)", "short": "Size Down", "note": "Prefix + Ctrl+Down: resize pane downward by 1 cell" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowLeft",
+      "action": "向左微调窗格",
+      "note": "Prefix 后按 Ctrl+←，将边界向左调整 1 格",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "左调一格" },
+        "en": { "action": "Resize Pane Left (1)", "short": "Size Left", "note": "Prefix + Ctrl+Left: resize pane left by 1 cell" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowRight",
+      "action": "向右微调窗格",
+      "note": "Prefix 后按 Ctrl+→，将边界向右调整 1 格",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "右调一格" },
+        "en": { "action": "Resize Pane Right (1)", "short": "Size Right", "note": "Prefix + Ctrl+Right: resize pane right by 1 cell" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit1",
+      "action": "水平均分布局",
+      "note": "Prefix 后按 Alt+1，应用 even-horizontal 布局",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "水平均分" },
+        "en": { "action": "Even Horizontal Layout", "short": "Even H", "note": "Prefix + Alt+1: apply even-horizontal layout" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit2",
+      "action": "垂直均分布局",
+      "note": "Prefix 后按 Alt+2，应用 even-vertical 布局",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "垂直均分" },
+        "en": { "action": "Even Vertical Layout", "short": "Even V", "note": "Prefix + Alt+2: apply even-vertical layout" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit5",
+      "action": "网格平铺布局",
+      "note": "Prefix 后按 Alt+5，应用 tiled 网格平铺布局",
+      "category": "窗格调整",
+      "i18n": {
+        "zh": { "short": "网格平铺" },
+        "en": { "action": "Tiled Pane Layout", "short": "Tiled", "note": "Prefix + Alt+5: apply tiled grid layout" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "进入复制与滚动模式",
+      "note": "Prefix 后按 [，可向上回看历史输出并复制文本",
+      "category": "复制与命令",
+      "i18n": {
+        "zh": { "short": "复制模式" },
+        "en": { "action": "Enter Copy Mode", "short": "Copy Mode", "note": "Prefix + [: scroll history and copy text" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "粘贴缓冲区内容",
+      "note": "Prefix 后按 ]，粘贴最近一次复制的 tmux 缓冲区文本",
+      "category": "复制与命令",
+      "i18n": {
+        "zh": { "short": "粘贴缓冲" },
+        "en": { "action": "Paste Buffer", "short": "Paste Buf", "note": "Prefix + ]: paste most recent tmux buffer" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Semicolon",
+      "action": "打开命令提示符",
+      "note": "Prefix 后按 :，输入任意 tmux 内部命令",
+      "category": "复制与命令",
+      "i18n": {
+        "zh": { "short": "命令提示" },
+        "en": { "action": "Command Prompt", "short": "Cmd Prompt", "note": "Prefix + :: open tmux command prompt" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "列出所有快捷键",
+      "note": "Prefix 后按 ?，查看当前生效的全部键位绑定",
+      "category": "复制与命令",
+      "i18n": {
+        "zh": { "short": "快捷键表" },
+        "en": { "action": "List All Key Bindings", "short": "List Keys", "note": "Prefix + ?: show all active key bindings" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "显示全屏时钟",
+      "note": "Prefix 后按 t，在当前窗格显示大号数字时钟",
+      "category": "复制与命令",
+      "i18n": {
+        "zh": { "short": "显示时钟" },
+        "en": { "action": "Show Clock", "short": "Clock", "note": "Prefix + t: display big clock in active pane" }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "tmux",
+    "appId": "tmux",
+    "appVersion": "3.x",
+    "name": "tmux",
+    "nameEn": "tmux",
+    "category": "dev",
+    "aliases": ["tmux 终端复用器", "Terminal Multiplexer"],
+    "tags": ["终端", "分屏", "CLI", "Linux"],
+    "tagsEn": ["Terminal", "Multiplexer", "CLI", "Linux"],
+    "platforms": ["mac", "linux"],
+    "basePlatform": "win",
+    "macEquivalents": [],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 tmux 官方手册默认前缀 Ctrl+B 键位体系（US ANSI 布局）整理；macOS 与 Linux 下均保持 Ctrl 触发。",
+    "sourceNoteEn": "Verified against tmux official man page default Ctrl+B prefix key bindings (US ANSI layout); uses Ctrl on both macOS and Linux.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

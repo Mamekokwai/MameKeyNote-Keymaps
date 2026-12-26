@@ -1,0 +1,852 @@
+{
+  "version": 1,
+  "app": "Zoom",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "音视频控制": "#ea580c",
+    "共享与录制": "#7c3aed",
+    "视图与布局": "#2563eb",
+    "参会与聊天": "#0284c7",
+    "会议管理": "#db2777",
+    "窗口与通用": "#475569"
+  },
+  "categoryLabels": {
+    "音视频控制": {
+      "zh": "音视频控制",
+      "en": "Audio & Video"
+    },
+    "共享与录制": {
+      "zh": "共享与录制",
+      "en": "Screen Share & Record"
+    },
+    "视图与布局": {
+      "zh": "视图与布局",
+      "en": "View & Layout"
+    },
+    "参会与聊天": {
+      "zh": "参会与聊天",
+      "en": "Participants & Chat"
+    },
+    "会议管理": {
+      "zh": "会议管理",
+      "en": "Meeting Controls"
+    },
+    "窗口与通用": {
+      "zh": "窗口与通用",
+      "en": "Window & General"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "静音/取消静音麦克风",
+      "note": "快速开关个人音频（macOS 为 Cmd+Shift+A）",
+      "category": "音视频控制",
+      "i18n": {
+        "zh": {
+          "short": "静音开麦"
+        },
+        "en": {
+          "action": "Mute / Unmute Audio",
+          "short": "Mute Mic",
+          "note": "Toggle microphone mute (Cmd+Shift+A on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "按住临时取消静音",
+      "note": "静音状态下按住空格发言，松开自动恢复静音",
+      "category": "音视频控制",
+      "i18n": {
+        "zh": {
+          "short": "按住发言"
+        },
+        "en": {
+          "action": "Push to Talk (Hold)",
+          "short": "Push Talk",
+          "note": "Hold Space to temporarily unmute microphone"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "全体静音/取消静音",
+      "note": "仅主持人可用，控制除自己外所有人音频（macOS 为 Cmd+Ctrl+M）",
+      "category": "音视频控制",
+      "i18n": {
+        "zh": {
+          "short": "全体静音"
+        },
+        "en": {
+          "action": "Mute / Unmute All (Host)",
+          "short": "Mute All",
+          "note": "Host mute/unmute all participants (Cmd+Ctrl+M on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "开启/停止视频",
+      "note": "开关个人摄像头画面（macOS 为 Cmd+Shift+V）",
+      "category": "音视频控制",
+      "i18n": {
+        "zh": {
+          "short": "开关视频"
+        },
+        "en": {
+          "action": "Start / Stop Video",
+          "short": "Video",
+          "note": "Toggle local camera (Cmd+Shift+V on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "切换摄像头设备",
+      "note": "在多个已连接摄像头之间切换（macOS 为 Cmd+Shift+N）",
+      "category": "音视频控制",
+      "i18n": {
+        "zh": {
+          "short": "切换镜头"
+        },
+        "en": {
+          "action": "Switch Camera",
+          "short": "Switch Cam",
+          "note": "Cycle between connected cameras (Cmd+Shift+N on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "开启/停止屏幕共享",
+      "note": "打开共享选择器或停止当前共享（macOS 为 Cmd+Shift+S）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "屏幕共享"
+        },
+        "en": {
+          "action": "Start / Stop Screen Share",
+          "short": "Share Scr",
+          "note": "Toggle screen sharing (Cmd+Shift+S on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "暂停/恢复屏幕共享",
+      "note": "临时冻结共享画面（macOS 为 Cmd+Shift+T）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "暂停共享"
+        },
+        "en": {
+          "action": "Pause / Resume Screen Share",
+          "short": "Pause Shr",
+          "note": "Freeze or resume screen share (Cmd+Shift+T on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "开始/停止本地录制",
+      "note": "将会议录制保存到本地电脑（macOS 为 Cmd+Shift+R）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "本地录制"
+        },
+        "en": {
+          "action": "Start / Stop Local Recording",
+          "short": "Local Rec",
+          "note": "Toggle local meeting recording (Cmd+Shift+R on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "开始/停止云端录制",
+      "note": "将会议录制保存到 Zoom 云端（macOS 为 Cmd+Shift+C）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "云端录制"
+        },
+        "en": {
+          "action": "Start / Stop Cloud Recording",
+          "short": "Cloud Rec",
+          "note": "Toggle cloud recording (Cmd+Shift+C on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "暂停/恢复录制",
+      "note": "暂停或继续当前进行中的录制（macOS 为 Cmd+Shift+P）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "暂停录制"
+        },
+        "en": {
+          "action": "Pause / Resume Recording",
+          "short": "Pause Rec",
+          "note": "Pause or resume active recording (Cmd+Shift+P on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "会议截屏",
+      "note": "快速截取当前屏幕区域并发送至聊天（macOS 为 Cmd+T）",
+      "category": "共享与录制",
+      "i18n": {
+        "zh": {
+          "short": "会议截屏"
+        },
+        "en": {
+          "action": "Capture Screenshot",
+          "short": "Screenshot",
+          "note": "Take a screenshot in Zoom (Cmd+T on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F1",
+      "action": "演讲者视图",
+      "note": "切换到突出显示当前发言人的视图（macOS 为 Cmd+Shift+W）",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "演讲视图"
+        },
+        "en": {
+          "action": "Switch to Active Speaker View",
+          "short": "Speaker",
+          "note": "Focus on active speaker (Cmd+Shift+W on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F2",
+      "action": "画廊视图",
+      "note": "切换到网格平铺显示所有参会者（macOS 为 Cmd+Shift+W）",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "画廊视图"
+        },
+        "en": {
+          "action": "Switch to Gallery View",
+          "short": "Gallery",
+          "note": "Show participants in grid (Cmd+Shift+W on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "进入/退出全屏模式",
+      "note": "切换会议窗口全屏显示（macOS 为 Cmd+Shift+F）",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "全屏模式"
+        },
+        "en": {
+          "action": "Enter / Exit Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen meeting window (Cmd+Shift+F on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "画廊视图上一页",
+      "note": "多人会议画廊模式下查看前 25 位参会者",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "画廊上页"
+        },
+        "en": {
+          "action": "Previous Gallery Page",
+          "short": "Prev Page",
+          "note": "View previous page of participants in Gallery"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "画廊视图下一页",
+      "note": "多人会议画廊模式下查看后 25 位参会者",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "画廊下页"
+        },
+        "en": {
+          "action": "Next Gallery Page",
+          "short": "Next Page",
+          "note": "View next page of participants in Gallery"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "切换横屏/竖屏显示",
+      "note": "在横屏与竖屏视图布局间切换",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "横竖切换"
+        },
+        "en": {
+          "action": "Switch Portrait / Landscape",
+          "short": "Orientation",
+          "note": "Toggle between portrait and landscape layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏悬浮控制栏",
+      "note": "共享屏幕时隐藏或恢复顶部悬浮会议工具栏",
+      "category": "视图与布局",
+      "i18n": {
+        "zh": {
+          "short": "悬浮栏"
+        },
+        "en": {
+          "action": "Show / Hide Floating Controls",
+          "short": "Float Bar",
+          "note": "Toggle floating meeting controls while sharing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "显示/隐藏参会者面板",
+      "note": "展开或收起参会成员列表（macOS 为 Cmd+U）",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "参会者"
+        },
+        "en": {
+          "action": "Toggle Participants Panel",
+          "short": "Members",
+          "note": "Show or hide Participants panel (Cmd+U on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏会议聊天面板",
+      "note": "打开或关闭会中文字聊天窗（macOS 为 Cmd+Shift+H）",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "会议聊天"
+        },
+        "en": {
+          "action": "Toggle In-Meeting Chat",
+          "short": "Chat",
+          "note": "Show or hide meeting chat panel (Cmd+Shift+H on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "举手/放下手",
+      "note": "向主持人举手示意发言或取消举手（macOS 为 Option+Y）",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "举手示意"
+        },
+        "en": {
+          "action": "Raise / Lower Hand",
+          "short": "Raise Hand",
+          "note": "Raise or lower hand in meeting (Option+Y on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "打开邀请窗口",
+      "note": "复制会议链接或邀请联系人加入（macOS 为 Cmd+I）",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "邀请参会"
+        },
+        "en": {
+          "action": "Open Invite Window",
+          "short": "Invite",
+          "note": "Open Invite participants dialog (Cmd+I on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索聊天记录",
+      "note": "在团队聊天或当前会话中查找消息",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "搜索聊天"
+        },
+        "en": {
+          "action": "Search in Chat",
+          "short": "Search",
+          "note": "Search messages in Zoom Team Chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "跳转到指定联系人聊天",
+      "note": "快速搜索并切换至与某人的私聊窗口",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "跳转聊天"
+        },
+        "en": {
+          "action": "Jump to Chat with Someone",
+          "short": "Jump Chat",
+          "note": "Quickly jump to a contact conversation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "快速跳转频道或联系人",
+      "note": "打开 Zoom 团队聊天快速跳转框",
+      "category": "参会与聊天",
+      "i18n": {
+        "zh": {
+          "short": "快速跳转"
+        },
+        "en": {
+          "action": "Jump to Channel or Contact",
+          "short": "Quick Jump",
+          "note": "Open quick switcher in Team Chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "离开或结束会议",
+      "note": "弹出离开/结束当前会议确认窗（macOS 为 Cmd+W）",
+      "category": "会议管理",
+      "i18n": {
+        "zh": {
+          "short": "离开会议"
+        },
+        "en": {
+          "action": "Leave / End Meeting",
+          "short": "Leave Mtg",
+          "note": "Prompt to leave or end meeting (Cmd+W on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "切换始终显示会议控制栏",
+      "note": "控制底部会议工具栏是否自动隐藏",
+      "category": "会议管理",
+      "i18n": {
+        "zh": {
+          "short": "常驻工具"
+        },
+        "en": {
+          "action": "Always Show Meeting Controls",
+          "short": "Keep Bar",
+          "note": "Toggle always showing bottom meeting controls"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "获取远程控制权",
+      "note": "在他人共享屏幕时接管鼠标键盘远程控制",
+      "category": "会议管理",
+      "i18n": {
+        "zh": {
+          "short": "远程控制"
+        },
+        "en": {
+          "action": "Gain Remote Control",
+          "short": "Remote Ctl",
+          "note": "Take remote control of shared screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "停止远程控制",
+      "note": "释放当前共享屏幕的远程控制权限",
+      "category": "会议管理",
+      "i18n": {
+        "zh": {
+          "short": "停止远控"
+        },
+        "en": {
+          "action": "Stop Remote Control",
+          "short": "Stop Rmt",
+          "note": "Release remote control of shared screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "播报当前发言人",
+      "note": "屏幕阅读器辅助功能：朗读当前正在讲话的参会者",
+      "category": "会议管理",
+      "i18n": {
+        "zh": {
+          "short": "播报发言"
+        },
+        "en": {
+          "action": "Read Active Speaker Name",
+          "short": "Read Spkr",
+          "note": "Accessibility shortcut to announce active speaker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一个主界面标签页",
+      "note": "在主页、团队聊天、会议与联系人之间切换（macOS 仍为 Ctrl+Tab）",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Main Tab",
+          "short": "Next Tab",
+          "note": "Switch to next Zoom tab (stays Ctrl+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个主界面标签页",
+      "note": "反向切换主页、聊天、会议标签（macOS 仍为 Ctrl+Shift+Tab）",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Main Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous Zoom tab (stays Ctrl+Shift+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大界面",
+      "note": "增大 Zoom 客户端显示缩放比例",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "放大界面"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase Zoom client UI scale"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小界面",
+      "note": "减小 Zoom 客户端显示缩放比例",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "缩小界面"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease Zoom client UI scale"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置界面缩放",
+      "note": "恢复 Zoom 默认 100% 缩放比例",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Zoom 100%",
+          "note": "Reset Zoom client UI scale to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前聊天会话",
+      "note": "关闭当前打开的团队聊天会话窗",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "关闭会话"
+        },
+        "en": {
+          "action": "Close Current Chat Session",
+          "short": "Close Chat",
+          "note": "Close active Team Chat session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建团队聊天消息",
+      "note": "打开撰写框向联系人或频道发送新消息",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "新建聊天"
+        },
+        "en": {
+          "action": "Compose New Chat Message",
+          "short": "New Chat",
+          "note": "Start a new Team Chat message"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "在 Zoom 弹窗间切换焦点",
+      "note": "在会议主窗、聊天窗与共享栏之间轮换焦点",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "切换窗口"
+        },
+        "en": {
+          "action": "Navigate Among Zoom Popups",
+          "short": "Cycle Win",
+          "note": "Switch keyboard focus across Zoom windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏或关闭浮层",
+      "note": "退出全屏会议视图或关闭当前弹出面板",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "退出全屏"
+        },
+        "en": {
+          "action": "Exit Full Screen / Dismiss",
+          "short": "Exit Full",
+          "note": "Leave fullscreen mode or close popup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "切换至会议主窗口",
+      "note": "在团队聊天中快速跳回正在进行的会议窗口",
+      "category": "窗口与通用",
+      "i18n": {
+        "zh": {
+          "short": "回到会议"
+        },
+        "en": {
+          "action": "Switch to Active Meeting Window",
+          "short": "To Meeting",
+          "note": "Jump back to ongoing meeting window"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "zoom",
+    "appId": "zoom",
+    "appVersion": "6.x",
+    "name": "Zoom",
+    "nameEn": "Zoom",
+    "category": "other",
+    "aliases": [
+      "Zoom Workplace",
+      "Zoom 会议",
+      "Zoom Meetings"
+    ],
+    "tags": [
+      "视频会议",
+      "远程办公",
+      "在线协作",
+      "跨平台"
+    ],
+    "tagsEn": [
+      "Video Conferencing",
+      "Meetings",
+      "Remote Work",
+      "Cross-Platform"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Shift+Alt::KeyH",
+      "Ctrl::KeyF",
+      "Ctrl::KeyT",
+      "Ctrl::KeyK",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::KeyW",
+      "Ctrl::KeyN"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Zoom Workplace 官方桌面端热键与快捷键文档（US ANSI 布局）整理；Zoom 在 Windows 上会议热键以 Alt 为主（macOS 对应 Cmd+Shift），仅将确认等价的 Ctrl 组合列入 macEquivalents。",
+    "sourceNoteEn": "Verified against Zoom Workplace official desktop hotkeys and keyboard shortcuts documentation (US ANSI layout); Windows meeting hotkeys use Alt (Cmd+Shift on macOS), and only verified Ctrl-to-Cmd mappings are listed in macEquivalents.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

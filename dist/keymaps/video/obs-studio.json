@@ -1,0 +1,850 @@
+{
+  "version": 1,
+  "app": "OBS Studio",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "画布": "#0284c7",
+    "变换": "#db2777",
+    "层级": "#7c3aed",
+    "来源": "#2563eb",
+    "视图": "#0d9488",
+    "应用": "#475569"
+  },
+  "categoryLabels": {
+    "画布": {
+      "zh": "画布",
+      "en": "Canvas"
+    },
+    "变换": {
+      "zh": "变换",
+      "en": "Transform"
+    },
+    "层级": {
+      "zh": "层级",
+      "en": "Order"
+    },
+    "来源": {
+      "zh": "来源",
+      "en": "Sources"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "应用": {
+      "zh": "应用",
+      "en": "App"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "按住拖拽平移画布",
+      "note": "在预览画布放大状态下按住空格并拖动鼠标平移",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移画布"
+        },
+        "en": {
+          "action": "Pan Zoomed Preview",
+          "short": "Pan View",
+          "note": "Hold Space and drag to pan zoomed canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名场景或来源",
+      "note": "在场景/来源列表中直接重命名选中项",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Scene or Source",
+          "short": "Rename",
+          "note": "Rename selected scene or source item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换窗口全屏",
+      "note": "使 OBS 主界面进入或退出全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen Window",
+          "short": "Fullscreen",
+          "note": "Enter or exit OBS main window fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移除选中场景或来源",
+      "note": "从当前场景或列表中删除所选项",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "移除来源"
+        },
+        "en": {
+          "action": "Remove Scene or Source",
+          "short": "Remove",
+          "note": "Delete selected scene or source"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择/关闭弹窗",
+      "note": "取消画布选中状态或关闭当前对话框",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect / Close Dialog",
+          "short": "Deselect",
+          "note": "Clear selection or close active dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认重命名/打开属性",
+      "note": "确认文本输入或确认当前对话框",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Confirm / Open Properties",
+          "short": "Confirm",
+          "note": "Confirm rename or dialog action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换焦点面板",
+      "note": "在停靠窗口与控件之间顺序切换焦点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切焦点"
+        },
+        "en": {
+          "action": "Next Focus Panel",
+          "short": "Next Panel",
+          "note": "Move keyboard focus to next dock or control"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向切换焦点面板",
+      "note": "在停靠窗口与控件之间反向切换焦点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反向切焦点"
+        },
+        "en": {
+          "action": "Previous Focus Panel",
+          "short": "Prev Panel",
+          "note": "Move keyboard focus to previous dock or control"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "来源上移 1px",
+      "note": "在预览画布中精细向上微调选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "上移微调"
+        },
+        "en": {
+          "action": "Nudge Source Up 1px",
+          "short": "Nudge Up",
+          "note": "Move selected source up by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "来源下移 1px",
+      "note": "在预览画布中精细向下微调选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "下移微调"
+        },
+        "en": {
+          "action": "Nudge Source Down 1px",
+          "short": "Nudge Dn",
+          "note": "Move selected source down by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "来源左移 1px",
+      "note": "在预览画布中精细向左微调选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "左移微调"
+        },
+        "en": {
+          "action": "Nudge Source Left 1px",
+          "short": "Nudge L",
+          "note": "Move selected source left by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "来源右移 1px",
+      "note": "在预览画布中精细向右微调选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "右移微调"
+        },
+        "en": {
+          "action": "Nudge Source Right 1px",
+          "short": "Nudge R",
+          "note": "Move selected source right by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "来源上移 10px",
+      "note": "快速向上大步移动选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "快上移"
+        },
+        "en": {
+          "action": "Nudge Source Up 10px",
+          "short": "Move Up",
+          "note": "Move selected source up by 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "来源下移 10px",
+      "note": "快速向下大步移动选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "快下移"
+        },
+        "en": {
+          "action": "Nudge Source Down 10px",
+          "short": "Move Dn",
+          "note": "Move selected source down by 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "来源左移 10px",
+      "note": "快速向左大步移动选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "快左移"
+        },
+        "en": {
+          "action": "Nudge Source Left 10px",
+          "short": "Move Left",
+          "note": "Move selected source left by 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "来源右移 10px",
+      "note": "快速向右大步移动选中来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "快右移"
+        },
+        "en": {
+          "action": "Nudge Source Right 10px",
+          "short": "Move Right",
+          "note": "Move selected source right by 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步画布或场景编辑",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last scene or canvas edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑步骤",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做 (Windows)",
+      "note": "Windows 平台常用重做快捷键",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo (Windows)",
+          "short": "Redo",
+          "note": "Windows alternate redo shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制来源",
+      "note": "复制当前选中的场景来源",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "复制来源"
+        },
+        "en": {
+          "action": "Copy Source",
+          "short": "Copy",
+          "note": "Copy selected source to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴来源（引用）",
+      "note": "以共享引用方式粘贴，属性同步变更",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "粘贴引用"
+        },
+        "en": {
+          "action": "Paste Source (Reference)",
+          "short": "Paste Ref",
+          "note": "Paste shared reference to copied source"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴来源（副本）",
+      "note": "创建独立副本粘贴，互不影响",
+      "category": "来源",
+      "i18n": {
+        "zh": {
+          "short": "粘贴副本"
+        },
+        "en": {
+          "action": "Paste Source (Duplicate)",
+          "short": "Paste Dup",
+          "note": "Paste independent duplicate of source"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制变换",
+      "note": "复制选中来源的位置、缩放与裁剪变换",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "复制变换"
+        },
+        "en": {
+          "action": "Copy Transform",
+          "short": "Copy Xform",
+          "note": "Copy position, scale, and crop transform"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴变换",
+      "note": "将剪贴板中的变换属性应用到当前来源",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "粘贴变换"
+        },
+        "en": {
+          "action": "Paste Transform",
+          "short": "Paste Xf",
+          "note": "Apply copied transform to selected source"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选画布来源",
+      "note": "选中当前场景内所有未锁定来源",
+      "category": "画布",
+      "i18n": {
+        "zh": {
+          "short": "全选来源"
+        },
+        "en": {
+          "action": "Select All Sources",
+          "short": "Select All",
+          "note": "Select all unlocked sources in current scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "编辑变换参数",
+      "note": "打开精确数值变换对话框",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "编辑变换"
+        },
+        "en": {
+          "action": "Edit Transform",
+          "short": "Edit Xform",
+          "note": "Open numeric transform dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重置变换",
+      "note": "清除旋转、缩放与裁剪，恢复默认变换",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "重置变换"
+        },
+        "en": {
+          "action": "Reset Transform",
+          "short": "Reset Xf",
+          "note": "Reset scale, rotation, and crop to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "比例适配屏幕",
+      "note": "保持宽高比缩放至贴合画布边界",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "适配屏幕"
+        },
+        "en": {
+          "action": "Fit to Screen",
+          "short": "Fit Screen",
+          "note": "Scale source proportionally to fit canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "拉伸至屏幕",
+      "note": "忽略宽高比将来源铺满整个画布",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "拉伸满屏"
+        },
+        "en": {
+          "action": "Stretch to Screen",
+          "short": "Stretch",
+          "note": "Stretch source to fill entire canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "居中至屏幕",
+      "note": "将选中来源水平和垂直居中对齐画布",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "画布居中"
+        },
+        "en": {
+          "action": "Center to Screen",
+          "short": "Center",
+          "note": "Center selected source on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "来源上移一层",
+      "note": "提高选中来源在画面中的叠加层级",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "上移一层"
+        },
+        "en": {
+          "action": "Move Source Up",
+          "short": "Move Up",
+          "note": "Raise selected source one layer up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "来源下移一层",
+      "note": "降低选中来源在画面中的叠加层级",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "下移一层"
+        },
+        "en": {
+          "action": "Move Source Down",
+          "short": "Move Down",
+          "note": "Lower selected source one layer down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "来源置于顶层",
+      "note": "将选中来源移动到所有图层的最上方",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "置于顶层"
+        },
+        "en": {
+          "action": "Move Source to Top",
+          "short": "To Top",
+          "note": "Move selected source to top of stack"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "来源置于底层",
+      "note": "将选中来源移动到所有图层的最下方",
+      "category": "层级",
+      "i18n": {
+        "zh": {
+          "short": "置于底层"
+        },
+        "en": {
+          "action": "Move Source to Bottom",
+          "short": "To Bottom",
+          "note": "Move selected source to bottom of stack"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大预览画布",
+      "note": "放大预览区以便精细排版对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大预览"
+        },
+        "en": {
+          "action": "Zoom In Preview",
+          "short": "Zoom In",
+          "note": "Zoom in on preview canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小预览画布",
+      "note": "缩小预览区查看画布外围边界",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小预览"
+        },
+        "en": {
+          "action": "Zoom Out Preview",
+          "short": "Zoom Out",
+          "note": "Zoom out on preview canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "预览适配窗口",
+      "note": "重置画布缩放至自动适应窗口大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配窗口"
+        },
+        "en": {
+          "action": "Scale Preview to Window",
+          "short": "Fit View",
+          "note": "Reset preview zoom to fit window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "画布 100% 原始尺寸",
+      "note": "以 1:1 像素比例查看基础画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原始比例"
+        },
+        "en": {
+          "action": "Canvas 100% Scale",
+          "short": "100% View",
+          "note": "View preview at 1:1 canvas resolution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 OBS 全局推流/录屏/音频设置",
+      "category": "应用",
+      "i18n": {
+        "zh": {
+          "short": "打开设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open OBS Studio Settings dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 OBS Studio",
+      "note": "关闭程序并保存当前场景配置",
+      "category": "应用",
+      "i18n": {
+        "zh": {
+          "short": "退出程序"
+        },
+        "en": {
+          "action": "Exit OBS Studio",
+          "short": "Quit",
+          "note": "Close OBS Studio"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "obs-studio",
+    "appId": "obs-studio",
+    "appVersion": "31.x",
+    "name": "OBS Studio",
+    "nameEn": "OBS Studio",
+    "category": "video",
+    "aliases": [
+      "OBS",
+      "Open Broadcaster Software"
+    ],
+    "tags": [
+      "录屏",
+      "直播推流",
+      "开源软件",
+      "视频录制"
+    ],
+    "tagsEn": [
+      "Screen Recording",
+      "Live Streaming",
+      "Open Source",
+      "Broadcast"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Shift::KeyV",
+      "Ctrl+Alt::KeyC",
+      "Ctrl+Alt::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::KeyE",
+      "Ctrl::KeyR",
+      "Ctrl::KeyF",
+      "Ctrl::KeyS",
+      "Ctrl::KeyD",
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::Home",
+      "Ctrl::End",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::Digit1",
+      "Ctrl::Comma",
+      "Ctrl::KeyQ"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 OBS Studio 官方默认界面与画布变换快捷键（US ANSI 布局）整理；推流/录屏等全局热键默认未绑定。",
+    "sourceNoteEn": "Verified against OBS Studio official default UI and canvas transform shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

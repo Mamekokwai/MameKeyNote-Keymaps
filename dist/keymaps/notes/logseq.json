@@ -1,0 +1,955 @@
+{
+  "version": 1,
+  "app": "Logseq",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "导航搜索": "#2563eb",
+    "大纲块操作": "#7c3aed",
+    "导航模式": "#ea580c",
+    "编辑格式": "#0284c7",
+    "视图标签": "#0d9488"
+  },
+  "categoryLabels": {
+    "导航搜索": {
+      "zh": "导航搜索",
+      "en": "Navigation"
+    },
+    "大纲块操作": {
+      "zh": "大纲块操作",
+      "en": "Outliner"
+    },
+    "导航模式": {
+      "zh": "导航模式",
+      "en": "Nav Mode"
+    },
+    "编辑格式": {
+      "zh": "编辑格式",
+      "en": "Edit & Format"
+    },
+    "视图标签": {
+      "zh": "视图标签",
+      "en": "View & Tabs"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "全局搜索与新建页面",
+      "note": "搜索图谱内页面、块内容或直接创建新页面",
+      "category": "导航搜索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Search or Create Page",
+          "short": "Search",
+          "note": "Search graph pages/blocks or create page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打开命令面板",
+      "note": "执行内置命令与插件指令",
+      "category": "导航搜索",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Run built-in and plugin commands"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "页内查找",
+      "note": "在当前打开的页面中检索文本",
+      "category": "导航搜索",
+      "i18n": {
+        "zh": {
+          "short": "页内查找"
+        },
+        "en": {
+          "action": "Search in Current Page",
+          "short": "Find",
+          "note": "Find text within current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "返回上一页",
+      "note": "按浏览历史后退",
+      "category": "导航搜索",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Navigate back in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进下一页",
+      "note": "按浏览历史前进",
+      "category": "导航搜索",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Navigate forward in history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "新建同级块/进入编辑",
+      "note": "编辑时新建块，导航模式下进入当前块编辑",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "新建/编辑"
+        },
+        "en": {
+          "action": "New Block / Edit Block",
+          "short": "New/Edit",
+          "note": "Create sibling block or start editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "块内换行",
+      "note": "在同一个大纲块内部插入软换行",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "块内换行"
+        },
+        "en": {
+          "action": "New Line in Block",
+          "short": "Soft Break",
+          "note": "Insert line break inside same block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出编辑进入导航模式",
+      "note": "结束当前块文本输入并选中整块",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "导航模式"
+        },
+        "en": {
+          "action": "Exit Editing (Nav Mode)",
+          "short": "Nav Mode",
+          "note": "Leave text input and select current block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "增加块缩进",
+      "note": "将当前块嵌套为上一块的子级",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Block",
+          "short": "Indent",
+          "note": "Nest block under previous sibling"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "减少块缩进",
+      "note": "将当前子块向外提升一级",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Outdent Block",
+          "short": "Outdent",
+          "note": "Promote block one level up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "斜杠命令菜单",
+      "note": "快速插入模板、日期、查询、绘图或代码块",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "斜杠命令"
+        },
+        "en": {
+          "action": "Slash Command Menu",
+          "short": "Slash Cmd",
+          "note": "Insert templates, dates, queries, or blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "循环切换任务状态",
+      "note": "在 TODO / DOING / DONE 间快速流转",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "任务状态"
+        },
+        "en": {
+          "action": "Cycle Task State",
+          "short": "Cycle TODO",
+          "note": "Cycle block between TODO, DOING, DONE"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上移动当前块",
+      "note": "连同子块一起上移位置",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move current block and children up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下移动当前块",
+      "note": "连同子块一起下移位置",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Dn",
+          "note": "Move current block and children down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "折叠当前块",
+      "note": "收起当前块下属的所有子块",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "折叠块"
+        },
+        "en": {
+          "action": "Collapse Block",
+          "short": "Collapse",
+          "note": "Collapse child blocks under current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "展开当前块",
+      "note": "展开当前块下属的子块",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "展开块"
+        },
+        "en": {
+          "action": "Expand Block",
+          "short": "Expand",
+          "note": "Expand collapsed child blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "聚焦放大当前块",
+      "note": "Zoom In 进入当前块独立视图",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "聚焦此块"
+        },
+        "en": {
+          "action": "Zoom In Block",
+          "short": "Zoom In",
+          "note": "Focus view exclusively on current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "退出聚焦返回上级",
+      "note": "Zoom Out 回到父级大纲视图",
+      "category": "大纲块操作",
+      "i18n": {
+        "zh": {
+          "short": "退出聚焦"
+        },
+        "en": {
+          "action": "Zoom Out Block",
+          "short": "Zoom Out",
+          "note": "Return to parent block or page view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上选中块（导航模式）",
+      "note": "按 Esc 退出编辑后使用",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "上选块"
+        },
+        "en": {
+          "action": "Select Block Up (Nav)",
+          "short": "Up Block",
+          "note": "Move selection up in navigation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "向下选中块（导航模式）",
+      "note": "按 Esc 退出编辑后使用",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "下选块"
+        },
+        "en": {
+          "action": "Select Block Down (Nav)",
+          "short": "Dn Block",
+          "note": "Move selection down in navigation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "折叠当前块（导航模式）",
+      "note": "在导航模式下收起选中块的子节点",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "折叠块"
+        },
+        "en": {
+          "action": "Collapse Block (Nav)",
+          "short": "Fold",
+          "note": "Collapse selected block in nav mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "展开当前块（导航模式）",
+      "note": "在导航模式下展开选中块的子节点",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "展开块"
+        },
+        "en": {
+          "action": "Expand Block (Nav)",
+          "short": "Unfold",
+          "note": "Expand selected block in nav mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "块尾追加编辑（导航模式）",
+      "note": "将光标置于块末尾进入编辑",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "块尾编辑"
+        },
+        "en": {
+          "action": "Edit at Block End (Nav)",
+          "short": "Edit End",
+          "note": "Enter edit mode at end of block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "块首插入编辑（导航模式）",
+      "note": "将光标置于块开头进入编辑",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "块首编辑"
+        },
+        "en": {
+          "action": "Edit at Block Start (Nav)",
+          "short": "Edit Start",
+          "note": "Enter edit mode at start of block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开块内链接（导航模式）",
+      "note": "打开当前选中块中的页面或外部链接",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "打开链接"
+        },
+        "en": {
+          "action": "Open Link in Block (Nav)",
+          "short": "Open Link",
+          "note": "Follow link inside selected block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销（导航模式）",
+      "note": "类 Vim 单键撤销上一步更改",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo (Nav Mode)",
+          "short": "Undo",
+          "note": "Undo last change in navigation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制选中块（导航模式）",
+      "note": "将当前选中的块复制到剪贴板",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "复制块"
+        },
+        "en": {
+          "action": "Copy Block (Nav Mode)",
+          "short": "Copy Blk",
+          "note": "Yank selected block(s) in nav mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "粘贴块（导航模式）",
+      "note": "在当前块下方粘贴已复制的块",
+      "category": "导航模式",
+      "i18n": {
+        "zh": {
+          "short": "粘贴块"
+        },
+        "en": {
+          "action": "Paste Block (Nav Mode)",
+          "short": "Paste Blk",
+          "note": "Paste yanked block(s) below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗文本",
+      "note": "用 ** 包裹选中文本实现加粗",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Wrap selected text in bold markers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体文本",
+      "note": "用 * 包裹选中文本实现斜体",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Wrap selected text in italic markers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "高亮文本",
+      "note": "用 == 包裹选中文本添加高亮标记",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight Text",
+          "short": "Highlight",
+          "note": "Wrap selected text in highlight markers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑操作",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中文字或大纲块",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text or blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容到当前块",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "纯文本粘贴",
+      "note": "去除富文本格式直接粘贴纯文字",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "纯文粘贴"
+        },
+        "en": {
+          "action": "Paste as Plain Text",
+          "short": "Paste Txt",
+          "note": "Paste clipboard without formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "依次全选当前块文本或整页全部块",
+      "category": "编辑格式",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select block text or all blocks on page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在桌面端打开新的空白标签页",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab in desktop app"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前聚焦的标签页",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Close active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "恢复关闭的标签页",
+      "note": "重新打开最近关闭的页面标签",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Reopen Closed Tab",
+          "short": "Reopen",
+          "note": "Restore last closed tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换下一个标签页",
+      "note": "macOS 同样使用 Ctrl+Tab",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next open tab (Ctrl+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换上一个标签页",
+      "note": "macOS 同样使用 Ctrl+Shift+Tab",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous tab (Ctrl+Shift+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大界面",
+      "note": "调大编辑器字体与界面缩放比例",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "放大界面"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase app zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小界面",
+      "note": "调小编辑器字体与界面缩放比例",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "缩小界面"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease app zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置界面缩放",
+      "note": "将缩放比例恢复为 100%",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zoom",
+          "note": "Reset interface zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏模式",
+      "note": "进入或退出全屏专注写作",
+      "category": "视图标签",
+      "i18n": {
+        "zh": {
+          "short": "全屏模式"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Enter or exit fullscreen mode"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "logseq",
+    "appId": "logseq",
+    "appVersion": "0.10",
+    "name": "Logseq",
+    "nameEn": "Logseq",
+    "category": "notes",
+    "aliases": [
+      "Logseq 双链笔记"
+    ],
+    "tags": [
+      "双链笔记",
+      "大纲笔记",
+      "本地优先",
+      "开源知识库"
+    ],
+    "tagsEn": [
+      "Outliner",
+      "Knowledge Graph",
+      "Local-First",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyK",
+      "Ctrl+Shift::KeyP",
+      "Ctrl::KeyF",
+      "Ctrl::Enter",
+      "Ctrl+Shift::ArrowUp",
+      "Ctrl+Shift::ArrowDown",
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::Period",
+      "Ctrl::Comma",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyH",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::KeyT",
+      "Ctrl::KeyW",
+      "Ctrl+Shift::KeyT",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Logseq 0.10 官方默认快捷键（US ANSI 布局）整理；Ctrl+Tab 与 Ctrl+Shift+Tab 在 macOS 仍保留 Ctrl，已排除出 macEquivalents。",
+    "sourceNoteEn": "Verified against Logseq 0.10 official default keyboard shortcuts (US ANSI layout); Ctrl+Tab shortcuts kept as Ctrl on macOS.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

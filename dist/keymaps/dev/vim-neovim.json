@@ -1,0 +1,933 @@
+{
+  "version": 1,
+  "app": "Vim / Neovim",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "模式切换": "#7c3aed",
+    "光标移动": "#2563eb",
+    "编辑操作": "#0284c7",
+    "复制粘贴": "#059669",
+    "搜索跳转": "#db2777",
+    "窗口与撤销": "#ea580c",
+    "命令行": "#475569"
+  },
+  "categoryLabels": {
+    "模式切换": {
+      "zh": "模式切换",
+      "en": "Modes"
+    },
+    "光标移动": {
+      "zh": "光标移动",
+      "en": "Motion"
+    },
+    "编辑操作": {
+      "zh": "编辑操作",
+      "en": "Editing"
+    },
+    "复制粘贴": {
+      "zh": "复制粘贴",
+      "en": "Yank & Paste"
+    },
+    "搜索跳转": {
+      "zh": "搜索跳转",
+      "en": "Search"
+    },
+    "窗口与撤销": {
+      "zh": "窗口与撤销",
+      "en": "Window & Undo"
+    },
+    "命令行": {
+      "zh": "命令行",
+      "en": "Command"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回普通模式",
+      "note": "从插入、可视或命令行模式退回 Normal 模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "普通模式"
+        },
+        "en": {
+          "action": "Return to Normal Mode",
+          "short": "Normal",
+          "note": "Exit Insert, Visual, or Command mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "光标前插入",
+      "note": "在当前字符之前进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "前插入"
+        },
+        "en": {
+          "action": "Insert Before Cursor",
+          "short": "Insert",
+          "note": "Enter Insert mode before cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "光标后追加",
+      "note": "在当前字符之后进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "后追加"
+        },
+        "en": {
+          "action": "Append After Cursor",
+          "short": "Append",
+          "note": "Enter Insert mode after cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "下方新建行并插入",
+      "note": "在当前行下方插入空行并进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "下插新行"
+        },
+        "en": {
+          "action": "Open Line Below",
+          "short": "Line Below",
+          "note": "Insert new line below and enter Insert mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "字符可视模式",
+      "note": "按字符粒度选择文本",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "可视选择"
+        },
+        "en": {
+          "action": "Visual Character Mode",
+          "short": "Visual",
+          "note": "Select text character by character"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "左移光标",
+      "note": "普通模式下向左移动一个字符",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move cursor one character left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移光标",
+      "note": "普通模式下向下移动一行",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move cursor one line down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移光标",
+      "note": "普通模式下向上移动一行",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move cursor one line up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "右移光标",
+      "note": "普通模式下向右移动一个字符",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move cursor one character right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "跳到下一词词首",
+      "note": "向后移动至下一个单词开头",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "下词首"
+        },
+        "en": {
+          "action": "Next Word Start",
+          "short": "Next Word",
+          "note": "Jump forward to start of next word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "跳到上一词词首",
+      "note": "向前移动至上一个单词开头",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "上词首"
+        },
+        "en": {
+          "action": "Previous Word Start",
+          "short": "Prev Word",
+          "note": "Jump backward to start of previous word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "跳到词尾",
+      "note": "向后移动至当前或下一单词末尾",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "词尾"
+        },
+        "en": {
+          "action": "End of Word",
+          "short": "Word End",
+          "note": "Jump forward to end of word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "跳到行首第 1 列",
+      "note": "移动光标到当前行绝对起始位置",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Start of Line",
+          "short": "Line Start",
+          "note": "Move to column 0 of current line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除光标字符",
+      "note": "删除当前光标下的单个字符",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "删字符"
+        },
+        "en": {
+          "action": "Delete Character",
+          "short": "Del Char",
+          "note": "Delete character under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除操作符",
+      "note": "配合移动键使用，如 dd 删整行、dw 删词",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Operator",
+          "short": "Delete",
+          "note": "Combine with motion (e.g. dd, dw)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "修改操作符",
+      "note": "删除并进入插入模式，如 ciw 修改整个单词",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "修改"
+        },
+        "en": {
+          "action": "Change Operator",
+          "short": "Change",
+          "note": "Delete and enter Insert mode (e.g. ciw)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "替换单个字符",
+      "note": "用下一次按键直接替换光标处字符",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "替换字符"
+        },
+        "en": {
+          "action": "Replace Character",
+          "short": "Replace",
+          "note": "Replace single char under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制操作符",
+      "note": "配合移动键使用，如 yy 复制整行、yw 复制词",
+      "category": "复制粘贴",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Yank Operator",
+          "short": "Yank",
+          "note": "Copy text with motion (e.g. yy, yw)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "光标后粘贴",
+      "note": "在光标之后或当前行下方粘贴寄存器内容",
+      "category": "复制粘贴",
+      "i18n": {
+        "zh": {
+          "short": "后粘贴"
+        },
+        "en": {
+          "action": "Paste After",
+          "short": "Paste",
+          "note": "Put register content after cursor or line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销",
+      "note": "撤销上一次文本更改",
+      "category": "窗口与撤销",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "重复上次修改",
+      "note": "以相同操作重复执行最近一次编辑命令",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "重复操作"
+        },
+        "en": {
+          "action": "Repeat Last Change",
+          "short": "Repeat",
+          "note": "Repeat the last edit command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "向下搜索",
+      "note": "输入关键字或正则向下查找匹配项",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "向下搜"
+        },
+        "en": {
+          "action": "Search Forward",
+          "short": "Search",
+          "note": "Search forward for pattern"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一个搜索结果",
+      "note": "沿当前搜索方向跳转到下一个匹配",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "下个匹配"
+        },
+        "en": {
+          "action": "Next Search Match",
+          "short": "Next Hit",
+          "note": "Jump to next search match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "行内向前查找字符",
+      "note": "跳到本行光标右侧下一个指定字符上",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "行内找字"
+        },
+        "en": {
+          "action": "Find Char Forward",
+          "short": "Find Char",
+          "note": "Jump forward to character on current line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "重复上次行内查找",
+      "note": "重复最近一次 f/F/t/T 字符跳转",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "重复找字"
+        },
+        "en": {
+          "action": "Repeat f/t Motion",
+          "short": "Repeat f",
+          "note": "Repeat last inline f/F/t/T search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转前缀 (gg 等)",
+      "note": "常用 gg 跳到文件首行、gd 跳到局部定义",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "跳转前缀"
+        },
+        "en": {
+          "action": "Goto Prefix (gg/gd)",
+          "short": "Goto",
+          "note": "Prefix for gg (top of file), gd (definition)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "行首非空处插入",
+      "note": "跳到本行首个非空白字符前进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "行首插入"
+        },
+        "en": {
+          "action": "Insert at Line Start",
+          "short": "Ins Start",
+          "note": "Insert before first non-blank on line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "行尾追加插入",
+      "note": "跳到本行末尾并进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "行尾追加"
+        },
+        "en": {
+          "action": "Append at Line End",
+          "short": "Ins End",
+          "note": "Enter Insert mode at end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "上方新建行并插入",
+      "note": "在当前行上方插入空行并进入插入模式",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "上插新行"
+        },
+        "en": {
+          "action": "Open Line Above",
+          "short": "Line Above",
+          "note": "Insert new line above and enter Insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "行可视模式",
+      "note": "按整行粒度选择文本",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "行选择"
+        },
+        "en": {
+          "action": "Visual Line Mode",
+          "short": "Vis Line",
+          "note": "Select whole lines visually"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "跳到行尾 ($)",
+      "note": "移动光标到当前行最后一个字符",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "行尾 $"
+        },
+        "en": {
+          "action": "End of Line ($)",
+          "short": "Line End",
+          "note": "Move cursor to end of current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "跳到行首非空字符 (^)",
+      "note": "跳过缩进直接到达行首第一个非空白字符",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "非空首 ^"
+        },
+        "en": {
+          "action": "First Non-Blank (^)",
+          "short": "1st Char",
+          "note": "Move to first non-whitespace char on line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "跳到匹配括号 (%)",
+      "note": "在配对的 ()、[]、{} 之间往返跳转",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "匹配括号"
+        },
+        "en": {
+          "action": "Jump to Matching Bracket (%)",
+          "short": "Bracket",
+          "note": "Jump between matching (), [], {}"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳到文件末尾",
+      "note": "移动到文件最后一行（配合数字如 42G 跳到指定行）",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "文件末行"
+        },
+        "en": {
+          "action": "Go to Last Line",
+          "short": "Last Line",
+          "note": "Jump to end of file (or [N]G to line N)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "光标前粘贴",
+      "note": "在光标之前或当前行上方粘贴寄存器内容",
+      "category": "复制粘贴",
+      "i18n": {
+        "zh": {
+          "short": "前粘贴"
+        },
+        "en": {
+          "action": "Paste Before",
+          "short": "Paste Bef",
+          "note": "Put register content before cursor or line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "合并下一行",
+      "note": "将下一行拼接到当前行末尾",
+      "category": "编辑操作",
+      "i18n": {
+        "zh": {
+          "short": "合并行"
+        },
+        "en": {
+          "action": "Join Lines",
+          "short": "Join Line",
+          "note": "Join line below onto current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "上一个搜索结果",
+      "note": "沿相反方向跳转到上一个搜索匹配",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "上个匹配"
+        },
+        "en": {
+          "action": "Previous Search Match",
+          "short": "Prev Hit",
+          "note": "Jump to previous search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "向上搜索 (?)",
+      "note": "输入关键字或正则向上查找匹配项",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "向上搜"
+        },
+        "en": {
+          "action": "Search Backward (?)",
+          "short": "Search Up",
+          "note": "Search backward for pattern"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "搜索光标所在词 (*)",
+      "note": "向下查找与当前光标处完全相同的单词",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "搜当前词"
+        },
+        "en": {
+          "action": "Search Word Under Cursor (*)",
+          "short": "Find Word",
+          "note": "Search forward for word under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "命令行模式 (:)",
+      "note": "输入 :w 保存、:q 退出、:%s 替换等 Ex 命令",
+      "category": "命令行",
+      "i18n": {
+        "zh": {
+          "short": "命令行 :"
+        },
+        "en": {
+          "action": "Command-Line Mode (:)",
+          "short": "Cmd Line",
+          "note": "Enter Ex commands like :w, :q, :%s"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "块可视模式",
+      "note": "按矩形列块选择并批量编辑文本",
+      "category": "模式切换",
+      "i18n": {
+        "zh": {
+          "short": "块选择"
+        },
+        "en": {
+          "action": "Visual Block Mode",
+          "short": "Vis Block",
+          "note": "Select rectangular column block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重做",
+      "note": "恢复上一次被 u 撤销的更改",
+      "category": "窗口与撤销",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下滚动半屏",
+      "note": "将视图与光标向下移动半页",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "下半屏"
+        },
+        "en": {
+          "action": "Scroll Down Half Page",
+          "short": "Half Down",
+          "note": "Scroll window down half a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "向上滚动半屏",
+      "note": "将视图与光标向上移动半页",
+      "category": "光标移动",
+      "i18n": {
+        "zh": {
+          "short": "上半屏"
+        },
+        "en": {
+          "action": "Scroll Up Half Page",
+          "short": "Half Up",
+          "note": "Scroll window up half a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "窗口操作前缀",
+      "note": "配合 h/j/k/l 切换分屏，v/s 拆分窗口",
+      "category": "窗口与撤销",
+      "i18n": {
+        "zh": {
+          "short": "窗口前缀"
+        },
+        "en": {
+          "action": "Window Command Prefix",
+          "short": "Win Cmd",
+          "note": "Follow with h/j/k/l/v/s to manage splits"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "返回上一个跳转点",
+      "note": "沿跳转表（jumplist）向后回退位置",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳转后退"
+        },
+        "en": {
+          "action": "Jump Back",
+          "short": "Jump Back",
+          "note": "Go to older cursor position in jumplist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "前进到下一个跳转点",
+      "note": "沿跳转表（jumplist）向前恢复位置",
+      "category": "搜索跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳转前进"
+        },
+        "en": {
+          "action": "Jump Forward",
+          "short": "Jump Fwd",
+          "note": "Go to newer cursor position in jumplist"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "vim-neovim",
+    "appId": "vim-neovim",
+    "appVersion": "Vim 9 / Neovim 0.10+",
+    "name": "Vim / Neovim 默认键位",
+    "nameEn": "Vim / Neovim Default",
+    "category": "dev",
+    "aliases": [
+      "Vim",
+      "Neovim",
+      "NVim",
+      "Vi"
+    ],
+    "tags": [
+      "终端编辑器",
+      "模态编辑",
+      "Vim",
+      "Neovim",
+      "编程"
+    ],
+    "tagsEn": [
+      "Modal Editor",
+      "Terminal",
+      "Vim",
+      "Neovim",
+      "Programming"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Vim / Neovim 官方内置手册（:help quickref）核对；所有 Ctrl 组合键在 macOS 终端中同样保留 Ctrl，故不设 macEquivalents。",
+    "sourceNoteEn": "Verified against official Vim / Neovim built-in documentation (:help quickref); all Ctrl bindings remain Ctrl on macOS, so macEquivalents is intentionally omitted.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

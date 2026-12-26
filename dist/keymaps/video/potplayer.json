@@ -1,0 +1,855 @@
+{
+  "version": 1,
+  "app": "PotPlayer",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放": "#0284c7",
+    "跳转": "#2563eb",
+    "音频": "#059669",
+    "字幕": "#db2777",
+    "画面": "#7c3aed",
+    "窗口": "#0d9488",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "跳转": {
+      "zh": "跳转",
+      "en": "Seek"
+    },
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
+    },
+    "字幕": {
+      "zh": "字幕",
+      "en": "Subtitles"
+    },
+    "画面": {
+      "zh": "画面",
+      "en": "Video"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "控制视频播放或暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "切换全屏",
+      "note": "在窗口与全屏模式间切换",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "切换全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Enter or exit fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏/最小化",
+      "note": "全屏时退出全屏，窗口模式下最小化",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "退出全屏"
+        },
+        "en": {
+          "action": "Exit Fullscreen / Minimize",
+          "short": "Exit Full",
+          "note": "Exit fullscreen or minimize window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "恢复原速 (1.0x)",
+      "note": "重置播放倍速为正常速度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "原速播放"
+        },
+        "en": {
+          "action": "Reset Speed (1.0x)",
+          "short": "1x Speed",
+          "note": "Reset playback speed to normal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "减速播放",
+      "note": "降低播放速度（每次 -0.1x）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Slower Speed",
+          "short": "Slower",
+          "note": "Decrease playback speed by 0.1x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "加速播放",
+      "note": "提高播放速度（每次 +0.1x）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Faster Speed",
+          "short": "Faster",
+          "note": "Increase playback speed by 0.1x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "上一帧",
+      "note": "逐帧向后回看画面",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step backward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "下一帧",
+      "note": "逐帧向前查看画面",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step forward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转到指定时间",
+      "note": "输入时间点或帧号精确跳转",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "指定时间"
+        },
+        "en": {
+          "action": "Go to Time / Frame",
+          "short": "Go Time",
+          "note": "Jump to specific timestamp or frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退 5 秒",
+      "note": "短距离向后快退",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "后退5秒"
+        },
+        "en": {
+          "action": "Jump Back 5s",
+          "short": "Back 5s",
+          "note": "Seek backward by 5 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进 5 秒",
+      "note": "短距离向前快进",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "前进5秒"
+        },
+        "en": {
+          "action": "Jump Forward 5s",
+          "short": "Fwd 5s",
+          "note": "Seek forward by 5 seconds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退 30 秒",
+      "note": "中距离向后快退",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "后退30秒"
+        },
+        "en": {
+          "action": "Jump Back 30s",
+          "short": "Back 30s",
+          "note": "Seek backward by 30 seconds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "前进 30 秒",
+      "note": "中距离向前快进",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "前进30秒"
+        },
+        "en": {
+          "action": "Jump Forward 30s",
+          "short": "Fwd 30s",
+          "note": "Seek forward by 30 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上一个文件",
+      "note": "播放列表或同目录中的上一个媒体文件",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "上个文件"
+        },
+        "en": {
+          "action": "Previous File",
+          "short": "Prev File",
+          "note": "Play previous file in playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下一个文件",
+      "note": "播放列表或同目录中的下一个媒体文件",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "下个文件"
+        },
+        "en": {
+          "action": "Next File",
+          "short": "Next File",
+          "note": "Play next file in playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "设置区间循环起点 A",
+      "note": "标记 A-B 循环播放的起始时间",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环起点"
+        },
+        "en": {
+          "action": "Set A-B Loop Start",
+          "short": "Loop A",
+          "note": "Set start point for A-B repeat"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "设置区间循环终点 B",
+      "note": "标记 A-B 循环播放的结束时间",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环终点"
+        },
+        "en": {
+          "action": "Set A-B Loop End",
+          "short": "Loop B",
+          "note": "Set end point for A-B repeat"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "取消区间循环",
+      "note": "清除当前 A-B 区间循环设置",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "取消循环"
+        },
+        "en": {
+          "action": "Cancel A-B Loop",
+          "short": "End Loop",
+          "note": "Clear A-B repeat points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "添加书签",
+      "note": "在当前播放位置添加书签便于回看",
+      "category": "跳转",
+      "i18n": {
+        "zh": {
+          "short": "加书签"
+        },
+        "en": {
+          "action": "Add Bookmark",
+          "short": "Bookmark",
+          "note": "Bookmark current playback timestamp"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "增大音量"
+        },
+        "en": {
+          "action": "Volume Up",
+          "short": "Vol Up",
+          "note": "Increase audio volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "减小音量"
+        },
+        "en": {
+          "action": "Volume Down",
+          "short": "Vol Down",
+          "note": "Decrease audio volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音/取消静音",
+      "note": "快速开关声音",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute / Unmute",
+          "short": "Mute",
+          "note": "Toggle audio mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "切换音轨",
+      "note": "在多语言音轨间循环切换",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "切换音轨"
+        },
+        "en": {
+          "action": "Cycle Audio Stream",
+          "short": "Audio Trk",
+          "note": "Switch between audio tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换字幕轨道",
+      "note": "在可用字幕轨间循环切换",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "切换字幕"
+        },
+        "en": {
+          "action": "Cycle Subtitle Stream",
+          "short": "Sub Track",
+          "note": "Switch between subtitle tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏字幕",
+      "note": "一键开启或隐藏字幕显示",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "开关字幕"
+        },
+        "en": {
+          "action": "Show / Hide Subtitles",
+          "short": "Toggle Sub",
+          "note": "Toggle subtitle visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "载入外挂字幕",
+      "note": "选择本地 SRT/ASS 等字幕文件",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "载入字幕"
+        },
+        "en": {
+          "action": "Load Subtitle File",
+          "short": "Load Sub",
+          "note": "Open an external subtitle file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "字幕提前 0.5 秒",
+      "note": "将字幕时间轴向前调整 0.5 秒",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕提前"
+        },
+        "en": {
+          "action": "Subtitle Sync -0.5s",
+          "short": "Sub -0.5s",
+          "note": "Shift subtitles 0.5s earlier"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "字幕延后 0.5 秒",
+      "note": "将字幕时间轴向后调整 0.5 秒",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕延后"
+        },
+        "en": {
+          "action": "Subtitle Sync +0.5s",
+          "short": "Sub +0.5s",
+          "note": "Shift subtitles 0.5s later"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "重置字幕同步",
+      "note": "将字幕时间偏移归零",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕归零"
+        },
+        "en": {
+          "action": "Reset Subtitle Sync",
+          "short": "Reset Sub",
+          "note": "Reset subtitle timing offset to 0"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "窗口 50% 尺寸",
+      "note": "将播放窗口缩放为视频原尺寸的一半",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "半倍窗"
+        },
+        "en": {
+          "action": "Half Size (50%)",
+          "short": "50% Size",
+          "note": "Resize window to 50% of video resolution"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "窗口 100% 原始尺寸",
+      "note": "以 1:1 原始分辨率显示视频",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "原始尺寸"
+        },
+        "en": {
+          "action": "Original Size (100%)",
+          "short": "100% Size",
+          "note": "Resize window to 100% video resolution"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "窗口 150% 尺寸",
+      "note": "将播放窗口缩放为原尺寸的 1.5 倍",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "1.5倍"
+        },
+        "en": {
+          "action": "150% Size",
+          "short": "150% Size",
+          "note": "Resize window to 150% of video resolution"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "窗口 200% 尺寸",
+      "note": "将播放窗口缩放为原尺寸的 2 倍",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "双倍窗"
+        },
+        "en": {
+          "action": "Double Size (200%)",
+          "short": "200% Size",
+          "note": "Resize window to 200% of video resolution"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示播放信息 OSD",
+      "note": "在画面左上角叠加帧率、解码器与时间信息",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "播放信息"
+        },
+        "en": {
+          "action": "Show Playback Info OSD",
+          "short": "Info OSD",
+          "note": "Overlay FPS, codec, and timing details"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "截取当前画面并保存",
+      "note": "按当前尺寸保存视频帧快照到默认目录",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "保存截图"
+        },
+        "en": {
+          "action": "Save Current Frame",
+          "short": "Save Shot",
+          "note": "Capture and save current video frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制当前画面",
+      "note": "将当前视频帧复制到系统剪贴板",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "复制画面"
+        },
+        "en": {
+          "action": "Copy Frame to Clipboard",
+          "short": "Copy Frame",
+          "note": "Copy current video frame to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换窗口置顶",
+      "note": "在始终置顶、播放时置顶与取消间切换",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "窗口置顶"
+        },
+        "en": {
+          "action": "Toggle Always on Top",
+          "short": "On Top",
+          "note": "Cycle always-on-top window mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "打开参数选项",
+      "note": "打开 PotPlayer 完整偏好设置窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "参数选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open PotPlayer Preferences dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "显示/隐藏播放列表",
+      "note": "展开或收起侧边播放列表面板",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "播放列表"
+        },
+        "en": {
+          "action": "Toggle Playlist",
+          "short": "Playlist",
+          "note": "Show or hide side playlist drawer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "显示/隐藏控制面板",
+      "note": "打开均衡器、色彩与播放控制窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "控制面板"
+        },
+        "en": {
+          "action": "Toggle Control Panel",
+          "short": "Controls",
+          "note": "Open video color, audio EQ, and subtitle controls"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "关闭当前文件",
+      "note": "停止播放并释放当前媒体文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭文件"
+        },
+        "en": {
+          "action": "Close Current File",
+          "short": "Close File",
+          "note": "Stop playback and close active media"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "浏览并打开本地视频或音频文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open File",
+          "note": "Browse and open local media file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "打开网络链接",
+      "note": "输入直播源或在线视频 URL 播放",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开链接"
+        },
+        "en": {
+          "action": "Open URL",
+          "short": "Open URL",
+          "note": "Play stream from a network URL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "查看文件与编码信息",
+      "note": "显示详细的封装格式、硬件解码与流信息",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编码信息"
+        },
+        "en": {
+          "action": "File & Codec Info",
+          "short": "File Info",
+          "note": "Inspect container, decoder, and stream details"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "potplayer",
+    "appId": "potplayer",
+    "appVersion": "24.x",
+    "name": "PotPlayer",
+    "nameEn": "PotPlayer",
+    "category": "video",
+    "aliases": [
+      "Daum PotPlayer",
+      "Kakao PotPlayer",
+      "Pot"
+    ],
+    "tags": [
+      "视频播放",
+      "Windows",
+      "高清播放",
+      "播放器"
+    ],
+    "tagsEn": [
+      "Media Player",
+      "Video Player",
+      "Windows",
+      "Hardware Decoding"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 PotPlayer 官方默认快捷键（US ANSI 布局，Windows 专属）整理。",
+    "sourceNoteEn": "Verified against PotPlayer official default Windows shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

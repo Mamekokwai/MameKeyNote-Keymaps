@@ -1,0 +1,966 @@
+{
+  "version": 1,
+  "app": "Audacity",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "走带": "#0284c7",
+    "工具": "#2563eb",
+    "编辑": "#db2777",
+    "轨道": "#7c3aed",
+    "缩放": "#0d9488",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "走带": {
+      "zh": "走带",
+      "en": "Transport"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "轨道": {
+      "zh": "轨道",
+      "en": "Tracks"
+    },
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "开始播放或停止当前播放/录音",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Play / Stop",
+          "short": "Play/Stop",
+          "note": "Start or stop playback/recording"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停/恢复",
+      "note": "临时暂停或恢复当前播放与录音",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "暂停恢复"
+        },
+        "en": {
+          "action": "Pause / Resume",
+          "short": "Pause",
+          "note": "Pause or resume playback or recording"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "开始录音",
+      "note": "在当前音轨末尾或光标处开始录制",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "开始录音"
+        },
+        "en": {
+          "action": "Record",
+          "short": "Record",
+          "note": "Start recording on current track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "在新轨道录音",
+      "note": "自动新建一条音轨同步开始录制",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "新轨录音"
+        },
+        "en": {
+          "action": "Record on New Track",
+          "short": "Rec New",
+          "note": "Start recording on a newly created track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "开关循环播放",
+      "note": "开启或关闭时间轴循环区间",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "循环开关"
+        },
+        "en": {
+          "action": "Toggle Loop Mode",
+          "short": "Loop",
+          "note": "Enable or disable timeline looping"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "循环播放选区",
+      "note": "持续循环播放当前选中的音频片段",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "循环播放"
+        },
+        "en": {
+          "action": "Loop Play",
+          "short": "Loop Play",
+          "note": "Play selected audio in a continuous loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "播放/停止并定光标",
+      "note": "停止播放时将编辑光标留在停止位置",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "停并定标"
+        },
+        "en": {
+          "action": "Play / Stop and Set Cursor",
+          "short": "Set Cursor",
+          "note": "Stop playback and move cursor to stop point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至工程起点",
+      "note": "将光标移至 00:00 开头位置",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "跳至开头"
+        },
+        "en": {
+          "action": "Skip to Project Start",
+          "short": "Start",
+          "note": "Move cursor to beginning of project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至工程结尾",
+      "note": "将光标移至所有轨道的末尾位置",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "跳至结尾"
+        },
+        "en": {
+          "action": "Skip to Project End",
+          "short": "End",
+          "note": "Move cursor to end of project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "跳至轨道起点",
+      "note": "移动到当前选中音轨的起始点",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "轨道起点"
+        },
+        "en": {
+          "action": "Move to Track Start",
+          "short": "Trk Start",
+          "note": "Jump cursor to start of selected track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "跳至轨道结尾",
+      "note": "移动到当前选中音轨的结束点",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "轨道结尾"
+        },
+        "en": {
+          "action": "Move to Track End",
+          "short": "Trk End",
+          "note": "Jump cursor to end of selected track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "短距后退",
+      "note": "播放或编辑时向后微调跳转",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "短距后退"
+        },
+        "en": {
+          "action": "Short Seek Left",
+          "short": "Seek Back",
+          "note": "Seek backward by a short interval"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "短距前进",
+      "note": "播放或编辑时向前微调跳转",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "短距前进"
+        },
+        "en": {
+          "action": "Short Seek Right",
+          "short": "Seek Fwd",
+          "note": "Seek forward by a short interval"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "选择工具",
+      "note": "默认波形光标与范围选择工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Selection Tool",
+          "short": "Select",
+          "note": "Switch to standard waveform selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "包络工具",
+      "note": "添加控制点平滑调节局部音量包络",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "包络工具"
+        },
+        "en": {
+          "action": "Envelope Tool",
+          "short": "Envelope",
+          "note": "Edit volume envelope control points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "绘图工具",
+      "note": "在极高缩放级别下逐采样点修复波形",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "绘图工具"
+        },
+        "en": {
+          "action": "Draw Tool",
+          "short": "Draw",
+          "note": "Draw individual audio samples when zoomed in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "多功能工具",
+      "note": "按鼠标悬停位置自动切换选择/包络/绘图工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "多能工具"
+        },
+        "en": {
+          "action": "Multi-Tool",
+          "short": "Multi-Tool",
+          "note": "Combine selection, envelope, and draw tools"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "设选区起点",
+      "note": "在播放过程中实时标记选区左边界",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区起点"
+        },
+        "en": {
+          "action": "Set Selection Left",
+          "short": "Mark Left",
+          "note": "Set left selection boundary at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "设选区终点",
+      "note": "在播放过程中实时标记选区右边界",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区终点"
+        },
+        "en": {
+          "action": "Set Selection Right",
+          "short": "Mark Right",
+          "note": "Set right selection boundary at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "查找过零点",
+      "note": "将选区边缘微调至波形零交叉点避免爆音",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "过零点"
+        },
+        "en": {
+          "action": "Find Zero Crossings",
+          "short": "Zero Cross",
+          "note": "Snap selection edges to zero crossings to avoid clicks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中音频",
+      "note": "移除选区并将右侧音频左移补齐",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除音频"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "Remove selected audio and close gap"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步音频编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的音频编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做 (Windows)",
+      "note": "Windows 平台快捷重做",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo (Windows)",
+          "short": "Redo",
+          "note": "Windows alternate redo shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的波形片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected audio"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标位置粘贴音频",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste audio at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的波形片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected audio to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中工程内全部音轨的所有内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all audio across all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制到新轨",
+      "note": "将选区内容独立复制到下方新音轨",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "复制新轨"
+        },
+        "en": {
+          "action": "Duplicate to New Track",
+          "short": "Duplicate",
+          "note": "Copy selection onto a new track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "分割音频片段",
+      "note": "在光标位置或选区边缘切分波形片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分割片段"
+        },
+        "en": {
+          "action": "Split Clip",
+          "short": "Split",
+          "note": "Split audio clip at cursor or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "合并音频片段",
+      "note": "移除选区内的切口并将片段合并",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并片段"
+        },
+        "en": {
+          "action": "Join Clips",
+          "short": "Join",
+          "note": "Merge split clips across selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "选区静音",
+      "note": "将选中范围波形置为绝对静音（保留时长）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区静音"
+        },
+        "en": {
+          "action": "Silence Audio",
+          "short": "Silence",
+          "note": "Replace selection with silence without shifting time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "修剪保留选区",
+      "note": "删除选区之外的全部音频内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修剪音频"
+        },
+        "en": {
+          "action": "Trim Audio",
+          "short": "Trim",
+          "note": "Delete all audio outside current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "添加标签",
+      "note": "在当前光标或选区创建文字标记标签",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "添加标签"
+        },
+        "en": {
+          "action": "Add Label at Selection",
+          "short": "Add Label",
+          "note": "Create a text label on label track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重复上次效果",
+      "note": "对当前选区再次应用最近一次使用的效果器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复效果"
+        },
+        "en": {
+          "action": "Repeat Last Effect",
+          "short": "Repeat FX",
+          "note": "Re-apply the most recently used effect"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "静音/取消静音轨道",
+      "note": "切换当前焦点轨道的静音状态",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "静音轨道"
+        },
+        "en": {
+          "action": "Mute / Unmute Focused Track",
+          "short": "Mute Trk",
+          "note": "Toggle mute on focused track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "独奏/取消独奏轨道",
+      "note": "切换当前焦点轨道的独奏状态",
+      "category": "轨道",
+      "i18n": {
+        "zh": {
+          "short": "独奏轨道"
+        },
+        "en": {
+          "action": "Solo / Unsolo Focused Track",
+          "short": "Solo Trk",
+          "note": "Toggle solo on focused track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "放大波形",
+      "note": "水平放大时间轴查看精细波形",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大波形"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in horizontally on waveform"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "还原默认缩放",
+      "note": "将时间轴恢复为默认缩放比例",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "默认缩放"
+        },
+        "en": {
+          "action": "Zoom Normal",
+          "short": "Zoom 100%",
+          "note": "Reset timeline to default zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "缩小波形",
+      "note": "水平缩小时间轴查看更长时间段",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小波形"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out horizontally on waveform"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "放大至选区",
+      "note": "将选中音频范围铺满当前窗口宽度",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩放选区"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Fit current selection to window width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "水平适配完整工程",
+      "note": "缩放时间轴以完整显示全部音频长度",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "适配宽度"
+        },
+        "en": {
+          "action": "Fit Project to Width",
+          "short": "Fit Width",
+          "note": "Zoom to fit entire project horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "垂直适配全部轨道",
+      "note": "自动调整轨道高度使所有音轨同屏可见",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "适配高度"
+        },
+        "en": {
+          "action": "Fit Tracks Vertically",
+          "short": "Fit Height",
+          "note": "Resize tracks vertically to fit window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程/音频",
+      "note": "打开 Audacity 工程或音频文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open Project / Audio",
+          "short": "Open",
+          "note": "Open an Audacity project or audio file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存当前 Audacity 工程 (.aup3)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存工程"
+        },
+        "en": {
+          "action": "Save Project",
+          "short": "Save",
+          "note": "Save current Audacity project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "导入音频文件",
+      "note": "将外部 WAV/MP3/FLAC 导入为新轨道",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入音频"
+        },
+        "en": {
+          "action": "Import Audio",
+          "short": "Import",
+          "note": "Import external audio file into project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出音频文件",
+      "note": "打开导出设置将混音导出为 WAV/MP3 等格式",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出音频"
+        },
+        "en": {
+          "action": "Export Audio",
+          "short": "Export",
+          "note": "Export project audio to WAV, MP3, or FLAC"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "audacity",
+    "appId": "audacity",
+    "appVersion": "3.x",
+    "name": "Audacity",
+    "nameEn": "Audacity",
+    "category": "audio",
+    "aliases": [
+      "Audacity 音频编辑"
+    ],
+    "tags": [
+      "音频编辑",
+      "播客",
+      "开源软件",
+      "录音剪辑"
+    ],
+    "tagsEn": [
+      "Audio Editor",
+      "Podcast",
+      "Open Source",
+      "Recording"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyA",
+      "Ctrl::KeyD",
+      "Ctrl::KeyI",
+      "Ctrl::KeyJ",
+      "Ctrl::KeyL",
+      "Ctrl::KeyT",
+      "Ctrl::KeyB",
+      "Ctrl::KeyR",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Digit3",
+      "Ctrl::KeyE",
+      "Ctrl::KeyF",
+      "Ctrl+Shift::KeyF",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyE"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Audacity 3.x 官方手册默认快捷键（US ANSI 布局）整理。",
+    "sourceNoteEn": "Verified against Audacity 3.x official manual default shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

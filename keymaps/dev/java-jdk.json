@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "app": "Java JDK",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "导航": "#2563eb",
+    "历史": "#7c3aed",
+    "编辑": "#059669",
+    "补全": "#0d9488",
+    "宏": "#db2777"
+  },
+  "categoryLabels": {
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "历史": {
+      "zh": "历史",
+      "en": "History"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "补全": {
+      "zh": "补全",
+      "en": "Completion"
+    },
+    "宏": {
+      "zh": "宏",
+      "en": "Macro"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移一个字符",
+      "note": "在 jshell 提示符下将光标向后移动一个字符",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移一格"
+        },
+        "en": {
+          "action": "Move Backward One Character",
+          "short": "Back Char",
+          "note": "Move cursor backward one character at the jshell prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移一个字符",
+      "note": "在 jshell 提示符下将光标向前移动一个字符",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移一格"
+        },
+        "en": {
+          "action": "Move Forward One Character",
+          "short": "Forward Char",
+          "note": "Move cursor forward one character at the jshell prompt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "将光标移动到当前输入行的开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Move to Beginning of Line",
+          "short": "Line Start",
+          "note": "Move cursor to the beginning of the input line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "移至行尾",
+      "note": "将光标移动到当前输入行的末尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Move to End of Line",
+          "short": "Line End",
+          "note": "Move cursor to the end of the input line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "后移一个词",
+      "note": "官方文档记为 Meta+B；无 Meta 键时通常映射为 Alt，向后移动一个词",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后移一词"
+        },
+        "en": {
+          "action": "Move Backward One Word",
+          "short": "Prev Word",
+          "note": "Documented as Meta+B; Alt usually provides Meta when no Meta key is present"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "前移一个词",
+      "note": "官方文档记为 Meta+F；无 Meta 键时通常映射为 Alt，向前移动一个词",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前移一词"
+        },
+        "en": {
+          "action": "Move Forward One Word",
+          "short": "Next Word",
+          "note": "Documented as Meta+F; Alt usually provides Meta when no Meta key is present"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移一行并回溯历史",
+      "note": "向上移动一行；在历史记录中向后翻阅已输入的命令或代码片段",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "上移历史"
+        },
+        "en": {
+          "action": "Up One Line / Previous History",
+          "short": "Prev Line",
+          "note": "Move up one line and backward through command and snippet history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移一行并前进历史",
+      "note": "向下移动一行；在历史记录中向前翻阅已输入的命令或代码片段",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "下移历史"
+        },
+        "en": {
+          "action": "Down One Line / Next History",
+          "short": "Next Line",
+          "note": "Move down one line and forward through command and snippet history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "按代码片段向上跳转",
+      "note": "多行片段时跳过内部行，直接跳至上一段代码的开头",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "上一段"
+        },
+        "en": {
+          "action": "Move Up by Snippets",
+          "short": "Prev Snip",
+          "note": "Skip multiline snippet body lines to the top of the previous snippet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "向后增量搜索历史",
+      "note": "启动 reverse-i-search，按已输入字符向后检索历史，重复按可继续更早的匹配",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "反向搜索"
+        },
+        "en": {
+          "action": "Search Backward Through History",
+          "short": "Rev Search",
+          "note": "Incremental reverse history search; press repeatedly for earlier matches"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "向前增量搜索历史",
+      "note": "在历史搜索中朝当前方向前进查找",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "正向搜索"
+        },
+        "en": {
+          "action": "Search Forward Through History",
+          "short": "Fwd Search",
+          "note": "Move incremental history search forward towards the present"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "提交当前输入行",
+      "note": "官方文档表中称 Return，提交当前命令或代码片段并求值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提交输入"
+        },
+        "en": {
+          "action": "Enter the Current Line",
+          "short": "Submit",
+          "note": "Listed as Return in the docs; submits the current command or snippet"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除光标处字符",
+      "note": "删除光标所在位置或其后的字符，具体依操作系统而定",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除字符"
+        },
+        "en": {
+          "action": "Delete Character at or After Cursor",
+          "short": "Delete",
+          "note": "Deletes the character at or after the cursor, depending on the OS"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除光标前字符",
+      "note": "删除光标之前的字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退格删除"
+        },
+        "en": {
+          "action": "Delete Character Before Cursor",
+          "short": "Backspace",
+          "note": "Deletes the character immediately before the cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删除至行尾",
+      "note": "删除从光标位置到当前行末尾的所有文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete to End of Line",
+          "short": "Kill Line",
+          "note": "Deletes text from the cursor to the end of the line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "删除至词尾",
+      "note": "官方文档记为 Meta+D；删除从光标位置到当前词尾的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至词尾"
+        },
+        "en": {
+          "action": "Delete to End of Word",
+          "short": "Kill Word",
+          "note": "Documented as Meta+D; deletes text from the cursor to the end of the word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除至前一空白",
+      "note": "删除从光标位置向前到上一个空白字符之间的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete to Previous Whitespace",
+          "short": "Del Word",
+          "note": "Deletes text from the cursor back to the previous whitespace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "粘贴最近删除文本",
+      "note": "将最近一次删除的文本重新粘贴到当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴删除"
+        },
+        "en": {
+          "action": "Yank Most Recently Deleted Text",
+          "short": "Yank",
+          "note": "Pastes the most recently deleted text back into the line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "轮换历史删除文本",
+      "note": "官方文档记为 Meta+Y；在 Ctrl+Y 之后循环选取更早删除的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "轮换删除"
+        },
+        "en": {
+          "action": "Cycle Through Previously Deleted Text",
+          "short": "Yank Pop",
+          "note": "Documented as Meta+Y; after Ctrl+Y cycles through earlier deleted text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全与文档提示",
+      "note": "补全标识符、命令或代码片段；在方法左括号处按 Tab 显示签名，再按显示方法文档",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "自动补全"
+        },
+        "en": {
+          "action": "Tab Completion and Documentation",
+          "short": "Complete",
+          "note": "Completes identifiers, commands, and snippets; shows method signatures and docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "代码段转换",
+      "note": "官方序列 Shift+Tab 后按 i 生成未导入类的 import 选项，按 v 将表达式转为变量声明",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "片段转换"
+        },
+        "en": {
+          "action": "Snippet Transformation",
+          "short": "Transform",
+          "note": "Shift+Tab then i adds missing imports; Shift+Tab then v wraps an expression into a variable"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "键盘宏定义与执行",
+      "note": "官方多键序列：Ctrl+X ( 开始宏定义，Ctrl+X ) 结束定义，Ctrl+X e 执行宏",
+      "category": "宏",
+      "i18n": {
+        "zh": {
+          "short": "键盘宏"
+        },
+        "en": {
+          "action": "Keyboard Macro Define / Execute",
+          "short": "Macro",
+          "note": "Official sequences: Ctrl+X ( start, Ctrl+X ) finish, Ctrl+X e execute a macro"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "java-jdk",
+    "appId": "java-jdk",
+    "appVersion": "25 / 26",
+    "name": "Java JDK 25/26 默认键位",
+    "nameEn": "Java JDK Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.oracle.com/java/technologies/downloads/",
+    "aliases": [],
+    "tags": [
+      "Java",
+      "JDK",
+      "JShell",
+      "命令行"
+    ],
+    "tagsEn": [
+      "Java",
+      "JDK",
+      "JShell",
+      "REPL"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Oracle 官方文档《Java Platform, Standard Edition Java Shell User's Guide》（Release 26 与 25）中 JShell 的编辑、补全与代码段转换默认键盘操作整理：https://docs.oracle.com/en/java/javase/26/jshell/editing.html、https://docs.oracle.com/en/java/javase/26/jshell/snippets.html（25 版同址 javase/25）；官方称 Meta 键，无 Meta 键时通常映射为 Alt，故按 Windows US ANSI 布局记为 Alt。JDK 为命令行工具链，无官方 GUI 快捷键表，此处仅如实收录官方明确列出的 JShell REPL 键位。",
+    "sourceNoteEn": "Compiled from the default JShell keyboard operations in Oracle's official Java Shell User's Guide (Release 26 and 25): https://docs.oracle.com/en/java/javase/26/jshell/editing.html and https://docs.oracle.com/en/java/javase/26/jshell/snippets.html (also under javase/25). The docs specify Meta, usually mapped to Alt when no Meta key is present, so Alt is used for the Windows US ANSI layout. The JDK is a command-line toolchain with no official GUI shortcut table; only the explicitly documented JShell REPL keys are included.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

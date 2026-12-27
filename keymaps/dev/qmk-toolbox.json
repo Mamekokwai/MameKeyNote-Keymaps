@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "app": "QMK Toolbox",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件": "#475569",
+    "刷写": "#059669",
+    "工具": "#2563eb"
+  },
+  "categoryLabels": {
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "刷写": {
+      "zh": "刷写",
+      "en": "Flashing"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开固件文件",
+      "note": "在文件选择器中选择 .hex / .bin / .uf2 固件文件，也支持直接拖拽到主窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开固件"
+        },
+        "en": {
+          "action": "Open Firmware File",
+          "short": "Open",
+          "note": "Choose a .hex, .bin, or .uf2 firmware file (drag and drop also works)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyF",
+      "action": "刷写固件",
+      "note": "将已选固件写入检测到的引导加载程序设备",
+      "category": "刷写",
+      "i18n": {
+        "zh": {
+          "short": "刷写固件"
+        },
+        "en": {
+          "action": "Flash Firmware",
+          "short": "Flash",
+          "note": "Flash the selected firmware to the detected bootloader device"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyX",
+      "action": "退出 DFU 模式",
+      "note": "复位已连接的设备并使其离开引导加载程序",
+      "category": "刷写",
+      "i18n": {
+        "zh": {
+          "short": "退出引导"
+        },
+        "en": {
+          "action": "Exit DFU",
+          "short": "Exit DFU",
+          "note": "Reset the connected device to leave the bootloader"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyE",
+      "action": "清除 EEPROM",
+      "note": "清除已连接 AVR 设备上的 EEPROM 数据",
+      "category": "刷写",
+      "i18n": {
+        "zh": {
+          "short": "清除存储"
+        },
+        "en": {
+          "action": "Clear EEPROM",
+          "short": "Clear EEPROM",
+          "note": "Clear EEPROM on the connected AVR device"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "安装引导加载程序驱动",
+      "note": "Windows 下为 QMK 支持的引导加载程序安装 USB 驱动",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "安装驱动"
+        },
+        "en": {
+          "action": "Install Drivers",
+          "short": "Install",
+          "note": "Install bootloader USB drivers on Windows"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "qmk-toolbox",
+    "appId": "qmk-toolbox",
+    "appVersion": "0.3.3",
+    "name": "QMK Toolbox 默认键位",
+    "nameEn": "QMK Toolbox Default",
+    "category": "dev",
+    "categoryTags": ["dev"],
+    "homepage": "https://github.com/qmk/qmk_toolbox",
+    "aliases": [],
+    "tags": ["固件刷写", "键盘工具", "QMK", "引导加载程序", "HID 控制台"],
+    "tagsEn": ["Firmware Flashing", "Keyboard Tool", "QMK", "Bootloader", "HID Console"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 QMK Toolbox 官方开源仓库（https://github.com/qmk/qmk_toolbox）默认快捷键定义整理：src/QmkToolbox.Desktop/Views/MainWindow.axaml 的 Window.KeyBindings 与 MenuItem.InputGesture，以及 src/QmkToolbox.Desktop/AppMenu.cs 的 KeyGesture（Windows 平台 accelerator 为 Control）。官方仅定义以下 5 条离散快捷键，按实际条数如实收录，未补充通用系统快捷键。",
+    "sourceNoteEn": "Compiled from the official QMK Toolbox repository default shortcut definitions (https://github.com/qmk/qmk_toolbox): Window.KeyBindings and MenuItem.InputGesture in src/QmkToolbox.Desktop/Views/MainWindow.axaml, and KeyGesture in src/QmkToolbox.Desktop/AppMenu.cs (accelerator is Control on Windows). Only these 5 discrete shortcuts are officially defined; no generic OS shortcuts were added.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

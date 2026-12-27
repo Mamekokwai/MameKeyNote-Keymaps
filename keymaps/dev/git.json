@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "app": "Git",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "暂存": "#2563eb",
+    "导航": "#0d9488",
+    "查看": "#059669",
+    "编辑": "#7c3aed",
+    "菜单": "#475569"
+  },
+  "categoryLabels": {
+    "暂存": {
+      "zh": "暂存",
+      "en": "Staging"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "查看": {
+      "zh": "查看",
+      "en": "Inspect"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "菜单": {
+      "zh": "菜单",
+      "en": "Menu"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "暂存当前区块",
+      "note": "git add -p 交互模式：将当前 diff 区块加入暂存区",
+      "category": "暂存",
+      "i18n": {
+        "zh": {
+          "short": "暂存区块"
+        },
+        "en": {
+          "action": "Stage This Hunk",
+          "short": "Stage",
+          "note": "Stage the current hunk in git add -p interactive patch mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "跳过当前区块",
+      "note": "不暂存当前 diff 区块，继续处理下一个",
+      "category": "暂存",
+      "i18n": {
+        "zh": {
+          "short": "跳过区块"
+        },
+        "en": {
+          "action": "Do Not Stage This Hunk",
+          "short": "Skip Hunk",
+          "note": "Leave the current hunk unstaged and move on"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出补丁交互",
+      "note": "退出交互，不暂存当前及其余所有区块",
+      "category": "暂存",
+      "i18n": {
+        "zh": {
+          "short": "退出交互"
+        },
+        "en": {
+          "action": "Quit Patch Mode",
+          "short": "Quit",
+          "note": "Quit without staging this hunk or any remaining hunks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "暂存本文件剩余区块",
+      "note": "暂存当前区块及该文件之后所有区块",
+      "category": "暂存",
+      "i18n": {
+        "zh": {
+          "short": "暂存全部"
+        },
+        "en": {
+          "action": "Stage This and All Later Hunks",
+          "short": "Stage All",
+          "note": "Stage current hunk and all later hunks in the file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "跳过本文件剩余区块",
+      "note": "不暂存当前及该文件之后所有区块",
+      "category": "暂存",
+      "i18n": {
+        "zh": {
+          "short": "跳过全部"
+        },
+        "en": {
+          "action": "Skip This and All Later Hunks",
+          "short": "Skip All",
+          "note": "Do not stage current hunk or any later hunks in the file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转至指定区块",
+      "note": "按编号选择并跳转到某个 diff 区块",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转区块"
+        },
+        "en": {
+          "action": "Select a Hunk to Go To",
+          "short": "Go Hunk",
+          "note": "Select and jump to a specific hunk by number"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "按正则搜索区块",
+      "note": "输入正则表达式搜索匹配的 diff 区块",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "搜索区块"
+        },
+        "en": {
+          "action": "Search for a Hunk Matching Regex",
+          "short": "Search",
+          "note": "Search for a hunk matching a given regular expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一未决区块",
+      "note": "转到下一个尚未决定的区块，到底部后循环",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个未决"
+        },
+        "en": {
+          "action": "Next Undecided Hunk",
+          "short": "Next Undecided",
+          "note": "Go to next undecided hunk, rolling over at the bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "下一区块",
+      "note": "转到下一个区块（含已决定），到底部后循环",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一区块"
+        },
+        "en": {
+          "action": "Next Hunk",
+          "short": "Next Hunk",
+          "note": "Go to next hunk including decided ones, rolling over at bottom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一未决区块",
+      "note": "转到上一个尚未决定的区块，到顶部后循环",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上个未决"
+        },
+        "en": {
+          "action": "Previous Undecided Hunk",
+          "short": "Prev Undecided",
+          "note": "Go to previous undecided hunk, rolling over at the top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "上一区块",
+      "note": "转到上一个区块（含已决定），到顶部后循环",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一区块"
+        },
+        "en": {
+          "action": "Previous Hunk",
+          "short": "Prev Hunk",
+          "note": "Go to previous hunk including decided ones, rolling over at top"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "拆分当前区块",
+      "note": "将当前 diff 区块拆成更小的区块以便精细暂存",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拆分区块"
+        },
+        "en": {
+          "action": "Split Current Hunk",
+          "short": "Split",
+          "note": "Split the current hunk into smaller hunks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "手动编辑区块",
+      "note": "在编辑器中打开当前区块补丁，手工修改后应用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑区块"
+        },
+        "en": {
+          "action": "Manually Edit Current Hunk",
+          "short": "Edit Hunk",
+          "note": "Open current hunk in an editor to manually edit the patch"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "打印当前区块",
+      "note": "在终端直接输出当前 diff 区块内容",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "打印区块"
+        },
+        "en": {
+          "action": "Print Current Hunk",
+          "short": "Print",
+          "note": "Print the current hunk to the terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "分页显示区块",
+      "note": "使用分页器（pager）打印当前 diff 区块",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "分页区块"
+        },
+        "en": {
+          "action": "Print Current Hunk Using Pager",
+          "short": "Pager",
+          "note": "Print the current hunk through the pager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示交互帮助",
+      "note": "在补丁交互模式中输出按键帮助说明（? 键）",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Print Help",
+          "short": "Help",
+          "note": "Print interactive help for patch mode commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "查看路径状态",
+      "note": "git add -i 主菜单 1：显示 HEAD 与暂存区、暂存区与工作区的差异",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "路径状态"
+        },
+        "en": {
+          "action": "Interactive Menu: Status",
+          "short": "Status",
+          "note": "Show HEAD vs index and index vs worktree changes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "更新暂存区",
+      "note": "git add -i 主菜单 2：交互选择工作区改动加入暂存区",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "更新暂存"
+        },
+        "en": {
+          "action": "Interactive Menu: Update",
+          "short": "Update",
+          "note": "Interactively stage modified worktree paths"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "还原暂存区",
+      "note": "git add -i 主菜单 3：将选中路径的暂存内容还原为 HEAD 版本",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "还原暂存"
+        },
+        "en": {
+          "action": "Interactive Menu: Revert",
+          "short": "Revert",
+          "note": "Revert staged paths back to the HEAD version"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "添加未跟踪文件",
+      "note": "git add -i 主菜单 4：交互选择未跟踪路径加入暂存区",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "新增文件"
+        },
+        "en": {
+          "action": "Interactive Menu: Add Untracked",
+          "short": "Add New",
+          "note": "Interactively add untracked paths to the index"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "进入补丁选择",
+      "note": "git add -i 主菜单 5：逐区块审阅并选择要暂存的改动",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "补丁选择"
+        },
+        "en": {
+          "action": "Interactive Menu: Patch",
+          "short": "Patch",
+          "note": "Review and stage changes hunk by hunk"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "查看待提交差异",
+      "note": "git add -i 主菜单 6：查看 HEAD 与暂存区之间的 diff",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "提交差异"
+        },
+        "en": {
+          "action": "Interactive Menu: Diff",
+          "short": "Diff",
+          "note": "Review the diff between HEAD and the index"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "退出交互模式",
+      "note": "git add -i 主菜单 7：结束交互命令循环",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Interactive Menu: Quit",
+          "short": "Quit",
+          "note": "Exit the interactive command loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "显示菜单帮助",
+      "note": "git add -i 主菜单 8：输出交互子命令说明",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "菜单帮助"
+        },
+        "en": {
+          "action": "Interactive Menu: Help",
+          "short": "Help",
+          "note": "Print help for the interactive subcommands"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "git",
+    "appId": "git",
+    "appVersion": "2.x",
+    "name": "Git 默认键位",
+    "nameEn": "Git Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://git-scm.com/",
+    "aliases": [],
+    "tags": [],
+    "tagsEn": [],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "Git 为纯命令行工具，无传统 GUI 快捷键表；本表如实收录官方 manpage《git-add(1)》INTERACTIVE MODE（交互模式）与 patch 子命令中明确列出的默认按键操作（git add -i / -p，含 interactive.singleKey 单键模式）。来源：https://git-scm.com/docs/git-add 。",
+    "sourceNoteEn": "Git is a CLI tool with no traditional GUI shortcut table; this map faithfully records the default keyboard operations explicitly listed in the official git-add(1) manpage INTERACTIVE MODE and patch subcommand (git add -i / -p, including interactive.singleKey mode). Source: https://git-scm.com/docs/git-add .",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

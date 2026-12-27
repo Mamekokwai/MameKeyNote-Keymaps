@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "app": "Node.js",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "REPL": "#2563eb",
+    "编辑": "#0d9488",
+    "历史": "#7c3aed",
+    "搜索": "#db2777",
+    "视图": "#059669"
+  },
+  "categoryLabels": {
+    "REPL": {
+      "zh": "REPL",
+      "en": "REPL"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "历史": {
+      "zh": "历史",
+      "en": "History"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "中断当前输入或退出 REPL",
+      "note": "按一次等同 .break 中止多行表达式；空行连按两次等同 .exit 退出；在 .editor 模式与反向搜索中用于取消",
+      "category": "REPL",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "Break / Exit REPL",
+          "short": "Break",
+          "note": "Once aborts a multi-line expression like .break; twice on a blank line exits like .exit; cancels .editor mode and reverse-i-search"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "退出 REPL 或结束编辑",
+      "note": "等同 .exit 关闭 I/O 流并退出 REPL；在 .editor 模式下按 Ctrl+D 完成编辑",
+      "category": "REPL",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit / Finish Editor",
+          "short": "Exit",
+          "note": "Same as .exit to close the I/O stream; finishes input in .editor mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全或列出变量",
+      "note": "空行时显示全局与局部作用域变量，输入其他内容时显示相关自动补全选项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Autocomplete / Variables",
+          "short": "Complete",
+          "note": "List global and local scope variables on a blank line, or display autocompletion options while typing"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "向后反向搜索历史",
+      "note": "触发 reverse-i-search，从当前位置向后搜索历史记录",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "反向搜索"
+        },
+        "en": {
+          "action": "Search History Backward",
+          "short": "Search Back",
+          "note": "Trigger reverse-i-search to search backward through history entries"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "向前反向搜索历史",
+      "note": "在 reverse-i-search 中切换方向，向前搜索下一条历史记录",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "正向搜索"
+        },
+        "en": {
+          "action": "Search History Forward",
+          "short": "Search Fwd",
+          "note": "Switch direction in reverse-i-search to search forward for the next history entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消历史搜索",
+      "note": "取消 reverse-i-search，不接受当前匹配的历史条目",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "取消搜索"
+        },
+        "en": {
+          "action": "Cancel History Search",
+          "short": "Cancel",
+          "note": "Cancel reverse-i-search without accepting the current match"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "光标移至行首",
+      "note": "将光标移动到当前输入行的开头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Go to Start of Line",
+          "short": "Line Start",
+          "note": "Move the cursor to the start of the line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "光标移至行尾",
+      "note": "将光标移动到当前输入行的末尾",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Go to End of Line",
+          "short": "Line End",
+          "note": "Move the cursor to the end of the line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "光标后退一个字符",
+      "note": "将光标向左移动一个字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后退字符"
+        },
+        "en": {
+          "action": "Back One Character",
+          "short": "Back Char",
+          "note": "Move the cursor back one character"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "光标前进一个字符",
+      "note": "将光标向右移动一个字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前进字符"
+        },
+        "en": {
+          "action": "Forward One Character",
+          "short": "Forward Char",
+          "note": "Move the cursor forward one character"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyH",
+      "action": "删除左侧一个字符",
+      "note": "删除光标左侧的字符（退格）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删左字符"
+        },
+        "en": {
+          "action": "Delete Left",
+          "short": "Del Left",
+          "note": "Delete the character to the left of the cursor"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "删除至行首",
+      "note": "删除从当前光标位置到行首之间的全部文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行首"
+        },
+        "en": {
+          "action": "Delete to Line Start",
+          "short": "Kill Start",
+          "note": "Delete from the current position to the start of the line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "删除至行尾",
+      "note": "删除从当前光标位置到行尾之间的全部文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete to End of Line",
+          "short": "Kill End",
+          "note": "Delete from the current position to the end of the line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "召回已删除文本",
+      "note": "粘贴上次由 Ctrl+U 或 Ctrl+K 删除的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "召回文本"
+        },
+        "en": {
+          "action": "Yank Deleted Text",
+          "short": "Yank",
+          "note": "Recall text previously deleted by Ctrl+U or Ctrl+K"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyY",
+      "action": "轮换已删除文本",
+      "note": "在最近一次按键为 Ctrl+Y 或 Meta+Y 时，循环选择此前删除的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "轮换文本"
+        },
+        "en": {
+          "action": "Cycle Deleted Texts",
+          "short": "Cycle Yank",
+          "note": "Cycle among previously deleted texts when the last keystroke was Ctrl+Y or Meta+Y"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "清屏",
+      "note": "清除终端屏幕内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清屏"
+        },
+        "en": {
+          "action": "Clear Screen",
+          "short": "Clear",
+          "note": "Clear the terminal screen"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "下一条历史记录",
+      "note": "在命令历史中前进到下一条记录",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "下条历史"
+        },
+        "en": {
+          "action": "Next History Item",
+          "short": "Next Hist",
+          "note": "Move to the next item in the command history"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "上一条历史记录",
+      "note": "在命令历史中后退到上一条记录",
+      "category": "历史",
+      "i18n": {
+        "zh": {
+          "short": "上条历史"
+        },
+        "en": {
+          "action": "Previous History Item",
+          "short": "Prev Hist",
+          "note": "Move to the previous item in the command history"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "向后删除至词边界",
+      "note": "删除光标左侧直到单词边界的内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至词首"
+        },
+        "en": {
+          "action": "Delete Backward to Word",
+          "short": "Delete Word",
+          "note": "Delete backward from the cursor to a word boundary"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Delete",
+      "action": "向前删除至词边界",
+      "note": "删除光标右侧直到单词边界的内容；官方文档注明在 Mac 上不可用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "向前删词"
+        },
+        "en": {
+          "action": "Delete Forward to Word",
+          "short": "Delete Fwd",
+          "note": "Delete forward from the cursor to a word boundary; not available on Mac"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Delete",
+      "action": "删除光标右侧整行",
+      "note": "删除从光标位置到行尾的全部内容；官方文档注明在 Mac 上不可用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删右整行"
+        },
+        "en": {
+          "action": "Delete Line Right",
+          "short": "Kill Right",
+          "note": "Delete the whole line to the right of the cursor; not available on Mac"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowLeft",
+      "action": "光标左移一个词",
+      "note": "将光标向左移动一个单词；官方文档注明 Ctrl+左方向键在 Mac 上不可用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移一词"
+        },
+        "en": {
+          "action": "Move Word Left",
+          "short": "Word Left",
+          "note": "Move the cursor left one word; Ctrl+Left Arrow does not work on Mac"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowRight",
+      "action": "光标右移一个词",
+      "note": "将光标向右移动一个单词；官方文档注明 Ctrl+右方向键在 Mac 上不可用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移一词"
+        },
+        "en": {
+          "action": "Move Word Right",
+          "short": "Word Right",
+          "note": "Move the cursor right one word; Ctrl+Right Arrow does not work on Mac"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyB",
+      "action": "光标左移一个词",
+      "note": "Meta+B 为左移一个单词的等效按键",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移一词"
+        },
+        "en": {
+          "action": "Move Word Left",
+          "short": "Word Left",
+          "note": "Meta+B alternative to move the cursor left one word"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyF",
+      "action": "光标右移一个词",
+      "note": "Meta+F 为右移一个单词的等效按键",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移一词"
+        },
+        "en": {
+          "action": "Move Word Right",
+          "short": "Word Right",
+          "note": "Meta+F alternative to move the cursor right one word"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "删除右侧一个词",
+      "note": "删除光标右侧的一个单词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除右词"
+        },
+        "en": {
+          "action": "Delete Word Right",
+          "short": "Delete Right",
+          "note": "Delete the word to the right of the cursor"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Backspace",
+      "action": "删除左侧一个词",
+      "note": "删除光标左侧的一个单词；官方文档注明在 Mac 上不可用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除左词"
+        },
+        "en": {
+          "action": "Delete Word Left",
+          "short": "Delete Left",
+          "note": "Delete the word to the left of the cursor; not available on Mac"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "撤销上一次修改",
+      "note": "任何发出键码 0x1F 的按键均可撤销，如 xterm 中的 Ctrl+-",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销修改"
+        },
+        "en": {
+          "action": "Undo Previous Change",
+          "short": "Undo",
+          "note": "Any keystroke emitting 0x1F undoes the last change, bound to Ctrl+- in xterm"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit6",
+      "action": "重做上一次修改",
+      "note": "键码 0x1E 触发重做，在 xterm 中默认绑定为 Ctrl+6，具体取决于终端",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做修改"
+        },
+        "en": {
+          "action": "Redo Previous Change",
+          "short": "Redo",
+          "note": "Key code 0x1E redoes the last change, bound to Ctrl+6 by default in xterm"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "nodejs",
+    "appId": "nodejs",
+    "appVersion": "运行时 / REPL",
+    "name": "Node.js 默认键位",
+    "nameEn": "Node.js Default",
+    "category": "dev",
+    "categoryTags": ["dev"],
+    "homepage": "https://nodejs.org/api/repl.html",
+    "aliases": [],
+    "tags": ["JavaScript", "REPL", "命令行", "交互解释器"],
+    "tagsEn": ["JavaScript", "REPL", "Command Line", "Interactive Shell"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Node.js 官方文档《REPL》(https://nodejs.org/api/repl.html) 中列出的特殊组合键与 reverse-i-search 按键，以及该文档指向的《Readline》TTY keybindings 表 (https://nodejs.org/api/readline.html#tty-keybindings) 整理；Node.js 处于活跃维护状态，部分按键存在平台或终端差异，已在 note 中注明。",
+    "sourceNoteEn": "Compiled from the special key combinations and reverse-i-search bindings in the official Node.js REPL documentation (https://nodejs.org/api/repl.html) and the TTY keybindings table it references in the Readline documentation (https://nodejs.org/api/readline.html#tty-keybindings). Some bindings have platform or terminal caveats noted per entry.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

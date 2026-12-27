@@ -1,0 +1,602 @@
+{
+  "version": 1,
+  "app": "CMake",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "导航": "#2563eb",
+    "搜索": "#0d9488",
+    "编辑": "#059669",
+    "命令": "#7c3aed"
+  },
+  "categoryLabels": {
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "命令": {
+      "zh": "命令",
+      "en": "Commands"
+    }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "下一项选项",
+      "note": "ccmake 官方帮助中 C-n：移动到下一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一选项"
+        },
+        "en": {
+          "action": "Next Option",
+          "short": "Next",
+          "note": "Move to the next cache option (C-n)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一项选项（Vim 风格）",
+      "note": "ccmake 官方帮助中 j：等价于 C-n，移动到下一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一选项"
+        },
+        "en": {
+          "action": "Next Option (Vim)",
+          "short": "Next",
+          "note": "Vim-style key j to move to the next option"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "上一项选项",
+      "note": "ccmake 官方帮助中 C-p：移动到上一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一选项"
+        },
+        "en": {
+          "action": "Previous Option",
+          "short": "Prev",
+          "note": "Move to the previous cache option (C-p)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一项选项（Vim 风格）",
+      "note": "ccmake 官方帮助中 k：等价于 C-p，移动到上一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一选项"
+        },
+        "en": {
+          "action": "Previous Option (Vim)",
+          "short": "Prev",
+          "note": "Vim-style key k to move to the previous option"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "向下翻一页",
+      "note": "ccmake 官方帮助中 C-d：导航时向下翻一页；编辑字段时用于删除前一字符",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Page down while navigating (C-d); deletes previous char in edit mode"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "向上翻一页",
+      "note": "ccmake 官方帮助中 C-u：向上翻一页配置选项列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Page up one page of options (C-u)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移一个选项",
+      "note": "方向键向上移动当前高亮的配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移选项"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Arrow up to navigate to the previous option"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移一个选项",
+      "note": "方向键向下移动当前高亮的配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移选项"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Arrow down to navigate to the next option"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "向上翻页",
+      "note": "Page Up 向上翻动配置选项页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Scroll one page up through options"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "向下翻页",
+      "note": "Page Down 向下翻动配置选项页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Scroll one page down through options"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至首个选项",
+      "note": "ccmake 官方帮助中 Home：跳转到第一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "First Option",
+          "short": "First",
+          "note": "Jump to the first configuration option"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至末个选项",
+      "note": "ccmake 官方帮助中 End：跳转到最后一个配置选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末选项"
+        },
+        "en": {
+          "action": "Last Option",
+          "short": "Last",
+          "note": "Jump to the last configuration option"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索变量名",
+      "note": "ccmake 官方帮助中 /：按变量名搜索缓存条目",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索变量"
+        },
+        "en": {
+          "action": "Search Variable Name",
+          "short": "Search",
+          "note": "Search for a cache variable name (/)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一个搜索结果",
+      "note": "ccmake 官方帮助中 n：跳转到下一个匹配的搜索结果",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "下一结果"
+        },
+        "en": {
+          "action": "Next Search Result",
+          "short": "Next",
+          "note": "Jump to the next search match (n)"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyN",
+      "action": "上一个搜索结果",
+      "note": "ccmake 官方帮助中 N：跳转到上一个匹配的搜索结果",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "上一结果"
+        },
+        "en": {
+          "action": "Previous Search Result",
+          "short": "Prev",
+          "note": "Jump to the previous search match (N)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑选项或切换布尔值",
+      "note": "ccmake 官方帮助中 Enter/Return：布尔项切换取值，否则进入编辑模式；编辑模式下按 Enter 退出编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑选项"
+        },
+        "en": {
+          "action": "Edit Option / Toggle Bool",
+          "short": "Edit",
+          "note": "Toggle a boolean or enter edit mode; leave edit mode on Enter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换布尔选项",
+      "note": "ccmake 官方帮助中 space：直接切换布尔型配置变量的开启与关闭",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换布尔"
+        },
+        "en": {
+          "action": "Toggle Boolean Option",
+          "short": "Toggle",
+          "note": "Toggle a boolean cache variable directly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "进入编辑模式",
+      "note": "ccmake 官方帮助中 i：对当前非布尔选项进入编辑模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "进入编辑"
+        },
+        "en": {
+          "action": "Enter Edit Mode",
+          "short": "Edit",
+          "note": "Enter edit mode for the current option (i)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "光标后退一字符",
+      "note": "ccmake 官方帮助中 C-b：编辑字段时光标向后移动一个字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "光标后退"
+        },
+        "en": {
+          "action": "Back One Character",
+          "short": "Back",
+          "note": "Move cursor back one character in edit mode (C-b)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "光标前进一字符",
+      "note": "ccmake 官方帮助中 C-f：编辑字段时光标向前移动一个字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "光标前进"
+        },
+        "en": {
+          "action": "Forward One Character",
+          "short": "Fwd",
+          "note": "Move cursor forward one character in edit mode (C-f)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "光标移至字段开头",
+      "note": "ccmake 官方帮助中 C-a：编辑字段时跳到字段开头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Start of Field",
+          "short": "Start",
+          "note": "Move cursor to the beginning of the field (C-a)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "光标移至字段末尾",
+      "note": "ccmake 官方帮助中 C-e：编辑字段时跳到字段末尾",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "End of Field",
+          "short": "End",
+          "note": "Move cursor to the end of the field (C-e)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "删除至字段末尾",
+      "note": "ccmake 官方帮助中 C-k：删除当前光标之后到字段末尾的所有字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Kill to End of Field",
+          "short": "Kill",
+          "note": "Kill the rest of the field from the cursor (C-k)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "放弃字段修改",
+      "note": "ccmake 官方帮助中 Esc：恢复字段原值，丢弃上次更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "放弃修改"
+        },
+        "en": {
+          "action": "Restore Field",
+          "short": "Restore",
+          "note": "Restore field and discard last changes (Esc)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "配置项目",
+      "note": "ccmake 官方帮助中 c：使用当前选项处理配置文件并刷新配置结果",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "配置"
+        },
+        "en": {
+          "action": "Configure",
+          "short": "Config",
+          "note": "Process the configuration files with current options (c)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "生成并退出",
+      "note": "ccmake 官方帮助中 g：无新选项且无错误时生成构建文件并退出",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "生成退出"
+        },
+        "en": {
+          "action": "Generate and Exit",
+          "short": "Generate",
+          "note": "Generate build files and exit when ready (g)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "显示帮助",
+      "note": "ccmake 官方帮助中 h：显示按键说明与当前选项的帮助文本",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Show Help",
+          "short": "Help",
+          "note": "Show the help screen and current option help (h)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "查看输出日志",
+      "note": "ccmake 官方帮助中 l：查看 CMake 产生的输出信息",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "输出日志"
+        },
+        "en": {
+          "action": "Show Log Output",
+          "short": "Log",
+          "note": "Show CMake output and log messages (l)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除配置选项",
+      "note": "ccmake 官方帮助中 d：从缓存中删除当前选中的配置项",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "删除选项"
+        },
+        "en": {
+          "action": "Delete Option",
+          "short": "Delete",
+          "note": "Delete the selected cache entry (d)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换高级模式",
+      "note": "ccmake 官方帮助中 t：切换是否显示高级配置选项",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "高级模式"
+        },
+        "en": {
+          "action": "Toggle Advanced Mode",
+          "short": "Advanced",
+          "note": "Toggle display of advanced cache entries (t)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "写入缓存并退出",
+      "note": "ccmake 官方源码 HandleInput 中 w：将更改写入 CMakeCache.txt 并退出，不生成构建文件",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "写入退出"
+        },
+        "en": {
+          "action": "Write Cache and Exit",
+          "short": "Write",
+          "note": "Write changes to CMakeCache.txt and exit without generating (w)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出不生成",
+      "note": "ccmake 官方帮助中 q：不生成或更改构建文件直接退出",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Without Generating",
+          "short": "Quit",
+          "note": "Quit ccmake without generating build files (q)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "cmake",
+    "appId": "cmake",
+    "appVersion": "3.x",
+    "name": "CMake 默认键位",
+    "nameEn": "CMake Default",
+    "category": "dev",
+    "categoryTags": ["dev"],
+    "homepage": "https://cmake.org/",
+    "aliases": [],
+    "tags": [],
+    "tagsEn": [],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 CMake 官方开源仓库 ccmake 交互界面的默认键位定义整理：Source/CursesDialog/cmCursesMainForm.cxx 中 s_ConstHelpMessage 的“ccmake KEYS”帮助文本及 PrintKeys 状态栏提示（https://github.com/Kitware/CMake/blob/master/Source/CursesDialog/cmCursesMainForm.cxx），并参照官方手册 https://cmake.org/cmake/help/latest/manual/ccmake.1.html 核验。仅收录官方明确列出的 ccmake 按键，不含通用 shell 快捷键。",
+    "sourceNoteEn": "Compiled from the official CMake repository's default ccmake key definitions: the 'ccmake KEYS' help text in s_ConstHelpMessage and the PrintKeys status bar in Source/CursesDialog/cmCursesMainForm.cxx (https://github.com/Kitware/CMake/blob/master/Source/CursesDialog/cmCursesMainForm.cxx), cross-checked with the official manual https://cmake.org/cmake/help/latest/manual/ccmake.1.html. Only officially documented ccmake keys are included; no generic shell shortcuts.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

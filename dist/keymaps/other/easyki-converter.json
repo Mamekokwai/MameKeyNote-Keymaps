@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "app": "EasyKiConverter",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "界面导航": "#2563eb",
+    "元件管理": "#7c3aed",
+    "转换与导出": "#0d9488"
+  },
+  "categoryLabels": {
+    "界面导航": {
+      "zh": "界面导航",
+      "en": "Navigation"
+    },
+    "元件管理": {
+      "zh": "元件管理",
+      "en": "Components"
+    },
+    "转换与导出": {
+      "zh": "转换与导出",
+      "en": "Convert & Export"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭退出确认/退出选项对话框，或发起退出确认",
+      "note": "Main.qml 中 Shortcut sequence \"Esc\" 调用 WindowController.handleEsc()：先关闭可见对话框，否则转换中弹出强制退出确认、空闲时弹出退出选项对话框。",
+      "category": "界面导航",
+      "i18n": {
+        "zh": {
+          "short": "退出/关闭"
+        },
+        "en": {
+          "action": "Close Dialog / Request Exit",
+          "short": "Close",
+          "note": "Close an exit dialog, or trigger the exit confirmation via WindowController.handleEsc()."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "滚动到工作区顶部",
+      "note": "MainWindow.qml 中 Shortcut sequence \"Home\" 调用 scrollToTop()，将主工作区 Flickable 滚动至顶部。",
+      "category": "界面导航",
+      "i18n": {
+        "zh": {
+          "short": "回到顶部"
+        },
+        "en": {
+          "action": "Scroll to Top",
+          "short": "Top",
+          "note": "Scroll the main workspace Flickable to the top (scrollToTop)."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "滚动到工作区底部",
+      "note": "MainWindow.qml 中 Shortcut sequence \"End\" 调用 scrollToBottom()，将主工作区 Flickable 滚动至底部。",
+      "category": "界面导航",
+      "i18n": {
+        "zh": {
+          "short": "到底部"
+        },
+        "en": {
+          "action": "Scroll to Bottom",
+          "short": "Bottom",
+          "note": "Scroll the main workspace Flickable to the bottom (scrollToBottom)."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "工作区向上翻一页",
+      "note": "MainWindow.qml 中 Shortcut sequence \"PageUp\"（别名 \"PgUp\" 同键）调用 scrollPage(-1)，按一屏高度向上滚动。",
+      "category": "界面导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Scroll Page Up",
+          "short": "Page Up",
+          "note": "Scroll the workspace up by one page height (scrollPage(-1)); PgUp is the same key."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "工作区向下翻一页",
+      "note": "MainWindow.qml 中 Shortcut sequence \"PageDown\"（别名 \"PgDown\" 同键）调用 scrollPage(1)，按一屏高度向下滚动。",
+      "category": "界面导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "Page Down",
+          "note": "Scroll the workspace down by one page height (scrollPage(1)); PgDown is the same key."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "从输入框添加元件",
+      "note": "官方文档「键盘快捷键」列出；对应 ComponentInputCard.qml 中输入框 onAccepted 添加元件编号的逻辑。",
+      "category": "元件管理",
+      "i18n": {
+        "zh": {
+          "short": "添加元件"
+        },
+        "en": {
+          "action": "Add Component from Input",
+          "short": "Add",
+          "note": "Add the component ID from the input field (documented Keyboard Shortcuts)."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴并提取元件编号",
+      "note": "官方文档「键盘快捷键」列出；对应 ComponentInputCard.qml 的 pasteFromClipboard() 智能提取粘贴内容。",
+      "category": "元件管理",
+      "i18n": {
+        "zh": {
+          "short": "粘贴提取"
+        },
+        "en": {
+          "action": "Paste & Extract IDs",
+          "short": "Paste",
+          "note": "Paste and extract component IDs from the clipboard."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "选择所有元件",
+      "note": "官方文档 USER_GUIDE / GETTING_STARTED「键盘快捷键」列出。",
+      "category": "元件管理",
+      "i18n": {
+        "zh": {
+          "short": "全选元件"
+        },
+        "en": {
+          "action": "Select All Components",
+          "short": "Select All",
+          "note": "Select all components in the component list."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中的元件",
+      "note": "官方文档 USER_GUIDE / GETTING_STARTED「键盘快捷键」列出。",
+      "category": "元件管理",
+      "i18n": {
+        "zh": {
+          "short": "删除元件"
+        },
+        "en": {
+          "action": "Remove Selected",
+          "short": "Delete",
+          "note": "Remove the selected components from the list."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新元件列表",
+      "note": "官方文档 USER_GUIDE / GETTING_STARTED「键盘快捷键」列出。",
+      "category": "元件管理",
+      "i18n": {
+        "zh": {
+          "short": "刷新列表"
+        },
+        "en": {
+          "action": "Refresh Component List",
+          "short": "Refresh",
+          "note": "Refresh the component list."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "打开导出设置",
+      "note": "官方文档 USER_GUIDE / GETTING_STARTED「键盘快捷键」列出。",
+      "category": "转换与导出",
+      "i18n": {
+        "zh": {
+          "short": "导出设置"
+        },
+        "en": {
+          "action": "Open Export Settings",
+          "short": "Export",
+          "note": "Open the export settings panel."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "开始转换",
+      "note": "官方文档 USER_GUIDE / GETTING_STARTED「键盘快捷键」列出。",
+      "category": "转换与导出",
+      "i18n": {
+        "zh": {
+          "short": "开始转换"
+        },
+        "en": {
+          "action": "Start Conversion",
+          "short": "Convert",
+          "note": "Start converting the component list."
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "easyki-converter",
+    "appId": "easyki-converter",
+    "appVersion": "3.1.13",
+    "name": "EasyKiConverter 默认键位",
+    "nameEn": "EasyKiConverter Default",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://github.com/EasyKiconverter/EasyKiConverter",
+    "aliases": [
+      "EasyKiConverter",
+      "EasyKiconverter",
+      "元器件转换工具"
+    ],
+    "tags": [
+      "元器件转换",
+      "EDA",
+      "KiCad",
+      "嘉立创 EDA",
+      "Qt/QML"
+    ],
+    "tagsEn": [
+      "Component Converter",
+      "EDA",
+      "KiCad",
+      "EasyEDA Pro",
+      "Qt/QML"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据官方仓库 github.com/EasyKiconverter/EasyKiConverter 的 QML Shortcut 定义（src/ui/qml/Main.qml:84、src/ui/qml/MainWindow.qml:102-136、src/ui/qml/components/WindowController.qml:109）及官方文档 docs/user/USER_GUIDE.md「键盘快捷键」、docs/user/GETTING_STARTED.md「Keyboard Shortcuts」整理；版本取自 CMakeLists.txt 的 VERSION_FROM_CI=3.1.13。",
+    "sourceNoteEn": "Compiled from the official QML Shortcut definitions (src/ui/qml/Main.qml:84, src/ui/qml/MainWindow.qml:102-136, src/ui/qml/components/WindowController.qml:109) and the official docs docs/user/USER_GUIDE.md / GETTING_STARTED.md keyboard shortcut sections in github.com/EasyKiconverter/EasyKiConverter; version from CMakeLists.txt VERSION_FROM_CI=3.1.13.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

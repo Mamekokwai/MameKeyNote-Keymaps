@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "app": "SpaceSniffer",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "视图导航": "#2563eb",
+    "树状图细节": "#7c3aed",
+    "扫描与文件": "#0d9488",
+    "颜色标记": "#059669",
+    "窗口与配置": "#ea580c"
+  },
+  "categoryLabels": {
+    "视图导航": { "zh": "视图导航", "en": "View Navigation" },
+    "树状图细节": { "zh": "树状图细节", "en": "Treemap Detail" },
+    "扫描与文件": { "zh": "扫描与文件", "en": "Scan & Files" },
+    "颜色标记": { "zh": "颜色标记", "en": "Color Tags" },
+    "窗口与配置": { "zh": "窗口与配置", "en": "Window & Config" }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "后退到上一个视图",
+      "note": "返回上一次缩放进入的文件夹树状图视图",
+      "category": "视图导航",
+      "i18n": {
+        "zh": { "short": "后退视图" },
+        "en": { "action": "Navigate Back", "short": "Back", "note": "Return to the previous folder treemap view" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Backspace",
+      "action": "前进到下一个视图",
+      "note": "在浏览历史中前进到下一个文件夹树状图视图",
+      "category": "视图导航",
+      "i18n": {
+        "zh": { "short": "前进视图" },
+        "en": { "action": "Navigate Forward", "short": "Forward", "note": "Move forward through visited folder views" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "缩放至根路径",
+      "note": "从深层子目录直接回到当前扫描根目录顶层视图",
+      "category": "视图导航",
+      "i18n": {
+        "zh": { "short": "回到根视图" },
+        "en": { "action": "Zoom to Root", "short": "To Root", "note": "Return to the root scan view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "增加树状图细节层级",
+      "note": "细化显示更深层级的子文件夹与小文件方块",
+      "category": "树状图细节",
+      "i18n": {
+        "zh": { "short": "增加细节" },
+        "en": { "action": "More Detail", "short": "Detail +", "note": "Increase treemap detail level" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "减少树状图细节层级",
+      "note": "合并细节层级，聚焦体量较大的顶层目录",
+      "category": "树状图细节",
+      "i18n": {
+        "zh": { "short": "减少细节" },
+        "en": { "action": "Less Detail", "short": "Detail -", "note": "Decrease treemap detail level" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "显示或隐藏可用空间",
+      "note": "在树状图中切换显示驱动器剩余可用空间区块",
+      "category": "树状图细节",
+      "i18n": {
+        "zh": { "short": "可用空间" },
+        "en": { "action": "Toggle Free Space", "short": "Free Space", "note": "Show or hide free space block in treemap" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "显示或隐藏未知空间",
+      "note": "切换显示因权限限制无法统计的未知占用空间区块",
+      "category": "树状图细节",
+      "i18n": {
+        "zh": { "short": "未知空间" },
+        "en": { "action": "Toggle Unknown Space", "short": "Unknown", "note": "Show or hide unknown space block" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "切换文件类型着色",
+      "note": "按文件扩展名/类别为树状图方块着色显示",
+      "category": "树状图细节",
+      "i18n": {
+        "zh": { "short": "类型着色" },
+        "en": { "action": "Toggle File Classes", "short": "File Types", "note": "Toggle coloring by file type classes" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "重新扫描当前视图",
+      "note": "刷新并重新扫描当前显示路径下的空间占用",
+      "category": "扫描与文件",
+      "i18n": {
+        "zh": { "short": "重新扫描" },
+        "en": { "action": "Rescan Current View", "short": "Rescan", "note": "Rescan disk usage for the active view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建扫描窗口",
+      "note": "打开一个新的 SpaceSniffer 扫描窗口以选择路径",
+      "category": "扫描与文件",
+      "i18n": {
+        "zh": { "short": "新建扫描" },
+        "en": { "action": "New Scan Window", "short": "New Scan", "note": "Open a new scan window" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "导出当前视图快照",
+      "note": "将当前扫描结果导出为快照文件或文本报告",
+      "category": "扫描与文件",
+      "i18n": {
+        "zh": { "short": "导出结果" },
+        "en": { "action": "Export View", "short": "Export", "note": "Export current treemap scan results" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "标记红色标签 (Tag 1)",
+      "note": "为鼠标指针下的文件或文件夹添加 1 号红色标记",
+      "category": "颜色标记",
+      "i18n": {
+        "zh": { "short": "红色标记" },
+        "en": { "action": "Toggle Red Tag (1)", "short": "Red Tag", "note": "Apply or toggle red tag on hovered item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "标记黄色标签 (Tag 2)",
+      "note": "为鼠标指针下的文件或文件夹添加 2 号黄色标记",
+      "category": "颜色标记",
+      "i18n": {
+        "zh": { "short": "黄色标记" },
+        "en": { "action": "Toggle Yellow Tag (2)", "short": "Yellow Tag", "note": "Apply or toggle yellow tag on hovered item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "标记绿色标签 (Tag 3)",
+      "note": "为鼠标指针下的文件或文件夹添加 3 号绿色标记",
+      "category": "颜色标记",
+      "i18n": {
+        "zh": { "short": "绿色标记" },
+        "en": { "action": "Toggle Green Tag (3)", "short": "Green Tag", "note": "Apply or toggle green tag on hovered item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit4",
+      "action": "标记蓝色标签 (Tag 4)",
+      "note": "为鼠标指针下的文件或文件夹添加 4 号蓝色标记",
+      "category": "颜色标记",
+      "i18n": {
+        "zh": { "short": "蓝色标记" },
+        "en": { "action": "Toggle Blue Tag (4)", "short": "Blue Tag", "note": "Apply or toggle blue tag on hovered item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "清除全部颜色标记",
+      "note": "移除当前视图中所有已标记的颜色标签",
+      "category": "颜色标记",
+      "i18n": {
+        "zh": { "short": "清除标记" },
+        "en": { "action": "Clear All Tags", "short": "Clear Tags", "note": "Remove all color tags from current view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打开偏好设置",
+      "note": "配置树状图样式、扫描行为、颜色与过滤规则",
+      "category": "窗口与配置",
+      "i18n": {
+        "zh": { "short": "设置" },
+        "en": { "action": "Configure Preferences", "short": "Settings", "note": "Open SpaceSniffer configuration dialog" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开帮助文档",
+      "note": "查看 SpaceSniffer 过滤语法与快捷键说明",
+      "category": "窗口与配置",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Open Help", "short": "Help", "note": "Open SpaceSniffer documentation" }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "spacesniffer",
+    "appId": "spacesniffer",
+    "appVersion": "2.x",
+    "name": "SpaceSniffer 默认键位",
+    "nameEn": "SpaceSniffer Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://www.uderzo.it/main_products/space_sniffer/",
+    "aliases": [],
+    "tags": ["磁盘分析", "树状图", "空间清理", "可视化"],
+    "tagsEn": ["Disk Analyzer", "Treemap", "Disk Space", "Visualization"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 SpaceSniffer 官方文档与工具栏菜单快捷键定义整理（https://www.uderzo.it/main_products/space_sniffer/）。",
+    "sourceNoteEn": "Compiled from official SpaceSniffer documentation and toolbar menu shortcut definitions (https://www.uderzo.it/main_products/space_sniffer/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

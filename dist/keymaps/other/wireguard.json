@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "app": "WireGuard",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "隧道": "#2563eb",
+    "日志": "#0d9488",
+    "配置编辑": "#7c3aed"
+  },
+  "categoryLabels": {
+    "隧道": {
+      "zh": "隧道",
+      "en": "Tunnels"
+    },
+    "日志": {
+      "zh": "日志",
+      "en": "Log"
+    },
+    "配置编辑": {
+      "zh": "配置编辑",
+      "en": "Config Editor"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "从文件导入隧道",
+      "note": "打开「Import tunnel(s) from file…」文件对话框，支持 .conf 与 .zip 配置；仅管理员可用",
+      "category": "隧道",
+      "i18n": {
+        "zh": {
+          "short": "导入隧道"
+        },
+        "en": {
+          "action": "Import Tunnels from File",
+          "short": "Import",
+          "note": "Open the file picker to import .conf or .zip tunnel configurations (admin only)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建空白隧道",
+      "note": "打开「Add empty tunnel…」对话框，自动生成新私钥与配置模板；仅管理员可用",
+      "category": "隧道",
+      "i18n": {
+        "zh": {
+          "short": "新建隧道"
+        },
+        "en": {
+          "action": "Add Empty Tunnel",
+          "short": "New Tunnel",
+          "note": "Create a new empty tunnel with a generated private key (admin only)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "编辑选中隧道",
+      "note": "打开当前选中隧道的配置编辑对话框；仅管理员可用",
+      "category": "隧道",
+      "i18n": {
+        "zh": {
+          "short": "编辑隧道"
+        },
+        "en": {
+          "action": "Edit Selected Tunnel",
+          "short": "Edit",
+          "note": "Open the configuration editor for the selected tunnel (admin only)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中隧道",
+      "note": "移除隧道列表中已选中的一条或多条隧道；仅管理员可用",
+      "category": "隧道",
+      "i18n": {
+        "zh": {
+          "short": "删除隧道"
+        },
+        "en": {
+          "action": "Remove Selected Tunnels",
+          "short": "Remove",
+          "note": "Remove the selected tunnel(s) from the list (admin only)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "在「隧道」页全选隧道列表，或在「日志」页全选日志行",
+      "category": "隧道",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all tunnels on the Tunnels tab or all lines on the Log tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中日志",
+      "note": "在「日志」页将选中的日志行连同时间戳复制到剪贴板",
+      "category": "日志",
+      "i18n": {
+        "zh": {
+          "short": "复制日志"
+        },
+        "en": {
+          "action": "Copy Log Lines",
+          "short": "Copy",
+          "note": "Copy selected log lines with timestamps to the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存日志到文件",
+      "note": "在「日志」页将诊断日志缓冲区导出为文本文件",
+      "category": "日志",
+      "i18n": {
+        "zh": {
+          "short": "保存日志"
+        },
+        "en": {
+          "action": "Save Log to File",
+          "short": "Save Log",
+          "note": "Export the diagnostic log buffer to a text file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "配置编辑器粘贴为纯文本",
+      "note": "在隧道配置编辑框中以纯文本（EM_PASTESPECIAL / CF_TEXT）粘贴，避免富文本格式",
+      "category": "配置编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯文本贴"
+        },
+        "en": {
+          "action": "Paste as Plain Text in Editor",
+          "short": "Plain Paste",
+          "note": "Paste unformatted text into the tunnel configuration editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "配置编辑器纯文本粘贴（备用键）",
+      "note": "在隧道配置编辑框中等价于 Ctrl+V，强制以纯文本粘贴",
+      "category": "配置编辑",
+      "i18n": {
+        "zh": {
+          "short": "备用粘贴"
+        },
+        "en": {
+          "action": "Paste Plain Text (Alternate)",
+          "short": "Paste Alt",
+          "note": "Alternative to Ctrl+V for plain-text paste in the configuration editor"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "wireguard",
+    "appId": "wireguard",
+    "appVersion": "1.1.1 (Windows)",
+    "name": "WireGuard 默认键位",
+    "nameEn": "WireGuard Default",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://www.wireguard.com/",
+    "aliases": [],
+    "tags": [
+      "VPN",
+      "网络工具",
+      "快捷键"
+    ],
+    "tagsEn": [
+      "VPN",
+      "Network Tool",
+      "Shortcuts"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 WireGuard 官方 Windows 客户端开源仓库（官方主仓 https://git.zx2c4.com/wireguard-windows ，GitHub 镜像 https://github.com/WireGuard/wireguard-windows ）UI 源码中显式定义的默认快捷键整理：ui/tunnelspage.go（CreateToolbar）与 ui/logpage.go（NewLogPage）中的 walk.Shortcut 声明，以及 ui/syntax/syntaxedit.go 的 WM_KEYDOWN 纯文本粘贴处理；官方无独立快捷键总表文档，故按源码实际数量收录，Windows 平台默认键位。",
+    "sourceNoteEn": "Compiled from the explicit default shortcut definitions in the official WireGuard for Windows source repository (canonical https://git.zx2c4.com/wireguard-windows , GitHub mirror https://github.com/WireGuard/wireguard-windows ): walk.Shortcut declarations in ui/tunnelspage.go (CreateToolbar) and ui/logpage.go (NewLogPage), plus plain-text paste handling in ui/syntax/syntaxedit.go. No standalone official shortcut table exists, so only source-verified defaults are included. Windows defaults.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

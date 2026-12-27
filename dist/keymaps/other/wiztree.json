@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "app": "WizTree",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "扫描与刷新": "#2563eb",
+    "文件操作": "#7c3aed",
+    "编辑与剪贴板": "#0d9488",
+    "视图与界面": "#059669",
+    "导航": "#ea580c",
+    "帮助": "#475569"
+  },
+  "categoryLabels": {
+    "扫描与刷新": {
+      "zh": "扫描与刷新",
+      "en": "Scan & Refresh"
+    },
+    "文件操作": {
+      "zh": "文件操作",
+      "en": "File Operations"
+    },
+    "编辑与剪贴板": {
+      "zh": "编辑与剪贴板",
+      "en": "Edit & Clipboard"
+    },
+    "视图与界面": {
+      "zh": "视图与界面",
+      "en": "View & UI"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "帮助": {
+      "zh": "帮助",
+      "en": "Help"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "扫描选中文件夹",
+      "note": "仅重新扫描当前选中的文件夹，未选中子目录时扫描当前盘符",
+      "category": "扫描与刷新",
+      "i18n": {
+        "zh": {
+          "short": "扫文件夹"
+        },
+        "en": {
+          "action": "Scan Selected Folder",
+          "short": "Scan Dir",
+          "note": "Rescan only the currently selected folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "重新扫描全部驱动器",
+      "note": "对当前选定的整个驱动器或根目录执行完整重新扫描",
+      "category": "扫描与刷新",
+      "i18n": {
+        "zh": {
+          "short": "全盘重扫"
+        },
+        "en": {
+          "action": "Rescan Everything",
+          "short": "Rescan All",
+          "note": "Rescan the entire selected drive or root"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "导出为 CSV 文件",
+      "note": "将当前扫描的文件大小与路径结果导出为 CSV",
+      "category": "扫描与刷新",
+      "i18n": {
+        "zh": {
+          "short": "导出CSV"
+        },
+        "en": {
+          "action": "Export to CSV File",
+          "short": "Export CSV",
+          "note": "Export scan results to a CSV file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "导入 MFT / CSV 文件",
+      "note": "加载已保存的 WizTree MFT 转储或 CSV 快照文件",
+      "category": "扫描与刷新",
+      "i18n": {
+        "zh": {
+          "short": "导入快照"
+        },
+        "en": {
+          "action": "Import MFT or CSV File",
+          "short": "Import",
+          "note": "Load a saved WizTree MFT or CSV file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F4",
+      "action": "退出 WizTree",
+      "note": "关闭 WizTree 主窗口并退出程序",
+      "category": "扫描与刷新",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit WizTree",
+          "short": "Exit",
+          "note": "Close WizTree window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开选中文件或文件夹",
+      "note": "使用系统默认程序打开文件，或进入选中目录",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Selected Item",
+          "short": "Open",
+          "note": "Open selected file or enter folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名文件或文件夹",
+      "note": "直接重命名选中的文件或目录（可在 Tweaks 中关闭）",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename File or Folder",
+          "short": "Rename",
+          "note": "Rename the selected file or folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除到回收站",
+      "note": "将选中的文件或文件夹移入 Windows 回收站",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete to Recycle Bin",
+          "short": "Delete",
+          "note": "Move selected files or folders to Recycle Bin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "永久删除选中项",
+      "note": "跳过回收站直接彻底删除选中的文件或文件夹",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "彻底删除"
+        },
+        "en": {
+          "action": "Delete Permanently",
+          "short": "Del Perm",
+          "note": "Permanently delete selected items without Recycle Bin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "显示文件属性",
+      "note": "打开 Windows 资源管理器属性对话框",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Show Properties",
+          "short": "Properties",
+          "note": "Open Windows properties dialog for selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中文件",
+      "note": "将选中的文件或文件夹复制到剪贴板以粘贴到资源管理器",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制文件"
+        },
+        "en": {
+          "action": "Copy Files",
+          "short": "Copy",
+          "note": "Copy selected files or folders to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中文件",
+      "note": "剪切选中的文件或文件夹以移动到其他目录",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "剪切文件"
+        },
+        "en": {
+          "action": "Cut Files",
+          "short": "Cut",
+          "note": "Cut selected files or folders to move elsewhere"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制完整路径",
+      "note": "将选中文件或文件夹的完整路径文本复制到剪贴板",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制路径"
+        },
+        "en": {
+          "action": "Copy Full Path",
+          "short": "Copy Path",
+          "note": "Copy full path of selected items to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选列表项",
+      "note": "选中当前视图列表中的全部文件或文件夹",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items in the active list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "聚焦文件搜索筛选框",
+      "note": "定位到 File View 筛选输入框以按名称或大小过滤",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "筛选文件"
+        },
+        "en": {
+          "action": "Focus File Filter",
+          "short": "Filter",
+          "note": "Focus the file search filter box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示或隐藏顶部栏",
+      "note": "切换顶部驱动器选择与汇总信息区域显隐，扩大数据显示空间",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "显隐顶栏"
+        },
+        "en": {
+          "action": "Toggle Header Section",
+          "short": "Header",
+          "note": "Show or hide top header section for more display space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大列表字体",
+      "note": "增大树形视图与文件列表显示字号（亦支持 Ctrl+滚轮）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "放大字体"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Font +",
+          "note": "Increase list display font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小列表字体",
+      "note": "减小树形视图与文件列表显示字号（亦支持 Ctrl+滚轮）",
+      "category": "视图与界面",
+      "i18n": {
+        "zh": {
+          "short": "缩小字体"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Font -",
+          "note": "Decrease list display font size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "展开当前文件夹节点",
+      "note": "在 Tree View 目录树中展开当前折叠的文件夹",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "展开目录"
+        },
+        "en": {
+          "action": "Expand Folder",
+          "short": "Expand",
+          "note": "Expand selected folder in Tree View"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "折叠或返回父文件夹",
+      "note": "在 Tree View 目录树中折叠当前节点或跳回上级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "折叠目录"
+        },
+        "en": {
+          "action": "Collapse or Parent Folder",
+          "short": "Collapse",
+          "note": "Collapse current folder or move to parent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开在线帮助",
+      "note": "在浏览器中打开 WizTree 官方使用手册",
+      "category": "帮助",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Open Help",
+          "short": "Help",
+          "note": "Open WizTree documentation"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "wiztree",
+    "appId": "wiztree",
+    "appVersion": "4.33",
+    "name": "WizTree v4.33 默认键位",
+    "nameEn": "WizTree Default",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://diskanalyzer.com/",
+    "aliases": [],
+    "tags": [
+      "磁盘分析",
+      "空间清理",
+      "文件管理",
+      "MFT"
+    ],
+    "tagsEn": [
+      "Disk Analyzer",
+      "Disk Space",
+      "Storage",
+      "File Manager"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 WizTree 官方发行说明（https://diskanalyzer.com/whats-new，涵盖 v4.10–v4.33 菜单与快捷键变更记录）及主界面菜单快捷键整理；官方网站 https://diskanalyzer.com/。",
+    "sourceNoteEn": "Compiled from WizTree official release notes (https://diskanalyzer.com/whats-new, covering v4.10–v4.33 menu and shortcut updates) and main UI menu accelerators; official site https://diskanalyzer.com/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

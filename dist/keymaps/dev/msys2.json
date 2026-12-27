@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "app": "MSYS2",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "回溯": "#2563eb",
+    "剪贴板": "#059669",
+    "搜索": "#db2777",
+    "窗口": "#7c3aed",
+    "视图": "#0d9488"
+  },
+  "categoryLabels": {
+    "回溯": {
+      "zh": "回溯",
+      "en": "Scrollback"
+    },
+    "剪贴板": {
+      "zh": "剪贴板",
+      "en": "Clipboard"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "回溯上滚一行",
+      "note": "在回溯缓冲区中向上滚动一行（需按住 Shift）",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "上滚一行"
+        },
+        "en": {
+          "action": "Scroll Line Up",
+          "short": "Line Up",
+          "note": "Scroll up one line in scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "回溯下滚一行",
+      "note": "在回溯缓冲区中向下滚动一行（需按住 Shift）",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "下滚一行"
+        },
+        "en": {
+          "action": "Scroll Line Down",
+          "short": "Line Down",
+          "note": "Scroll down one line in scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "回溯上滚一页",
+      "note": "在回溯缓冲区中向上滚动一整页",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "上滚一页"
+        },
+        "en": {
+          "action": "Scroll Page Up",
+          "short": "Page Up",
+          "note": "Scroll up one page in scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "回溯下滚一页",
+      "note": "在回溯缓冲区中向下滚动一整页",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "下滚一页"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "Page Down",
+          "note": "Scroll down one page in scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "滚到回溯顶部",
+      "note": "滚动至回溯缓冲区最顶端",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "回溯顶部"
+        },
+        "en": {
+          "action": "Scroll to Top",
+          "short": "Scroll Top",
+          "note": "Scroll to the top of scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "滚到回溯底部",
+      "note": "滚动至回溯缓冲区最底端（当前提示符处）",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "回溯底部"
+        },
+        "en": {
+          "action": "Scroll to Bottom",
+          "short": "Scroll Bottom",
+          "note": "Scroll to the bottom of scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一滚动标记",
+      "note": "跳转到上一个滚动标记（如先前的命令提示符）",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "上标记"
+        },
+        "en": {
+          "action": "Previous Scroll Marker",
+          "short": "Prev Mark",
+          "note": "Go to previous scroll marker (e.g. prompt)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "下一滚动标记",
+      "note": "跳转到下一个滚动标记（如先前的命令提示符）",
+      "category": "回溯",
+      "i18n": {
+        "zh": {
+          "short": "下标记"
+        },
+        "en": {
+          "action": "Next Scroll Marker",
+          "short": "Next Mark",
+          "note": "Go to next scroll marker (e.g. prompt)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F3",
+      "action": "搜索回溯缓冲区",
+      "note": "在终端文本与回溯缓冲区中查找关键字",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索回溯"
+        },
+        "en": {
+          "action": "Search Scrollback",
+          "short": "Search",
+          "note": "Search text and scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Insert",
+      "action": "复制选中文本",
+      "note": "将当前选中的文本复制到剪贴板",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "粘贴剪贴板",
+      "note": "将剪贴板内容粘贴到终端",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content into terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "复制并粘贴",
+      "note": "先复制当前选中文本再立即粘贴",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制粘贴"
+        },
+        "en": {
+          "action": "Copy and Paste",
+          "short": "Copy Paste",
+          "note": "Copy selected text and paste it immediately"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F2",
+      "action": "新建窗口或标签",
+      "note": "以当前窗口尺寸克隆新窗口或标签页",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Window / Tab",
+          "short": "New",
+          "note": "Clone new window or tab at current size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "F2",
+      "action": "按配置尺寸新建",
+      "note": "以配置文件设定的尺寸克隆新窗口或标签页",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "配置新建"
+        },
+        "en": {
+          "action": "New at Configured Size",
+          "short": "New Sized",
+          "note": "Clone new window or tab at configured size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F4",
+      "action": "关闭终端窗口",
+      "note": "关闭当前 Mintty 终端窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close the current Mintty terminal window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F8",
+      "action": "重置终端",
+      "note": "带确认对话框地重置终端状态",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "重置终端"
+        },
+        "en": {
+          "action": "Reset Terminal",
+          "short": "Reset",
+          "note": "Reset terminal with a confirmation dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F10",
+      "action": "恢复默认尺寸",
+      "note": "将终端恢复为默认的行列尺寸",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "默认尺寸"
+        },
+        "en": {
+          "action": "Default Terminal Size",
+          "short": "Def Size",
+          "note": "Restore default terminal rows and columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "F10",
+      "action": "恢复默认尺寸与字号",
+      "note": "同时恢复默认行列尺寸与默认字体大小",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "尺寸字号"
+        },
+        "en": {
+          "action": "Default Size and Font",
+          "short": "Def Font",
+          "note": "Restore default terminal size and font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "在窗口模式与全屏模式之间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle between windowed and full screen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏（备用键）",
+      "note": "与 Alt+F11 等效，切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏备用"
+        },
+        "en": {
+          "action": "Toggle Full Screen (Alt)",
+          "short": "Fullscreen",
+          "note": "Alternative to Alt+F11 for toggling full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "F11",
+      "action": "全屏并缩放字体",
+      "note": "切换全屏并同时放大或缩小字体",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏缩放"
+        },
+        "en": {
+          "action": "Full Screen and Zoom Font",
+          "short": "Zoom Full",
+          "note": "Toggle full screen and zoom the font"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "全屏并缩放字体（备用键）",
+      "note": "与 Shift+Alt+F11 等效，切换全屏并缩放字体",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放备用"
+        },
+        "en": {
+          "action": "Full Screen and Zoom (Alt)",
+          "short": "Zoom Full",
+          "note": "Alternative to Shift+Alt+F11 to toggle full screen and zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F12",
+      "action": "翻转主备屏幕",
+      "note": "在主屏幕与备用屏幕之间切换显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "翻转屏幕"
+        },
+        "en": {
+          "action": "Flip Screen",
+          "short": "Flip Screen",
+          "note": "Flip between primary and alternate screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "打开窗口菜单",
+      "note": "打开 Mintty 窗口系统菜单",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "窗口菜单"
+        },
+        "en": {
+          "action": "Open Window Menu",
+          "short": "Win Menu",
+          "note": "Open the Mintty window system menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一可见窗口",
+      "note": "按创建时间顺序切换到下一个可见窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下一窗口"
+        },
+        "en": {
+          "action": "Next Visible Window",
+          "short": "Next Win",
+          "note": "Switch to next visible window by creation order"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一可见窗口",
+      "note": "按创建时间顺序切换到上一个可见窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上一窗口"
+        },
+        "en": {
+          "action": "Previous Visible Window",
+          "short": "Prev Win",
+          "note": "Switch to previous visible window by creation order"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大字体",
+      "note": "放大终端字体（Ctrl+加号）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大字体"
+        },
+        "en": {
+          "action": "Zoom Font In",
+          "short": "Zoom In",
+          "note": "Increase terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小字体",
+      "note": "缩小终端字体（Ctrl+减号）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小字体"
+        },
+        "en": {
+          "action": "Zoom Font Out",
+          "short": "Zoom Out",
+          "note": "Decrease terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "放大字体与窗口",
+      "note": "同时放大终端字体与窗口尺寸（Ctrl+Shift+加号）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大窗口"
+        },
+        "en": {
+          "action": "Zoom Font and Window In",
+          "short": "Zoom Win+",
+          "note": "Increase both font size and window size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "缩小字体与窗口",
+      "note": "同时缩小终端字体与窗口尺寸（Ctrl+Shift+减号）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小窗口"
+        },
+        "en": {
+          "action": "Zoom Font and Window Out",
+          "short": "Zoom Win-",
+          "note": "Decrease both font size and window size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "恢复默认字号",
+      "note": "将字体大小恢复为配置文件设定值（Ctrl+0）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "默认字号"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Def Zoom",
+          "note": "Return to the configured font size"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "msys2",
+    "appId": "msys2",
+    "appVersion": "Mintty / Bash 环境",
+    "name": "MSYS2 默认键位",
+    "nameEn": "MSYS2 Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.msys2.org/",
+    "aliases": [],
+    "tags": [
+      "终端",
+      "命令行",
+      "MSYS2",
+      "Mintty",
+      "Bash"
+    ],
+    "tagsEn": [
+      "Terminal",
+      "CLI",
+      "MSYS2",
+      "Mintty",
+      "Bash"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Mintty 官方手册页 mintty(1) Keyboard shortcuts 一节（https://mintty.github.io/mintty.1.html）整理，并由 MSYS2 官方文档 Terminals（https://www.msys2.org/docs/terminals/）确认 Mintty 为 MSYS2 默认终端；仅收录默认启用的快捷键，不含需手动开启的 Ctrl+Shift+字母组合、鼠标快捷键及已废弃条目。",
+    "sourceNoteEn": "Compiled from the official Mintty manpage mintty(1) 'Keyboard shortcuts' section (https://mintty.github.io/mintty.1.html), with MSYS2 official Terminals docs (https://www.msys2.org/docs/terminals/) confirming Mintty as MSYS2's default terminal; only shortcuts enabled by default are included.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

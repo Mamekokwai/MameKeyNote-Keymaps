@@ -1,0 +1,989 @@
+{
+  "version": 1,
+  "app": "QMK MSYS",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "会话": "#2563eb",
+    "分屏": "#0d9488",
+    "剪贴板": "#db2777",
+    "滚动": "#059669",
+    "窗口": "#7c3aed",
+    "系统": "#475569"
+  },
+  "categoryLabels": {
+    "会话": {
+      "zh": "会话",
+      "en": "Console"
+    },
+    "分屏": {
+      "zh": "分屏",
+      "en": "Split"
+    },
+    "剪贴板": {
+      "zh": "剪贴板",
+      "en": "Clipboard"
+    },
+    "滚动": {
+      "zh": "滚动",
+      "en": "Scroll"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    },
+    "系统": {
+      "zh": "系统",
+      "en": "System"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "创建新控制台标签",
+      "note": "在 QMK MSYS 终端中新建控制台标签页（默认任务为 QMK_MSYS shell）",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "新控制台"
+        },
+        "en": {
+          "action": "Create New Console",
+          "short": "New Tab",
+          "note": "Create a new console tab running the default QMK MSYS shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "带确认创建新控制台",
+      "note": "强制弹出新建控制台确认对话框，可修改命令行或以管理员身份运行",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "确认新建"
+        },
+        "en": {
+          "action": "New Console with Confirmation",
+          "short": "New Conf",
+          "note": "Always show the create confirmation dialog to edit command line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "按任务新建控制台",
+      "note": "打开默认 shell 或所选任务的新控制台",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "任务新建"
+        },
+        "en": {
+          "action": "Create Task Console",
+          "short": "Task New",
+          "note": "Create a new console with cmd.exe or a selected task"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建控制台弹出菜单",
+      "note": "显示新建控制台任务的弹出菜单",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "新建菜单"
+        },
+        "en": {
+          "action": "New Console Popup",
+          "short": "New Menu",
+          "note": "Show the popup menu for creating a new console"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "附加已有控制台",
+      "note": "将已有的控制台或 GUI 程序附加到当前 ConEmu 窗口",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "附加会话"
+        },
+        "en": {
+          "action": "Attach Console",
+          "short": "Attach",
+          "note": "Attach an existing console or GUI application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Backquote",
+      "action": "重建当前控制台",
+      "note": "重启当前控制台并终止其中运行的所有进程",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "重建会话"
+        },
+        "en": {
+          "action": "Recreate Console",
+          "short": "Recreate",
+          "note": "Restart active console, terminating all running applications"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "切换下一个控制台",
+      "note": "在打开的控制台标签之间顺序切换",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "下一会话"
+        },
+        "en": {
+          "action": "Switch Next Console",
+          "short": "Next Tab",
+          "note": "Activate the next console tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "显示备用控制台缓冲",
+      "note": "查看上一次命令输出，相当于暂停当前控制台滚动",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "备用缓冲"
+        },
+        "en": {
+          "action": "Alternative Buffer",
+          "short": "Alt Buf",
+          "note": "Show alternative console buffer with last command output"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "复制当前标签",
+      "note": "按根进程当前状态复制一份标签页",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "复制标签"
+        },
+        "en": {
+          "action": "Duplicate Tab",
+          "short": "Dup Tab",
+          "note": "Duplicate tab with the current state of root process"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Delete",
+      "action": "关闭当前控制台",
+      "note": "终止并关闭当前活动的控制台",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "关闭会话"
+        },
+        "en": {
+          "action": "Close Console",
+          "short": "Close",
+          "note": "Terminate and close the active console"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Delete",
+      "action": "关闭当前标签",
+      "note": "关闭当前标签页（含其中所有分屏窗格）",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "关标签页"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close the current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "关闭组内所有窗格",
+      "note": "关闭活动分组内的全部分屏窗格",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "关闭分组"
+        },
+        "en": {
+          "action": "Close Group Panes",
+          "short": "Close Grp",
+          "note": "Close all panes of the active group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Pause",
+      "action": "结束 shell 以外进程",
+      "note": "终止当前控制台内除 shell 之外的所有子进程",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "清理进程"
+        },
+        "en": {
+          "action": "Kill But Shell",
+          "short": "Kill Proc",
+          "note": "Terminate all processes except the shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "F4",
+      "action": "关闭全部标签",
+      "note": "关闭 ConEmu 窗口中的所有控制台标签",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "关闭全部"
+        },
+        "en": {
+          "action": "Close All Tabs",
+          "short": "Close All",
+          "note": "Close all tabs in the ConEmu window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "标签左移",
+      "note": "将当前活动标签向左移动以调整顺序",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "标签左移"
+        },
+        "en": {
+          "action": "Move Tab Left",
+          "short": "Tab Left",
+          "note": "Reorder active tab leftward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "标签右移",
+      "note": "将当前活动标签向右移动以调整顺序",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "标签右移"
+        },
+        "en": {
+          "action": "Move Tab Right",
+          "short": "Tab Right",
+          "note": "Reorder active tab rightward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "调试活动进程",
+      "note": "对当前控制台中运行的进程启动调试",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "调试进程"
+        },
+        "en": {
+          "action": "Debug Active Process",
+          "short": "Debug",
+          "note": "Debug the active process in the current console"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "向下分屏",
+      "note": "复制当前 shell 并在下方新建水平分屏窗格",
+      "category": "分屏",
+      "i18n": {
+        "zh": {
+          "short": "向下分屏"
+        },
+        "en": {
+          "action": "Split Bottom",
+          "short": "Split V",
+          "note": "Duplicate active shell into a bottom split pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "向右分屏",
+      "note": "复制当前 shell 并在右侧新建垂直分屏窗格",
+      "category": "分屏",
+      "i18n": {
+        "zh": {
+          "short": "向右分屏"
+        },
+        "en": {
+          "action": "Split Right",
+          "short": "Split H",
+          "note": "Duplicate active shell into a right split pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中内容为纯文本",
+      "note": "将当前选区按纯文本复制到剪贴板",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制文本"
+        },
+        "en": {
+          "action": "Copy Plain Text",
+          "short": "Copy",
+          "note": "Copy current selection as plain text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制选中内容为 HTML",
+      "note": "将当前选区按 HTML 格式复制到剪贴板",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "HTML复制"
+        },
+        "en": {
+          "action": "Copy as HTML",
+          "short": "HTML Copy",
+          "note": "Copy current selection HTML formatted"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴剪贴板内容",
+      "note": "将剪贴板中的全部行粘贴到终端",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Clipboard",
+          "short": "Paste",
+          "note": "Paste clipboard contents into the terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "粘贴首行并转换路径",
+      "note": "仅粘贴剪贴板第一行，并自动转换为 Cygwin 兼容路径",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "粘贴首行"
+        },
+        "en": {
+          "action": "Paste First Line",
+          "short": "Paste 1",
+          "note": "Paste first clipboard line with path conversion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "选择并粘贴文件路径",
+      "note": "弹出选择器并将选中的文件路径粘贴到命令行",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "粘贴文件"
+        },
+        "en": {
+          "action": "Paste File Path",
+          "short": "Paste File",
+          "note": "Choose and paste a file pathname"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "选择并粘贴文件夹路径",
+      "note": "弹出选择器并将选中的目录路径粘贴到命令行",
+      "category": "剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "粘贴目录"
+        },
+        "en": {
+          "action": "Paste Folder Path",
+          "short": "Paste Dir",
+          "note": "Choose and paste a folder pathname"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "向上滚动一行",
+      "note": "将终端回滚缓冲向上滚动一行",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "上滚一行"
+        },
+        "en": {
+          "action": "Scroll Up Line",
+          "short": "Up Line",
+          "note": "Scroll the console buffer one line up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "向下滚动一行",
+      "note": "将终端回滚缓冲向下滚动一行",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "下滚一行"
+        },
+        "en": {
+          "action": "Scroll Down Line",
+          "short": "Down Line",
+          "note": "Scroll the console buffer one line down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "向上滚动一页",
+      "note": "将终端回滚缓冲向上滚动一整页",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "上滚一页"
+        },
+        "en": {
+          "action": "Scroll Up Page",
+          "short": "Up Page",
+          "note": "Scroll the console buffer one page up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "向下滚动一页",
+      "note": "将终端回滚缓冲向下滚动一整页",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "下滚一页"
+        },
+        "en": {
+          "action": "Scroll Down Page",
+          "short": "Down Page",
+          "note": "Scroll the console buffer one page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "PageUp",
+      "action": "大幅向上滚动",
+      "note": "一次向上滚动更多行的回滚缓冲",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "大幅上滚"
+        },
+        "en": {
+          "action": "Scroll Far Up",
+          "short": "Far Up",
+          "note": "Scroll the console buffer further up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "PageDown",
+      "action": "大幅向下滚动",
+      "note": "一次向下滚动更多行的回滚缓冲",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "大幅下滚"
+        },
+        "en": {
+          "action": "Scroll Far Down",
+          "short": "Far Down",
+          "note": "Scroll the console buffer further down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除光标左侧单词",
+      "note": "在命令行中向左删除一个单词",
+      "category": "滚动",
+      "i18n": {
+        "zh": {
+          "short": "删左单词"
+        },
+        "en": {
+          "action": "Delete Word Left",
+          "short": "Del Word",
+          "note": "Delete word leftward to the cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "最小化/还原窗口",
+      "note": "全局热键：最小化或还原 ConEmu 主窗口（Quake 风格）",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "最小化还原"
+        },
+        "en": {
+          "action": "Minimize / Restore",
+          "short": "Minimize",
+          "note": "Global hotkey to minimize or restore the window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta",
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "强制文本全屏",
+      "note": "进入文本全屏模式，不可用时使用标准全屏并置顶",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "文本全屏"
+        },
+        "en": {
+          "action": "Forced Fullscreen",
+          "short": "Txt Full",
+          "note": "Enter TEXT fullscreen mode or standard fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F9",
+      "action": "最大化/还原窗口",
+      "note": "最大化或还原 ConEmu 主窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "最大化"
+        },
+        "en": {
+          "action": "Maximize / Restore",
+          "short": "Maximize",
+          "note": "Maximize or restore the ConEmu window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏",
+      "note": "切换 ConEmu 的全屏显示模式",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "全屏切换"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle ConEmu full screen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "打开系统菜单",
+      "note": "显示 ConEmu 的系统菜单",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "系统菜单"
+        },
+        "en": {
+          "action": "System Menu",
+          "short": "Sys Menu",
+          "note": "Show the ConEmu system menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "窗口贴靠左侧",
+      "note": "将 ConEmu 窗口贴靠到显示器左边缘",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "贴靠左侧"
+        },
+        "en": {
+          "action": "Snap Left",
+          "short": "Snap Left",
+          "note": "Snap the ConEmu window to the left edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "窗口贴靠右侧",
+      "note": "将 ConEmu 窗口贴靠到显示器右边缘",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "贴靠右侧"
+        },
+        "en": {
+          "action": "Snap Right",
+          "short": "Snap Right",
+          "note": "Snap the ConEmu window to the right edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "横向最大化",
+      "note": "将窗口贴靠以铺满屏幕左右方向宽度",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "横向最大"
+        },
+        "en": {
+          "action": "Maximize Width",
+          "short": "Max Width",
+          "note": "Snap window to maximize its width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "纵向最大化",
+      "note": "将窗口贴靠以铺满屏幕上下方向高度",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "纵向最大"
+        },
+        "en": {
+          "action": "Maximize Height",
+          "short": "Max Height",
+          "note": "Snap window to maximize its height"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "移至上一显示器",
+      "note": "将 ConEmu 窗口移动到上一台显示器",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上一屏幕"
+        },
+        "en": {
+          "action": "Previous Monitor",
+          "short": "Prev Mon",
+          "note": "Move ConEmu window to previous monitor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "移至下一显示器",
+      "note": "将 ConEmu 窗口移动到下一台显示器",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下一屏幕"
+        },
+        "en": {
+          "action": "Next Monitor",
+          "short": "Next Mon",
+          "note": "Move ConEmu window to next monitor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyH",
+      "action": "活动窗口截图",
+      "note": "对当前 ConEmu 窗口生成截图",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "窗口截图"
+        },
+        "en": {
+          "action": "Window Screenshot",
+          "short": "Snapshot",
+          "note": "Make a screenshot of the active window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "桌面全屏截图",
+      "note": "对整个桌面生成截图",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "桌面截图"
+        },
+        "en": {
+          "action": "Desktop Screenshot",
+          "short": "Full Shot",
+          "note": "Make a screenshot of the entire desktop"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "切换 GUI 焦点",
+      "note": "在 ConEmu 与子 GUI 程序之间切换键盘焦点",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "切换焦点"
+        },
+        "en": {
+          "action": "Switch GUI Focus",
+          "short": "GUI Focus",
+          "note": "Switch focus between ConEmu and child GUI app"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "检查更新",
+      "note": "运行 ConEmu 更新检查",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "检查更新"
+        },
+        "en": {
+          "action": "Check Updates",
+          "short": "Update",
+          "note": "Check for ConEmu updates"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "qmk-msys",
+    "appId": "qmk-msys",
+    "appVersion": "1.12.0",
+    "name": "QMK MSYS 默认键位",
+    "nameEn": "QMK MSYS Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://qmk.fm/",
+    "aliases": [],
+    "tags": [],
+    "tagsEn": [],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 QMK MSYS 官方开源仓库 1.12.0 标签中随安装包分发的默认终端配置 src/conemu/ConEmu.xml（HotKeys 节）整理，并与 ConEmu 官方快捷键表 https://conemu.github.io/en/KeyboardShortcuts.html 核对；项目文档 https://msys.qmk.fm/ 。",
+    "sourceNoteEn": "Compiled from the official QMK MSYS 1.12.0 bundled terminal config src/conemu/ConEmu.xml (HotKeys section), cross-checked with the ConEmu keyboard shortcuts table https://conemu.github.io/en/KeyboardShortcuts.html; project docs https://msys.qmk.fm/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

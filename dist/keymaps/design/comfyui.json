@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "app": "ComfyUI 0.8.28",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "执行与队列": "#dc2626",
+    "文件与工作流": "#2563eb",
+    "编辑与节点": "#7c3aed",
+    "视图与画布": "#0d9488",
+    "面板与设置": "#db2777"
+  },
+  "categoryLabels": {
+    "执行与队列": {
+      "zh": "执行与队列",
+      "en": "Execution & Queue"
+    },
+    "文件与工作流": {
+      "zh": "文件与工作流",
+      "en": "File & Workflow"
+    },
+    "编辑与节点": {
+      "zh": "编辑与节点",
+      "en": "Edit & Nodes"
+    },
+    "视图与画布": {
+      "zh": "视图与画布",
+      "en": "View & Canvas"
+    },
+    "面板与设置": {
+      "zh": "面板与设置",
+      "en": "Panels & Settings"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "执行提示词（排队生成）",
+      "note": "将当前工作流加入执行队列，对应命令 Comfy.QueuePrompt。",
+      "category": "执行与队列",
+      "i18n": {
+        "zh": {
+          "short": "排队执行"
+        },
+        "en": {
+          "action": "Queue Prompt",
+          "short": "Queue Prompt",
+          "note": "Queue the current graph for generation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "执行提示词（队首优先）",
+      "note": "将当前工作流插入执行队列最前方，对应 Comfy.QueuePromptFront，并非普通重跑。",
+      "category": "执行与队列",
+      "i18n": {
+        "zh": {
+          "short": "队首执行"
+        },
+        "en": {
+          "action": "Queue Prompt (Front)",
+          "short": "Queue Front",
+          "note": "Queue the current graph at the front of the queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "中断当前生成",
+      "note": "中断正在执行的提示词任务，对应 Comfy.Interrupt。",
+      "category": "执行与队列",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "Interrupt",
+          "short": "Interrupt",
+          "note": "Interrupt the running generation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "切换执行队列侧边栏",
+      "note": "显示或隐藏队列侧边栏。",
+      "category": "执行与队列",
+      "i18n": {
+        "zh": {
+          "short": "队列栏"
+        },
+        "en": {
+          "action": "Toggle Queue Sidebar",
+          "short": "Toggle Queue",
+          "note": "Show or hide the queue sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存工作流",
+      "note": "保存当前工作流，对应 Comfy.SaveWorkflow，并非保存为 API 格式。",
+      "category": "文件与工作流",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Workflow",
+          "short": "Save",
+          "note": "Save the current workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "加载工作流",
+      "note": "从磁盘打开一个工作流，对应 Comfy.OpenWorkflow。",
+      "category": "文件与工作流",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Load Workflow",
+          "short": "Load",
+          "note": "Open a workflow from disk"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "清空工作流",
+      "note": "清空画布上的工作流；官方同键亦可用于删除选定节点，按焦点上下文区分。",
+      "category": "文件与工作流",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Workflow",
+          "short": "Clear",
+          "note": "Clear the current workflow from the canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "刷新节点定义",
+      "note": "无需重启即可重新加载节点定义。",
+      "category": "文件与工作流",
+      "i18n": {
+        "zh": {
+          "short": "刷新节点"
+        },
+        "en": {
+          "action": "Refresh Node Definitions",
+          "short": "Refresh",
+          "note": "Reload node definitions without restarting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销工作流画布变更；焦点在部分带历史的控件内时撤销该控件操作。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last workflow or widget edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "选择所有节点",
+      "note": "选中画布上的全部节点。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Nodes",
+          "short": "Select All",
+          "note": "Select all nodes on the canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "折叠/展开选定节点",
+      "note": "折叠或展开已选中的节点。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "折叠节点"
+        },
+        "en": {
+          "action": "Collapse/Uncollapse Selected Nodes",
+          "short": "Collapse",
+          "note": "Collapse or uncollapse selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "静音/取消静音选定节点",
+      "note": "Mute/unmute：静音的节点不参与执行。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute/Unmute Selected Nodes",
+          "short": "Mute",
+          "note": "Mute or unmute selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "忽略/取消忽略选定节点",
+      "note": "Bypass/unbypass：跳过节点直接传递输入。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "忽略"
+        },
+        "en": {
+          "action": "Bypass/Unbypass Selected Nodes",
+          "short": "Bypass",
+          "note": "Bypass or unbypass selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选定节点",
+      "note": "官方列表中 Delete 与 Backspace 均可删除选定节点，此处取 Delete 以免与清空工作流冲突。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Delete Selected Nodes",
+          "short": "Delete",
+          "note": "Delete the selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选定节点",
+      "note": "将选定节点复制到剪贴板，配合 Ctrl+V 或 Ctrl+Shift+V 粘贴。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selected Nodes",
+          "short": "Copy",
+          "note": "Copy selected nodes to the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点（不保持连接）",
+      "note": "粘贴选定节点，不保持与未选定节点输出端的连接。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes (Sever Connections)",
+          "short": "Paste",
+          "note": "Paste without maintaining incoming connections"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点（保持连接）",
+      "note": "粘贴选定节点，并保持未选定节点输出到粘贴节点输入的连接。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "连接粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes (Keep Connections)",
+          "short": "Paste Linked",
+          "note": "Paste while maintaining incoming connections"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "为选定节点添加框",
+      "note": "将选定节点组合进一个 Frame 框。",
+      "category": "编辑与节点",
+      "i18n": {
+        "zh": {
+          "short": "添加框"
+        },
+        "en": {
+          "action": "Add Frame to Selected Nodes",
+          "short": "Group",
+          "note": "Add a frame around selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "平移画布",
+      "note": "按住空格并移动光标以平移画布。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "平移画布"
+        },
+        "en": {
+          "action": "Move Canvas",
+          "short": "Move Canvas",
+          "note": "Hold and move cursor to pan the canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "放大画布视图。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In (Canvas)",
+          "short": "Zoom In",
+          "note": "Zoom in on the canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "缩小画布视图。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out (Canvas)",
+          "short": "Zoom Out",
+          "note": "Zoom out on the canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "适应视图到选中节点",
+      "note": "缩放并居中以适配所选节点。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "适应选中"
+        },
+        "en": {
+          "action": "Fit View to Selected Nodes",
+          "short": "Fit View",
+          "note": "Fit the view to selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "固定/取消固定选中项",
+      "note": "固定所选节点或项的位置。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "固定"
+        },
+        "en": {
+          "action": "Pin/Unpin Selected Items",
+          "short": "Pin",
+          "note": "Pin or unpin selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "隐藏或显示选中节点上的连线",
+      "note": "切换所选节点连线的可见性。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "连线显隐"
+        },
+        "en": {
+          "action": "Toggle Links on Selected Nodes",
+          "short": "Toggle Links",
+          "note": "Hide or show links on selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换焦点模式（全屏）",
+      "note": "进入或退出全屏焦点模式。",
+      "category": "视图与画布",
+      "i18n": {
+        "zh": {
+          "short": "焦点模式"
+        },
+        "en": {
+          "action": "Toggle Focus Mode (Full Screen)",
+          "short": "Focus Mode",
+          "note": "Toggle full-screen focus mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "显示设置对话框",
+      "note": "打开 ComfyUI 设置面板，可在其中自定义快捷键。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Show Settings Dialog",
+          "short": "Settings",
+          "note": "Open the settings dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换工作流侧边栏",
+      "note": "显示或隐藏工作流侧边栏。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "工作流栏"
+        },
+        "en": {
+          "action": "Toggle Workflow Sidebar",
+          "short": "Workflows",
+          "note": "Show or hide the workflow sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "切换节点库侧边栏",
+      "note": "显示或隐藏节点库侧边栏。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "节点库"
+        },
+        "en": {
+          "action": "Toggle Node Library Sidebar",
+          "short": "Node Library",
+          "note": "Show or hide the node library sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换模型库侧边栏",
+      "note": "显示或隐藏模型库侧边栏。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "模型库"
+        },
+        "en": {
+          "action": "Toggle Model Library Sidebar",
+          "short": "Model Library",
+          "note": "Show or hide the model library sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "切换日志底部面板",
+      "note": "打开或关闭底部日志面板（Workspace.ToggleBottomPanelTab.logs-terminal）。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "日志面板"
+        },
+        "en": {
+          "action": "Toggle Log Bottom Panel",
+          "short": "Logs",
+          "note": "Toggle the log bottom panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "切换快捷键底部面板",
+      "note": "打开或关闭底部面板的 Shortcuts 标签，对应 Workspace.ToggleBottomPanel.Shortcuts。",
+      "category": "面板与设置",
+      "i18n": {
+        "zh": {
+          "short": "快捷键面板"
+        },
+        "en": {
+          "action": "Toggle Shortcuts Panel",
+          "short": "Shortcuts",
+          "note": "Toggle the shortcuts tab in the bottom panel"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "comfyui",
+    "appId": "comfyui",
+    "appVersion": "0.8.28",
+    "name": "ComfyUI 默认键位",
+    "nameEn": "ComfyUI Default",
+    "category": "design",
+    "categoryTags": [
+      "design",
+      "other"
+    ],
+    "homepage": "https://docs.comfy.org/",
+    "aliases": [
+      "ComfyUI",
+      "Comfy",
+      "ComfyUI 0.8.28"
+    ],
+    "tags": [
+      "节点工作流",
+      "AI 绘图",
+      "图像生成",
+      "默认快捷键"
+    ],
+    "tagsEn": [
+      "Node Workflow",
+      "AI Art",
+      "Image Generation",
+      "Default Shortcuts"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 ComfyUI 官方文档《Keyboard and Mouse Shortcuts》（https://docs.comfy.org/interface/shortcuts ，Windows/Linux 默认表）与《底部面板》（https://docs.comfy.org/interface/bottom-panel），并与官方前端源码 Comfy-Org/ComfyUI_frontend src/platform/keybindings/defaults.ts 交叉核对；仅收录键盘快捷键。",
+    "sourceNoteEn": "Compiled from official ComfyUI docs 'Keyboard and Mouse Shortcuts' (https://docs.comfy.org/interface/shortcuts, Windows/Linux default table) and 'Bottom Panel' (https://docs.comfy.org/interface/bottom-panel), cross-checked against official frontend source src/platform/keybindings/defaults.ts; keyboard-only shortcuts.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "app": "Rhine Lab · Analysis OS",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "终端": "#2563eb",
+    "档案浏览": "#7c3aed",
+    "检索与弹窗": "#0d9488",
+    "模型查看器": "#db2777"
+  },
+  "categoryLabels": {
+    "终端": { "zh": "终端", "en": "Terminal" },
+    "档案浏览": { "zh": "档案浏览", "en": "Browse" },
+    "检索与弹窗": { "zh": "检索与弹窗", "en": "Search & Dialog" },
+    "模型查看器": { "zh": "模型查看器", "en": "Model Viewer" }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "进入交互阵列 / 读取当前档案",
+      "note": "开场中跳过开场进入阵列；阵列中读取选中的当前档案。",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "进入/读取" },
+        "en": { "action": "Enter System / Open Archive", "short": "Enter", "note": "Skip the boot sequence or open the selected archive." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭弹窗 / 返回阵列 / 关闭查看器",
+      "note": "关闭当前弹窗，从详情或独立模型查看器返回档案阵列；开场中也可跳过进入阵列。",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "返回/关闭" },
+        "en": { "action": "Close Dialog / Go Back", "short": "Back", "note": "Close a dialog, leave details or the model viewer, or skip the intro." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开档案检索",
+      "note": "打开档案索引，可按编号、标题、英文名、科室、负责人和分类筛选。",
+      "category": "检索与弹窗",
+      "i18n": {
+        "zh": { "short": "检索" },
+        "en": { "action": "Open Archive Search", "short": "Search", "note": "Open the archive index to filter by ID, title, department, or category." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "弹窗内循环切换焦点",
+      "note": "在弹窗或独立查看器的可交互控件之间循环移动键盘焦点。",
+      "category": "检索与弹窗",
+      "i18n": {
+        "zh": { "short": "下一焦点" },
+        "en": { "action": "Cycle Focus Forward", "short": "Next Focus", "note": "Move keyboard focus through controls in a dialog or the model viewer." }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "弹窗内反向切换焦点",
+      "note": "在弹窗或独立查看器中将键盘焦点反向循环移动。",
+      "category": "检索与弹窗",
+      "i18n": {
+        "zh": { "short": "上一焦点" },
+        "en": { "action": "Cycle Focus Backward", "short": "Prev Focus", "note": "Move keyboard focus backward through controls in a dialog or the model viewer." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "切换上一档案类别 / 向左平移视角",
+      "note": "阵列中切换档案类别并首尾循环；详情页签聚焦时切换页签；模型查看器中向左平移观察位置。",
+      "category": "档案浏览",
+      "i18n": {
+        "zh": { "short": "左/平移" },
+        "en": { "action": "Prev Category / Pan Left", "short": "Left", "note": "Switch archive category, change detail tab, or pan the viewer left." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "切换下一档案类别 / 向右平移视角",
+      "note": "阵列中切换档案类别并首尾循环；详情页签聚焦时切换页签；模型查看器中向右平移观察位置。",
+      "category": "档案浏览",
+      "i18n": {
+        "zh": { "short": "右/平移" },
+        "en": { "action": "Next Category / Pan Right", "short": "Right", "note": "Switch archive category, change detail tab, or pan the viewer right." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "翻阅上一份档案 / 向上平移视角",
+      "note": "阵列中翻阅同类上一份档案并首尾循环；模型查看器中向上平移观察位置。",
+      "category": "档案浏览",
+      "i18n": {
+        "zh": { "short": "上/平移" },
+        "en": { "action": "Prev Archive / Pan Up", "short": "Up", "note": "Browse the previous archive in a category or pan the viewer up." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "翻阅下一份档案 / 向下平移视角",
+      "note": "阵列中翻阅同类下一份档案并首尾循环；模型查看器中向下平移观察位置。",
+      "category": "档案浏览",
+      "i18n": {
+        "zh": { "short": "下/平移" },
+        "en": { "action": "Next Archive / Pan Down", "short": "Down", "note": "Browse the next archive in a category or pan the viewer down." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "复位模型查看器视角",
+      "note": "在独立模型查看器中平滑恢复初始观察位置。",
+      "category": "模型查看器",
+      "i18n": {
+        "zh": { "short": "复位视角" },
+        "en": { "action": "Reset Viewer View", "short": "Reset View", "note": "Smoothly restore the model viewer to its initial camera position." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "模型查看器放大",
+      "note": "在独立模型查看器中按 = 键平滑拉近镜头。",
+      "category": "模型查看器",
+      "i18n": {
+        "zh": { "short": "放大" },
+        "en": { "action": "Zoom In Viewer", "short": "Zoom In", "note": "Zoom the model viewer camera in with the = key." }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Equal",
+      "action": "模型查看器放大",
+      "note": "在独立模型查看器中按 + 键（Shift + =）平滑拉近镜头。",
+      "category": "模型查看器",
+      "i18n": {
+        "zh": { "short": "放大(+)" },
+        "en": { "action": "Zoom In Viewer (+)", "short": "Zoom In", "note": "Zoom the model viewer camera in with the + key." }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "模型查看器缩小",
+      "note": "在独立模型查看器中按 - / − 键平滑拉远镜头。",
+      "category": "模型查看器",
+      "i18n": {
+        "zh": { "short": "缩小" },
+        "en": { "action": "Zoom Out Viewer", "short": "Zoom Out", "note": "Zoom the model viewer camera out with the - key." }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "rhine-lab-analysis-os",
+    "appId": "rhine-lab-analysis-os",
+    "appVersion": "1.0.0",
+    "name": "Rhine Lab · Analysis OS 默认键位",
+    "nameEn": "Rhine Lab · Analysis OS Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://github.com/LBEILC/RhineLabUI",
+    "aliases": ["RhineLabUI", "莱茵生命分析终端", "Rhine Lab"],
+    "tags": ["莱茵生命", "明日方舟", "三维档案", "网页应用", "交互终端"],
+    "tagsEn": ["Rhine Lab", "Arknights", "3D Archive", "Web App", "Interactive Terminal"],
+    "platforms": ["win", "mac", "linux"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据官方开源仓库 LBEILC/RhineLabUI 的 README「操作说明」及 src/main.ts、src/model-viewer.ts 的 keydown 官方实现整理（https://github.com/LBEILC/RhineLabUI；在线体验 https://rhine.lubeiluchen.cc/）。",
+    "sourceNoteEn": "Compiled from README 'Operation Guide' and the official keydown implementations in src/main.ts and src/model-viewer.ts of LBEILC/RhineLabUI (https://github.com/LBEILC/RhineLabUI; live app https://rhine.lubeiluchen.cc/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

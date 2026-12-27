@@ -7,7 +7,7 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **99 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
+目前已收录 **102 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
 
 | 分类 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,7 @@
 | 平面设计、UI 与绘画 (`design`) | Capture One | 16.x | `keymaps/design/capture-one.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Clip Studio Paint（优动漫 PAINT） | 3.x | `keymaps/design/clip-studio-paint.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | CorelDRAW 默认键位 | 2024 / 2025 | `keymaps/design/coreldraw.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | draw.io 默认键位 | 30.2.4 | `keymaps/design/draw-io.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Figma | 2024 | `keymaps/design/figma.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Framer 默认键位 | 2025.x | `keymaps/design/framer.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | GIMP | 3.0 | `keymaps/design/gimp.json` | 官方默认 |
@@ -105,8 +106,10 @@
 | 音频编曲与宿主 (`audio`) | Studio One | 7 | `keymaps/audio/studio-one.json` | 官方默认 |
 | 其他效率软件 (`other`) | Google Chrome | 13x | `keymaps/other/chrome.json` | 官方默认 |
 | 其他效率软件 (`other`) | Discord | Desktop | `keymaps/other/discord.json` | 官方默认 |
+| 其他效率软件 (`other`) | Everything 默认键位 | 1.4.1 | `keymaps/other/everything.json` | 官方默认 |
 | 其他效率软件 (`other`) | Mozilla Firefox | 13x | `keymaps/other/firefox.json` | 官方默认 |
 | 其他效率软件 (`other`) | macOS 系统快捷键 | 15 Sequoia | `keymaps/other/macos.json` | 官方默认 |
+| 其他效率软件 (`other`) | Microsoft Edge 默认键位 | Windows 当前版本 | `keymaps/other/microsoft-edge.json` | 官方默认 |
 | 其他效率软件 (`other`) | Slack | 4.x | `keymaps/other/slack.json` | 官方默认 |
 | 其他效率软件 (`other`) | Windows 11 系统快捷键 | 24H2 | `keymaps/other/windows-11.json` | 官方默认 |
 | 其他效率软件 (`other`) | Zoom | 6.x | `keymaps/other/zoom.json` | 官方默认 |

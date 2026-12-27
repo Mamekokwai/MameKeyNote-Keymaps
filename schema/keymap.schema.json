@@ -191,7 +191,31 @@
             "audio",
             "other"
           ],
-          "description": "商店软件分类。"
+          "description": "商店软件主分类。"
+        },
+        "categoryTags": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "video",
+              "design",
+              "3d-cad",
+              "dev",
+              "notes",
+              "office",
+              "audio",
+              "other"
+            ]
+          },
+          "description": "可选：跨领域多分类标签，与主分类合并展示与筛选。"
+        },
+        "homepage": {
+          "type": "string",
+          "pattern": "^https://.+",
+          "maxLength": 200,
+          "description": "可选：软件官方主页 HTTPS 链接。"
         },
         "aliases": {
           "type": "array",

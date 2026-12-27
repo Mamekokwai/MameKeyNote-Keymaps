@@ -150,6 +150,16 @@ export function validateSingleFile(filePath) {
     if (typeof m.name !== "string" || !m.name.trim()) issues.push("meta.name required");
     if (typeof m.nameEn !== "string" || !m.nameEn.trim()) issues.push("meta.nameEn required");
     if (!CATS.has(m.category)) issues.push(`Invalid meta.category: ${m.category}`);
+    if (m.categoryTags !== undefined) {
+      if (!Array.isArray(m.categoryTags) || !m.categoryTags.every((c) => CATS.has(c))) {
+        issues.push("Invalid meta.categoryTags");
+      }
+    }
+    if (m.homepage !== undefined) {
+      if (typeof m.homepage !== "string" || !/^https:\/\/[^/\s]+/i.test(m.homepage.trim())) {
+        issues.push(`Invalid meta.homepage: ${String(m.homepage)}`);
+      }
+    }
     if (!Array.isArray(m.aliases)) issues.push("meta.aliases must be array");
     if (!Array.isArray(m.platforms) || !m.platforms.length || !m.platforms.every((p) => PLATS.has(p))) issues.push("Invalid meta.platforms");
     if (m.basePlatform !== "win" && m.basePlatform !== "mac") issues.push("Invalid meta.basePlatform");

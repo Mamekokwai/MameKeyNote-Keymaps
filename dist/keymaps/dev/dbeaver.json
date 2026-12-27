@@ -1,0 +1,941 @@
+{
+  "version": 1,
+  "app": "DBeaver",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "SQL执行": "#059669",
+    "编辑": "#0284c7",
+    "导航": "#2563eb",
+    "搜索": "#db2777",
+    "数据网格": "#7c3aed",
+    "视图": "#0d9488"
+  },
+  "categoryLabels": {
+    "SQL执行": {
+      "zh": "SQL执行",
+      "en": "SQL Execution"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "数据网格": {
+      "zh": "数据网格",
+      "en": "Data Grid"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "执行当前 SQL 语句",
+      "note": "执行光标所在的单条 SQL 或选中语句并在下方输出结果",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "执行SQL"
+        },
+        "en": {
+          "action": "Execute SQL Statement",
+          "short": "Run SQL",
+          "note": "Execute SQL statement at caret or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "执行整个 SQL 脚本",
+      "note": "按顺序批量执行当前编辑器内的全部 SQL 语句",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "执行脚本"
+        },
+        "en": {
+          "action": "Execute SQL Script",
+          "short": "Run Script",
+          "note": "Execute all statements in active SQL script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "在新标签页执行查询",
+      "note": "执行当前 SQL 并在独立的新结果集标签页显示",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "新页执行"
+        },
+        "en": {
+          "action": "Execute SQL in New Tab",
+          "short": "Run NewTab",
+          "note": "Run statement and show results in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "查看执行计划",
+      "note": "对当前 SQL 运行 EXPLAIN 并可视化展示查询计划树",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "执行计划"
+        },
+        "en": {
+          "action": "Explain Execution Plan",
+          "short": "Explain",
+          "note": "Run EXPLAIN and visualize query execution plan"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "新建 SQL 编辑器",
+      "note": "基于当前数据库连接打开新的空白 SQL 脚本标签页",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "新建SQL"
+        },
+        "en": {
+          "action": "New SQL Editor",
+          "short": "New SQL",
+          "note": "Open a new blank SQL editor for active connection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开 SQL 编辑器",
+      "note": "打开当前连接的最近 SQL 编辑器窗口",
+      "category": "SQL执行",
+      "i18n": {
+        "zh": {
+          "short": "打开SQL"
+        },
+        "en": {
+          "action": "Open SQL Editor",
+          "short": "Open SQL",
+          "note": "Open active or recent SQL editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "格式化 SQL 代码",
+      "note": "按 SQL 缩进与关键字大小写规范自动美化查询",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Format SQL",
+          "short": "Format",
+          "note": "Auto-format SQL query layout and keywords"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "SQL 自动补全",
+      "note": "触发关键字、表名与字段名智能补全（macOS 仍为 Ctrl+Space）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "代码补全"
+        },
+        "en": {
+          "action": "SQL Auto-Complete",
+          "short": "Complete",
+          "note": "Invoke SQL keyword, table, and column completion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换单行注释",
+      "note": "为当前行或选区添加/取消 -- 单行 SQL 注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行注释"
+        },
+        "en": {
+          "action": "Toggle Line Comment",
+          "short": "Comment",
+          "note": "Toggle -- line comment on selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "切换块注释",
+      "note": "使用 /* */ 块注释包裹或取消包裹选中 SQL",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "块注释"
+        },
+        "en": {
+          "action": "Toggle Block Comment",
+          "short": "Block Cmt",
+          "note": "Wrap or unwrap selection in /* */ comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "选中文本转大写",
+      "note": "将选中的 SQL 关键字或标识符转换为全大写",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转大写"
+        },
+        "en": {
+          "action": "Convert to Uppercase",
+          "short": "Uppercase",
+          "note": "Convert selected SQL text to uppercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "选中文本转小写",
+      "note": "将选中的 SQL 关键字或标识符转换为全小写",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转小写"
+        },
+        "en": {
+          "action": "Convert to Lowercase",
+          "short": "Lowercase",
+          "note": "Convert selected SQL text to lowercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除当前行",
+      "note": "直接删除 SQL 编辑器中光标所在整行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Del Line",
+          "note": "Delete current line in SQL editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下复制当前行",
+      "note": "将光标所在行或选区向下复制一份",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下复制行"
+        },
+        "en": {
+          "action": "Duplicate Lines Down",
+          "short": "Dup Down",
+          "note": "Duplicate current line or selection below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前行",
+      "note": "将光标所在行或选区向上移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "Move current line or selection up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前行",
+      "note": "将光标所在行或选区向下移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Line Down",
+          "note": "Move current line or selection down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步文本或网格编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复上一步被撤销的编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中 SQL 文本或结果集单元格值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected SQL text or grid cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容到编辑器或网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中 SQL 文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected SQL text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前脚本全部 SQL 或结果集全部单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all text or grid cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存脚本/提交修改",
+      "note": "保存 SQL 文件或在数据网格中持久化修改",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "保存提交"
+        },
+        "en": {
+          "action": "Save / Persist Changes",
+          "short": "Save",
+          "note": "Save SQL script or persist data grid edits"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "全部保存",
+      "note": "保存所有已修改的 SQL 脚本与编辑器",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "全部保存"
+        },
+        "en": {
+          "action": "Save All",
+          "short": "Save All",
+          "note": "Save all modified SQL scripts"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新数据或对象树",
+      "note": "重新查询当前结果集或刷新左侧数据库导航树",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh Data / Navigator",
+          "short": "Refresh",
+          "note": "Reload active result set or database navigator tree"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑单元格/重命名",
+      "note": "在数据网格内直接编辑当前单元格或重命名对象",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "编辑格"
+        },
+        "en": {
+          "action": "Edit Cell / Rename",
+          "short": "Edit Cell",
+          "note": "Edit active grid cell value or rename object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换网格/记录视图",
+      "note": "在数据结果集内切换表格视图与单条记录竖排视图",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "记录视图"
+        },
+        "en": {
+          "action": "Switch Grid / Record Mode",
+          "short": "Record",
+          "note": "Toggle between table grid and single-record layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "高级复制（含表头）",
+      "note": "从结果集复制数据时可选包含列名、分隔符或引号",
+      "category": "数据网格",
+      "i18n": {
+        "zh": {
+          "short": "高级复制"
+        },
+        "en": {
+          "action": "Advanced Copy",
+          "short": "Adv Copy",
+          "note": "Copy grid cells with column headers and formatting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "查看对象定义/表结构",
+      "note": "打开光标处表名或视图的列结构、索引与 DDL 面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "表结构"
+        },
+        "en": {
+          "action": "Open Object Definition",
+          "short": "Table Def",
+          "note": "Inspect table columns, indexes, and DDL at caret"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "搜索数据库对象",
+      "note": "按名称快速模糊搜索表、视图、索引或存储过程",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "找表对象"
+        },
+        "en": {
+          "action": "Open Database Object",
+          "short": "Find Obj",
+          "note": "Search and open tables, views, or procedures"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "打开资源/脚本文件",
+      "note": "在工作区中按文件名快速搜索并打开 SQL 脚本",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "打开脚本"
+        },
+        "en": {
+          "action": "Open Resource",
+          "short": "Open File",
+          "note": "Search and open workspace SQL script files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找与替换",
+      "note": "在当前 SQL 编辑器或结果集中搜索文本",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find / Replace",
+          "short": "Find",
+          "note": "Search and replace text in current editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "查找下一个",
+      "note": "跳转到编辑器中下一处关键词匹配位置",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "找下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Jump to next search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "查找上一个",
+      "note": "跳转到编辑器中上一处关键词匹配位置",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "找上一个"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Jump to previous search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "快速访问命令搜索",
+      "note": "搜索并直达 DBeaver 任意命令、首选项与视图",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "快速访问"
+        },
+        "en": {
+          "action": "Quick Access",
+          "short": "Quick Cmd",
+          "note": "Search any DBeaver command, view, or setting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "跳转到指定行",
+      "note": "输入行号快速定位 SQL 脚本指定行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳到行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Go Line",
+          "note": "Jump to specific line number"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "快速切换编辑器",
+      "note": "弹出已打开的 SQL 与表编辑器列表快速跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切编辑器"
+        },
+        "en": {
+          "action": "Quick Switch Editor",
+          "short": "Switch Tab",
+          "note": "Quickly switch among open editor tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "历史位置后退",
+      "note": "返回上一次浏览的 SQL 或表对象位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "导航后退"
+        },
+        "en": {
+          "action": "Backward History",
+          "short": "Nav Back",
+          "note": "Navigate back in editor history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "历史位置前进",
+      "note": "前进到下一个历史浏览位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "导航前进"
+        },
+        "en": {
+          "action": "Forward History",
+          "short": "Nav Fwd",
+          "note": "Navigate forward in editor history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前活动的 SQL 编辑器或表视图标签",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Editor",
+          "short": "Close Tab",
+          "note": "Close active SQL or table editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭所有标签页",
+      "note": "一次性关闭工作区中所有已打开的编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全关标签"
+        },
+        "en": {
+          "action": "Close All Editors",
+          "short": "Close All",
+          "note": "Close all open editor tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "最大化/还原活动视图",
+      "note": "放大当前 SQL 编辑器或结果集占满整个窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "最大化"
+        },
+        "en": {
+          "action": "Maximize Active View",
+          "short": "Maximize",
+          "note": "Maximize or restore active editor pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建连接/脚本向导",
+      "note": "打开新建向导创建数据库连接、ER 图或 SQL 脚本",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "新建向导"
+        },
+        "en": {
+          "action": "New Connection / Wizard",
+          "short": "New",
+          "note": "Open wizard to create connection or script"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "dbeaver",
+    "appId": "dbeaver",
+    "appVersion": "24.x / 25.x",
+    "name": "DBeaver 默认键位",
+    "nameEn": "DBeaver Default",
+    "category": "dev",
+    "aliases": [
+      "DBeaver",
+      "DBeaver CE",
+      "DBeaver Pro",
+      "SQL Client"
+    ],
+    "tags": [
+      "数据库",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "开发工具"
+    ],
+    "tagsEn": [
+      "Database",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "Dev Tools"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::Enter",
+      "Ctrl::Backslash",
+      "Ctrl+Shift::KeyE",
+      "Ctrl::BracketRight",
+      "Ctrl+Shift::KeyF",
+      "Ctrl::Slash",
+      "Ctrl+Shift::Slash",
+      "Ctrl+Shift::KeyU",
+      "Ctrl+Shift::KeyL",
+      "Ctrl::KeyD",
+      "Ctrl+Alt::ArrowDown",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyA",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyD",
+      "Ctrl+Shift::KeyR",
+      "Ctrl::KeyF",
+      "Ctrl::KeyK",
+      "Ctrl+Shift::KeyK",
+      "Ctrl::Digit3",
+      "Ctrl::KeyL",
+      "Ctrl::KeyE",
+      "Ctrl::KeyW",
+      "Ctrl+Shift::KeyW",
+      "Ctrl::KeyM",
+      "Ctrl::KeyN"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 DBeaver 官方文档快捷键列表（Eclipse RCP Windows/Linux 默认布局；macOS 上保留 Ctrl+Space 触发补全，已排除出 macEquivalents）核对整理。",
+    "sourceNoteEn": "Verified against DBeaver official documentation shortcuts (Eclipse RCP Windows/Linux defaults; Ctrl+Space remains Ctrl on macOS and is excluded from macEquivalents).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

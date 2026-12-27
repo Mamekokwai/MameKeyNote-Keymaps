@@ -1,0 +1,938 @@
+{
+  "version": 1,
+  "app": "Arc Browser",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "侧边栏与空间": "#7c3aed",
+    "标签页管理": "#2563eb",
+    "分屏与窗口": "#0d9488",
+    "导航与地址": "#0284c7",
+    "查找与工具": "#ea580c",
+    "视图与页面": "#475569"
+  },
+  "categoryLabels": {
+    "侧边栏与空间": {
+      "zh": "侧边栏与空间",
+      "en": "Sidebar & Spaces"
+    },
+    "标签页管理": {
+      "zh": "标签页管理",
+      "en": "Tabs"
+    },
+    "分屏与窗口": {
+      "zh": "分屏与窗口",
+      "en": "Split View & Windows"
+    },
+    "导航与地址": {
+      "zh": "导航与地址",
+      "en": "Navigation & URL"
+    },
+    "查找与工具": {
+      "zh": "查找与工具",
+      "en": "Find & DevTools"
+    },
+    "视图与页面": {
+      "zh": "视图与页面",
+      "en": "View & Page"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "显示/隐藏侧边栏",
+      "note": "快速收起或展开左侧空间与标签栏",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide the Arc sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "打开命令栏 / 新建标签页",
+      "note": "呼出居中命令栏搜索网页、标签页或执行动作",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "命令栏"
+        },
+        "en": {
+          "action": "Open Command Bar / New Tab",
+          "short": "New Tab",
+          "note": "Open centered Command Bar to open or search tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "编辑当前页面网址",
+      "note": "聚焦当前标签页的地址栏以修改 URL",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "编辑网址"
+        },
+        "en": {
+          "action": "Edit Current URL",
+          "short": "Edit URL",
+          "note": "Focus and edit active tab URL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制当前页面链接",
+      "note": "一键复制当前网页 URL 并弹出提示",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "复制链接"
+        },
+        "en": {
+          "action": "Copy Current URL",
+          "short": "Copy URL",
+          "note": "Copy active page URL to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "固定/取消固定标签页",
+      "note": "将当前页面固定到空间常驻区或移回今日区",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "固定标签"
+        },
+        "en": {
+          "action": "Pin / Unpin Tab",
+          "short": "Pin Tab",
+          "note": "Pin or unpin current tab in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "切换到上一个空间",
+      "note": "向左切换工作空间（macOS 为 Ctrl+←）",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "上个空间"
+        },
+        "en": {
+          "action": "Previous Space",
+          "short": "Prev Space",
+          "note": "Switch to previous Space (Ctrl+Left on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "切换到下一个空间",
+      "note": "向右切换工作空间（macOS 为 Ctrl+→）",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "下个空间"
+        },
+        "en": {
+          "action": "Next Space",
+          "short": "Next Space",
+          "note": "Switch to next Space (Ctrl+Right on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "打开 Little Arc 窗口",
+      "note": "打开轻量化临时悬浮浏览器窗口快速查资料",
+      "category": "侧边栏与空间",
+      "i18n": {
+        "zh": {
+          "short": "轻量窗口"
+        },
+        "en": {
+          "action": "Open Little Arc",
+          "short": "Little Arc",
+          "note": "Open a lightweight temporary browser popup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭/归档当前标签页",
+      "note": "关闭普通标签页或归档已固定标签的会话",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close / Archive Tab",
+          "short": "Close Tab",
+          "note": "Close active tab or archive session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "恢复刚关闭的标签页",
+      "note": "按顺序恢复最近关闭或归档的页面",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Reopen Closed Tab",
+          "short": "Reopen Tab",
+          "note": "Restore most recently closed tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换最近使用的标签页",
+      "note": "按最近访问顺序切换标签（macOS 仍为 Ctrl+Tab）",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "最近标签"
+        },
+        "en": {
+          "action": "Switch Recent Tabs",
+          "short": "Recent Tab",
+          "note": "Cycle recently used tabs (stays Ctrl+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向切换最近标签页",
+      "note": "反向遍历最近访问的标签（macOS 仍为 Ctrl+Shift+Tab）",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "反切标签"
+        },
+        "en": {
+          "action": "Switch Recent Tabs Backward",
+          "short": "Prev Rec",
+          "note": "Cycle recent tabs backward (stays Ctrl+Shift+Tab on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换到第 1 个标签页",
+      "note": "Ctrl+1~8 快速切换侧边栏前 8 个置顶/标签项",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "第1标签"
+        },
+        "en": {
+          "action": "Switch to Tab 1",
+          "short": "Tab 1",
+          "note": "Jump to tab 1 (Ctrl+1..8)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "切换到最后一个标签页",
+      "note": "直接跳转到当前空间最底部的标签页",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "末位标签"
+        },
+        "en": {
+          "action": "Switch to Last Tab",
+          "short": "Last Tab",
+          "note": "Jump to last open tab in space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "切换到上一个标签页",
+      "note": "沿侧边栏向上切换相邻标签页",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab in Sidebar",
+          "short": "Prev Tab",
+          "note": "Move up to previous tab in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "切换到下一个标签页",
+      "note": "沿侧边栏向下切换相邻标签页",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab in Sidebar",
+          "short": "Next Tab",
+          "note": "Move down to next tab in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "打开浏览历史",
+      "note": "查看已归档标签与历史访问记录",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "浏览历史"
+        },
+        "en": {
+          "action": "Open History",
+          "short": "History",
+          "note": "View browsing history and archives"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "打开下载列表",
+      "note": "查看下载记录（macOS 为 Cmd+Option+L）",
+      "category": "标签页管理",
+      "i18n": {
+        "zh": {
+          "short": "下载列表"
+        },
+        "en": {
+          "action": "Open Downloads",
+          "short": "Downloads",
+          "note": "Open downloads manager (Cmd+Opt+L on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "添加分屏视图",
+      "note": "在当前窗口并排新增一个网页分屏（macOS 仍为 Ctrl+Shift+=）",
+      "category": "分屏与窗口",
+      "i18n": {
+        "zh": {
+          "short": "添加分屏"
+        },
+        "en": {
+          "action": "Add Split View",
+          "short": "Split View",
+          "note": "Add a side-by-side split view pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开一个新的 Arc 浏览器窗口",
+      "category": "分屏与窗口",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Win",
+          "note": "Open a new Arc window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建无痕窗口",
+      "note": "打开不记录历史的隐私浏览窗口",
+      "category": "分屏与窗口",
+      "i18n": {
+        "zh": {
+          "short": "无痕窗口"
+        },
+        "en": {
+          "action": "New Incognito Window",
+          "short": "Incognito",
+          "note": "Open a private Incognito window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前窗口",
+      "note": "关闭整个 Arc 窗口及其所有标签",
+      "category": "分屏与窗口",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close Win",
+          "note": "Close the entire Arc window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退一页",
+      "note": "返回上一浏览页面（macOS 为 Cmd+[）",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Navigate back in history (Cmd+[ on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进一页",
+      "note": "前往下一浏览页面（macOS 为 Cmd+]）",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Navigate forward in history (Cmd+] on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新当前页面",
+      "note": "重新加载当前网页",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "刷新页面"
+        },
+        "en": {
+          "action": "Reload Page",
+          "short": "Reload",
+          "note": "Reload the active web page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "强制刷新（忽略缓存）",
+      "note": "跳过本地缓存重新拉取网页资源",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "强制刷新"
+        },
+        "en": {
+          "action": "Hard Reload",
+          "short": "Hard Rld",
+          "note": "Reload page bypassing local cache"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新页面 (F5)",
+      "note": "单键刷新当前网页",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Reload Page (F5)",
+          "short": "Reload",
+          "note": "Single-key page reload"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "停止加载 / 关闭命令栏",
+      "note": "中断网页加载或关闭命令栏浮层",
+      "category": "导航与地址",
+      "i18n": {
+        "zh": {
+          "short": "停止/关闭"
+        },
+        "en": {
+          "action": "Stop Loading / Dismiss",
+          "short": "Stop",
+          "note": "Stop page loading or close Command Bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "页内查找",
+      "note": "打开当前网页文本搜索栏",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "页内查找"
+        },
+        "en": {
+          "action": "Find in Page",
+          "short": "Find",
+          "note": "Search text on the active page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到页内下一处匹配结果",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "下个匹配"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Jump to next search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "跳转到页内上一处匹配结果",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "上个匹配"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Jump to previous search match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "切换开发者工具",
+      "note": "快速打开或关闭 Chromium DevTools",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "开发工具"
+        },
+        "en": {
+          "action": "Toggle DevTools",
+          "short": "DevTools",
+          "note": "Open or close Developer Tools"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "打开开发者工具",
+      "note": "打开 DevTools 检查面板（macOS 为 Cmd+Opt+I）",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "开发面板"
+        },
+        "en": {
+          "action": "Open Developer Tools",
+          "short": "DevTools",
+          "note": "Open DevTools inspector (Cmd+Opt+I on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "打开开发者控制台",
+      "note": "定位到 DevTools Console（macOS 为 Cmd+Opt+J）",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "控制台"
+        },
+        "en": {
+          "action": "Open DevTools Console",
+          "short": "Console",
+          "note": "Open JavaScript Console (Cmd+Opt+J on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "查看网页源代码",
+      "note": "查看当前页面原始 HTML（macOS 为 Cmd+Opt+U）",
+      "category": "查找与工具",
+      "i18n": {
+        "zh": {
+          "short": "查看源码"
+        },
+        "en": {
+          "action": "View Page Source",
+          "short": "View Src",
+          "note": "Open raw HTML source (Cmd+Opt+U on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大网页",
+      "note": "增大当前页面缩放比例",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "放大网页"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase page zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小网页",
+      "note": "减小当前页面缩放比例",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "缩小网页"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease page zoom level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置网页缩放 (100%)",
+      "note": "将页面缩放恢复至默认 100%",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom to 100%",
+          "short": "Zoom 100%",
+          "note": "Reset page zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏模式",
+      "note": "进入或退出全屏浏览",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "全屏模式"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Enter or exit fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印当前网页",
+      "note": "打开打印或另存为 PDF 预览",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "打印网页"
+        },
+        "en": {
+          "action": "Print Page",
+          "short": "Print",
+          "note": "Open print or save as PDF dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "纯文本粘贴",
+      "note": "去除富文本格式直接粘贴纯文本",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "纯文本粘"
+        },
+        "en": {
+          "action": "Paste as Plain Text",
+          "short": "Paste Text",
+          "note": "Paste clipboard text without formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开 Arc 设置",
+      "note": "打开浏览器偏好与快捷键设置",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "打开设置"
+        },
+        "en": {
+          "action": "Open Arc Settings",
+          "short": "Settings",
+          "note": "Open Arc browser preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "清除浏览数据",
+      "note": "打开清除缓存与 Cookie 设置面板",
+      "category": "视图与页面",
+      "i18n": {
+        "zh": {
+          "short": "清除数据"
+        },
+        "en": {
+          "action": "Clear Browsing Data",
+          "short": "Clear Data",
+          "note": "Open Clear Browsing Data dialog"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "arc-browser",
+    "appId": "arc-browser",
+    "appVersion": "1.x",
+    "name": "Arc Browser",
+    "nameEn": "Arc Browser",
+    "category": "other",
+    "aliases": [
+      "Arc",
+      "Arc 浏览器",
+      "The Browser Company"
+    ],
+    "tags": [
+      "浏览器",
+      "侧边栏",
+      "空间管理",
+      "效率"
+    ],
+    "tagsEn": [
+      "Web Browser",
+      "Sidebar",
+      "Spaces",
+      "Productivity"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS",
+      "Ctrl::KeyT",
+      "Ctrl::KeyL",
+      "Ctrl+Shift::KeyC",
+      "Ctrl::KeyD",
+      "Ctrl+Alt::KeyN",
+      "Ctrl::KeyW",
+      "Ctrl+Shift::KeyT",
+      "Ctrl::Digit1",
+      "Ctrl::Digit9",
+      "Ctrl+Alt::ArrowUp",
+      "Ctrl+Alt::ArrowDown",
+      "Ctrl::KeyY",
+      "Ctrl::KeyN",
+      "Ctrl+Shift::KeyN",
+      "Ctrl+Shift::KeyW",
+      "Ctrl::KeyR",
+      "Ctrl+Shift::KeyR",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::Comma"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Arc Browser 官方快捷键说明（US ANSI 布局）整理；Ctrl+Tab、Ctrl+Shift+= 分屏及 macOS 按键不同的组合已从 macEquivalents 排除。",
+    "sourceNoteEn": "Verified against Arc Browser official keyboard shortcuts (US ANSI layout); shortcuts that remain Ctrl or differ on macOS are excluded from macEquivalents.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

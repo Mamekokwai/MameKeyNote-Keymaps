@@ -1,0 +1,931 @@
+{
+  "version": 1,
+  "app": "Foundry Nuke",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "节点": "#7c3aed",
+    "视图": "#0d9488",
+    "通道": "#db2777",
+    "播放": "#059669",
+    "编辑": "#2563eb",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "节点": {
+      "zh": "节点",
+      "en": "Nodes"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "Viewer"
+    },
+    "通道": {
+      "zh": "通道",
+      "en": "Channels"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "节点快速搜索菜单",
+      "note": "在节点图中输入关键字快速搜索并创建任意节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "搜索节点"
+        },
+        "en": {
+          "action": "Tab Node Search",
+          "short": "Add Node",
+          "note": "Search and create any node in the Node Graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "创建 Read 读取节点",
+      "note": "导入图像序列、视频素材或 EXR 通道文件",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "读取素材"
+        },
+        "en": {
+          "action": "Create Read Node",
+          "short": "Read",
+          "note": "Import image sequences, clips, or EXR passes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "创建 Write 输出节点",
+      "note": "配置最终渲染输出路径、格式与色彩空间",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "输出节点"
+        },
+        "en": {
+          "action": "Create Write Node",
+          "short": "Write",
+          "note": "Add Write node to render final output frames"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "创建 Merge 合并节点",
+      "note": "按 Over/Plus/Multiply 等模式合成 A/B 图层",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "合并节点"
+        },
+        "en": {
+          "action": "Create Merge Node",
+          "short": "Merge",
+          "note": "Composite A over B streams with blend modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "创建 Grade 调色节点",
+      "note": "调整黑点、白点、Gain 与 Gamma 匹配镜头光影",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "调色节点"
+        },
+        "en": {
+          "action": "Create Grade Node",
+          "short": "Grade",
+          "note": "Adjust blackpoint, whitepoint, gain, and gamma"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "创建 ColorCorrect 校色节点",
+      "note": "分暗部、中间调、高光调节饱和度与对比度",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "校色节点"
+        },
+        "en": {
+          "action": "Create ColorCorrect Node",
+          "short": "ColorCorr",
+          "note": "Adjust shadows, midtones, and highlights color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "创建 Blur 模糊节点",
+      "note": "为选定通道添加可控半径的高斯模糊",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "模糊节点"
+        },
+        "en": {
+          "action": "Create Blur Node",
+          "short": "Blur",
+          "note": "Add fast Gaussian blur to active stream"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "创建 Transform 变换节点",
+      "note": "对画面执行平移、旋转、缩放与运动模糊",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "变换节点"
+        },
+        "en": {
+          "action": "Create Transform Node",
+          "short": "Transform",
+          "note": "Translate, rotate, scale, and skew 2D image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "创建 Roto 遮罩节点",
+      "note": "绘制贝塞尔或 B 样条矢量遮罩进行抠像",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "Roto遮罩"
+        },
+        "en": {
+          "action": "Create Roto Node",
+          "short": "Roto",
+          "note": "Draw Bezier/B-Spline mattes and masks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "创建 RotoPaint 绘制节点",
+      "note": "使用克隆笔刷与擦除工具修脏或去威亚",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "绘制擦除"
+        },
+        "en": {
+          "action": "Create RotoPaint Node",
+          "short": "RotoPaint",
+          "note": "Paint, clone, and rig-removal cleanup node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "创建 Copy 通道拷贝节点",
+      "note": "将 A 流的 Alpha 或辅助通道复制到 B 流中",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "通道拷贝"
+        },
+        "en": {
+          "action": "Create Copy Node",
+          "short": "Copy Ch",
+          "note": "Copy Alpha or auxiliary channels from A to B"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "禁用/启用选中节点",
+      "note": "临时旁路节点以对比处理前后的合成效果",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "禁用节点"
+        },
+        "en": {
+          "action": "Disable / Enable Node",
+          "short": "Disable",
+          "note": "Bypass selected node to A/B compare effect"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "自动排列节点树",
+      "note": "按上下游流向整齐排布选中的节点（Viewer 中为正向播放）",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "自动排列"
+        },
+        "en": {
+          "action": "Autoplace Nodes",
+          "short": "Autoplace",
+          "note": "Tidy selected node tree layout (Play forward in Viewer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "适配视图/节点图",
+      "note": "在节点图或 Viewer 中框显选中项或全部内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配视图"
+        },
+        "en": {
+          "action": "Fit / Frame View",
+          "short": "Frame",
+          "note": "Frame selected nodes or fit image in Viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "画面充满视口",
+      "note": "在 Viewer 中将画面缩放至刚好完整适配窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "充满视口"
+        },
+        "en": {
+          "action": "Fill Viewer",
+          "short": "Fill View",
+          "note": "Zoom image to fit inside active Viewer pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "切换 Alpha 通道查看",
+      "note": "在 Viewer 中快速切换 RGB 彩色与 Alpha 灰度遮罩",
+      "category": "通道",
+      "i18n": {
+        "zh": {
+          "short": "Alpha通道"
+        },
+        "en": {
+          "action": "Toggle Alpha Channel",
+          "short": "Alpha",
+          "note": "Switch Viewer between RGB and Alpha matte"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "切换叠加辅助线",
+      "note": "在 Viewer 中显示或隐藏 Roto 路径与变换手柄",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "叠加辅助"
+        },
+        "en": {
+          "action": "Toggle Viewer Overlay",
+          "short": "Overlay",
+          "note": "Hide or show Roto splines and gizmo overlays"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "打开项目设置",
+      "note": "在属性栏中打开工程帧率、分辨率与色彩管理设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "项目设置"
+        },
+        "en": {
+          "action": "Project Settings",
+          "short": "Proj Set",
+          "note": "Open root script format, FPS, and OCIO settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "运行节点/脚本命令",
+      "note": "弹出命令框按精确类名创建节点或执行 TCL/Python",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "运行命令"
+        },
+        "en": {
+          "action": "Run Command (TCL / Python)",
+          "short": "Command",
+          "note": "Run node class name, TCL, or Python command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "最大化/还原面板",
+      "note": "将鼠标悬停的 Viewer 或节点图最大化至整个窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "最大面板"
+        },
+        "en": {
+          "action": "Maximize / Restore Pane",
+          "short": "Max Pane",
+          "note": "Expand hovered pane to fill workspace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "创建 Dot 转折点",
+      "note": "在连线上插入拐点保持复杂节点树整洁可读",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "创建拐点"
+        },
+        "en": {
+          "action": "Create Dot Node",
+          "short": "Dot",
+          "note": "Insert a Dot node to route pipe connections cleanly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "连接至 Viewer 输入 1",
+      "note": "将选中节点接入当前 Viewer 的 1 号观察通道",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图输入1"
+        },
+        "en": {
+          "action": "Connect Viewer Input 1",
+          "short": "View 1",
+          "note": "Connect selected node to Viewer input 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "连接至 Viewer 输入 2",
+      "note": "将选中节点接入 2 号观察通道便于与 1 号切换对比",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图输入2"
+        },
+        "en": {
+          "action": "Connect Viewer Input 2",
+          "short": "View 2",
+          "note": "Connect selected node to Viewer input 2 for A/B"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "连接至 Viewer 输入 3",
+      "note": "将选中节点接入当前 Viewer 的 3 号观察通道",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图输入3"
+        },
+        "en": {
+          "action": "Connect Viewer Input 3",
+          "short": "View 3",
+          "note": "Connect selected node to Viewer input 3"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "时间线向后退 1 帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frm",
+          "note": "Step playhead backward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "时间线向前进 1 帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "Step playhead forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至首帧",
+      "note": "将播放头跳转至当前时间范围的第一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "跳至首帧"
+        },
+        "en": {
+          "action": "Jump to First Frame",
+          "short": "First Frm",
+          "note": "Move playhead to the start of frame range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至末帧",
+      "note": "将播放头跳转至当前时间范围的最后一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "跳至末帧"
+        },
+        "en": {
+          "action": "Jump to Last Frame",
+          "short": "Last Frm",
+          "note": "Move playhead to the end of frame range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中节点",
+      "note": "移除选中节点并自动尝试重连上下游管道",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Delete Selected Nodes",
+          "short": "Delete",
+          "note": "Delete selected nodes and mend pipe connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "渲染全部 Write 节点",
+      "note": "打开渲染对话框批量渲染脚本中的所有 Write 节点",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "渲染全部"
+        },
+        "en": {
+          "action": "Render All Write Nodes",
+          "short": "Render All",
+          "note": "Open Render dialog for all active Write nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "渲染选中 Write 节点",
+      "note": "仅渲染当前选中的 Write 输出节点",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "渲染选中"
+        },
+        "en": {
+          "action": "Render Selected Write Node",
+          "short": "Render Sel",
+          "note": "Open Render dialog for selected Write node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "交换 A/B 输入端",
+      "note": "快速互换 Merge 等双输入节点的 A 与 B 接入流",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "交换A/B"
+        },
+        "en": {
+          "action": "Swap A/B Inputs",
+          "short": "Swap A/B",
+          "note": "Swap A and B input pipes on selected Merge node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "断开节点连接",
+      "note": "断开选中节点的所有上游输入连线",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "断开连接"
+        },
+        "en": {
+          "action": "Disconnect Node",
+          "short": "Disconn",
+          "note": "Disconnect upstream input pipes from node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "创建克隆节点",
+      "note": "创建参数实时联动的 Clone 节点副本",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "克隆节点"
+        },
+        "en": {
+          "action": "Clone Selected Node",
+          "short": "Clone",
+          "note": "Create a linked Clone sharing live parameters"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "解除克隆关联",
+      "note": "将克隆节点转为独立节点以单独修改参数",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "解除克隆"
+        },
+        "en": {
+          "action": "Declone Node",
+          "short": "Declone",
+          "note": "Convert cloned node back into an independent copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "创建 Backdrop 背景框",
+      "note": "用彩色背景块框选并标注一组功能节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "背景分组"
+        },
+        "en": {
+          "action": "Create Backdrop Node",
+          "short": "Backdrop",
+          "note": "Place a colored Backdrop behind selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建合成脚本",
+      "note": "新建空白 .nk 合成工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建脚本"
+        },
+        "en": {
+          "action": "New Script",
+          "short": "New",
+          "note": "Create a new empty .nk compositing script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开合成脚本",
+      "note": "打开现有 .nk 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开脚本"
+        },
+        "en": {
+          "action": "Open Script",
+          "short": "Open",
+          "note": "Open an existing .nk script file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存合成脚本",
+      "note": "保存当前 .nk 合成脚本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存脚本"
+        },
+        "en": {
+          "action": "Save Script",
+          "short": "Save",
+          "note": "Save current .nk script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步节点或参数编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last node or parameter edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制节点",
+      "note": "将选中节点以纯文本脚本形式复制到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Copy Nodes",
+          "short": "Copy",
+          "note": "Copy selected nodes as Nuke script text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "从剪贴板粘贴节点分支到当前节点图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴节点"
+        },
+        "en": {
+          "action": "Paste Nodes",
+          "short": "Paste",
+          "note": "Paste nodes from clipboard into Node Graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切节点",
+      "note": "剪切选中节点至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切节点"
+        },
+        "en": {
+          "action": "Cut Nodes",
+          "short": "Cut",
+          "note": "Cut selected nodes to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打包为 Group 组节点",
+      "note": "将选中的多个节点封装为单个子图 Group 节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "打包节点"
+        },
+        "en": {
+          "action": "Group Selected Nodes",
+          "short": "Group",
+          "note": "Collapse selected nodes into a Group node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "脚本另存为",
+      "note": "将当前合成脚本另存为新文件名或新版本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save Script As",
+          "short": "Save As",
+          "note": "Save current script to a new path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "抽离节点",
+      "note": "将节点从主干管线中抽出并自动缝合上下游连接",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "抽离节点"
+        },
+        "en": {
+          "action": "Extract Selected Node",
+          "short": "Extract",
+          "note": "Detach node from pipe while reconnecting stream"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "nuke",
+    "appId": "nuke",
+    "appVersion": "14 / 15",
+    "name": "Foundry Nuke 默认键位",
+    "nameEn": "Foundry Nuke Default",
+    "category": "video",
+    "aliases": [
+      "Nuke",
+      "NukeX",
+      "Nuke Studio",
+      "Foundry"
+    ],
+    "tags": [
+      "影视合成",
+      "VFX",
+      "节点合成",
+      "后期特效"
+    ],
+    "tagsEn": [
+      "Compositing",
+      "VFX",
+      "Node-based",
+      "Post-production"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyX"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Foundry Nuke 官方默认快捷键手册（US ANSI 布局）整理。",
+    "sourceNoteEn": "Compiled from Foundry Nuke official default keyboard shortcuts documentation (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,872 @@
+{
+  "version": 1,
+  "app": "Houdini",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "视口": "#0d9488",
+    "变换": "#2563eb",
+    "选择": "#db2777",
+    "节点网络": "#7c3aed",
+    "动画": "#059669",
+    "文件": "#475569"
+  },
+  "categoryLabels": {
+    "视口": {
+      "zh": "视口",
+      "en": "Viewport"
+    },
+    "变换": {
+      "zh": "变换",
+      "en": "Transform"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "Selection"
+    },
+    "节点网络": {
+      "zh": "节点网络",
+      "en": "Network"
+    },
+    "动画": {
+      "zh": "动画",
+      "en": "Animation"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "打开 Tab 节点菜单",
+      "note": "在网络编辑器或视口中搜索并创建节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "节点菜单"
+        },
+        "en": {
+          "action": "Open Tab Menu",
+          "short": "Tab Menu",
+          "note": "Search and create nodes in Network or Viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "临时视口导航",
+      "note": "按住 Space 配合鼠标左/中/右键旋转、平移与缩放视口",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "视口导航"
+        },
+        "en": {
+          "action": "Temporary View Navigation",
+          "short": "View Nav",
+          "note": "Hold to tumble, pan, and dolly viewport camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "切换视图工具",
+      "note": "退出当前建模工具并进入摄像机浏览状态",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "视图工具"
+        },
+        "en": {
+          "action": "View Tool",
+          "short": "View Tool",
+          "note": "Exit active tool and enter camera view state"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择工具",
+      "note": "在 3D 视口中激活几何元素选择工具",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Activate geometry selection mode in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "移动工具",
+      "note": "平移选中物体或几何组件",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Translate selected objects or geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转工具",
+      "note": "旋转选中物体或几何组件",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Rotate selected objects or geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "缩放工具",
+      "note": "缩放选中物体或几何组件",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "Scale selected objects or geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "综合变换手柄",
+      "note": "激活通用 Move/Rotate/Scale 组合操纵器",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "综合手柄"
+        },
+        "en": {
+          "action": "Transform Handle",
+          "short": "Handle",
+          "note": "Show combined translate/rotate/scale handle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换手柄坐标系",
+      "note": "在世界坐标、物体坐标与视图坐标间切换手柄对齐方式",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "手柄坐标"
+        },
+        "en": {
+          "action": "Cycle Handle Alignment",
+          "short": "Align Axis",
+          "note": "Cycle handle alignment between World, Object, and View"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "节点颜色面板",
+      "note": "在网络编辑器中切换节点着色调色板",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "节点颜色"
+        },
+        "en": {
+          "action": "Color Palette",
+          "short": "Colors",
+          "note": "Toggle node color palette in Network Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换参数面板",
+      "note": "在网络编辑器中显示或隐藏内嵌参数窗格",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "参数面板"
+        },
+        "en": {
+          "action": "Toggle Parameters Pane",
+          "short": "Params",
+          "note": "Show or hide inline parameters in Network Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "自动排列节点",
+      "note": "按拓扑结构自动整理网络编辑器中的节点布局",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "自动排列"
+        },
+        "en": {
+          "action": "Layout Nodes",
+          "short": "Layout",
+          "note": "Automatically organize nodes in Network Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "切换网络概览图",
+      "note": "显示或隐藏网络编辑器右下角缩略图导航",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "网络概览"
+        },
+        "en": {
+          "action": "Toggle Network Overview",
+          "short": "Overview",
+          "note": "Show or hide Network Editor minimap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "适配全部内容",
+      "note": "Home All：在视口或网络编辑器中框显全部对象",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "适配全部"
+        },
+        "en": {
+          "action": "Home All",
+          "short": "Home All",
+          "note": "Fit all objects or nodes in active pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "聚焦选中项",
+      "note": "Home Selected：将视角居中并适配选中几何体或节点",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Home Selected",
+          "short": "Frame Sel",
+          "note": "Center view on selected geometry or nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换线框/实体着色",
+      "note": "在 Smooth Shaded 与 Wireframe 间快速切换",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "线框实体"
+        },
+        "en": {
+          "action": "Toggle Wireframe / Shaded",
+          "short": "Wire/Shad",
+          "note": "Switch viewport between shaded and wireframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "显示选项设置",
+      "note": "打开视口 Display Options 调整背景、光照与法线显示",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "显示选项"
+        },
+        "en": {
+          "action": "Display Options",
+          "short": "Disp Opt",
+          "note": "Open viewport Display Options dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "返回上级网络",
+      "note": "跳出当前子网回到父级节点层级",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "上级网络"
+        },
+        "en": {
+          "action": "Jump Up Network Level",
+          "short": "Jump Up",
+          "note": "Navigate up to parent network level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "进入子网络",
+      "note": "Dive Into：进入当前选中的容器或子网节点内部",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "进入子网"
+        },
+        "en": {
+          "action": "Dive Into Node",
+          "short": "Dive In",
+          "note": "Enter selected Geometry or Subnetwork node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "设置关键帧",
+      "note": "在当前帧为选中变换通道打关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "设关键帧"
+        },
+        "en": {
+          "action": "Set Keyframe",
+          "short": "Set Key",
+          "note": "Key active transform channels at current frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "重复上次操作",
+      "note": "在视口中再次执行上一个建模或工具节点",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "重复操作"
+        },
+        "en": {
+          "action": "Repeat Last Operation",
+          "short": "Repeat",
+          "note": "Repeat the previous viewport tool operation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "选择全部元素",
+      "note": "选中当前视口或网络中的所有可选项",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "全选元素"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all elements in active context"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "物体选择模式",
+      "note": "在视口中切换为 Object 级选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "物体模式"
+        },
+        "en": {
+          "action": "Object Select Mode",
+          "short": "Objects",
+          "note": "Switch viewport selection to Objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "点选择模式",
+      "note": "在几何体层级切换为 Points 选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "点模式"
+        },
+        "en": {
+          "action": "Points Select Mode",
+          "short": "Points",
+          "note": "Switch geometry selection to Points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "边选择模式",
+      "note": "在几何体层级切换为 Edges 选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "边模式"
+        },
+        "en": {
+          "action": "Edges Select Mode",
+          "short": "Edges",
+          "note": "Switch geometry selection to Edges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "面元选择模式",
+      "note": "在几何体层级切换为 Primitives 选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "面元模式"
+        },
+        "en": {
+          "action": "Primitives Select Mode",
+          "short": "Primitives",
+          "note": "Switch geometry selection to Primitives"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "激活当前节点手柄",
+      "note": "确认选择并显示当前 SOP/OBJ 节点的交互操纵器",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "激活手柄"
+        },
+        "en": {
+          "action": "Show Current Handle",
+          "short": "Show Hdl",
+          "note": "Confirm selection and activate node state handle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除选中的节点或几何元素",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "删除选中"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected nodes or geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "播放/暂停时间线",
+      "note": "启动或暂停动画与动力学解算播放",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Stop",
+          "note": "Start or pause timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "时间线向后退一帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frm",
+          "note": "Step timeline backward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "时间线向前进一帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "Step timeline forward by one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "切换着色叠加线框",
+      "note": "在实体模型表面显示或隐藏网格拓扑线",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "着色线框"
+        },
+        "en": {
+          "action": "Smooth Wire Shaded",
+          "short": "Wire Over",
+          "note": "Toggle wireframe overlay on shaded geometry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "创建网络框",
+      "note": "用 Network Box 框选归类一组相关节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "网络框"
+        },
+        "en": {
+          "action": "Create Network Box",
+          "short": "Net Box",
+          "note": "Wrap selected nodes in a Network Box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "创建便签注释",
+      "note": "在网络编辑器中添加 Sticky Note 文本说明",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "创建便签"
+        },
+        "en": {
+          "action": "Create Sticky Note",
+          "short": "Note",
+          "note": "Add a Sticky Note comment in Network Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建场景",
+      "note": "清空当前工程并创建新 .hip 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建场景"
+        },
+        "en": {
+          "action": "New File",
+          "short": "New",
+          "note": "Start a new empty .hip scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开场景",
+      "note": "打开现有 .hip / .hiplc / .hipnc 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开场景"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open an existing Houdini .hip file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存场景",
+      "note": "保存当前 Houdini 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存场景"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save current Houdini scene file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制节点",
+      "note": "复制选中的节点及其参数设置",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected nodes to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "将剪贴板中的节点粘贴至当前网络",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "粘贴节点"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste nodes into active network"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切节点",
+      "note": "剪切选中的节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "剪切节点"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "最大化当前面板",
+      "note": "将鼠标悬停的面板全屏最大化或还原",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "最大化窗"
+        },
+        "en": {
+          "action": "Maximize Pane",
+          "short": "Max Pane",
+          "note": "Toggle full-window maximize for hovered pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前工程另存为新路径或新版本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save scene under a new filename"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "houdini",
+    "appId": "houdini",
+    "appVersion": "20.x",
+    "name": "SideFX Houdini 默认键位",
+    "nameEn": "SideFX Houdini Default",
+    "category": "3d-cad",
+    "aliases": [
+      "Houdini",
+      "SideFX",
+      "H20",
+      "胡迪尼"
+    ],
+    "tags": [
+      "程序化建模",
+      "特效",
+      "VFX",
+      "动力学"
+    ],
+    "tagsEn": [
+      "Procedural 3D",
+      "VFX",
+      "Simulation",
+      "Nodes"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyB",
+      "Ctrl+Shift::KeyS"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 SideFX Houdini 20.x 官方默认快捷键手册（US ANSI 布局）整理。",
+    "sourceNoteEn": "Compiled from SideFX Houdini 20.x official default hotkeys documentation (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

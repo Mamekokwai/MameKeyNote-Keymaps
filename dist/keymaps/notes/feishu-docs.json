@@ -1,0 +1,950 @@
+{
+  "version": 1,
+  "app": "飞书文档",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文档与搜索": "#2563eb",
+    "标题与块类型": "#7c3aed",
+    "文字格式": "#db2777",
+    "块操作与大纲": "#0284c7",
+    "编辑与协作": "#0d9488"
+  },
+  "categoryLabels": {
+    "文档与搜索": {
+      "zh": "文档与搜索",
+      "en": "Docs & Search"
+    },
+    "标题与块类型": {
+      "zh": "标题与块类型",
+      "en": "Headings & Blocks"
+    },
+    "文字格式": {
+      "zh": "文字格式",
+      "en": "Formatting"
+    },
+    "块操作与大纲": {
+      "zh": "块操作与大纲",
+      "en": "Block Editing"
+    },
+    "编辑与协作": {
+      "zh": "编辑与协作",
+      "en": "Edit & Collab"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "插入链接 / 快速搜索",
+      "note": "选中文字时添加超链接；无选区时快速搜索文档",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "链接/搜索"
+        },
+        "en": {
+          "action": "Insert Link / Quick Search",
+          "short": "Link/Find",
+          "note": "Add link to selection or quick search docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "页内查找",
+      "note": "在当前飞书文档中检索关键词",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "页内查找"
+        },
+        "en": {
+          "action": "Find in Document",
+          "short": "Find",
+          "note": "Search keywords in current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找并替换",
+      "note": "打开文档内查找替换面板批量替换文本",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Open Find and Replace bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印或导出 PDF",
+      "note": "打印当前云文档或另存为 PDF 文件",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "打印文档"
+        },
+        "en": {
+          "action": "Print Document",
+          "short": "Print",
+          "note": "Print or save document as PDF"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "斜杠命令插入组件",
+      "note": "输入 / 插入多维表格、画板、高亮块、流程图等",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "斜杠命令"
+        },
+        "en": {
+          "action": "Slash Command Menu",
+          "short": "Slash Cmd",
+          "note": "Type / to insert blocks, tables, or widgets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "打开快捷键面板",
+      "note": "查看飞书云文档全部内置快捷键说明",
+      "category": "文档与搜索",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Show Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Open built-in shortcuts reference panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "转为正文段落",
+      "note": "将当前标题或块恢复为普通正文",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "正文段落"
+        },
+        "en": {
+          "action": "Normal Text",
+          "short": "Text",
+          "note": "Convert block to normal paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "一级标题 H1",
+      "note": "将当前块转换为一级标题",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H1"
+        },
+        "en": {
+          "action": "Heading 1",
+          "short": "Heading 1",
+          "note": "Turn current block into Heading 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "二级标题 H2",
+      "note": "将当前块转换为二级标题",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H2"
+        },
+        "en": {
+          "action": "Heading 2",
+          "short": "Heading 2",
+          "note": "Turn current block into Heading 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "三级标题 H3",
+      "note": "将当前块转换为三级标题",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H3"
+        },
+        "en": {
+          "action": "Heading 3",
+          "short": "Heading 3",
+          "note": "Turn current block into Heading 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "四级标题 H4",
+      "note": "将当前块转换为四级标题",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H4"
+        },
+        "en": {
+          "action": "Heading 4",
+          "short": "Heading 4",
+          "note": "Turn current block into Heading 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "有序列表",
+      "note": "切换当前块为数字编号有序列表",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "有序列表"
+        },
+        "en": {
+          "action": "Numbered List",
+          "short": "Numbered",
+          "note": "Toggle numbered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "无序列表",
+      "note": "切换当前块为圆点项目符号列表",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Bulleted List",
+          "short": "Bullets",
+          "note": "Toggle bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "任务复选框列表",
+      "note": "切换当前块为可分配负责人的待办清单",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "待办清单"
+        },
+        "en": {
+          "action": "To-do / Checklist",
+          "short": "To-do",
+          "note": "Toggle interactive task checklist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "转为代码块",
+      "note": "将当前段落转换为支持多语言高亮的代码块",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Code Block",
+          "short": "Code Blk",
+          "note": "Turn block into syntax-highlighted code block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "转为引用块",
+      "note": "将当前段落设置为引用样式块",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "引用块"
+        },
+        "en": {
+          "action": "Blockquote",
+          "short": "Quote",
+          "note": "Turn block into blockquote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "折叠/展开标题或列表",
+      "note": "快速收起或展开当前可折叠标题或折叠块",
+      "category": "标题与块类型",
+      "i18n": {
+        "zh": {
+          "short": "折叠展开"
+        },
+        "en": {
+          "action": "Toggle Collapse / Expand",
+          "short": "Toggle",
+          "note": "Expand or collapse current heading or toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗文字",
+      "note": "切换选中文本粗体样式",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体文字",
+      "note": "切换选中文本斜体样式",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文本添加或取消下划线",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "删除线",
+      "note": "为选中文本添加或取消删除线",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Toggle strikethrough formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "行内代码",
+      "note": "将选中文本标记为等宽行内代码",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Inline Code",
+          "short": "Code",
+          "note": "Format selected text as inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "应用高亮色",
+      "note": "使用最近一次文字颜色或背景高亮选中文本",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "文字高亮"
+        },
+        "en": {
+          "action": "Highlight Text",
+          "short": "Highlight",
+          "note": "Apply last text or highlight color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "插入行内公式",
+      "note": "将选中内容或光标处转为 LaTeX 数学公式",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "数学公式"
+        },
+        "en": {
+          "action": "Inline Equation",
+          "short": "Equation",
+          "note": "Insert LaTeX inline math equation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "清除格式",
+      "note": "清除选中文字的加粗、高亮与颜色样式",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "清除格式"
+        },
+        "en": {
+          "action": "Clear Formatting",
+          "short": "Clear Fmt",
+          "note": "Remove all inline formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "左对齐",
+      "note": "将当前段落设为左对齐",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align Left",
+          "short": "Align L",
+          "note": "Left-align current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "右对齐",
+      "note": "将当前段落设为右对齐",
+      "category": "文字格式",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align Right",
+          "short": "Align R",
+          "note": "Right-align current block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "增加块缩进",
+      "note": "将列表项或大纲块向右嵌套缩进一级",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Block",
+          "short": "Indent",
+          "note": "Increase indentation of current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "减少块缩进",
+      "note": "将列表项或大纲块向左退回一级",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Outdent Block",
+          "short": "Outdent",
+          "note": "Decrease indentation of current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前块",
+      "note": "将当前内容块向上移动一个位置",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move current block upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前块",
+      "note": "将当前内容块向下移动一个位置",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Down",
+          "note": "Move current block downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制当前块",
+      "note": "在正下方快速克隆当前选中的内容块",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "复制块"
+        },
+        "en": {
+          "action": "Duplicate Block",
+          "short": "Duplicate",
+          "note": "Duplicate current block below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "勾选待办 / 退出当前块",
+      "note": "在任务列表勾选完成，在代码块中跳出并新建行",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "勾选/退出"
+        },
+        "en": {
+          "action": "Check To-do / Exit Block",
+          "short": "Check/Out",
+          "note": "Check off task or break out of code block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "块内软换行",
+      "note": "在当前段落或列表项内部换行而不新建块",
+      "category": "块操作与大纲",
+      "i18n": {
+        "zh": {
+          "short": "块内换行"
+        },
+        "en": {
+          "action": "Soft Line Break",
+          "short": "Line Brk",
+          "note": "Insert newline inside current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "添加划词评论",
+      "note": "对选中文字发起划词评论并 @ 协作者",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "添加评论"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Comment",
+          "note": "Add inline comment on selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "纯文本粘贴",
+      "note": "去除源格式仅粘贴无样式纯文本",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "纯文粘贴"
+        },
+        "en": {
+          "action": "Paste Without Formatting",
+          "short": "Paste Raw",
+          "note": "Paste plain text without styles"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "按一次选中当前块，连按两次选中整篇文档",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select block or entire document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中文本或内容块",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的文本、图片或文档块",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中文本或内容块",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出编辑/关闭菜单",
+      "note": "关闭斜杠命令浮层、查找框或取消选中块",
+      "category": "编辑与协作",
+      "i18n": {
+        "zh": {
+          "short": "取消关闭"
+        },
+        "en": {
+          "action": "Dismiss Menu / Clear Selection",
+          "short": "Close",
+          "note": "Close popup menu or clear block selection"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "feishu-docs",
+    "appId": "feishu-docs",
+    "appVersion": "Desktop / Web",
+    "name": "飞书文档",
+    "nameEn": "Lark Docs",
+    "category": "notes",
+    "aliases": [
+      "Feishu Docs",
+      "Lark",
+      "飞书云文档",
+      "飞书"
+    ],
+    "tags": [
+      "云文档",
+      "团队协作",
+      "知识库",
+      "笔记"
+    ],
+    "tagsEn": [
+      "Cloud Docs",
+      "Collaboration",
+      "Workspace",
+      "Notes"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyK",
+      "Ctrl::KeyF",
+      "Ctrl::KeyH",
+      "Ctrl::KeyP",
+      "Ctrl::Slash",
+      "Ctrl+Alt::Digit0",
+      "Ctrl+Alt::Digit1",
+      "Ctrl+Alt::Digit2",
+      "Ctrl+Alt::Digit3",
+      "Ctrl+Alt::Digit4",
+      "Ctrl+Shift::Digit7",
+      "Ctrl+Shift::Digit8",
+      "Ctrl+Shift::Digit9",
+      "Ctrl+Alt::KeyC",
+      "Ctrl+Shift::Period",
+      "Ctrl+Alt::KeyT",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyU",
+      "Ctrl+Shift::KeyX",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyH",
+      "Ctrl+Shift::KeyE",
+      "Ctrl::Backslash",
+      "Ctrl+Shift::KeyL",
+      "Ctrl+Shift::KeyR",
+      "Ctrl::KeyD",
+      "Ctrl::Enter",
+      "Ctrl+Alt::KeyM",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyA",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据飞书 / Lark 官方帮助中心云文档默认快捷键（US ANSI 布局）整理。",
+    "sourceNoteEn": "Verified against Feishu / Lark official help center default cloud docs shortcuts (US ANSI layout).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-26T12:40:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

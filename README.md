@@ -7,7 +7,7 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **100 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
+目前已收录 **99 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
 
 | 分类 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- | --- |
@@ -103,7 +103,6 @@
 | 音频编曲与宿主 (`audio`) | Avid Pro Tools | 2024 | `keymaps/audio/pro-tools.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | REAPER | 7.x | `keymaps/audio/reaper.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Studio One | 7 | `keymaps/audio/studio-one.json` | 官方默认 |
-| 其他效率软件 (`other`) | Arc Browser | 1.x | `keymaps/other/arc-browser.json` | 官方默认 |
 | 其他效率软件 (`other`) | Google Chrome | 13x | `keymaps/other/chrome.json` | 官方默认 |
 | 其他效率软件 (`other`) | Discord | Desktop | `keymaps/other/discord.json` | 官方默认 |
 | 其他效率软件 (`other`) | Mozilla Firefox | 13x | `keymaps/other/firefox.json` | 官方默认 |

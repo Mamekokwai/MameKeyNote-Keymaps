@@ -124,7 +124,7 @@ export function validateSingleFile(filePath) {
             if (loc === "en" && typeof entry.short === "string") {
               const trimmedShort = entry.short.trim();
               const words = trimmedShort ? trimmedShort.split(/\s+/) : [];
-              // 历史遗留豁免（非本批抽查范围，待后续专项清理）
+              // 历史遗留豁免（共 4 条，待下一批修复后移除此白名单）
               const LEGACY_EN_SHORT_EXEMPT = new Set([
                 "freecad::KeyO",
                 "substance-3d-painter::F1",

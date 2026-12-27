@@ -121,6 +121,23 @@ export function validateSingleFile(filePath) {
                 issues.push(`bindings[${i}].i18n.${loc}.${f} must be string`);
               }
             }
+            if (loc === "en" && typeof entry.short === "string") {
+              const trimmedShort = entry.short.trim();
+              const words = trimmedShort ? trimmedShort.split(/\s+/) : [];
+              // 历史遗留豁免（非本批抽查范围，待后续专项清理）
+              const LEGACY_EN_SHORT_EXEMPT = new Set([
+                "freecad::KeyO",
+                "substance-3d-painter::F1",
+                "notepad-plus-plus::Ctrl+KeyG",
+                "visual-studio::Ctrl+KeyT",
+              ]);
+              const exemptKey = `${data.meta?.id ?? ""}::${[...(b.mods || []), b.code].join("+")}`;
+              if (words.length > 2 && !LEGACY_EN_SHORT_EXEMPT.has(exemptKey)) {
+                issues.push(
+                  `bindings[${i}].i18n.en.short exceeds 2 words (${words.length}): "${trimmedShort}"`,
+                );
+              }
+            }
           }
         }
       }

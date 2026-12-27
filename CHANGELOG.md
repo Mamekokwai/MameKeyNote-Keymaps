@@ -2,6 +2,12 @@
 
 All notable updates to the MameKeyNote community keymap library are documented here.
 
+## [Unreleased]
+
+- 快捷键库扩充至 100 款软件，覆盖 8 个分类。
+- 为 100 款软件补齐官网链接与跨领域多分类标签。
+- 文档清单同步更新，README 收录表格与当前数据保持一致。
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

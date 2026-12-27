@@ -6,13 +6,110 @@
 
 ## 已收录软件与分类
 
-| 分类 | 软件 | 版本 | 文件路径 | 定位 |
-| --- | --- | --- | --- | --- |
-| 视频剪辑 (`video`) | Premiere Pro | 2022 | `keymaps/video/premiere-pro-2022.json` | 官方默认 |
-| 平面设计 (`design`) | Adobe Photoshop | 2024 | `keymaps/design/photoshop.json` | 官方默认 |
-| 3D / CAD (`3d-cad`) | Blender | 4.x | `keymaps/3d-cad/blender-4.json` | 官方默认 |
-| 代码开发 (`dev`) | Visual Studio Code | 1.9x | `keymaps/dev/vscode.json` | 官方默认 |
-| 笔记工具 (`notes`) | Obsidian | 1.7+ | `keymaps/notes/obsidian.json` | 官方默认 |
+目前已收录 **100 款**软件快捷键配置，覆盖 **8 个分类**：
+
+| 分类 | 软件 | 文件路径 | 定位 |
+| --- | --- | --- | --- |
+| 视频剪辑与后期 (`video`) | After Effects 2024 | `keymaps/video/after-effects.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | 剪映专业版（6.x） | `keymaps/video/capcut.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | DaVinci Resolve 19 | `keymaps/video/davinci-resolve.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Final Cut Pro（11.x） | `keymaps/video/final-cut-pro.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | mpv Player（0.38 / 0.39） | `keymaps/video/mpv.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Foundry Nuke（14 / 15） | `keymaps/video/nuke.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | OBS Studio（31.x） | `keymaps/video/obs-studio.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | PotPlayer（24.x） | `keymaps/video/potplayer.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Premiere Pro 2022 | `keymaps/video/premiere-pro-2022.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | VLC Media Player（3.x） | `keymaps/video/vlc.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Affinity Designer 2（2.5） | `keymaps/design/affinity-designer.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Affinity Photo 2（2.5） | `keymaps/design/affinity-photo.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Affinity Publisher（2.x） | `keymaps/design/affinity-publisher.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Aseprite（1.3） | `keymaps/design/aseprite.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Canva（Web / Desktop 2025） | `keymaps/design/canva.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Capture One（16.x） | `keymaps/design/capture-one.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Clip Studio Paint（3.x） | `keymaps/design/clip-studio-paint.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | CorelDRAW（2024 / 2025） | `keymaps/design/coreldraw.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Figma（2024） | `keymaps/design/figma.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Framer（2025.x） | `keymaps/design/framer.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | GIMP（3.0） | `keymaps/design/gimp.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Illustrator 2024 | `keymaps/design/illustrator.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Adobe InDesign（2025） | `keymaps/design/indesign.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Inkscape（1.4） | `keymaps/design/inkscape.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Krita（5.2） | `keymaps/design/krita.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Adobe Lightroom Classic（14.x） | `keymaps/design/lightroom-classic.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Photoshop 2024 | `keymaps/design/photoshop.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Sketch（101） | `keymaps/design/sketch.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Autodesk 3ds Max（2024 / 2025） | `keymaps/3d-cad/3ds-max.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | AutoCAD（2024 / 2025） | `keymaps/3d-cad/autocad.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Blender 4（4.x） | `keymaps/3d-cad/blender-4.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Cinema 4D（2024 / 2025） | `keymaps/3d-cad/cinema-4d.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | FreeCAD（1.0） | `keymaps/3d-cad/freecad.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Autodesk Fusion（2024 / 2025） | `keymaps/3d-cad/fusion-360.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Houdini（20.x） | `keymaps/3d-cad/houdini.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | KiCad（8.x） | `keymaps/3d-cad/kicad.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Autodesk Maya（2024 / 2025） | `keymaps/3d-cad/maya.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Rhino 8 | `keymaps/3d-cad/rhino-8.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | SketchUp（2024） | `keymaps/3d-cad/sketchup.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | SOLIDWORKS（2024 / 2025） | `keymaps/3d-cad/solidworks.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Substance 3D Painter（9.x / 10.x） | `keymaps/3d-cad/substance-3d-painter.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Unity Editor（2022 / Unity 6） | `keymaps/3d-cad/unity.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Unreal Engine 5（5.x） | `keymaps/3d-cad/unreal-engine-5.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | ZBrush（2024 / 2025） | `keymaps/3d-cad/zbrush.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Android Studio（2024.x / 2025.x） | `keymaps/dev/android-studio.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Cursor（0.4x / 1.x） | `keymaps/dev/cursor.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | DBeaver（24.x / 25.x） | `keymaps/dev/dbeaver.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | GNU Emacs（29.x） | `keymaps/dev/emacs.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | GitHub Desktop（3.4+） | `keymaps/dev/github-desktop.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | IntelliJ IDEA（2024.x / 2025.x） | `keymaps/dev/intellij-idea.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | iTerm2（3.5） | `keymaps/dev/iterm2.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Notepad++（8.x） | `keymaps/dev/notepad-plus-plus.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Postman（11.x） | `keymaps/dev/postman.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | PyCharm（2024.x / 2025.x） | `keymaps/dev/pycharm.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Sublime Text 4 | `keymaps/dev/sublime-text.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | tmux（3.x） | `keymaps/dev/tmux.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Vim / Neovim（Vim 9 / Neovim 0.10+） | `keymaps/dev/vim-neovim.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Visual Studio（2022） | `keymaps/dev/visual-studio.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | VS Code（1.9x） | `keymaps/dev/vscode.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | WebStorm（2024.x / 2025.x） | `keymaps/dev/webstorm.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Windows Terminal（1.21+） | `keymaps/dev/windows-terminal.json` | 官方默认 |
+| 代码编辑器与终端开发工具 (`dev`) | Xcode（15 / 16） | `keymaps/dev/xcode.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Anki（24.x） | `keymaps/notes/anki.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | 飞书文档（Desktop / Web） | `keymaps/notes/feishu-docs.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Logseq（0.10） | `keymaps/notes/logseq.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Notion（Desktop） | `keymaps/notes/notion.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Obsidian（1.7+） | `keymaps/notes/obsidian.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Microsoft OneNote（Microsoft 365） | `keymaps/notes/onenote.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Roam Research（Web / Desktop） | `keymaps/notes/roam-research.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Typora（1.9） | `keymaps/notes/typora.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Xmind（2024 / 2025） | `keymaps/notes/xmind.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | 语雀（Desktop / Web） | `keymaps/notes/yuque.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Zotero（7.x） | `keymaps/notes/zotero.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Microsoft Excel（365） | `keymaps/office/excel.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Google Docs（Web） | `keymaps/office/google-docs.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Google Sheets（Web） | `keymaps/office/google-sheets.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Keynote（14.x） | `keymaps/office/keynote.json` | 官方默认 |
+| 办公套件与表格 (`office`) | LibreOffice Calc（24.x） | `keymaps/office/libreoffice-calc.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Numbers（14.x） | `keymaps/office/numbers.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Microsoft PowerPoint（Microsoft 365 / 2024） | `keymaps/office/powerpoint.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Microsoft Word（Microsoft 365 / 2024） | `keymaps/office/word.json` | 官方默认 |
+| 办公套件与表格 (`office`) | WPS Office（2024 / 12.x） | `keymaps/office/wps-office.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Ableton Live（12） | `keymaps/audio/ableton-live.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Adobe Audition（2024） | `keymaps/audio/adobe-audition.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Audacity（3.x） | `keymaps/audio/audacity.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Steinberg Cubase（14） | `keymaps/audio/cubase.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | FL Studio（2024） | `keymaps/audio/fl-studio.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Logic Pro（11.x） | `keymaps/audio/logic-pro.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | MuseScore Studio（4.x） | `keymaps/audio/musescore.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Avid Pro Tools（2024） | `keymaps/audio/pro-tools.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | REAPER（7.x） | `keymaps/audio/reaper.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Studio One（7） | `keymaps/audio/studio-one.json` | 官方默认 |
+| 其他效率软件 (`other`) | Arc Browser（1.x） | `keymaps/other/arc-browser.json` | 官方默认 |
+| 其他效率软件 (`other`) | Google Chrome（13x） | `keymaps/other/chrome.json` | 官方默认 |
+| 其他效率软件 (`other`) | Discord（Desktop） | `keymaps/other/discord.json` | 官方默认 |
+| 其他效率软件 (`other`) | Mozilla Firefox（13x） | `keymaps/other/firefox.json` | 官方默认 |
+| 其他效率软件 (`other`) | macOS 系统（15 Sequoia） | `keymaps/other/macos.json` | 官方默认 |
+| 其他效率软件 (`other`) | Slack（4.x） | `keymaps/other/slack.json` | 官方默认 |
+| 其他效率软件 (`other`) | Windows 11（24H2） | `keymaps/other/windows-11.json` | 官方默认 |
+| 其他效率软件 (`other`) | Zoom（6.x） | `keymaps/other/zoom.json` | 官方默认 |
 
 > 仅上架经过实际核对与自动化校验的快捷键库，不放置未核验的占位空文件。
 

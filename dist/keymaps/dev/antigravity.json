@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "app": "Antigravity",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "对话": "#2563eb",
+    "导航": "#0d9488",
+    "面板": "#7c3aed",
+    "编辑": "#059669",
+    "审阅": "#db2777",
+    "语音": "#ea580c",
+    "系统": "#475569"
+  },
+  "categoryLabels": {
+    "对话": {
+      "zh": "对话",
+      "en": "Conversation"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "审阅": {
+      "zh": "审阅",
+      "en": "Review"
+    },
+    "语音": {
+      "zh": "语音",
+      "en": "Voice"
+    },
+    "系统": {
+      "zh": "系统",
+      "en": "System"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "聚焦消息输入框",
+      "note": "将光标焦点直接跳转到消息框；在编辑器中还会把选中代码加入对话",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "聚焦输入"
+        },
+        "en": {
+          "action": "Focus Input",
+          "short": "Focus Chat",
+          "note": "Jump cursor focus into the message box; adds selected code to chat from the editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建对话",
+      "note": "开启一个全新的自主 Agent 会话",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "新建对话"
+        },
+        "en": {
+          "action": "New Conversation",
+          "short": "New Chat",
+          "note": "Start a fresh autonomous agent session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开对话搜索器",
+      "note": "按标题或全文检索历史对话并快速切换",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "搜索对话"
+        },
+        "en": {
+          "action": "Conversation Picker",
+          "short": "Find Chats",
+          "note": "Search past conversations by title or full text and switch to one"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "切换到上一个对话",
+      "note": "移动到侧边栏中的上一条对话",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "上一对话"
+        },
+        "en": {
+          "action": "Previous Conversation",
+          "short": "Prev Chat",
+          "note": "Move to the previous conversation in the sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "切换到下一个对话",
+      "note": "移动到侧边栏中的下一条对话",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "下一对话"
+        },
+        "en": {
+          "action": "Next Conversation",
+          "short": "Next Chat",
+          "note": "Move to the next conversation in the sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "切换项目",
+      "note": "按名称搜索并切换到另一个项目或项目外对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换项目"
+        },
+        "en": {
+          "action": "Switch Projects",
+          "short": "Projects",
+          "note": "Search by project name to start a conversation in another project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "文件搜索",
+      "note": "按名称查找当前项目中的文件并在侧边面板打开",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找文件"
+        },
+        "en": {
+          "action": "File Search",
+          "short": "Find File",
+          "note": "Search files in the current project by name and open one"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移侧边栏选中项",
+      "note": "重新排列侧边栏中当前聚焦的条目向上移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移条目"
+        },
+        "en": {
+          "action": "Reorder Sidebar Up",
+          "short": "Move Up",
+          "note": "Reorder the focused sidebar row upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移侧边栏选中项",
+      "note": "重新排列侧边栏中当前聚焦的条目向下移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移条目"
+        },
+        "en": {
+          "action": "Reorder Sidebar Down",
+          "short": "Move Down",
+          "note": "Reorder the focused sidebar row downward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "结果列表向上移动",
+      "note": "在命令面板或搜索结果中向上选择一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向上选择"
+        },
+        "en": {
+          "action": "Move Selection Up",
+          "short": "Up",
+          "note": "Move one item up in palette and search results"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "结果列表向下移动",
+      "note": "在命令面板或搜索结果中向下选择一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向下选择"
+        },
+        "en": {
+          "action": "Move Selection Down",
+          "short": "Down",
+          "note": "Move one item down in palette and search results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "在当前视图中查找",
+      "note": "在当前对话或侧边面板打开的文件、产物、差异中查找文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找文本"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find text in the current conversation or open file, artifact, and diff"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开选中结果或下一处匹配",
+      "note": "在命令面板中执行命令，或在查找栏中跳到下一处匹配",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认跳转"
+        },
+        "en": {
+          "action": "Confirm / Next Match",
+          "short": "Confirm",
+          "note": "Run the selected result or jump to the next find match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "跳到上一处匹配",
+      "note": "在查找栏中定位上一个匹配项；在提交对话框中输入换行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一匹配"
+        },
+        "en": {
+          "action": "Previous Match",
+          "short": "Prev Hit",
+          "note": "Go to the previous match in the Find bar or insert a newline in dialogs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "显示或隐藏概览面板",
+      "note": "切换对话右上角概览面板以查看产物、差异与文件",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "概览面板"
+        },
+        "en": {
+          "action": "Toggle Overview Panel",
+          "short": "Overview",
+          "note": "Show or hide the Overview panel listing artifacts, diffs, and files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "显示或隐藏侧边面板",
+      "note": "切换显示产物、文件、差异、终端与网页的侧边面板",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "侧边面板"
+        },
+        "en": {
+          "action": "Toggle Side Panel",
+          "short": "Side Panel",
+          "note": "Show or hide the side panel for artifacts, files, diffs, and terminals"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在侧边面板中新建标签页，可打开浏览器、终端或文件",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "Open a New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab in the side panel for browser, terminal, or files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭侧边面板中当前聚焦的标签页",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Close the currently focused tab in the side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "重新打开已关闭标签",
+      "note": "按关闭顺序恢复最近关闭的标签页及其位置",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Reopen Closed Tab",
+          "short": "Reopen Tab",
+          "note": "Reopen the last closed tab at its previous position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换到下一个标签",
+      "note": "在侧边面板的多个标签页之间向后循环切换",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "下一标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to the next tab in the side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换到上一个标签",
+      "note": "在侧边面板的多个标签页之间向前循环切换",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "上一标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to the previous tab in the side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "最大化或还原侧边面板",
+      "note": "将侧边面板滑出覆盖对话区，再次按下恢复分栏",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "最大面板"
+        },
+        "en": {
+          "action": "Maximize / Restore Pane",
+          "short": "Max Pane",
+          "note": "Expand the side panel over the conversation or restore split view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向右分屏",
+      "note": "在右侧并排打开一个新的对话窗格",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "向右分屏"
+        },
+        "en": {
+          "action": "Split Right",
+          "short": "Split Right",
+          "note": "Open a new conversation pane to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "向下分屏",
+      "note": "在下方并排打开一个新的对话窗格",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "向下分屏"
+        },
+        "en": {
+          "action": "Split Down",
+          "short": "Split Down",
+          "note": "Open a new conversation pane below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "显示或隐藏集成终端",
+      "note": "随时切换侧边栏中集成终端的显示状态",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "集成终端"
+        },
+        "en": {
+          "action": "Toggle Terminal",
+          "short": "Terminal",
+          "note": "Show or hide the integrated terminal in the sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "浏览器选中文本评论",
+      "note": "在内置浏览器或 PDF 中评论选中的文字并附于下一条消息",
+      "category": "审阅",
+      "i18n": {
+        "zh": {
+          "short": "文本评论"
+        },
+        "en": {
+          "action": "Comment on Selection",
+          "short": "Comment",
+          "note": "Comment on selected text in the built-in browser or PDF"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "开始或停止语音听写",
+      "note": "切换麦克风录制以口述提示词，再次按下停止",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "语音听写"
+        },
+        "en": {
+          "action": "Toggle Dictation",
+          "short": "Dictate",
+          "note": "Start or stop voice transcription for dictating prompts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "静音或取消静音麦克风",
+      "note": "在语音模式中切换麦克风静音状态（Mute Voice Mic）",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "麦克风静音"
+        },
+        "en": {
+          "action": "Mute Voice Mic",
+          "short": "Mute Mic",
+          "note": "Mute or unmute your microphone in voice mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "静音或取消静音语音播报",
+      "note": "在语音模式中切换 Agent 语音输出静音（Mute Voice Speaker）",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "播报静音"
+        },
+        "en": {
+          "action": "Mute Voice Speaker",
+          "short": "Mute Audio",
+          "note": "Mute or unmute the agent's voice in voice mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "语音对话上一条",
+      "note": "在语音对话中聆听上一条语音",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "上条语音"
+        },
+        "en": {
+          "action": "Previous Voice",
+          "short": "Prev Voice",
+          "note": "Hear the previous voice in the voice dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "语音对话下一条",
+      "note": "在语音对话中聆听下一条语音",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "下条语音"
+        },
+        "en": {
+          "action": "Next Voice",
+          "short": "Next Voice",
+          "note": "Hear the next voice in the voice dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "语音悬浮球向左移动",
+      "note": "语音球选中时向左移动悬浮栏位置",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "悬浮球左移"
+        },
+        "en": {
+          "action": "Move Voice Dock Left",
+          "short": "Dock Left",
+          "note": "Move the voice dock left when its orb is selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "语音悬浮球向右移动",
+      "note": "语音球选中时向右移动悬浮栏位置",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "悬浮球右移"
+        },
+        "en": {
+          "action": "Move Voice Dock Right",
+          "short": "Dock Right",
+          "note": "Move the voice dock right when its orb is selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打开命令面板",
+      "note": "列出当前视图可用命令并执行，显示各命令快捷键",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Open Command Palette",
+          "short": "Commands",
+          "note": "List and run commands available in the current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "从任意活动界面打开 Antigravity 设置面板",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "打开设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open the Settings panel from any active view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "跳转设置搜索",
+      "note": "直接进入设置侧边栏的搜索框定位具体选项",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "搜索设置"
+        },
+        "en": {
+          "action": "Search Settings",
+          "short": "Find Setting",
+          "note": "Jump directly to the Search settings box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭面板或浮层",
+      "note": "关闭命令面板、查找栏、差异检查器或活动浮层",
+      "category": "系统",
+      "i18n": {
+        "zh": {
+          "short": "关闭浮层"
+        },
+        "en": {
+          "action": "Close Panel / Overlay",
+          "short": "Close",
+          "note": "Close the palette, Find bar, diff inspector, or active overlay"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "antigravity",
+    "appId": "antigravity",
+    "appVersion": "2.42.0",
+    "name": "Antigravity 默认键位",
+    "nameEn": "Antigravity Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://antigravity.google/",
+    "aliases": [],
+    "tags": [
+      "AI 编程",
+      "Agent",
+      "代码助手",
+      "开发工具"
+    ],
+    "tagsEn": [
+      "AI Coding",
+      "Agent",
+      "Code Assistant",
+      "Developer Tool"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Google Antigravity 官方文档《Get started》《Search and command palette》《App panels and split view》《Features》《Voice mode》《Settings》中的 Windows/Linux 默认快捷键表整理：https://antigravity.google/docs/getting-started/、https://antigravity.google/docs/search/、https://antigravity.google/docs/side-panel/、https://antigravity.google/docs/features/、https://antigravity.google/docs/voice-mode/、https://antigravity.google/docs/settings/",
+    "sourceNoteEn": "Compiled from the Windows/Linux default keyboard shortcut tables in the official Google Antigravity Docs (Get started, Search and command palette, App panels and split view, Features, Voice mode, Settings): https://antigravity.google/docs/getting-started/ and related pages.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

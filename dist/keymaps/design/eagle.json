@@ -1,0 +1,904 @@
+{
+  "version": 1,
+  "app": "Eagle",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "常用功能": "#2563eb",
+    "文件夹管理": "#7c3aed",
+    "筛选": "#0d9488",
+    "图片列表": "#059669",
+    "详情模式": "#db2777",
+    "信息标签": "#d97706",
+    "视频播放": "#475569"
+  },
+  "categoryLabels": {
+    "常用功能": {
+      "zh": "常用功能",
+      "en": "Common"
+    },
+    "文件夹管理": {
+      "zh": "文件夹管理",
+      "en": "Folders"
+    },
+    "筛选": {
+      "zh": "筛选",
+      "en": "Filters"
+    },
+    "图片列表": {
+      "zh": "图片列表",
+      "en": "Image List"
+    },
+    "详情模式": {
+      "zh": "详情模式",
+      "en": "Detail Mode"
+    },
+    "信息标签": {
+      "zh": "信息标签",
+      "en": "Info & Tags"
+    },
+    "视频播放": {
+      "zh": "视频播放",
+      "en": "Video Player"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制所选图片",
+      "note": "将选中的图片或素材复制到剪贴板，便于粘贴到其他位置",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selected Images",
+          "short": "Copy",
+          "note": "Copy selected images to the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新增文件夹",
+      "note": "在当前资源库中创建一个新的文件夹用于归类素材",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "新建夹"
+        },
+        "en": {
+          "action": "Create a Folder",
+          "short": "New Folder",
+          "note": "Create a new folder in the current library"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "批量重命名",
+      "note": "重命名文件夹或批量重命名所选的多个图片",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Batch Rename",
+          "short": "Rename",
+          "note": "Rename a folder or batch rename selected images"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选图片或文件夹",
+      "note": "将选中的图片或文件夹移除，默认进入回收站",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected images or folders"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "快速切换文件夹",
+      "note": "打开快速切换面板以搜索并跳转到目标文件夹",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "切文件夹"
+        },
+        "en": {
+          "action": "Go to Folder",
+          "short": "Go Folder",
+          "note": "Quickly switch to another folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "批量图片分类",
+      "note": "将所选图片快速批量添加到指定文件夹",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "批量分类"
+        },
+        "en": {
+          "action": "Add to Folders",
+          "short": "Batch Sort",
+          "note": "Add selected images to folders in bulk"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "查看图片详情",
+      "note": "进入详情模式大图查看当前选中的图片",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "看详情"
+        },
+        "en": {
+          "action": "Open Detail Mode",
+          "short": "Detail",
+          "note": "Open the selected image in detail mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "离开图片详情",
+      "note": "退出详情模式返回图片列表",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "退详情"
+        },
+        "en": {
+          "action": "Close Detail Mode",
+          "short": "Close",
+          "note": "Exit detail mode and return to the image list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "向下滚一页",
+      "note": "在图片列表中向下翻动一页",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Scroll Down One Page",
+          "short": "Page Down",
+          "note": "Scroll down one page in the image list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "向上滚一页",
+      "note": "在图片列表中向上翻动一页",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Scroll Up One Page",
+          "short": "Page Up",
+          "note": "Scroll up one page in the image list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "全屏幕查看",
+      "note": "以全屏方式浏览图片或播放视频",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "View images or play videos in fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大图片",
+      "note": "放大当前浏览的图片（亦可用小键盘 +）",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in on the current image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小图片",
+      "note": "缩小当前浏览的图片（亦可用小键盘 -）",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out of the current image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "显示/隐藏所有侧边栏",
+      "note": "一键切换全部侧边栏的显示状态（亦可用 Tab）",
+      "category": "常用功能",
+      "i18n": {
+        "zh": {
+          "short": "全侧栏"
+        },
+        "en": {
+          "action": "Toggle All Sidebars",
+          "short": "All Bars",
+          "note": "Show or hide all sidebars at once"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新增智能文件夹",
+      "note": "创建一个按筛选条件自动归类素材的智能文件夹",
+      "category": "文件夹管理",
+      "i18n": {
+        "zh": {
+          "short": "智能夹"
+        },
+        "en": {
+          "action": "New Smart Folder",
+          "short": "Smart Folder",
+          "note": "Create a smart folder with automatic tagging rules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "文件夹上移",
+      "note": "将当前选中的文件夹在列表中向上移动一位",
+      "category": "文件夹管理",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Folder Up",
+          "short": "Move Up",
+          "note": "Move the selected folder upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "文件夹下移",
+      "note": "将当前选中的文件夹在列表中向下移动一位",
+      "category": "文件夹管理",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Folder Down",
+          "short": "Move Down",
+          "note": "Move the selected folder downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "设置自动标签",
+      "note": "为所选文件夹配置自动标签规则",
+      "category": "文件夹管理",
+      "i18n": {
+        "zh": {
+          "short": "自动标签"
+        },
+        "en": {
+          "action": "Set Auto-tagging",
+          "short": "Autotag",
+          "note": "Configure auto-tagging rules for the selected folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "打开筛选工具",
+      "note": "打开筛选面板按条件过滤图片素材",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Open Filter",
+          "short": "Filter",
+          "note": "Open the filter tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "打开颜色筛选器",
+      "note": "按图片主色调进行筛选",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "颜色筛选"
+        },
+        "en": {
+          "action": "Open Color Filter",
+          "short": "Color",
+          "note": "Filter images by color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "打开标签筛选器",
+      "note": "按已添加的标签进行筛选",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "标签筛选"
+        },
+        "en": {
+          "action": "Open Tags Filter",
+          "short": "Tags",
+          "note": "Filter images by tags"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "打开形状筛选器",
+      "note": "按图片的长宽比或形状进行筛选",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "形状筛选"
+        },
+        "en": {
+          "action": "Open Shape Filter",
+          "short": "Shape",
+          "note": "Filter images by shape or aspect ratio"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "打开评分筛选器",
+      "note": "按星级评分筛选图片",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "评分筛选"
+        },
+        "en": {
+          "action": "Open Rating Filter",
+          "short": "Rating",
+          "note": "Filter images by star rating"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "打开扩展名筛选器",
+      "note": "按文件扩展名或格式筛选图片（Types）",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "格式筛选"
+        },
+        "en": {
+          "action": "Open Types Filter",
+          "short": "Types",
+          "note": "Filter images by file type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "打开日期筛选器",
+      "note": "按导入日期筛选图片（Date Imported）",
+      "category": "筛选",
+      "i18n": {
+        "zh": {
+          "short": "日期筛选"
+        },
+        "en": {
+          "action": "Open Date Filter",
+          "short": "Date",
+          "note": "Filter images by date imported"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "选择下一张图片",
+      "note": "在图片列表中选中下一张图片（亦可用右方向键）",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Select Next Image",
+          "short": "Next",
+          "note": "Select the next image in the list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "选择上一张图片",
+      "note": "在图片列表中选中上一张图片（亦可用左方向键）",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Select Previous Image",
+          "short": "Previous",
+          "note": "Select the previous image in the list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "选择上方图片",
+      "note": "在网格列表中选择上方相邻的图片（亦可用上方向键）",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "选上方"
+        },
+        "en": {
+          "action": "Select Image Above",
+          "short": "Select Up",
+          "note": "Select the image above the current one"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择下方图片",
+      "note": "在网格列表中选择下方相邻的图片（亦可用下方向键）",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "选下方"
+        },
+        "en": {
+          "action": "Select Image Below",
+          "short": "Select Down",
+          "note": "Select the image below the current one"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制图片标签",
+      "note": "复制所选图片的标签，供其他图片粘贴复用",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "复制标签"
+        },
+        "en": {
+          "action": "Copy Tags",
+          "short": "Copy Tags",
+          "note": "Copy tags from selected images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "黏贴图片标签",
+      "note": "将已复制的标签粘贴到所选图片上",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "贴标签"
+        },
+        "en": {
+          "action": "Paste Tags",
+          "short": "Paste Tags",
+          "note": "Paste copied tags onto selected images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "显示/隐藏图片名称",
+      "note": "切换图片列表缩略图下方文件名的显示",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "名字开关"
+        },
+        "en": {
+          "action": "Toggle Image Name",
+          "short": "Names",
+          "note": "Show or hide image names in the list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "显示插件清单",
+      "note": "在详情模式下打开可用插件列表",
+      "category": "详情模式",
+      "i18n": {
+        "zh": {
+          "short": "插件列表"
+        },
+        "en": {
+          "action": "Display Plugin List",
+          "short": "Plugins",
+          "note": "Show the plugin list in detail mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "显示/隐藏尺寸信息",
+      "note": "切换图片列表中尺寸与元数据信息的显示",
+      "category": "图片列表",
+      "i18n": {
+        "zh": {
+          "short": "尺寸开关"
+        },
+        "en": {
+          "action": "Toggle Metadata",
+          "short": "Metadata",
+          "note": "Show or hide image metadata in the list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "显示自适应尺寸",
+      "note": "将图片缩放至适合窗口的自适应大小",
+      "category": "详情模式",
+      "i18n": {
+        "zh": {
+          "short": "自适应"
+        },
+        "en": {
+          "action": "Display Adaptive Size",
+          "short": "Fit",
+          "note": "Fit the image to the window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "显示原始尺寸",
+      "note": "以 100% 原始像素尺寸查看图片",
+      "category": "详情模式",
+      "i18n": {
+        "zh": {
+          "short": "原始尺寸"
+        },
+        "en": {
+          "action": "Display Actual Size",
+          "short": "Actual Size",
+          "note": "View the image at 100% actual size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "黑白预览模式",
+      "note": "切换灰度预览以检查图片明暗关系",
+      "category": "详情模式",
+      "i18n": {
+        "zh": {
+          "short": "黑白预览"
+        },
+        "en": {
+          "action": "Toggle Grayscale",
+          "short": "Grayscale",
+          "note": "Toggle grayscale preview mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "打开图片链接",
+      "note": "在浏览器中打开图片记录的来源链接",
+      "category": "信息标签",
+      "i18n": {
+        "zh": {
+          "short": "开链接"
+        },
+        "en": {
+          "action": "Open Image Link",
+          "short": "Open Link",
+          "note": "Open the source URL of the image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "移除评分",
+      "note": "清除所选图片已有的星级评分",
+      "category": "信息标签",
+      "i18n": {
+        "zh": {
+          "short": "清评分"
+        },
+        "en": {
+          "action": "Remove Rating",
+          "short": "No Rating",
+          "note": "Remove the star rating of selected images"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "暂停/播放",
+      "note": "在视频播放器中切换暂停与播放",
+      "category": "视频播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Pause/Play",
+          "short": "Play/Pause",
+          "note": "Toggle pause and playback in the video player"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "音量增加",
+      "note": "提高视频播放音量",
+      "category": "视频播放",
+      "i18n": {
+        "zh": {
+          "short": "加音量"
+        },
+        "en": {
+          "action": "Turn Up Volume",
+          "short": "Volume Up",
+          "note": "Increase video playback volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "快进",
+      "note": "视频播放时向前快进",
+      "category": "视频播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Fast Forward",
+          "short": "Forward",
+          "note": "Fast forward the video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "上一帧",
+      "note": "视频播放时逐帧后退一帧",
+      "category": "视频播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step back one frame in the video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "下一帧",
+      "note": "视频播放时逐帧前进一帧",
+      "category": "视频播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step forward one frame in the video"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "eagle",
+    "appId": "eagle",
+    "appVersion": "4.x",
+    "name": "Eagle 默认键位",
+    "nameEn": "Eagle Default",
+    "category": "design",
+    "categoryTags": [
+      "design"
+    ],
+    "homepage": "https://cn.eagle.cool/",
+    "aliases": [],
+    "tags": [
+      "素材管理",
+      "图片整理",
+      "灵感收集",
+      "设计资产"
+    ],
+    "tagsEn": [
+      "Asset Management",
+      "Image Organization",
+      "Inspiration",
+      "Design Library"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Eagle 官方帮助文档《快捷键一览》（https://cn.eagle.cool/support/article/keyboard-shortcuts）Windows 默认快捷键整理，并对照英文官方文档《Keyboard shortcuts》（https://docs-en.eagle.cool/article/540-eagle-keyboard-shortcuts）核验。",
+    "sourceNoteEn": "Compiled from Eagle official help doc 'Keyboard shortcuts' (https://cn.eagle.cool/support/article/keyboard-shortcuts) Windows defaults, cross-checked with the English official doc (https://docs-en.eagle.cool/article/540-eagle-keyboard-shortcuts).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "app": "7-Zip",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图": "#0d9488",
+    "导航": "#059669",
+    "面板": "#db2777",
+    "书签": "#ea580c",
+    "帮助": "#475569"
+  },
+  "categoryLabels": {
+    "文件": { "zh": "文件", "en": "File" },
+    "编辑": { "zh": "编辑", "en": "Edit" },
+    "视图": { "zh": "视图", "en": "View" },
+    "导航": { "zh": "导航", "en": "Navigation" },
+    "面板": { "zh": "面板", "en": "Panels" },
+    "书签": { "zh": "书签", "en": "Bookmarks" },
+    "帮助": { "zh": "帮助", "en": "Help" }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开当前选中项",
+      "note": "打开当前选中文件或进入选中文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open Current Item", "short": "Open", "note": "Open the selected file or enter the selected folder" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "PageDown",
+      "action": "在内部打开当前项",
+      "note": "将当前选中的压缩包作为文件夹在 7-Zip 内打开",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "内部打开" },
+        "en": { "action": "Open Inside", "short": "Open Inside", "note": "Open the selected archive as a folder inside 7-Zip" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Enter",
+      "action": "在新窗口打开当前项",
+      "note": "在新窗口中打开当前选中的文件或文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新窗打开" },
+        "en": { "action": "Open Outside", "short": "Open Outside", "note": "Open the current item in a new window" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查看选中文件",
+      "note": "用内置查看器打开选中的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "查看文件" },
+        "en": { "action": "View Selected Item", "short": "View", "note": "Open the selected item with the viewer" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "编辑选中文件",
+      "note": "用外部编辑器打开选中的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "编辑文件" },
+        "en": { "action": "Edit Selected Item", "short": "Edit", "note": "Open the selected item with the editor" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F4",
+      "action": "创建新文件",
+      "note": "在当前文件夹中新建文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建文件" },
+        "en": { "action": "Create File", "short": "New File", "note": "Create a new file in the current folder" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名选中项",
+      "note": "重命名当前选中的文件或文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "重命名" },
+        "en": { "action": "Rename Selected Item", "short": "Rename", "note": "Rename the selected file or folder" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "复制选中项到",
+      "note": "将选中的文件或文件夹复制到指定目标",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "复制到" },
+        "en": { "action": "Copy To", "short": "Copy To", "note": "Copy selected items to another folder or archive" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "移动选中项到",
+      "note": "将选中的文件或文件夹移动到指定目标",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "移动到" },
+        "en": { "action": "Move To", "short": "Move To", "note": "Move selected items to another folder or archive" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除选中的文件或文件夹，默认移入回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Delete Selected Items", "short": "Delete", "note": "Delete selected items, to the Recycle Bin by default" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Delete",
+      "action": "永久删除选中项",
+      "note": "按住 Shift 删除时直接彻底删除而不经回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "彻底删除" },
+        "en": { "action": "Delete Permanently", "short": "Del Perm", "note": "Permanently delete selected items, bypassing the Recycle Bin" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "查看文件属性",
+      "note": "显示当前选中文件或文件夹的属性对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "属性" },
+        "en": { "action": "Properties", "short": "Properties", "note": "Show Properties of the selected item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "设置压缩包注释",
+      "note": "为当前压缩包设置或编辑注释",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "注释" },
+        "en": { "action": "Set Comment", "short": "Comment", "note": "Set or edit a comment for the current archive" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "创建新文件夹",
+      "note": "在当前文件夹中新建子文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建文件夹" },
+        "en": { "action": "Create Folder", "short": "New Folder", "note": "Create a new folder in the current directory" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "创建新文件",
+      "note": "在当前文件夹中新建空白文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建文件" },
+        "en": { "action": "Create File", "short": "New File", "note": "Create a new file in the current folder" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "F4",
+      "action": "退出 7-Zip",
+      "note": "关闭 7-Zip 文件管理器窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Exit", "short": "Exit", "note": "Close the 7-Zip File Manager" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭程序",
+      "note": "关闭当前 7-Zip 文件管理器",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close Program", "short": "Close", "note": "Close the program" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选所有项",
+      "note": "选中当前列表中的全部文件或文件夹",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all items in the current folder" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "切换当前项选中状态",
+      "note": "在选中模式下反转当前光标所在项的选中状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "选中切换" },
+        "en": { "action": "Toggle Selection", "short": "Select Item", "note": "Select or deselect the current item in select mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制文件名到剪贴板",
+      "note": "将选中文件的名称复制到系统剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制名称" },
+        "en": { "action": "Copy Name", "short": "Copy Name", "note": "Copy the name of the selected file to the clipboard" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "大图标视图",
+      "note": "以大图标方式显示当前文件夹内容",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "大图标" },
+        "en": { "action": "Large Icons", "short": "Large Icons", "note": "Display items using large icons" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "小图标视图",
+      "note": "以小图标方式显示当前文件夹内容",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "小图标" },
+        "en": { "action": "Small Icons", "short": "Small Icons", "note": "Display items using small icons" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "列表视图",
+      "note": "以简洁列表方式显示当前文件夹内容",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "列表" },
+        "en": { "action": "List", "short": "List", "note": "Display items in a list" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit4",
+      "action": "详细信息视图",
+      "note": "以详细信息列表显示名称、大小、日期等列",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "详细信息" },
+        "en": { "action": "Details", "short": "Details", "note": "Display items with detailed information columns" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F3",
+      "action": "按名称排序",
+      "note": "按文件或文件夹名称对当前列表排序",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "按名称" },
+        "en": { "action": "Sort by Name", "short": "By Name", "note": "Sort items by name" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F4",
+      "action": "按类型排序",
+      "note": "按文件扩展名或类型对当前列表排序",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "按类型" },
+        "en": { "action": "Sort by Type", "short": "By Type", "note": "Sort items by type" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F5",
+      "action": "按日期排序",
+      "note": "按修改日期对当前列表排序",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "按日期" },
+        "en": { "action": "Sort by Date", "short": "By Date", "note": "Sort items by date" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F6",
+      "action": "按大小排序",
+      "note": "按文件大小对当前列表排序",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "按大小" },
+        "en": { "action": "Sort by Size", "short": "By Size", "note": "Sort items by size" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F7",
+      "action": "取消排序",
+      "note": "不排序，按原始顺序列出项目",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "不排序" },
+        "en": { "action": "Unsorted", "short": "Unsorted", "note": "Do not sort items" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "刷新文件列表",
+      "note": "重新读取并刷新当前文件夹的内容列表",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "刷新" },
+        "en": { "action": "Refresh", "short": "Refresh", "note": "Refresh the items list" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "返回上一级文件夹",
+      "note": "打开当前文件夹的父文件夹",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一级" },
+        "en": { "action": "Up One Level", "short": "Up Level", "note": "Open the folder one level up" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "打开根目录",
+      "note": "打开计算机根目录以访问各磁盘驱动器",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "根目录" },
+        "en": { "action": "Open Root Folder", "short": "Root", "note": "Open the root Computer folder" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "F12",
+      "action": "打开文件夹历史",
+      "note": "打开最近访问文件夹的历史记录",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "历史" },
+        "en": { "action": "Folders History", "short": "History", "note": "Open folders history" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换单/双面板",
+      "note": "开启或关闭文件管理器的第二面板",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "双面板" },
+        "en": { "action": "Toggle 2 Panels", "short": "2 Panels", "note": "Switch on or off the second panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换面板焦点",
+      "note": "在左右两个面板之间切换当前操作面板",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "切面板" },
+        "en": { "action": "Switch Panel", "short": "Switch", "note": "Switch between the two panels" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowUp",
+      "action": "在另一面板打开同一文件夹",
+      "note": "将另一侧面板切换到与当前面板相同的文件夹",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "同文件夹" },
+        "en": { "action": "Same Folder", "short": "Same Dir", "note": "Open the same folder in the other panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowLeft",
+      "action": "在另一面板打开当前文件夹",
+      "note": "在另一侧面板中打开当前面板所在文件夹",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "同步目录" },
+        "en": { "action": "Sync Folder", "short": "Sync Dir", "note": "Open the current folder in the other panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowRight",
+      "action": "在另一面板打开当前文件夹",
+      "note": "在另一侧面板中打开当前面板所在文件夹",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "同步目录" },
+        "en": { "action": "Sync Folder", "short": "Sync Dir", "note": "Open the current folder in the other panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "F1",
+      "action": "编辑左面板地址",
+      "note": "聚焦并编辑左侧面板的文件夹地址栏",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "左地址" },
+        "en": { "action": "Edit Left Path", "short": "Left Path", "note": "Edit the folder address on the left panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "F2",
+      "action": "编辑右面板地址",
+      "note": "聚焦并编辑右侧面板的文件夹地址栏",
+      "category": "面板",
+      "i18n": {
+        "zh": { "short": "右地址" },
+        "en": { "action": "Edit Right Path", "short": "Right Path", "note": "Edit the folder address on the right panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit0",
+      "action": "打开书签 0",
+      "note": "打开 0 号文件夹书签，Alt+0 至 Alt+9 对应 0 至 9 号书签",
+      "category": "书签",
+      "i18n": {
+        "zh": { "short": "书签0" },
+        "en": { "action": "Open Bookmark 0", "short": "Bookmark", "note": "Open folder bookmark 0, Alt+0 through Alt+9 for bookmarks 0 to 9" }
+      }
+    },
+    {
+      "mods": ["Alt", "Shift"],
+      "code": "Digit0",
+      "action": "设置书签 0",
+      "note": "将当前文件夹保存为 0 号书签，Alt+Shift+0 至 9 对应各号书签",
+      "category": "书签",
+      "i18n": {
+        "zh": { "short": "设书签0" },
+        "en": { "action": "Set Bookmark 0", "short": "Set Bmk", "note": "Create folder bookmark 0, Alt+Shift+0 through 9 for other slots" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开帮助文档",
+      "note": "打开 7-Zip 官方帮助主题",
+      "category": "帮助",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Help Contents", "short": "Help", "note": "Open 7-Zip Help" }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "7-zip",
+    "appId": "7-zip",
+    "appVersion": "25.01",
+    "name": "7-Zip 25.01 默认键位",
+    "nameEn": "7-Zip Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://www.7-zip.org/",
+    "aliases": [],
+    "tags": ["压缩", "解压缩", "文件管理", "归档", "7z"],
+    "tagsEn": ["Compression", "Archiver", "File Manager", "ZIP", "7z"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 7-Zip 官方开源仓库 25.01 版文件管理器默认菜单与快捷键定义整理（CPP/7zip/UI/FileManager/resource.rc、PanelKey.cpp、MyLoadMenu.cpp，https://github.com/ip7z/7zip/blob/25.01/CPP/7zip/UI/FileManager/resource.rc）；官方网站 https://www.7-zip.org/。",
+    "sourceNoteEn": "Compiled from the official 7-Zip 25.01 repository's default File Manager menu and shortcut definitions (CPP/7zip/UI/FileManager/resource.rc, PanelKey.cpp, MyLoadMenu.cpp, https://github.com/ip7z/7zip/blob/25.01/CPP/7zip/UI/FileManager/resource.rc); official site https://www.7-zip.org/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

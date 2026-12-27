@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "app": "Keil µVision",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "调试": "#dc2626",
+    "编辑": "#2563eb",
+    "查找": "#0891b2",
+    "书签": "#d97706",
+    "文件": "#475569",
+    "项目": "#059669",
+    "烧录": "#db2777",
+    "视图": "#7c3aed"
+  },
+  "categoryLabels": {
+    "调试": {
+      "zh": "调试",
+      "en": "Debug"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "查找": {
+      "zh": "查找",
+      "en": "Find & Navigate"
+    },
+    "书签": {
+      "zh": "书签",
+      "en": "Bookmarks"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "项目": {
+      "zh": "项目",
+      "en": "Project"
+    },
+    "烧录": {
+      "zh": "烧录",
+      "en": "Flash"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "启动/停止调试会话",
+      "note": "开始或结束 µVision 调试会话，进入目标板仿真或在线调试",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "调试会话"
+        },
+        "en": {
+          "action": "Start/Stop Debug Session",
+          "short": "Debug",
+          "note": "Start or stop a debugging session"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "运行",
+      "note": "继续执行程序，直到遇到下一个有效断点",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "运行"
+        },
+        "en": {
+          "action": "Run",
+          "short": "Run",
+          "note": "Continue execution until the next active breakpoint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "单步跳过",
+      "note": "单步执行当前语句，不进入被调用的函数内部",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "单步跳过"
+        },
+        "en": {
+          "action": "Step Over",
+          "short": "Step Over",
+          "note": "Execute a single step over a function"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "单步进入",
+      "note": "单步执行并进入函数内部，逐指令调试",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "单步进入"
+        },
+        "en": {
+          "action": "Step",
+          "short": "Step Into",
+          "note": "Execute a single step into a function"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F11",
+      "action": "单步跳出",
+      "note": "执行完当前函数余下代码并在返回后停下",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "单步跳出"
+        },
+        "en": {
+          "action": "Step Out",
+          "short": "Step Out",
+          "note": "Finish the current function and stop afterwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F10",
+      "action": "运行至光标行",
+      "note": "连续执行程序直到到达当前光标所在代码行",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "至光标行"
+        },
+        "en": {
+          "action": "Run to Cursor Line",
+          "short": "To Cursor",
+          "note": "Execute until the current cursor line is reached"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "插入/移除断点",
+      "note": "在当前代码行切换断点设置状态",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "切换断点"
+        },
+        "en": {
+          "action": "Insert/Remove Breakpoint",
+          "short": "Breakpoint",
+          "note": "Toggle the breakpoint on the current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F9",
+      "action": "启用/禁用断点",
+      "note": "启用或禁用当前代码行上的断点而不删除它",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "启停断点"
+        },
+        "en": {
+          "action": "Enable/Disable Breakpoint",
+          "short": "Toggle BP",
+          "note": "Enable or disable the breakpoint on the current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F9",
+      "action": "删除当前目标全部断点",
+      "note": "一次性清除当前 Target 中已设置的全部断点",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "清断点"
+        },
+        "en": {
+          "action": "Kill All Breakpoints in Current Target",
+          "short": "Kill BPs",
+          "note": "Remove all breakpoints in the current target"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "打开断点管理窗口",
+      "note": "打开 Breakpoints 对话框以配置断点条件与访问条件",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "断点设置"
+        },
+        "en": {
+          "action": "Breakpoints",
+          "short": "Breakpoints",
+          "note": "Open the Breakpoints dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销编辑器中最近一次修改操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last edit in the editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复最近被撤销的编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "将选中文本复制到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text to the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "将选中文本剪切到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text to the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "把剪贴板内容粘贴到光标位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content at the cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前编辑器窗口中的全部文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all text in the active editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "剪切当前行",
+      "note": "删除光标所在的整行内容并放入剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切行"
+        },
+        "en": {
+          "action": "Cut Current Line",
+          "short": "Cut Line",
+          "note": "Cut the entire current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "转为小写",
+      "note": "将当前选中的文本全部转换为小写字母",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转小写"
+        },
+        "en": {
+          "action": "Make Lowercase",
+          "short": "Lowercase",
+          "note": "Convert selected text to lowercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "转为大写",
+      "note": "将当前选中的文本全部转换为大写字母",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转大写"
+        },
+        "en": {
+          "action": "Make Uppercase",
+          "short": "Uppercase",
+          "note": "Convert selected text to uppercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到指定行",
+      "note": "按行号快速定位到源代码中的目标行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跳至行"
+        },
+        "en": {
+          "action": "Go To Line",
+          "short": "Goto Line",
+          "note": "Jump to a specific line number"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在当前编辑器文件中搜索指定文本",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Search for text in the active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "替换",
+      "note": "在当前文件中查找文本并替换为新内容",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Find and replace text in the active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "增量查找",
+      "note": "随输入即时定位匹配文本，适合快速定位",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "增量查找"
+        },
+        "en": {
+          "action": "Incremental Find",
+          "short": "Incr Find",
+          "note": "Search incrementally as you type"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一处",
+      "note": "定位上一次查找文本的下一个匹配位置",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "下一匹配"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find the next occurrence of the current find text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一处",
+      "note": "定位上一次查找文本的上一个匹配位置",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "上一匹配"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find the previous occurrence of the current find text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "在文件中查找",
+      "note": "跨项目或目录批量搜索文本内容",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "全局查找"
+        },
+        "en": {
+          "action": "Find in Files",
+          "short": "Find Files",
+          "note": "Search for text across multiple files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "跳转到定义",
+      "note": "跳转到光标所在符号的定义位置",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "跳至定义"
+        },
+        "en": {
+          "action": "Go To Definition",
+          "short": "Definition",
+          "note": "Go to the definition of the current word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F12",
+      "action": "跳转到声明",
+      "note": "跳转到光标所在符号的声明位置",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "跳至声明"
+        },
+        "en": {
+          "action": "Go To Declaration",
+          "short": "Declare",
+          "note": "Go to the declaration of the current word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "跳转到匹配括号",
+      "note": "在成对的括号、花括号之间快速跳转",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "匹配括号"
+        },
+        "en": {
+          "action": "Go To Matching Brace",
+          "short": "Match Brace",
+          "note": "Jump to the matching brace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "选中匹配括号间文本",
+      "note": "选中一对匹配大括号之间的全部代码内容",
+      "category": "查找",
+      "i18n": {
+        "zh": {
+          "short": "选括号内"
+        },
+        "en": {
+          "action": "Select Between Braces",
+          "short": "Select Block",
+          "note": "Select text between matching braces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F2",
+      "action": "插入/移除书签",
+      "note": "在当前行添加或取消代码书签标记",
+      "category": "书签",
+      "i18n": {
+        "zh": {
+          "short": "切换书签"
+        },
+        "en": {
+          "action": "Insert/Remove Bookmark",
+          "short": "Bookmark",
+          "note": "Toggle a bookmark on the current line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "跳转到下一书签",
+      "note": "定位到当前位置之后的下一个书签",
+      "category": "书签",
+      "i18n": {
+        "zh": {
+          "short": "下一书签"
+        },
+        "en": {
+          "action": "Go to Next Bookmark",
+          "short": "Next Mark",
+          "note": "Go to the next bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "跳转到上一书签",
+      "note": "定位到当前位置之前的上一个书签",
+      "category": "书签",
+      "i18n": {
+        "zh": {
+          "short": "上一书签"
+        },
+        "en": {
+          "action": "Go to Previous Bookmark",
+          "short": "Prev Mark",
+          "note": "Go to the previous bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "清除所有书签",
+      "note": "移除当前项目中全部已设置的书签",
+      "category": "书签",
+      "i18n": {
+        "zh": {
+          "short": "清书签"
+        },
+        "en": {
+          "action": "Clear All Bookmarks",
+          "short": "Clear Marks",
+          "note": "Remove all bookmarks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文件",
+      "note": "在编辑器中创建一个空白源文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create a new source file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开已有的源代码文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前编辑器中的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save the current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前编辑器文件内容",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print the current file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "构建目标",
+      "note": "编译、汇编并链接当前 Target 生成可执行文件",
+      "category": "项目",
+      "i18n": {
+        "zh": {
+          "short": "构建目标"
+        },
+        "en": {
+          "action": "Build Target",
+          "short": "Build",
+          "note": "Build the current target"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F7",
+      "action": "打开目标选项",
+      "note": "打开 Options for Target 对话框配置器件与编译参数",
+      "category": "项目",
+      "i18n": {
+        "zh": {
+          "short": "目标选项"
+        },
+        "en": {
+          "action": "Options for Target",
+          "short": "Options",
+          "note": "Open the Options for Target dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F7",
+      "action": "翻译当前文件",
+      "note": "仅预处理/编译当前源文件而不进行链接",
+      "category": "项目",
+      "i18n": {
+        "zh": {
+          "short": "翻译文件"
+        },
+        "en": {
+          "action": "Translate",
+          "short": "Translate",
+          "note": "Translate the current source file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "下载程序",
+      "note": "将生成的程序镜像下载烧录到目标 Flash 中",
+      "category": "烧录",
+      "i18n": {
+        "zh": {
+          "short": "下载程序"
+        },
+        "en": {
+          "action": "Download",
+          "short": "Download",
+          "note": "Download the application to Flash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "显示 Trace 记录",
+      "note": "在反汇编窗口显示已执行指令与事件的跟踪记录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "跟踪记录"
+        },
+        "en": {
+          "action": "Show Trace Records",
+          "short": "Trace",
+          "note": "Show records in the Disassembly window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "F12",
+      "action": "刷新源代码浏览器",
+      "note": "更新 Source Browser View 中的符号与引用信息",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新浏览"
+        },
+        "en": {
+          "action": "Refresh Source Browser View",
+          "short": "Refresh",
+          "note": "Refresh the Source Browser View"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "keil-uvision",
+    "appId": "keil-uvision",
+    "appVersion": "5 / 4",
+    "name": "Keil µVision5 / µVision4 默认键位",
+    "nameEn": "Keil µVision Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.keil.com/",
+    "aliases": [],
+    "tags": [
+      "嵌入式开发",
+      "ARM",
+      "单片机",
+      "IDE",
+      "调试"
+    ],
+    "tagsEn": [
+      "Embedded",
+      "ARM",
+      "Microcontroller",
+      "IDE",
+      "Debugging"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Arm Keil 官方文档《µVision User's Guide: Shortcut Keys》（https://www.keil.com/support/man/docs/uv4/uv4_dg_shortkeys.asp）及官方《µVision Shortcut Keys Cheat Sheet v5.30》整理默认快捷键（US ANSI 布局）。",
+    "sourceNoteEn": "Compiled from Arm Keil official 'µVision User's Guide: Shortcut Keys' (https://www.keil.com/support/man/docs/uv4/uv4_dg_shortkeys.asp) and the official 'µVision Shortcut Keys Cheat Sheet v5.30' (US ANSI layout).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

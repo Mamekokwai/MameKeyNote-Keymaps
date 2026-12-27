@@ -1,0 +1,811 @@
+{
+  "version": 1,
+  "app": "Snow Shot",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "全局": "#2563eb",
+    "标注": "#7c3aed",
+    "选区": "#0d9488",
+    "录屏": "#db2777",
+    "贴图": "#059669"
+  },
+  "categoryLabels": {
+    "全局": {
+      "zh": "全局",
+      "en": "Global"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotation"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Capture"
+    },
+    "录屏": {
+      "zh": "录屏",
+      "en": "Recording"
+    },
+    "贴图": {
+      "zh": "贴图",
+      "en": "Pin"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "全局截图",
+      "note": "默认全局截图热键，启动区域选区截图流程",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "截图"
+        },
+        "en": {
+          "action": "Screenshot",
+          "short": "Capture",
+          "note": "Default global hotkey to start a region screenshot"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F1",
+      "action": "截图并复制到剪贴板",
+      "note": "完成截图后直接把结果复制到剪贴板",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "截图复制"
+        },
+        "en": {
+          "action": "Screenshot & Copy",
+          "short": "Copy Cap",
+          "note": "Capture and copy the result to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "固定剪贴板内容到屏幕",
+      "note": "将剪贴板中的图片或内容贴到屏幕上方",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "贴剪贴板"
+        },
+        "en": {
+          "action": "Pin Clipboard",
+          "short": "Pin Clip",
+          "note": "Pin clipboard content above other windows"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F3",
+      "action": "恢复最近关闭的贴图窗口",
+      "note": "重新打开上一次关闭的贴图窗口",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "恢复贴图"
+        },
+        "en": {
+          "action": "Restore Windows",
+          "short": "Restore",
+          "note": "Restore the most recently closed pinned windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "选择工具",
+      "note": "切换到标注选择工具以调整已有标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Switch to the selection tool for annotations"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "形状工具",
+      "note": "绘制矩形、圆形等形状标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "形状"
+        },
+        "en": {
+          "action": "Shape Tool",
+          "short": "Shape",
+          "note": "Draw rectangle, ellipse, and other shapes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "箭头工具",
+      "note": "绘制带箭头的指向标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "箭头"
+        },
+        "en": {
+          "action": "Arrow Tool",
+          "short": "Arrow",
+          "note": "Draw pointer arrows on the capture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "画笔工具",
+      "note": "自由手绘笔迹标注，同组按键另有 P",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "画笔"
+        },
+        "en": {
+          "action": "Brush Tool",
+          "short": "Brush",
+          "note": "Freehand brush drawing (also P)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "高亮工具",
+      "note": "绘制高亮标记，同组按键另有 H",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight Tool",
+          "short": "Highlight",
+          "note": "Apply highlight marker (also H)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "文字工具",
+      "note": "添加文字标签标注，同组按键另有 T",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "文字"
+        },
+        "en": {
+          "action": "Text Tool",
+          "short": "Text",
+          "note": "Add text labels (also T)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "序号工具",
+      "note": "添加递增步骤序号，同组按键另有 N",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "序号"
+        },
+        "en": {
+          "action": "Serial Number",
+          "short": "Number",
+          "note": "Add incremental step numbers (also N)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "滤镜工具",
+      "note": "添加马赛克或模糊滤镜，同组按键另有 F",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "滤镜"
+        },
+        "en": {
+          "action": "Filter Tool",
+          "short": "Filter",
+          "note": "Apply mosaic or blur filter (also F)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "橡皮擦工具",
+      "note": "擦除已添加的标注，同组按键另有 E",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Eraser Tool",
+          "short": "Eraser",
+          "note": "Erase annotations (also E)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "水印工具",
+      "note": "在截图上添加自定义水印",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "水印"
+        },
+        "en": {
+          "action": "Watermark",
+          "short": "Mark",
+          "note": "Add a custom watermark to the capture"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重置标注画布",
+      "note": "清空当前画布上的全部标注内容",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "重置画布"
+        },
+        "en": {
+          "action": "Reset Canvas",
+          "short": "Reset",
+          "note": "Clear all annotations on the current canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换标注工具选项",
+      "note": "在选中标注工具的各个选项之间循环切换",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "切换选项"
+        },
+        "en": {
+          "action": "Cycle Tool Options",
+          "short": "Options",
+          "note": "Cycle options of the active annotation tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换移动工具",
+      "note": "在截图选区中切换为移动工具，同组按键另有 Ctrl+E",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Toggle move tool during capture (also Ctrl+E)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "移动整个选区",
+      "note": "按住空格拖动可整体平移当前截图选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "移动选区"
+        },
+        "en": {
+          "action": "Move Selection",
+          "short": "Pan",
+          "note": "Hold to drag and move the entire selection"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ShiftLeft",
+      "action": "保持选区宽高比",
+      "note": "按住 Shift 调整选区时锁定宽高比例一致",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "锁定比例"
+        },
+        "en": {
+          "action": "Lock Aspect Ratio",
+          "short": "Ratio",
+          "note": "Hold while resizing to keep width and height consistent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "选区比例吸附",
+      "note": "将选区吸附到常见宽高比",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "比例吸附"
+        },
+        "en": {
+          "action": "Aspect Snap",
+          "short": "Snap",
+          "note": "Snap the selection to a preset aspect ratio"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "上一条截图历史",
+      "note": "在截图过程中切换到更早一条截图历史",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "上条历史"
+        },
+        "en": {
+          "action": "Previous History",
+          "short": "Prev Hist",
+          "note": "Go to an earlier screenshot in capture history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "下一条截图历史",
+      "note": "在截图过程中切换到更新一条截图历史",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "下条历史"
+        },
+        "en": {
+          "action": "Next History",
+          "short": "Next Hist",
+          "note": "Go to a newer screenshot in capture history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "选择上一个历史选区",
+      "note": "复用上一次使用过的截图区域",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "上次选区"
+        },
+        "en": {
+          "action": "Prev Region",
+          "short": "Prev Area",
+          "note": "Select the previously used capture region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "切换光标显示",
+      "note": "在截图中显示或隐藏鼠标指针",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "光标显隐"
+        },
+        "en": {
+          "action": "Toggle Cursor",
+          "short": "Cursor",
+          "note": "Show or hide the mouse cursor in captures"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyR",
+      "action": "重新截图",
+      "note": "放弃当前选区并重新开始截图",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "重新截图"
+        },
+        "en": {
+          "action": "Recapture",
+          "short": "Retake",
+          "note": "Discard the selection and capture again"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制颜色",
+      "note": "拾取并复制光标处的颜色值",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "复制颜色"
+        },
+        "en": {
+          "action": "Copy Color",
+          "short": "Color",
+          "note": "Pick and copy the color under the cursor"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "文字识别",
+      "note": "对当前选区执行本地 OCR 文字识别",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "文字识别"
+        },
+        "en": {
+          "action": "Text Recognition",
+          "short": "OCR",
+          "note": "Run local OCR on the selected region"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyD",
+      "action": "文字识别并复制",
+      "note": "识别选区文字并直接复制到剪贴板",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "识别复制"
+        },
+        "en": {
+          "action": "OCR & Copy",
+          "short": "OCR Copy",
+          "note": "Recognize text and copy it to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "滚动截图",
+      "note": "对当前选区进行滚动长截图",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "滚动截图"
+        },
+        "en": {
+          "action": "Scrolling Capture",
+          "short": "Scroll",
+          "note": "Take a scrolling screenshot of the region"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "快速保存",
+      "note": "按预设路径快速保存当前截图",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "快速保存"
+        },
+        "en": {
+          "action": "Quick Save",
+          "short": "Quick Save",
+          "note": "Save the capture quickly to the preset location"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "另存为文件",
+      "note": "打开对话框将截图保存为图片文件",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As File",
+          "short": "Save As",
+          "note": "Save the capture as an image file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyA",
+      "action": "固定到屏幕",
+      "note": "将当前截图固定为悬浮贴图",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "固定屏幕"
+        },
+        "en": {
+          "action": "Pin to Screen",
+          "short": "Pin",
+          "note": "Pin the capture above other windows"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyW",
+      "action": "窗口贴图",
+      "note": "将选区内窗口的实时画面贴到屏幕上",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "窗口贴图"
+        },
+        "en": {
+          "action": "Pin Window",
+          "short": "Win Pin",
+          "note": "Pin the live window inside the selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消截图",
+      "note": "退出当前截图选区或标注流程",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "取消截图"
+        },
+        "en": {
+          "action": "Cancel Capture",
+          "short": "Cancel",
+          "note": "Cancel the current capture or annotation"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制到剪贴板",
+      "note": "将截图结果复制到系统剪贴板，同组按键另有 Return",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "复制截图"
+        },
+        "en": {
+          "action": "Copy to Clipboard",
+          "short": "Copy",
+          "note": "Copy the capture to clipboard (also Return)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销标注",
+      "note": "撤销上一步标注操作",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last annotation step"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "录制选区视频",
+      "note": "在截图流程中直接开始录制所选区域",
+      "category": "录屏",
+      "i18n": {
+        "zh": {
+          "short": "区域录屏"
+        },
+        "en": {
+          "action": "Record Region",
+          "short": "Record",
+          "note": "Start screen recording on the selected region"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "导出录屏",
+      "note": "导出已录制的视频或动图文件",
+      "category": "录屏",
+      "i18n": {
+        "zh": {
+          "short": "导出录屏"
+        },
+        "en": {
+          "action": "Export Recording",
+          "short": "Export",
+          "note": "Export the recorded video or animation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "贴图收起到顶部",
+      "note": "将贴图窗口收起隐藏到屏幕顶部",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "收起贴图"
+        },
+        "en": {
+          "action": "Hide to Top",
+          "short": "Hide",
+          "note": "Collapse the pinned window to the screen top"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "切换鼠标穿透",
+      "note": "切换贴图窗口是否允许鼠标事件穿透",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "鼠标穿透"
+        },
+        "en": {
+          "action": "Click Through",
+          "short": "Through",
+          "note": "Toggle mouse click-through on the pin"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "贴图始终置顶",
+      "note": "切换贴图窗口是否始终位于其他窗口之上",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "始终置顶"
+        },
+        "en": {
+          "action": "Always on Top",
+          "short": "On Top",
+          "note": "Toggle always-on-top for the pinned window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "提高贴图不透明度",
+      "note": "增加贴图窗口的不透明度",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "提高透明"
+        },
+        "en": {
+          "action": "Increase Opacity",
+          "short": "Opaque+",
+          "note": "Increase pinned window opacity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "降低贴图不透明度",
+      "note": "降低贴图窗口的不透明度",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "降低透明"
+        },
+        "en": {
+          "action": "Decrease Opacity",
+          "short": "Opaque-",
+          "note": "Decrease pinned window opacity"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Escape",
+      "action": "彻底关闭贴图",
+      "note": "直接销毁当前贴图窗口而不保留历史",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "销毁贴图"
+        },
+        "en": {
+          "action": "Destroy Pin",
+          "short": "Destroy",
+          "note": "Destroy the pinned window without keeping history"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "snow-shot",
+    "appId": "snow-shot",
+    "appVersion": "1.x",
+    "name": "Snow Shot 默认键位",
+    "nameEn": "Snow Shot Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://snowshot.top/",
+    "aliases": [],
+    "tags": ["截图", "录屏", "标注", "贴图", "文字识别"],
+    "tagsEn": ["Screenshot", "Screen Recording", "Annotation", "Pin", "OCR"],
+    "platforms": ["win", "mac"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Snow Shot 官方开源仓库默认快捷键定义（snow_shot/src/storage/configurationschema.cpp，https://github.com/mg-chao/snow-shot/blob/main/snow_shot/src/storage/configurationschema.cpp）整理；官方网站 https://snowshot.top/。",
+    "sourceNoteEn": "Compiled from the default shortcut schema in the official Snow Shot repository (snow_shot/src/storage/configurationschema.cpp, https://github.com/mg-chao/snow-shot/blob/main/snow_shot/src/storage/configurationschema.cpp); official site https://snowshot.top/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -35,11 +35,11 @@ jobs:
             echo "Build & push attempt ${attempt}/${MAX_ATTEMPTS}"
             node scripts/validate.mjs
             node scripts/build-index.mjs
-            if [ -z "$(git status --porcelain dist/)" ]; then
-              echo "dist/ is already up to date."
+            if [ -z "$(git status --porcelain dist/ README.md)" ]; then
+              echo "dist/ and README.md are already up to date."
               break
             fi
-            git add -A dist/
+            git add -A dist/ README.md
             git commit -m "chore(dist): rebuild keymaps index and distribution bundle"
             if git push origin HEAD:main; then
               echo "Pushed updated dist/ to main."

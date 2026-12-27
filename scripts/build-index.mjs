@@ -7,8 +7,91 @@ import { STANDARD_MODIFIERS, validateAllKeymaps } from "./validate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST_DIR = path.join(ROOT, "dist");
+const README_PATH = path.join(ROOT, "README.md");
+const README_TABLE_START = "<!-- KEYMAPS_TABLE_START -->";
+const README_TABLE_END = "<!-- KEYMAPS_TABLE_END -->";
 const CHECK_ONLY = process.argv.includes("--check-only");
 const STD_SET = new Set(STANDARD_MODIFIERS);
+
+const CATEGORY_ORDER = [
+  "video",
+  "design",
+  "3d-cad",
+  "dev",
+  "notes",
+  "office",
+  "audio",
+  "other",
+];
+
+const CATEGORY_LABELS = {
+  video: "视频剪辑与后期",
+  design: "平面设计、UI 与绘画",
+  "3d-cad": "三维建模与工业 CAD",
+  dev: "代码编辑器与终端开发工具",
+  notes: "笔记与知识管理",
+  office: "办公套件与表格",
+  audio: "音频编曲与宿主",
+  other: "其他效率软件",
+};
+
+const PRESET_TYPE_LABELS = {
+  official_default: "官方默认",
+  community_recommended: "社区推荐",
+  personal: "个人配置",
+};
+
+function renderReadmeTable(items) {
+  const catCount = new Set(items.map((item) => item.category)).size;
+  const ordered = [...items].sort((a, b) => {
+    const ai = CATEGORY_ORDER.indexOf(a.category);
+    const bi = CATEGORY_ORDER.indexOf(b.category);
+    if (ai !== bi) return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+    return a.id.localeCompare(b.id);
+  });
+
+  const lines = [
+    README_TABLE_START,
+    `目前已收录 **${items.length} 款**软件快捷键配置，覆盖 **${catCount} 个分类**（由 \`node scripts/build-index.mjs\` 自动同步，请勿手改）：`,
+    "",
+    "| 分类 | 软件 | 版本 | 文件路径 | 定位 |",
+    "| --- | --- | --- | --- | --- |",
+  ];
+
+  for (const item of ordered) {
+    const catLabel = CATEGORY_LABELS[item.category] ?? item.category;
+    const presetLabel = PRESET_TYPE_LABELS[item.presetType] ?? item.presetType;
+    const version = (item.appVersion || "-").replace(/\|/g, "\\|");
+    const name = item.name.replace(/\|/g, "\\|");
+    lines.push(
+      `| ${catLabel} (\`${item.category}\`) | ${name} | ${version} | \`${item.path}\` | ${presetLabel} |`,
+    );
+  }
+
+  lines.push(README_TABLE_END);
+  return lines.join("\n");
+}
+
+function syncReadmeTable(items) {
+  if (!fs.existsSync(README_PATH)) return false;
+  const current = fs.readFileSync(README_PATH, "utf8");
+  const startIdx = current.indexOf(README_TABLE_START);
+  const endIdx = current.indexOf(README_TABLE_END);
+  if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
+    console.warn("[build-index] README.md table markers not found; skipped README sync.");
+    return false;
+  }
+  const block = renderReadmeTable(items);
+  const updated =
+    current.slice(0, startIdx) +
+    block +
+    current.slice(endIdx + README_TABLE_END.length);
+  if (updated !== current) {
+    fs.writeFileSync(README_PATH, updated, "utf8");
+    return true;
+  }
+  return false;
+}
 
 function normalizeMods(mods) {
   const std = STANDARD_MODIFIERS.filter((m) => mods.includes(m));
@@ -102,4 +185,7 @@ for (const { distRelPath, serialized } of distFiles) {
   fs.writeFileSync(outPath, serialized, "utf8");
 }
 fs.writeFileSync(path.join(DIST_DIR, "index.json"), `${JSON.stringify(indexPayload, null, 2)}\n`, "utf8");
-console.log(`[build-index] Built dist/index.json with ${entries.length} keymap(s).`);
+const readmeUpdated = syncReadmeTable(entries);
+console.log(
+  `[build-index] Built dist/index.json with ${entries.length} keymap(s).${readmeUpdated ? " Synced README.md table." : ""}`,
+);

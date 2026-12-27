@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "app": "KOOK",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "消息": "#2563eb",
+    "格式": "#db2777",
+    "搜索": "#0d9488",
+    "语音": "#7c3aed",
+    "媒体": "#ea580c",
+    "视图": "#475569"
+  },
+  "categoryLabels": {
+    "消息": {
+      "zh": "消息",
+      "en": "Messages"
+    },
+    "格式": {
+      "zh": "格式",
+      "en": "Formatting"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "语音": {
+      "zh": "语音",
+      "en": "Voice"
+    },
+    "媒体": {
+      "zh": "媒体",
+      "en": "Media"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送消息（默认发送模式）",
+      "note": "默认 sendMessageKeyMode=\"0\"，在输入框按 Enter 发送当前消息；可在按键设置切换为 Ctrl+Enter",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "发送消息"
+        },
+        "en": {
+          "action": "Send Message (Default Mode)",
+          "short": "Send",
+          "note": "Default sendMessageKeyMode=\"0\": press Enter in the input box to send; switchable to Ctrl+Enter in keybind settings"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Enter",
+      "action": "发送消息（Ctrl+Enter 发送模式）",
+      "note": "按键设置中「发送消息」选择 Ctrl + Enter 时生效，用于换行与发送分离的输入习惯",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "Ctrl发送"
+        },
+        "en": {
+          "action": "Send Message (Ctrl+Enter Mode)",
+          "short": "Ctrl Send",
+          "note": "Active when 'Send Messages' is set to Ctrl + Enter in keybind settings"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "内置快捷键冲突检测表登记的复制组合键",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy shortcut registered in the built-in shortcut conflict table"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "内置快捷键冲突检测表登记的剪切组合键",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut shortcut registered in the built-in shortcut conflict table"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "内置快捷键冲突检测表登记的粘贴组合键",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste shortcut registered in the built-in shortcut conflict table"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "内置快捷键冲突检测表登记的撤销组合键",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo shortcut registered in the built-in shortcut conflict table"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "消息编辑器工具栏加粗按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Bold formatting shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "消息编辑器工具栏斜体按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Italic formatting shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "删除线",
+      "note": "消息编辑器工具栏删除线按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Strikethrough formatting shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyX",
+      "action": "下划线",
+      "note": "消息编辑器工具栏下划线按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Underline formatting shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "引用",
+      "note": "消息编辑器工具栏引用（blockquote）按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "引用"
+        },
+        "en": {
+          "action": "Blockquote",
+          "short": "Quote",
+          "note": "Blockquote shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyC",
+      "action": "单行代码块",
+      "note": "消息编辑器工具栏单行代码块按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Inline Code",
+          "short": "Code",
+          "note": "Inline code shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyC",
+      "action": "代码块",
+      "note": "消息编辑器工具栏多行代码块按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Code Block",
+          "short": "Code Blk",
+          "note": "Multi-line code block shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyU",
+      "action": "链接",
+      "note": "消息编辑器工具栏链接按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "插入链接"
+        },
+        "en": {
+          "action": "Insert Link",
+          "short": "Link",
+          "note": "Hyperlink shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "剧透",
+      "note": "消息编辑器工具栏剧透按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "剧透"
+        },
+        "en": {
+          "action": "Spoiler",
+          "short": "Spoiler",
+          "note": "Spoiler shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyD",
+      "action": "分割线",
+      "note": "消息编辑器工具栏分割线按钮提示的组合键",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "分割线"
+        },
+        "en": {
+          "action": "Horizontal Rule",
+          "short": "Divider",
+          "note": "Horizontal rule shortcut shown in the message editor toolbar tooltip"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "搜索频道内消息",
+      "note": "内置快捷键冲突检测表登记的搜索组合键",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Search shortcut registered in the built-in shortcut conflict table"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "全局搜索",
+      "note": "全局快捷键监听 globalSearch 的 getKeys() 返回 [17,75]（Ctrl+K），若与按键说话键冲突则提示占用",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Global Search",
+          "short": "Global Srch",
+          "note": "Hardcoded globalSearch listener keys [17,75] (Ctrl+K); conflicts with custom voice hotkeys are reported"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "按键说话（Push To Talk）默认键",
+      "note": "语音默认配置 openInputKey:[113]（keyCode 113 = F2），在语音输入模式设为「按键说话」时按住发言；麦克风开关与一键静音默认未绑定",
+      "category": "语音",
+      "i18n": {
+        "zh": {
+          "short": "按键说话"
+        },
+        "en": {
+          "action": "Push To Talk (Default)",
+          "short": "Push Talk",
+          "note": "Default voice openInputKey:[113] (F2); hold to speak in 'Push To Talk' input mode"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyL",
+      "action": "屏幕录制开关",
+      "note": "屏幕录制默认键 screen_recording_shortcut=[17,18,76]（Ctrl+Alt+L），触发直播录屏 toggleFromHotkey；实际生效值亦见用户日志",
+      "category": "媒体",
+      "i18n": {
+        "zh": {
+          "short": "屏幕录制"
+        },
+        "en": {
+          "action": "Toggle Screen Recording",
+          "short": "Rec Toggle",
+          "note": "Default screen_recording_shortcut=[17,18,76] (Ctrl+Alt+L) calls golive.recording.toggleFromHotkey"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "放大界面缩放比例",
+      "note": "Ctrl+= 提高客户端界面缩放系数（window.Kaiheila.win.setZoomFactor）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大界面"
+        },
+        "en": {
+          "action": "Zoom In UI",
+          "short": "Zoom In",
+          "note": "Increase the client UI zoom factor via setZoomFactor"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "缩小界面缩放比例",
+      "note": "Ctrl+- 降低客户端界面缩放系数",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小界面"
+        },
+        "en": {
+          "action": "Zoom Out UI",
+          "short": "Zoom Out",
+          "note": "Decrease the client UI zoom factor via setZoomFactor"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "恢复界面默认缩放（100%）",
+      "note": "Ctrl+0 将界面缩放系数重置为 1.0",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset UI Zoom to 100%",
+          "short": "Reset Zoom",
+          "note": "Reset the client UI zoom factor to 1.0"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyI",
+      "action": "切换内嵌浏览器开发者工具",
+      "note": "仅在内嵌浏览器 webview 窗口内生效，打开/关闭 DevTools",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "开发者工具"
+        },
+        "en": {
+          "action": "Toggle Embedded Browser DevTools",
+          "short": "DevTools",
+          "note": "Works inside the embedded browser webview window to open/close DevTools"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F5",
+      "action": "忽略缓存强制刷新内嵌浏览器",
+      "note": "仅在内嵌浏览器 webview 窗口内生效，调用 reloadIgnoringCache",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "强刷网页"
+        },
+        "en": {
+          "action": "Hard Reload Embedded Browser",
+          "short": "Hard Reload",
+          "note": "Calls reloadIgnoringCache inside the embedded browser webview window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新内嵌浏览器",
+      "note": "仅在内嵌浏览器 webview 窗口内生效，调用 reload",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新网页"
+        },
+        "en": {
+          "action": "Reload Embedded Browser",
+          "short": "Reload",
+          "note": "Calls reload inside the embedded browser webview window"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "kook",
+    "appId": "kook",
+    "appVersion": "0.114.3",
+    "name": "KOOK 默认键位",
+    "nameEn": "KOOK Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://www.kookapp.cn/",
+    "aliases": [],
+    "tags": ["即时通讯", "语音聊天", "快捷键"],
+    "tagsEn": ["Messaging", "Voice Chat", "Shortcuts"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "independent_research",
+    "maintainerType": "maintainer",
+    "sourceNote": "本机实机 KOOK 0.114.3（C:/Users/ZeroThrax/AppData/Local/KOOK/app-0.114.3/resources/app.asar）内置默认配置与处理器提取：编辑器 tips 组合键表（webapp/build/static/js/1529.b19e4dac.js、5215.843245a1.js）、语音默认 openInputKey:[113]=F2 与 keyCode 表（1228.e2f0a724.js、3889.3e94b8b0.js）、全局搜索 [17,75] 与快捷键冲突表（9383.58037212.js、index.695fd73b.js）、屏幕录制默认 [17,18,76]=Ctrl+Alt+L、发送消息模式及多语言文案，并以 %APPDATA%/KOOK/logs/applog2026-12-27.log 实际生效键位交叉印证；联网参考官网 https://www.kookapp.cn/、帮助中心 https://help.kookapp.cn/ 及 3DM 设置页截图 https://soft.3dmgame.com/gl/5433.html 核验 F2 与默认空项。截图、按键闭麦、一键静音、氛围音默认未绑定，故未收录。",
+    "sourceNoteEn": "Extracted from the local KOOK 0.114.3 installation (C:/Users/ZeroThrax/AppData/Local/KOOK/app-0.114.3/resources/app.asar) built-in defaults and handlers: editor toolbar tips table (webapp/build/static/js/1529.b19e4dac.js, 5215.843245a1.js), voice default openInputKey:[113]=F2 and keyCode map (1228.e2f0a724.js, 3889.3e94b8b0.js), globalSearch [17,75] and shortcut conflict table (9383.58037212.js, index.695fd73b.js), screen recording default [17,18,76]=Ctrl+Alt+L, send-message mode and locale strings; cross-checked against effective keys in %APPDATA%/KOOK/logs/applog2026-12-27.log. Online cross-check: official site https://www.kookapp.cn/, help center https://help.kookapp.cn/ and 3DM settings guide https://soft.3dmgame.com/gl/5433.html confirming F2 and unbound defaults. Screenshot, mic on/off, quick mute and ambient sound shortcuts have no default bindings and are omitted.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

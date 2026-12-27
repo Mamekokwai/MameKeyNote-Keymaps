@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "app": "哔哩哔哩",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放": "#2563eb",
+    "画面": "#475569",
+    "选集": "#7c3aed",
+    "弹幕": "#db2777",
+    "互动": "#059669"
+  },
+  "categoryLabels": {
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "画面": {
+      "zh": "画面与窗口",
+      "en": "Display & Window"
+    },
+    "选集": {
+      "zh": "选集",
+      "en": "Episodes"
+    },
+    "弹幕": {
+      "zh": "弹幕",
+      "en": "Danmaku"
+    },
+    "互动": {
+      "zh": "互动",
+      "en": "Engagement"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "播放器内置「快捷键说明」默认项；暂停时播放，播放时暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Toggle playback in the video player"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "单次快进 5s，长按倍速播放",
+      "note": "短按快进 5 秒；长按 300ms 后触发倍速快进提示并在暂停时自动播放（小键盘 NumPad6 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Seek Forward 5s / Hold for Speed-Up",
+          "short": "Seek Fwd",
+          "note": "Tap to skip forward 5s; hold to speed up playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "快退 5s",
+      "note": "将播放进度回退 5 秒（小键盘 NumPad4 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Seek Backward 5s",
+          "short": "Seek Back",
+          "note": "Skip backward 5 seconds in the video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "音量增加 10%",
+      "note": "播放器聚焦时提高音量 10%（小键盘 NumPad8 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Increase Volume by 10%",
+          "short": "Vol +10%",
+          "note": "Raise player volume by 10 percent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "音量降低 10%",
+      "note": "播放器聚焦时降低音量 10%（小键盘 NumPad2 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Decrease Volume by 10%",
+          "short": "Vol -10%",
+          "note": "Lower player volume by 10 percent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "开启/关闭静音",
+      "note": "静音时记录当前音量，再次按下恢复",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute / Unmute",
+          "short": "Mute",
+          "note": "Toggle mute and restore the previous volume"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "一倍速（正常倍速）",
+      "note": "将播放速率设为 1.0x（小键盘 Shift+NumPad1 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "1.0倍速"
+        },
+        "en": {
+          "action": "Set Playback Speed to 1.0x",
+          "short": "1.0x",
+          "note": "Set normal playback speed (1.0x)"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit2",
+      "action": "二倍速",
+      "note": "将播放速率设为 2.0x（小键盘 Shift+NumPad2 等价）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "2.0倍速"
+        },
+        "en": {
+          "action": "Set Playback Speed to 2.0x",
+          "short": "2.0x",
+          "note": "Set playback speed to 2.0x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏",
+      "note": "触发窗口退出处理器以退出全屏或关闭当前浮层",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "退出全屏"
+        },
+        "en": {
+          "action": "Exit Fullscreen",
+          "short": "Exit Full",
+          "note": "Exit fullscreen or dismiss the current overlay"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "全屏/退出全屏",
+      "note": "在页面全屏与窗口模式之间切换",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle full-screen playback"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyC",
+      "action": "老板键：一键隐藏/显示客户端",
+      "note": "全局快捷键，快速隐藏或恢复哔哩哔哩窗口及声音，隐藏时会暂停正在播放的视频；可在设置中自定义或关闭",
+      "category": "画面",
+      "i18n": {
+        "zh": {
+          "short": "老板键"
+        },
+        "en": {
+          "action": "Boss Key: Hide / Show App",
+          "short": "Boss Key",
+          "note": "Global shortcut to hide or restore the app window and pause playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "多 P 上一个",
+      "note": "切换到上一个分 P 或上一集",
+      "category": "选集",
+      "i18n": {
+        "zh": {
+          "short": "上一集"
+        },
+        "en": {
+          "action": "Previous Part / Episode",
+          "short": "Prev Part",
+          "note": "Switch to the previous part or episode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "多 P 下一个",
+      "note": "切换到下一个分 P 或下一集",
+      "category": "选集",
+      "i18n": {
+        "zh": {
+          "short": "下一集"
+        },
+        "en": {
+          "action": "Next Part / Episode",
+          "short": "Next Part",
+          "note": "Switch to the next part or episode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发弹幕",
+      "note": "聚焦或收起播放器弹幕输入框，输入后发送弹幕",
+      "category": "弹幕",
+      "i18n": {
+        "zh": {
+          "short": "发弹幕"
+        },
+        "en": {
+          "action": "Focus Danmaku Input / Send",
+          "short": "Danmaku",
+          "note": "Focus or blur the danmaku input box to send a comment"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "开启/关闭弹幕",
+      "note": "切换弹幕显示开关",
+      "category": "弹幕",
+      "i18n": {
+        "zh": {
+          "short": "弹幕开关"
+        },
+        "en": {
+          "action": "Show / Hide Danmaku",
+          "short": "Toggle DM",
+          "note": "Toggle danmaku visibility"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "单次点赞/取消点赞，长按一键三连",
+      "note": "仅 UGC 视频生效；短按点赞或取消点赞，长按 300ms 触发一键三连",
+      "category": "互动",
+      "i18n": {
+        "zh": {
+          "short": "点赞/三连"
+        },
+        "en": {
+          "action": "Like / Long-Press Triple",
+          "short": "Like",
+          "note": "Tap to like or unlike; hold to trigger Like + Coin + Favorite"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "投币",
+      "note": "仅 UGC 视频生效，打开投币面板",
+      "category": "互动",
+      "i18n": {
+        "zh": {
+          "short": "投币"
+        },
+        "en": {
+          "action": "Coin",
+          "short": "Coin",
+          "note": "Open the coin panel on UGC videos"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "收藏",
+      "note": "仅 UGC 视频生效，打开收藏面板",
+      "category": "互动",
+      "i18n": {
+        "zh": {
+          "short": "收藏"
+        },
+        "en": {
+          "action": "Favorite",
+          "short": "Favorite",
+          "note": "Open the favorite panel on UGC videos"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "长按一键三连",
+      "note": "仅 UGC 视频生效，长按 300ms 触发一键三连动画",
+      "category": "互动",
+      "i18n": {
+        "zh": {
+          "short": "一键三连"
+        },
+        "en": {
+          "action": "Long-Press Triple",
+          "short": "Triple",
+          "note": "Hold to trigger Like + Coin + Favorite on UGC videos"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "bilibili",
+    "appId": "bilibili",
+    "appVersion": "1.17.1",
+    "name": "哔哩哔哩 Windows 客户端默认键位",
+    "nameEn": "Bilibili Windows App Defaults",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://www.bilibili.com/",
+    "aliases": [],
+    "tags": ["视频", "弹幕", "桌面客户端", "快捷键"],
+    "tagsEn": ["Video", "Danmaku", "Desktop Client", "Shortcuts"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "independent_research",
+    "maintainerType": "maintainer",
+    "sourceNote": "本机实机只读提取：%APPDATA%/bilibili/Cache/Cache_Data/f_0000f1 与 C:/Program Files/bilibili/resources/app.asar!/render/assets/lib/core.js 的 static get detail()/shortcutHandler 默认热键表，及 %APPDATA%/bilibili/logs/main.log L98 老板键 CommandOrControl+Shift+C 注册；联网交叉核验 m.bilibili.com/opus/664041114110525525。",
+    "sourceNoteEn": "Read-only local extraction: static get detail()/shortcutHandler in app.asar!/render/assets/lib/core.js and %APPDATA%/bilibili/Cache/Cache_Data/f_0000f1, plus boss shortcut CommandOrControl+Shift+C in %APPDATA%/bilibili/logs/main.log; cross-checked with the Bilibili official post.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -7,7 +7,7 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **148 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
+目前已收录 **156 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
 
 | 分类 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- | --- |
@@ -132,6 +132,9 @@
 | 音频编曲与宿主 (`audio`) | REAPER | 7.x | `keymaps/audio/reaper.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Studio One | 7 | `keymaps/audio/studio-one.json` | 官方默认 |
 | 其他效率软件 (`other`) | 7-Zip 25.01 默认键位 | 25.01 | `keymaps/other/7-zip.json` | 官方默认 |
+| 其他效率软件 (`other`) | 百度网盘 默认键位 | 8.5.5.103 | `keymaps/other/baidu-netdisk.json` | 官方默认 |
+| 其他效率软件 (`other`) | 哔哩哔哩 Windows 客户端默认键位 | 1.17.1 | `keymaps/other/bilibili.json` | 官方默认 |
+| 其他效率软件 (`other`) | 哔哩哔哩直播姬 默认键位 | 7.54.0.10521 | `keymaps/other/bilibili-live-studio.json` | 官方默认 |
 | 其他效率软件 (`other`) | Caesium Image Compressor 2.8.5 默认键位 | 2.8.5 | `keymaps/other/caesium-image-compressor.json` | 官方默认 |
 | 其他效率软件 (`other`) | Google Chrome | 13x | `keymaps/other/chrome.json` | 官方默认 |
 | 其他效率软件 (`other`) | Discord | Desktop | `keymaps/other/discord.json` | 官方默认 |
@@ -140,11 +143,14 @@
 | 其他效率软件 (`other`) | Mozilla Firefox | 13x | `keymaps/other/firefox.json` | 官方默认 |
 | 其他效率软件 (`other`) | KeePassXC 默认键位 | 2.7.x | `keymaps/other/keepassxc.json` | 官方默认 |
 | 其他效率软件 (`other`) | KingstVIS 默认键位 | 3.6.6 | `keymaps/other/kingstvis.json` | 官方默认 |
+| 其他效率软件 (`other`) | KOOK 默认键位 | 0.114.3 | `keymaps/other/kook.json` | 官方默认 |
 | 其他效率软件 (`other`) | MaaPetit 默认键位 | 0.3.0-beta.5 | `keymaps/other/maapetit.json` | 官方默认 |
 | 其他效率软件 (`other`) | macOS 系统快捷键 | 15 Sequoia | `keymaps/other/macos.json` | 官方默认 |
 | 其他效率软件 (`other`) | Microsoft Edge 默认键位 | Windows 当前版本 | `keymaps/other/microsoft-edge.json` | 官方默认 |
 | 其他效率软件 (`other`) | 网易云音乐默认键位 | PC 3.x | `keymaps/other/netease-cloud-music.json` | 官方默认 |
 | 其他效率软件 (`other`) | PowerToys (Preview) x64 默认键位 | Preview x64 | `keymaps/other/powertoys.json` | 官方默认 |
+| 其他效率软件 (`other`) | QQ 9.9.39-56063 默认键位 | 9.9.39-56063 | `keymaps/other/qq.json` | 官方默认 |
+| 其他效率软件 (`other`) | 夸克浏览器 默认键位 | 7.6.5.1100 | `keymaps/other/quark.json` | 官方默认 |
 | 其他效率软件 (`other`) | Rhine Lab · Analysis OS 默认键位 | 1.0.0 | `keymaps/other/rhine-lab-analysis-os.json` | 官方默认 |
 | 其他效率软件 (`other`) | SageThumbs 2K 默认键位 | 2.x | `keymaps/other/sagethumbs-2k.json` | 官方默认 |
 | 其他效率软件 (`other`) | Slack | 4.x | `keymaps/other/slack.json` | 官方默认 |
@@ -153,6 +159,8 @@
 | 其他效率软件 (`other`) | Telegram Desktop 默认键位 | Desktop | `keymaps/other/telegram-desktop.json` | 官方默认 |
 | 其他效率软件 (`other`) | ToDesk 默认键位 | 4.x | `keymaps/other/todesk.json` | 官方默认 |
 | 其他效率软件 (`other`) | 网易UU远程默认键位 | 4.40.0+ | `keymaps/other/uu-remote.json` | 官方默认 |
+| 其他效率软件 (`other`) | 微信 4.2.1.11 默认键位 | 4.2.1.11 | `keymaps/other/wechat.json` | 官方默认 |
+| 其他效率软件 (`other`) | 腾讯微云 默认键位 | 5.2.1581 | `keymaps/other/weiyun.json` | 官方默认 |
 | 其他效率软件 (`other`) | Windows 11 系统快捷键 | 24H2 | `keymaps/other/windows-11.json` | 官方默认 |
 | 其他效率软件 (`other`) | WinRAR 7.23 默认键位 | 7.23 | `keymaps/other/winrar.json` | 官方默认 |
 | 其他效率软件 (`other`) | WireGuard 默认键位 | 1.1.1 (Windows) | `keymaps/other/wireguard.json` | 官方默认 |

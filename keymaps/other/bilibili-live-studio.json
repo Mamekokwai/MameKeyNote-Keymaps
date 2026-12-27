@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "app": "哔哩哔哩直播姬",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "录制": "#dc2626"
+  },
+  "categoryLabels": {
+    "录制": {
+      "zh": "录制",
+      "en": "Recording"
+    }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyH",
+      "action": "回溯高光录制",
+      "note": "保存回溯高光片段（OBS 回放缓存保存），对应设置页「回溯高光录制」项；由二进制编译期默认偏好 hotkey.backtrack_highlights=131144(0x00020048) 解出，高 16 位 MOD_CONTROL(0x0002)、低 16 位 VK_H(0x0048)",
+      "category": "录制",
+      "i18n": {
+        "zh": {
+          "short": "回溯高光"
+        },
+        "en": {
+          "action": "Save Highlight Replay (Backtrack)",
+          "short": "Highlight",
+          "note": "Save the backtrack highlight clip (OBS replay buffer save), the default binding of the 'Backtrack Highlights' hotkey"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "bilibili-live-studio",
+    "appId": "bilibili-live-studio",
+    "appVersion": "7.54.0.10521",
+    "name": "哔哩哔哩直播姬 默认键位",
+    "nameEn": "Bilibili Live Studio Default",
+    "category": "other",
+    "categoryTags": ["other"],
+    "homepage": "https://link.bilibili.com/b/prelive",
+    "aliases": [],
+    "tags": ["直播", "推流", "快捷键"],
+    "tagsEn": ["Live Streaming", "Broadcast", "Shortcuts"],
+    "platforms": ["win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "independent_research",
+    "maintainerType": "maintainer",
+    "sourceNote": "本机实机哔哩哔哩直播姬 7.54.0.10521 提取：C:/Program Files/bililive/livehime/7.54.0.10521/bililive.dll 编译期默认偏好注册函数（.text RVA 0xb495ac 处 mov r8d,0x00020048=131144 紧邻 hotkey.backtrack_highlights 字符串 @39858832），并按同 DLL 的 RegisterHotKey 分派函数（RVA 0xb491d6–0xb49306，低 16 位 Win32 VK、高 16 位 Win32 MOD_*，辅助函数补 MOD_NOREPEAT）解出 Ctrl+H；动作名由 bililive_debug.log L980「回溯高光录制, btn_id :1008」与 bililive.dll @40946308 UTF-16LE 文案确认；本机 %LOCALAPPDATA%/bililive/User Data/491487822/Preferences L253「backtrack_highlights: 131144」交叉印证。其余热键默认偏好均为 0、untitledv2.json 的 OBS hotkeys 为空数组，即默认未绑定。联网核验官方帮助中心 https://link.bilibili.com/p/help/index#/tools-tutorial 与 https://link.bilibili.com/p/help/index#/live-hime 未公布默认键位总表，第三方下载站 AI 摘要所列组合键与实机冲突，未采信。",
+    "sourceNoteEn": "Extracted from the local Bilibili Live Studio 7.54.0.10521 installation: bililive.dll compiled-in default preference registration (at .text RVA 0xb495ac, mov r8d,0x00020048=131144 immediately before the 'hotkey.backtrack_highlights' string @39858832), decoded via the DLL's RegisterHotKey dispatcher (RVA 0xb491d6–0xb49306: low 16 bits = Win32 VK code, high 16 bits = Win32 MOD_* flags; helper adds MOD_NOREPEAT) to Ctrl+H. The action label is confirmed by bililive_debug.log L980 ('回溯高光录制, btn_id :1008') and the UTF-16LE string @40946308 in bililive.dll, and cross-checked against local %LOCALAPPDATA%/bililive/User Data/491487822/Preferences L253 ('backtrack_highlights: 131144'). All other hotkey preferences default to 0 and the OBS hotkeys in untitledv2.json are empty arrays, i.e. unbound by default. Online cross-check of the official help center (https://link.bilibili.com/p/help/index#/tools-tutorial, https://link.bilibili.com/p/help/index#/live-hime) found no official default hotkey table; conflicting third-party AI-generated shortcut lists were rejected.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

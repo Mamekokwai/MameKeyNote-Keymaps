@@ -124,15 +124,7 @@ export function validateSingleFile(filePath) {
             if (loc === "en" && typeof entry.short === "string") {
               const trimmedShort = entry.short.trim();
               const words = trimmedShort ? trimmedShort.split(/\s+/) : [];
-              // 历史遗留豁免（共 4 条，待下一批修复后移除此白名单）
-              const LEGACY_EN_SHORT_EXEMPT = new Set([
-                "freecad::KeyO",
-                "substance-3d-painter::F1",
-                "notepad-plus-plus::Ctrl+KeyG",
-                "visual-studio::Ctrl+KeyT",
-              ]);
-              const exemptKey = `${data.meta?.id ?? ""}::${[...(b.mods || []), b.code].join("+")}`;
-              if (words.length > 2 && !LEGACY_EN_SHORT_EXEMPT.has(exemptKey)) {
+              if (words.length > 2) {
                 issues.push(
                   `bindings[${i}].i18n.en.short exceeds 2 words (${words.length}): "${trimmedShort}"`,
                 );

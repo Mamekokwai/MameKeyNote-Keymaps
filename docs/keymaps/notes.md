@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **161** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -83,6 +83,7 @@
 | [neuron 键位](../../keymaps/notes/neuron.json) | OSS | [`keymaps/notes/neuron.json`](../../keymaps/notes/neuron.json) | 官方默认 |
 | [neuron-md 键位](../../keymaps/notes/neuron-md.json) | OSS | [`keymaps/notes/neuron-md.json`](../../keymaps/notes/neuron-md.json) | 官方默认 |
 | [notational-fzf 键位](../../keymaps/notes/notational-fzf.json) | OSS | [`keymaps/notes/notational-fzf.json`](../../keymaps/notes/notational-fzf.json) | 官方默认 |
+| [NotebookLM 键位](../../keymaps/notes/notebooklm.json) | Current | [`keymaps/notes/notebooklm.json`](../../keymaps/notes/notebooklm.json) | 官方默认 |
 | [NotePlan 键位](../../keymaps/notes/noteplan.json) | 3.x | [`keymaps/notes/noteplan.json`](../../keymaps/notes/noteplan.json) | 官方默认 |
 | [notesnook-oss 键位](../../keymaps/notes/notesnook-oss.json) | OSS | [`keymaps/notes/notesnook-oss.json`](../../keymaps/notes/notesnook-oss.json) | 官方默认 |
 | [Notion](../../keymaps/notes/notion.json) | Desktop | [`keymaps/notes/notion.json`](../../keymaps/notes/notion.json) | 官方默认 |
@@ -109,6 +110,7 @@
 | [outline-oss 键位](../../keymaps/notes/outline-oss.json) | OSS | [`keymaps/notes/outline-oss.json`](../../keymaps/notes/outline-oss.json) | 官方默认 |
 | [Outline 键位](../../keymaps/notes/outline-wiki.json) | 0.x | [`keymaps/notes/outline-wiki.json`](../../keymaps/notes/outline-wiki.json) | 官方默认 |
 | [padloc 键位](../../keymaps/notes/padloc.json) | OSS | [`keymaps/notes/padloc.json`](../../keymaps/notes/padloc.json) | 官方默认 |
+| [Perplexity Desktop 键位](../../keymaps/notes/perplexity-desktop.json) | Current | [`keymaps/notes/perplexity-desktop.json`](../../keymaps/notes/perplexity-desktop.json) | 官方默认 |
 | [QOwnNotes 键位](../../keymaps/notes/qownnotes.json) | 24.x | [`keymaps/notes/qownnotes.json`](../../keymaps/notes/qownnotes.json) | 官方默认 |
 | [qownnotes-cli 键位](../../keymaps/notes/qownnotes-cli.json) | OSS | [`keymaps/notes/qownnotes-cli.json`](../../keymaps/notes/qownnotes-cli.json) | 官方默认 |
 | [Readwise Reader 默认键位](../../keymaps/notes/readwise-reader.json) | Web / Desktop | [`keymaps/notes/readwise-reader.json`](../../keymaps/notes/readwise-reader.json) | 官方默认 |

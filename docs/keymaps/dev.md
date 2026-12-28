@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **196** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **198** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -28,6 +28,7 @@
 | [cargo-nextest 键位](../../keymaps/dev/cargo-nextest.json) | OSS | [`keymaps/dev/cargo-nextest.json`](../../keymaps/dev/cargo-nextest.json) | 官方默认 |
 | [clangd 键位](../../keymaps/dev/clangd.json) | OSS | [`keymaps/dev/clangd.json`](../../keymaps/dev/clangd.json) | 官方默认 |
 | [Claude Code 键位](../../keymaps/dev/claude-code.json) | 1.x | [`keymaps/dev/claude-code.json`](../../keymaps/dev/claude-code.json) | 官方默认 |
+| [Claude Desktop 键位](../../keymaps/dev/claude-desktop.json) | Current | [`keymaps/dev/claude-desktop.json`](../../keymaps/dev/claude-desktop.json) | 官方默认 |
 | [CLion 默认键位](../../keymaps/dev/clion.json) | 2024.x / 2025.x | [`keymaps/dev/clion.json`](../../keymaps/dev/clion.json) | 官方默认 |
 | [CMake 默认键位](../../keymaps/dev/cmake.json) | 3.x | [`keymaps/dev/cmake.json`](../../keymaps/dev/cmake.json) | 官方默认 |
 | [cmake-gui 键位](../../keymaps/dev/cmake-gui.json) | OSS | [`keymaps/dev/cmake-gui.json`](../../keymaps/dev/cmake-gui.json) | 官方默认 |
@@ -127,6 +128,7 @@
 | [Nushell 键位](../../keymaps/dev/nushell.json) | 0.99+ | [`keymaps/dev/nushell.json`](../../keymaps/dev/nushell.json) | 官方默认 |
 | [nvm 键位](../../keymaps/dev/nvm.json) | OSS | [`keymaps/dev/nvm.json`](../../keymaps/dev/nvm.json) | 官方默认 |
 | [nvtop 键位](../../keymaps/dev/nvtop.json) | OSS | [`keymaps/dev/nvtop.json`](../../keymaps/dev/nvtop.json) | 官方默认 |
+| [Ollama 键位](../../keymaps/dev/ollama.json) | Current | [`keymaps/dev/ollama.json`](../../keymaps/dev/ollama.json) | 官方默认 |
 | [pantsbuild 键位](../../keymaps/dev/pantsbuild.json) | OSS | [`keymaps/dev/pantsbuild.json`](../../keymaps/dev/pantsbuild.json) | 官方默认 |
 | [pdm 键位](../../keymaps/dev/pdm.json) | OSS | [`keymaps/dev/pdm.json`](../../keymaps/dev/pdm.json) | 官方默认 |
 | [perf-tools 键位](../../keymaps/dev/perf-tools.json) | OSS | [`keymaps/dev/perf-tools.json`](../../keymaps/dev/perf-tools.json) | 官方默认 |

@@ -1,12 +1,14 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **169** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **172** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
 | [aces-ocio 键位](../../keymaps/design/aces-ocio.json) | OSS | [`keymaps/design/aces-ocio.json`](../../keymaps/design/aces-ocio.json) | 官方默认 |
+| [Adobe Illustrator 键位](../../keymaps/design/adobe-illustrator.json) | Current | [`keymaps/design/adobe-illustrator.json`](../../keymaps/design/adobe-illustrator.json) | 官方默认 |
+| [Adobe Photoshop 键位](../../keymaps/design/adobe-photoshop.json) | Current | [`keymaps/design/adobe-photoshop.json`](../../keymaps/design/adobe-photoshop.json) | 官方默认 |
 | [Adobe XD 默认键位](../../keymaps/design/adobe-xd.json) | 57.x | [`keymaps/design/adobe-xd.json`](../../keymaps/design/adobe-xd.json) | 官方默认 |
 | [Affinity Designer 2](../../keymaps/design/affinity-designer.json) | 2.5 | [`keymaps/design/affinity-designer.json`](../../keymaps/design/affinity-designer.json) | 官方默认 |
 | [Affinity FX 键位](../../keymaps/design/affinity-designer-fx.json) | 2.x | [`keymaps/design/affinity-designer-fx.json`](../../keymaps/design/affinity-designer-fx.json) | 官方默认 |
@@ -171,6 +173,7 @@
 | [vdb-tool 键位](../../keymaps/design/vdb-tool.json) | OSS | [`keymaps/design/vdb-tool.json`](../../keymaps/design/vdb-tool.json) | 官方默认 |
 | [Vectr 键位](../../keymaps/design/vectr.json) | Web | [`keymaps/design/vectr.json`](../../keymaps/design/vectr.json) | 官方默认 |
 | [vips 键位](../../keymaps/design/vips.json) | OSS | [`keymaps/design/vips.json`](../../keymaps/design/vips.json) | 官方默认 |
+| [VSCO Studio Pro Desktop 键位](../../keymaps/design/vsco-studio-desktop.json) | Current | [`keymaps/design/vsco-studio-desktop.json`](../../keymaps/design/vsco-studio-desktop.json) | 官方默认 |
 | [Webflow 网页设计默认键位](../../keymaps/design/webflow.json) | Web | [`keymaps/design/webflow.json`](../../keymaps/design/webflow.json) | 官方默认 |
 | [webp-cli 键位](../../keymaps/design/webp-cli.json) | OSS | [`keymaps/design/webp-cli.json`](../../keymaps/design/webp-cli.json) | 官方默认 |
 | [Whimsical 白板流程图默认键位](../../keymaps/design/whimsical.json) | Web | [`keymaps/design/whimsical.json`](../../keymaps/design/whimsical.json) | 官方默认 |

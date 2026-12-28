@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **195** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **199** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -32,6 +32,7 @@
 | [Brave 浏览器默认键位](../../keymaps/other/brave.json) | 1.7x | [`keymaps/other/brave.json`](../../keymaps/other/brave.json) | 官方默认 |
 | [brew-cli 键位](../../keymaps/other/brew-cli.json) | OSS | [`keymaps/other/brew-cli.json`](../../keymaps/other/brew-cli.json) | 官方默认 |
 | [Caesium Image Compressor 2.8.5 默认键位](../../keymaps/other/caesium-image-compressor.json) | 2.8.5 | [`keymaps/other/caesium-image-compressor.json`](../../keymaps/other/caesium-image-compressor.json) | 官方默认 |
+| [ChatGPT Desktop 键位](../../keymaps/other/chatgpt-desktop.json) | Current | [`keymaps/other/chatgpt-desktop.json`](../../keymaps/other/chatgpt-desktop.json) | 官方默认 |
 | [chezmoi 键位](../../keymaps/other/chezmoi.json) | OSS | [`keymaps/other/chezmoi.json`](../../keymaps/other/chezmoi.json) | 官方默认 |
 | [choco-cli 键位](../../keymaps/other/choco-cli.json) | OSS | [`keymaps/other/choco-cli.json`](../../keymaps/other/choco-cli.json) | 官方默认 |
 | [Google Chrome](../../keymaps/other/chrome.json) | 13x | [`keymaps/other/chrome.json`](../../keymaps/other/chrome.json) | 官方默认 |
@@ -73,6 +74,7 @@
 | [fzf 键位](../../keymaps/other/fzf.json) | OSS | [`keymaps/other/fzf.json`](../../keymaps/other/fzf.json) | 官方默认 |
 | [gallery-dl 键位](../../keymaps/other/gallery-dl.json) | OSS | [`keymaps/other/gallery-dl.json`](../../keymaps/other/gallery-dl.json) | 官方默认 |
 | [gdu 键位](../../keymaps/other/gdu.json) | OSS | [`keymaps/other/gdu.json`](../../keymaps/other/gdu.json) | 官方默认 |
+| [Gemini Desktop 键位](../../keymaps/other/gemini-desktop.json) | Current | [`keymaps/other/gemini-desktop.json`](../../keymaps/other/gemini-desktop.json) | 官方默认 |
 | [glow-md 键位](../../keymaps/other/glow-md.json) | OSS | [`keymaps/other/glow-md.json`](../../keymaps/other/glow-md.json) | 官方默认 |
 | [gparted 键位](../../keymaps/other/gparted.json) | OSS | [`keymaps/other/gparted.json`](../../keymaps/other/gparted.json) | 官方默认 |
 | [Greenshot 键位](../../keymaps/other/greenshot.json) | 1.2+ | [`keymaps/other/greenshot.json`](../../keymaps/other/greenshot.json) | 官方默认 |
@@ -122,6 +124,7 @@
 | [overmind 键位](../../keymaps/other/overmind.json) | OSS | [`keymaps/other/overmind.json`](../../keymaps/other/overmind.json) | 官方默认 |
 | [owncloud-client 键位](../../keymaps/other/owncloud-client.json) | OSS | [`keymaps/other/owncloud-client.json`](../../keymaps/other/owncloud-client.json) | 官方默认 |
 | [p7zip 键位](../../keymaps/other/p7zip.json) | OSS | [`keymaps/other/p7zip.json`](../../keymaps/other/p7zip.json) | 官方默认 |
+| [Parallels Desktop 键位](../../keymaps/other/parallels-desktop.json) | Current | [`keymaps/other/parallels-desktop.json`](../../keymaps/other/parallels-desktop.json) | 官方默认 |
 | [pcmanfm 键位](../../keymaps/other/pcmanfm.json) | OSS | [`keymaps/other/pcmanfm.json`](../../keymaps/other/pcmanfm.json) | 官方默认 |
 | [peazip 键位](../../keymaps/other/peazip.json) | OSS | [`keymaps/other/peazip.json`](../../keymaps/other/peazip.json) | 官方默认 |
 | [photorec 键位](../../keymaps/other/photorec.json) | OSS | [`keymaps/other/photorec.json`](../../keymaps/other/photorec.json) | 官方默认 |
@@ -161,6 +164,7 @@
 | [SpaceSniffer 默认键位](../../keymaps/other/spacesniffer.json) | 2.x | [`keymaps/other/spacesniffer.json`](../../keymaps/other/spacesniffer.json) | 官方默认 |
 | [stacer 键位](../../keymaps/other/stacer.json) | OSS | [`keymaps/other/stacer.json`](../../keymaps/other/stacer.json) | 官方默认 |
 | [starship-cli 键位](../../keymaps/other/starship-cli.json) | OSS | [`keymaps/other/starship-cli.json`](../../keymaps/other/starship-cli.json) | 官方默认 |
+| [Steam 键位](../../keymaps/other/steam.json) | Current | [`keymaps/other/steam.json`](../../keymaps/other/steam.json) | 官方默认 |
 | [stow 键位](../../keymaps/other/stow.json) | OSS | [`keymaps/other/stow.json`](../../keymaps/other/stow.json) | 官方默认 |
 | [streamlink 键位](../../keymaps/other/streamlink.json) | OSS | [`keymaps/other/streamlink.json`](../../keymaps/other/streamlink.json) | 官方默认 |
 | [Syncthing 键位](../../keymaps/other/syncthing.json) | 1.28+ | [`keymaps/other/syncthing.json`](../../keymaps/other/syncthing.json) | 官方默认 |

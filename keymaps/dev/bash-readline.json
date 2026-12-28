@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "app": "Bash / Readline",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "光标移动": "#2563eb",
+    "剪切与编辑": "#7c3aed",
+    "历史与补全": "#0d9488",
+    "进程与终端": "#059669"
+  },
+  "categoryLabels": {
+    "光标移动": { "zh": "光标移动", "en": "Cursor Movement" },
+    "剪切与编辑": { "zh": "剪切与编辑", "en": "Cut & Editing" },
+    "历史与补全": { "zh": "历史与补全", "en": "History & Complete" },
+    "进程与终端": { "zh": "进程与终端", "en": "Process & Screen" }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "移动到命令行首",
+      "note": "将光标直接跳转到当前输入行的最开头",
+      "category": "光标移动",
+      "i18n": { "zh": { "short": "移至行首" }, "en": { "action": "Beginning of Line", "short": "Line Start", "note": "Move cursor to start of command line" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "移动到命令行尾",
+      "note": "将光标直接跳转到当前输入行的最末尾",
+      "category": "光标移动",
+      "i18n": { "zh": { "short": "移至行尾" }, "en": { "action": "End of Line", "short": "Line End", "note": "Move cursor to end of command line" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyB",
+      "action": "向左移动一个单词",
+      "note": "以单词为单位向后跳动光标",
+      "category": "光标移动",
+      "i18n": { "zh": { "short": "左移一词" }, "en": { "action": "Backward One Word", "short": "Word Left", "note": "Move cursor back one word" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyF",
+      "action": "向右移动一个单词",
+      "note": "以单词为单位向前跳动光标",
+      "category": "光标移动",
+      "i18n": { "zh": { "short": "右移一词" }, "en": { "action": "Forward One Word", "short": "Word Right", "note": "Move cursor forward one word" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "剪切光标前至行首内容",
+      "note": "删除并存入剪切环（Kill Ring）光标之前的所有字符",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "删至行首" }, "en": { "action": "Kill to Start of Line", "short": "Kill Start", "note": "Cut everything before the cursor" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "剪切光标后至行尾内容",
+      "note": "删除并存入剪切环光标之后的所有字符",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "删至行尾" }, "en": { "action": "Kill to End of Line", "short": "Kill End", "note": "Cut everything after the cursor" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "向前剪切一个单词",
+      "note": "删除光标左侧的一个以空格分隔的单词",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "删前一词" }, "en": { "action": "Kill Previous Word", "short": "Kill Word", "note": "Cut the word before the cursor" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyD",
+      "action": "向后剪切一个单词",
+      "note": "删除光标右侧到词尾的字符",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "删后一词" }, "en": { "action": "Kill Next Word", "short": "Del Word", "note": "Cut from cursor to end of current word" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "粘贴剪切环内容 (Yank)",
+      "note": "在光标处粘贴最近一次 Ctrl+U/K/W 剪切的文本",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "粘贴" }, "en": { "action": "Yank Killed Text", "short": "Yank", "note": "Paste most recently killed text" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "交换光标前两个字符",
+      "note": "快速修正打字时顺序颠倒的两个相邻字母",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "换两字符" }, "en": { "action": "Transpose Characters", "short": "Swap Char", "note": "Swap the last two characters before cursor" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "撤销命令行编辑 (Ctrl+_)",
+      "note": "逐步撤销当前输入行的修改",
+      "category": "剪切与编辑",
+      "i18n": { "zh": { "short": "撤销编辑" }, "en": { "action": "Undo Edit", "short": "Undo", "note": "Incrementally undo line edits" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "反向增量搜索历史命令",
+      "note": "输入关键词实时匹配历史执行过的命令，再按 Ctrl+R 切换更早项",
+      "category": "历史与补全",
+      "i18n": { "zh": { "short": "搜历史" }, "en": { "action": "Reverse History Search", "short": "Rev Search", "note": "Search command history backward incrementally" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "上一条历史命令",
+      "note": "翻阅上一条执行过的命令（同 ArrowUp）",
+      "category": "历史与补全",
+      "i18n": { "zh": { "short": "上条命令" }, "en": { "action": "Previous Command", "short": "Prev Cmd", "note": "Fetch previous command from history" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "下一条历史命令",
+      "note": "翻阅下一条执行过的命令（同 ArrowDown）",
+      "category": "历史与补全",
+      "i18n": { "zh": { "short": "下条命令" }, "en": { "action": "Next Command", "short": "Next Cmd", "note": "Fetch next command from history" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Period",
+      "action": "插入上一条命令的最后参数",
+      "note": "快速复用上一条命令末尾的文件路径或参数",
+      "category": "历史与补全",
+      "i18n": { "zh": { "short": "上条末参" }, "en": { "action": "Insert Last Argument", "short": "Last Arg", "note": "Insert last argument of previous command" } }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全命令或路径",
+      "note": "补全命令、文件名或目录；连按两次列出全部候选项",
+      "category": "历史与补全",
+      "i18n": { "zh": { "short": "自动补全" }, "en": { "action": "Autocomplete", "short": "Complete", "note": "Complete command or file path" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "清屏 (Clear)",
+      "note": "清空终端可见区域并保留当前输入行",
+      "category": "进程与终端",
+      "i18n": { "zh": { "short": "清屏" }, "en": { "action": "Clear Screen", "short": "Clear", "note": "Clear terminal screen keeping current line" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "中断当前前台进程 (SIGINT)",
+      "note": "向正在运行的命令发送中断信号或取消当前输入行",
+      "category": "进程与终端",
+      "i18n": { "zh": { "short": "中断进程" }, "en": { "action": "Interrupt Process (SIGINT)", "short": "Interrupt", "note": "Terminate current running command" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "挂起当前前台进程 (SIGTSTP)",
+      "note": "暂停任务并退回 Shell，可用 fg/bg 恢复运行",
+      "category": "进程与终端",
+      "i18n": { "zh": { "short": "挂起进程" }, "en": { "action": "Suspend Process (SIGTSTP)", "short": "Suspend", "note": "Pause foreground job into background" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "发送 EOF / 退出 Shell",
+      "note": "行内有字符时向右删除一个字符，空行时关闭当前 Shell 会话",
+      "category": "进程与终端",
+      "i18n": { "zh": { "short": "退出/删字" }, "en": { "action": "EOF / Exit Shell", "short": "Exit/EOF", "note": "Delete char forward or exit empty shell" } }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "bash-readline",
+    "appId": "bash-readline",
+    "appVersion": "Bash 5.x / Zsh",
+    "name": "Linux Bash / Readline 默认键位",
+    "nameEn": "GNU Bash / Readline Default",
+    "category": "dev",
+    "categoryTags": ["dev"],
+    "homepage": "https://www.gnu.org/software/bash/manual/",
+    "aliases": ["Bash", "Shell", "Zsh", "Readline"],
+    "tags": ["命令行", "终端", "Linux", "Shell"],
+    "tagsEn": ["CLI", "Terminal", "Linux", "Shell"],
+    "platforms": ["linux", "mac", "win"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 GNU Bash Reference Manual《Command Line Editing (Readline Emacs Mode)》（https://www.gnu.org/software/bash/manual/）整理。",
+    "sourceNoteEn": "Compiled from official GNU Bash Reference Manual 'Command Line Editing (Readline Emacs Mode)' (https://www.gnu.org/software/bash/manual/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

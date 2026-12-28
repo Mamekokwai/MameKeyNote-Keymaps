@@ -1,0 +1,557 @@
+{
+  "version": 1,
+  "app": "Total Commander",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "核心文件操作": "#2563eb",
+    "压缩与搜索": "#7c3aed",
+    "面板与标签": "#0d9488",
+    "视图与排序": "#059669",
+    "选择与批处理": "#ea580c"
+  },
+  "categoryLabels": {
+    "核心文件操作": {
+      "zh": "核心文件操作",
+      "en": "File Operations"
+    },
+    "压缩与搜索": {
+      "zh": "压缩与搜索",
+      "en": "Archive & Search"
+    },
+    "面板与标签": {
+      "zh": "面板与标签",
+      "en": "Panels & Tabs"
+    },
+    "视图与排序": {
+      "zh": "视图与排序",
+      "en": "View & Sort"
+    },
+    "选择与批处理": {
+      "zh": "选择与批处理",
+      "en": "Select & Batch"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "内置查看器浏览文件 (Lister)",
+      "note": "用内置 Lister 快速查看选中文件内容",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "查看文件"
+        },
+        "en": {
+          "action": "View File (Lister)",
+          "short": "View",
+          "note": "View selected file in built-in Lister"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "编辑选中文件",
+      "note": "调用外部配置编辑器打开选中文件",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "编辑文件"
+        },
+        "en": {
+          "action": "Edit File",
+          "short": "Edit",
+          "note": "Open selected file in configured editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "复制到另一面板",
+      "note": "将选中的文件或目录复制到对侧目标面板",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "复制到"
+        },
+        "en": {
+          "action": "Copy Files",
+          "short": "Copy",
+          "note": "Copy selected files to the opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "移动或原地重命名",
+      "note": "将选中文件移动到对侧面板（Shift+F6 为原地重命名）",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "移动重命"
+        },
+        "en": {
+          "action": "Move / Rename",
+          "short": "Move",
+          "note": "Move selected files to the opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F6",
+      "action": "原地重命名文件",
+      "note": "直接在当前目录内重命名光标所在文件或文件夹",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename in Place",
+          "short": "Rename",
+          "note": "Rename file in the same directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "新建文件夹",
+      "note": "在当前面板目录中创建新子文件夹",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "新建目录"
+        },
+        "en": {
+          "action": "Create Directory",
+          "short": "New Dir",
+          "note": "Create a new folder in current directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "删除选中项",
+      "note": "删除选中的文件或文件夹（同 Delete 键）",
+      "category": "核心文件操作",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Files",
+          "short": "Delete",
+          "note": "Delete selected files or folders"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F5",
+      "action": "打包压缩选中文件",
+      "note": "将选中项压缩为 ZIP/RAR/7Z 等归档文件",
+      "category": "压缩与搜索",
+      "i18n": {
+        "zh": {
+          "short": "打包压缩"
+        },
+        "en": {
+          "action": "Pack Files",
+          "short": "Pack",
+          "note": "Pack selected files into an archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F9",
+      "action": "解压当前压缩包",
+      "note": "将选中的压缩包解压到目标面板路径",
+      "category": "压缩与搜索",
+      "i18n": {
+        "zh": {
+          "short": "解压文件"
+        },
+        "en": {
+          "action": "Unpack Archive",
+          "short": "Unpack",
+          "note": "Extract selected archive files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F7",
+      "action": "搜索文件 (Find Files)",
+      "note": "打开多条件文件名称与正文内容搜索对话框",
+      "category": "压缩与搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索文件"
+        },
+        "en": {
+          "action": "Find Files",
+          "short": "Find",
+          "note": "Open Total Commander file search dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "批量重命名工具 (Multi-Rename)",
+      "note": "对选中的多个文件执行正则与序号批量重命名",
+      "category": "选择与批处理",
+      "i18n": {
+        "zh": {
+          "short": "批量重命"
+        },
+        "en": {
+          "action": "Multi-Rename Tool",
+          "short": "Multi-Ren",
+          "note": "Open batch Multi-Rename Tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "选中并下移光标",
+      "note": "切换当前项的选中状态并移动到下一行（亦支持 Space）",
+      "category": "选择与批处理",
+      "i18n": {
+        "zh": {
+          "short": "标记选中"
+        },
+        "en": {
+          "action": "Select File & Move Down",
+          "short": "Select",
+          "note": "Toggle selection and move to next item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选当前列表",
+      "note": "选中当前面板内的全部文件与文件夹",
+      "category": "选择与批处理",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items in active panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换左右面板焦点",
+      "note": "在左面板与右面板之间切换活动焦点",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "切面板"
+        },
+        "en": {
+          "action": "Switch Active Panel",
+          "short": "Switch",
+          "note": "Switch focus between left and right panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "互换左右面板",
+      "note": "交换左右两个面板的当前目录与状态",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "互换面板"
+        },
+        "en": {
+          "action": "Swap Panels",
+          "short": "Swap",
+          "note": "Swap left and right file panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建文件夹标签页",
+      "note": "在当前面板中以当前路径新建一个标签页",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "Open New Folder Tab",
+          "short": "New Tab",
+          "note": "Open a new folder tab in active panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭活动面板的当前文件夹标签页",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Close the active folder tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "常用文件夹列表 (Directory Hotlist)",
+      "note": "弹出自定义收藏目录菜单一键直达",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "常用目录"
+        },
+        "en": {
+          "action": "Directory Hotlist",
+          "short": "Hotlist",
+          "note": "Open bookmarked Directory Hotlist menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F1",
+      "action": "切换左侧面板驱动器",
+      "note": "弹出左侧面板磁盘驱动器下拉菜单",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "左盘符"
+        },
+        "en": {
+          "action": "Change Left Drive",
+          "short": "Left Drv",
+          "note": "Select drive for left panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F2",
+      "action": "切换右侧面板驱动器",
+      "note": "弹出右侧面板磁盘驱动器下拉菜单",
+      "category": "面板与标签",
+      "i18n": {
+        "zh": {
+          "short": "右盘符"
+        },
+        "en": {
+          "action": "Change Right Drive",
+          "short": "Right Drv",
+          "note": "Select drive for right panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "快速查看面板 (Quick View)",
+      "note": "在对侧面板实时预览当前光标所在文件内容",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "快速预览"
+        },
+        "en": {
+          "action": "Quick View Panel",
+          "short": "Quick View",
+          "note": "Preview file contents in the opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "展开所有子目录文件 (Branch View)",
+      "note": "扁平化列出当前目录及其全部子目录中的所有文件",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "分支视图"
+        },
+        "en": {
+          "action": "Branch View (All Subdirs)",
+          "short": "Branch",
+          "note": "Show all files in current dir and subdirs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "按名称排序",
+      "note": "按文件名称对当前面板排序",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "按名排序"
+        },
+        "en": {
+          "action": "Sort by Name",
+          "short": "By Name",
+          "note": "Sort active panel by file name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "按扩展名排序",
+      "note": "按文件扩展名对当前面板排序",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "按扩展名"
+        },
+        "en": {
+          "action": "Sort by Extension",
+          "short": "By Ext",
+          "note": "Sort active panel by extension"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "按时间排序",
+      "note": "按修改日期时间对当前面板排序",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "按时间"
+        },
+        "en": {
+          "action": "Sort by Date/Time",
+          "short": "By Date",
+          "note": "Sort active panel by timestamp"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F6",
+      "action": "按大小排序",
+      "note": "按文件体积大小对当前面板排序",
+      "category": "视图与排序",
+      "i18n": {
+        "zh": {
+          "short": "按大小"
+        },
+        "en": {
+          "action": "Sort by Size",
+          "short": "By Size",
+          "note": "Sort active panel by file size"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "total-commander",
+    "appId": "total-commander",
+    "appVersion": "11.x",
+    "name": "Total Commander 默认键位",
+    "nameEn": "Total Commander Default",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://www.ghisler.com/",
+    "aliases": [
+      "TC"
+    ],
+    "tags": [
+      "文件管理",
+      "双面板",
+      "批量重命名",
+      "效率工具"
+    ],
+    "tagsEn": [
+      "File Manager",
+      "Dual Pane",
+      "Batch Rename",
+      "Utilities"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Ghisler 官方 Total Commander 11.x 帮助文档《Keyboard Layout》章节整理；官方网站 https://www.ghisler.com/。",
+    "sourceNoteEn": "Compiled from official Ghisler Total Commander 11.x help documentation 'Keyboard Layout'; official site https://www.ghisler.com/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

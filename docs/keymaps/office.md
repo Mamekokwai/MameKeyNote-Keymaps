@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **81** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **88** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -11,6 +11,7 @@
 | [Airtable 多维表格默认键位](../../keymaps/office/airtable.json) | Web / Desktop | [`keymaps/office/airtable.json`](../../keymaps/office/airtable.json) | 官方默认 |
 | [Airtable Auto 键位](../../keymaps/office/airtable-automations.json) | Web | [`keymaps/office/airtable-automations.json`](../../keymaps/office/airtable-automations.json) | 官方默认 |
 | [Airtable UI 键位](../../keymaps/office/airtable-interfaces.json) | Web | [`keymaps/office/airtable-interfaces.json`](../../keymaps/office/airtable-interfaces.json) | 官方默认 |
+| [Airtable Sync 键位](../../keymaps/office/airtable-sync.json) | Web | [`keymaps/office/airtable-sync.json`](../../keymaps/office/airtable-sync.json) | 官方默认 |
 | [Apple 日历默认键位](../../keymaps/office/apple-calendar.json) | macOS 15+ | [`keymaps/office/apple-calendar.json`](../../keymaps/office/apple-calendar.json) | 官方默认 |
 | [Apple 邮件默认键位](../../keymaps/office/apple-mail.json) | macOS 15+ | [`keymaps/office/apple-mail.json`](../../keymaps/office/apple-mail.json) | 官方默认 |
 | [Numbers 进阶 键位](../../keymaps/office/apple-numbers-advanced.json) | 14.x | [`keymaps/office/apple-numbers-advanced.json`](../../keymaps/office/apple-numbers-advanced.json) | 官方默认 |
@@ -25,8 +26,10 @@
 | [钉钉文档 键位](../../keymaps/office/dingtalk-docs.json) | 7.x | [`keymaps/office/dingtalk-docs.json`](../../keymaps/office/dingtalk-docs.json) | 官方默认 |
 | [Microsoft Excel](../../keymaps/office/excel.json) | 365 | [`keymaps/office/excel.json`](../../keymaps/office/excel.json) | 官方默认 |
 | [Excel Copilot 键位](../../keymaps/office/excel-copilot.json) | 365 | [`keymaps/office/excel-copilot.json`](../../keymaps/office/excel-copilot.json) | 官方默认 |
+| [Excel LAMBDA 键位](../../keymaps/office/excel-lambda.json) | 365 | [`keymaps/office/excel-lambda.json`](../../keymaps/office/excel-lambda.json) | 官方默认 |
 | [Power Query 键位](../../keymaps/office/excel-powerquery.json) | 365 | [`keymaps/office/excel-powerquery.json`](../../keymaps/office/excel-powerquery.json) | 官方默认 |
 | [Fantastical 日历默认键位](../../keymaps/office/fantastical.json) | 4.x | [`keymaps/office/fantastical.json`](../../keymaps/office/fantastical.json) | 官方默认 |
+| [飞书多维表格 键位](../../keymaps/office/feishu-bitable.json) | 7.x | [`keymaps/office/feishu-bitable.json`](../../keymaps/office/feishu-bitable.json) | 官方默认 |
 | [飞书文档 键位](../../keymaps/office/feishu-docs-suite.json) | 7.x | [`keymaps/office/feishu-docs-suite.json`](../../keymaps/office/feishu-docs-suite.json) | 官方默认 |
 | [Foxit 批注 键位](../../keymaps/office/foxit-annotations.json) | 2024+ | [`keymaps/office/foxit-annotations.json`](../../keymaps/office/foxit-annotations.json) | 官方默认 |
 | [福昕 PDF 阅读器默认键位](../../keymaps/office/foxit-pdf-reader.json) | 2024 / 2025 | [`keymaps/office/foxit-pdf-reader.json`](../../keymaps/office/foxit-pdf-reader.json) | 官方默认 |
@@ -37,6 +40,7 @@
 | [Google Keep 键位](../../keymaps/office/google-keep.json) | Web | [`keymaps/office/google-keep.json`](../../keymaps/office/google-keep.json) | 官方默认 |
 | [Google Sheets 默认键位](../../keymaps/office/google-sheets.json) | Web | [`keymaps/office/google-sheets.json`](../../keymaps/office/google-sheets.json) | 官方默认 |
 | [Apps Script 键位](../../keymaps/office/google-sheets-appscript.json) | Web | [`keymaps/office/google-sheets-appscript.json`](../../keymaps/office/google-sheets-appscript.json) | 官方默认 |
+| [Sheets Pivot 键位](../../keymaps/office/google-sheets-pivot.json) | Web | [`keymaps/office/google-sheets-pivot.json`](../../keymaps/office/google-sheets-pivot.json) | 官方默认 |
 | [Google Slides 默认键位](../../keymaps/office/google-slides.json) | Web | [`keymaps/office/google-slides.json`](../../keymaps/office/google-slides.json) | 官方默认 |
 | [Jira 默认键位](../../keymaps/office/jira.json) | Cloud / Data Center | [`keymaps/office/jira.json`](../../keymaps/office/jira.json) | 官方默认 |
 | [Jira Boards 键位](../../keymaps/office/jira-boards.json) | Web | [`keymaps/office/jira-boards.json`](../../keymaps/office/jira-boards.json) | 官方默认 |
@@ -55,6 +59,7 @@
 | [Notion DB 键位](../../keymaps/office/notion-database.json) | 2.x | [`keymaps/office/notion-database.json`](../../keymaps/office/notion-database.json) | 官方默认 |
 | [Notion 导航 键位](../../keymaps/office/notion-desktop-enhancer.json) | Web | [`keymaps/office/notion-desktop-enhancer.json`](../../keymaps/office/notion-desktop-enhancer.json) | 官方默认 |
 | [Notion Mail 键位](../../keymaps/office/notion-mail.json) | 1.x | [`keymaps/office/notion-mail.json`](../../keymaps/office/notion-mail.json) | 官方默认 |
+| [Notion Subpages 键位](../../keymaps/office/notion-subpages.json) | 2.x | [`keymaps/office/notion-subpages.json`](../../keymaps/office/notion-subpages.json) | 官方默认 |
 | [Apple Numbers](../../keymaps/office/numbers.json) | 14.x | [`keymaps/office/numbers.json`](../../keymaps/office/numbers.json) | 官方默认 |
 | [Publish 键位](../../keymaps/office/obsidian-publish.json) | 1.9+ | [`keymaps/office/obsidian-publish.json`](../../keymaps/office/obsidian-publish.json) | 官方默认 |
 | [Okular 多格式阅读器默认键位](../../keymaps/office/okular.json) | 24.x | [`keymaps/office/okular.json`](../../keymaps/office/okular.json) | 官方默认 |
@@ -66,6 +71,7 @@
 | [Microsoft PowerPoint 默认键位](../../keymaps/office/powerpoint.json) | Microsoft 365 / 2024 | [`keymaps/office/powerpoint.json`](../../keymaps/office/powerpoint.json) | 官方默认 |
 | [PPT Copilot 键位](../../keymaps/office/powerpoint-copilot.json) | 365 | [`keymaps/office/powerpoint-copilot.json`](../../keymaps/office/powerpoint-copilot.json) | 官方默认 |
 | [PowerPoint Morph 键位](../../keymaps/office/powerpoint-morph.json) | 365 | [`keymaps/office/powerpoint-morph.json`](../../keymaps/office/powerpoint-morph.json) | 官方默认 |
+| [Slide Zoom 键位](../../keymaps/office/powerpoint-slide-zoom.json) | 365 | [`keymaps/office/powerpoint-slide-zoom.json`](../../keymaps/office/powerpoint-slide-zoom.json) | 官方默认 |
 | [石墨文档 默认键位](../../keymaps/office/shimo-docs.json) | Desktop / Web | [`keymaps/office/shimo-docs.json`](../../keymaps/office/shimo-docs.json) | 官方默认 |
 | [Spark Mail 邮件默认键位](../../keymaps/office/spark-mail.json) | 3.x | [`keymaps/office/spark-mail.json`](../../keymaps/office/spark-mail.json) | 官方默认 |
 | [SumatraPDF 默认键位](../../keymaps/office/sumatra-pdf.json) | 3.5.x | [`keymaps/office/sumatra-pdf.json`](../../keymaps/office/sumatra-pdf.json) | 官方默认 |
@@ -80,6 +86,7 @@
 | [Typst 键位](../../keymaps/office/typst-editor.json) | 0.12+ | [`keymaps/office/typst-editor.json`](../../keymaps/office/typst-editor.json) | 官方默认 |
 | [Microsoft Word 默认键位](../../keymaps/office/word.json) | Microsoft 365 / 2024 | [`keymaps/office/word.json`](../../keymaps/office/word.json) | 官方默认 |
 | [Word Copilot 键位](../../keymaps/office/word-copilot.json) | 365 | [`keymaps/office/word-copilot.json`](../../keymaps/office/word-copilot.json) | 官方默认 |
+| [Word Mail Merge 键位](../../keymaps/office/word-mail-merge.json) | 365 | [`keymaps/office/word-mail-merge.json`](../../keymaps/office/word-mail-merge.json) | 官方默认 |
 | [Word Styles 键位](../../keymaps/office/word-styles.json) | 365 | [`keymaps/office/word-styles.json`](../../keymaps/office/word-styles.json) | 官方默认 |
 | [WPS AI 键位](../../keymaps/office/wps-ai.json) | 2025 | [`keymaps/office/wps-ai.json`](../../keymaps/office/wps-ai.json) | 官方默认 |
 | [WPS Office 默认键位](../../keymaps/office/wps-office.json) | 2024 / 12.x | [`keymaps/office/wps-office.json`](../../keymaps/office/wps-office.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 视频剪辑与后期 (video)
 
-共收录 **80** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **86** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -15,6 +15,7 @@
 | [AE 25 键位](../../keymaps/video/after-effects-25.json) | 25.x | [`keymaps/video/after-effects-25.json`](../../keymaps/video/after-effects-25.json) | 官方默认 |
 | [AE Expressions 键位](../../keymaps/video/after-effects-expressions.json) | 24/25 | [`keymaps/video/after-effects-expressions.json`](../../keymaps/video/after-effects-expressions.json) | 官方默认 |
 | [AE Mocha 键位](../../keymaps/video/after-effects-mocha.json) | 24/25 | [`keymaps/video/after-effects-mocha.json`](../../keymaps/video/after-effects-mocha.json) | 官方默认 |
+| [Roto Brush 键位](../../keymaps/video/after-effects-roto.json) | 25.x | [`keymaps/video/after-effects-roto.json`](../../keymaps/video/after-effects-roto.json) | 官方默认 |
 | [Apple Motion 默认键位](../../keymaps/video/apple-motion.json) | 5.8+ | [`keymaps/video/apple-motion.json`](../../keymaps/video/apple-motion.json) | 官方默认 |
 | [Avid Media Composer 默认键位](../../keymaps/video/avid-media-composer.json) | 2024.x | [`keymaps/video/avid-media-composer.json`](../../keymaps/video/avid-media-composer.json) | 官方默认 |
 | [Avid Sync 键位](../../keymaps/video/avid-pro-tools-sync.json) | 2024+ | [`keymaps/video/avid-pro-tools-sync.json`](../../keymaps/video/avid-pro-tools-sync.json) | 官方默认 |
@@ -22,15 +23,18 @@
 | [Camtasia 默认键位](../../keymaps/video/camtasia.json) | 2024 | [`keymaps/video/camtasia.json`](../../keymaps/video/camtasia.json) | 官方默认 |
 | [剪映专业版 / CapCut Desktop](../../keymaps/video/capcut.json) | 6.x | [`keymaps/video/capcut.json`](../../keymaps/video/capcut.json) | 官方默认 |
 | [CapCut Captions 键位](../../keymaps/video/capcut-captions.json) | 5.x | [`keymaps/video/capcut-captions.json`](../../keymaps/video/capcut-captions.json) | 官方默认 |
+| [CapCut Keyframes 键位](../../keymaps/video/capcut-keyframes.json) | 5.x | [`keymaps/video/capcut-keyframes.json`](../../keymaps/video/capcut-keyframes.json) | 官方默认 |
 | [CapCut AI 键位](../../keymaps/video/capcut-pro-ai.json) | 5.x | [`keymaps/video/capcut-pro-ai.json`](../../keymaps/video/capcut-pro-ai.json) | 官方默认 |
 | [Fairlight 键位](../../keymaps/video/davinci-fairlight.json) | 19/20 | [`keymaps/video/davinci-fairlight.json`](../../keymaps/video/davinci-fairlight.json) | 官方默认 |
 | [Fusion 键位](../../keymaps/video/davinci-fusion.json) | 19/20 | [`keymaps/video/davinci-fusion.json`](../../keymaps/video/davinci-fusion.json) | 官方默认 |
+| [DaVinci HDR 键位](../../keymaps/video/davinci-hdr.json) | 20.x | [`keymaps/video/davinci-hdr.json`](../../keymaps/video/davinci-hdr.json) | 官方默认 |
 | [DaVinci Resolve 19](../../keymaps/video/davinci-resolve.json) | 19 | [`keymaps/video/davinci-resolve.json`](../../keymaps/video/davinci-resolve.json) | 官方默认 |
 | [Resolve 20 键位](../../keymaps/video/davinci-resolve-20.json) | 20.x | [`keymaps/video/davinci-resolve-20.json`](../../keymaps/video/davinci-resolve-20.json) | 官方默认 |
 | [Descript 文本剪辑默认键位](../../keymaps/video/descript.json) | 2025+ | [`keymaps/video/descript.json`](../../keymaps/video/descript.json) | 官方默认 |
 | [ffplay 键位](../../keymaps/video/ffplay-gui.json) | 7.x | [`keymaps/video/ffplay-gui.json`](../../keymaps/video/ffplay-gui.json) | 官方默认 |
 | [万兴喵影 / Filmora 默认键位](../../keymaps/video/filmora.json) | 13 / 14 | [`keymaps/video/filmora.json`](../../keymaps/video/filmora.json) | 官方默认 |
 | [Final Cut 11 键位](../../keymaps/video/final-cut-11.json) | 11.x | [`keymaps/video/final-cut-11.json`](../../keymaps/video/final-cut-11.json) | 官方默认 |
+| [Multicam Angle 键位](../../keymaps/video/final-cut-multicam.json) | 11.x | [`keymaps/video/final-cut-multicam.json`](../../keymaps/video/final-cut-multicam.json) | 官方默认 |
 | [Final Cut Pro](../../keymaps/video/final-cut-pro.json) | 11.x | [`keymaps/video/final-cut-pro.json`](../../keymaps/video/final-cut-pro.json) | 官方默认 |
 | [Frame.io 键位](../../keymaps/video/frame-io.json) | 4.x | [`keymaps/video/frame-io.json`](../../keymaps/video/frame-io.json) | 官方默认 |
 | [Frame.io v4 键位](../../keymaps/video/frame-io-v4.json) | 4.x | [`keymaps/video/frame-io-v4.json`](../../keymaps/video/frame-io-v4.json) | 官方默认 |
@@ -58,6 +62,7 @@
 | [OBS Replay 键位](../../keymaps/video/obs-replay-buffer.json) | 31.x | [`keymaps/video/obs-replay-buffer.json`](../../keymaps/video/obs-replay-buffer.json) | 官方默认 |
 | [OBS Scenes 键位](../../keymaps/video/obs-scene-collections.json) | 31.x | [`keymaps/video/obs-scene-collections.json`](../../keymaps/video/obs-scene-collections.json) | 官方默认 |
 | [OBS Studio](../../keymaps/video/obs-studio.json) | 31.x | [`keymaps/video/obs-studio.json`](../../keymaps/video/obs-studio.json) | 官方默认 |
+| [OBS Virtual Cam 键位](../../keymaps/video/obs-virtual-cam.json) | 31.x | [`keymaps/video/obs-virtual-cam.json`](../../keymaps/video/obs-virtual-cam.json) | 官方默认 |
 | [Olive Video Editor 默认键位](../../keymaps/video/olive-editor.json) | 0.2 | [`keymaps/video/olive-editor.json`](../../keymaps/video/olive-editor.json) | 官方默认 |
 | [OpenShot 默认键位](../../keymaps/video/openshot.json) | 3.x | [`keymaps/video/openshot.json`](../../keymaps/video/openshot.json) | 官方默认 |
 | [OpenToonz 开源动画默认键位](../../keymaps/video/opentoonz.json) | 1.7+ | [`keymaps/video/opentoonz.json`](../../keymaps/video/opentoonz.json) | 官方默认 |
@@ -65,6 +70,7 @@
 | [Plex 桌面端默认键位](../../keymaps/video/plex.json) | 1.x | [`keymaps/video/plex.json`](../../keymaps/video/plex.json) | 官方默认 |
 | [PotPlayer](../../keymaps/video/potplayer.json) | 24.x | [`keymaps/video/potplayer.json`](../../keymaps/video/potplayer.json) | 官方默认 |
 | [Premiere Captions 键位](../../keymaps/video/premiere-captions.json) | 24/25 | [`keymaps/video/premiere-captions.json`](../../keymaps/video/premiere-captions.json) | 官方默认 |
+| [Lumetri Color 键位](../../keymaps/video/premiere-lumetri.json) | 25.x | [`keymaps/video/premiere-lumetri.json`](../../keymaps/video/premiere-lumetri.json) | 官方默认 |
 | [Premiere Pro 2022 默认键位](../../keymaps/video/premiere-pro-2022.json) | 2022 | [`keymaps/video/premiere-pro-2022.json`](../../keymaps/video/premiere-pro-2022.json) | 官方默认 |
 | [Premiere 25 键位](../../keymaps/video/premiere-pro-25.json) | 25.x | [`keymaps/video/premiere-pro-25.json`](../../keymaps/video/premiere-pro-25.json) | 官方默认 |
 | [Resolve Color 键位](../../keymaps/video/resolve-color.json) | 19/20 | [`keymaps/video/resolve-color.json`](../../keymaps/video/resolve-color.json) | 官方默认 |

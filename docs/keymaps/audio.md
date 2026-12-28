@@ -1,6 +1,6 @@
 # 音频编曲与宿主 (audio)
 
-共收录 **84** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **90** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | [Ableton Live 12](../../keymaps/audio/ableton-live.json) | 12 | [`keymaps/audio/ableton-live.json`](../../keymaps/audio/ableton-live.json) | 官方默认 |
 | [Max for Live 键位](../../keymaps/audio/ableton-max.json) | 12.x | [`keymaps/audio/ableton-max.json`](../../keymaps/audio/ableton-max.json) | 官方默认 |
+| [Ableton Racks 键位](../../keymaps/audio/ableton-racks.json) | 12.x | [`keymaps/audio/ableton-racks.json`](../../keymaps/audio/ableton-racks.json) | 官方默认 |
 | [Adobe Audition](../../keymaps/audio/adobe-audition.json) | 2024 | [`keymaps/audio/adobe-audition.json`](../../keymaps/audio/adobe-audition.json) | 官方默认 |
 | [AIMP 音频播放器默认键位](../../keymaps/audio/aimp.json) | 5.x | [`keymaps/audio/aimp.json`](../../keymaps/audio/aimp.json) | 官方默认 |
 | [MPC Software 键位](../../keymaps/audio/akai-mpc.json) | 3.x | [`keymaps/audio/akai-mpc.json`](../../keymaps/audio/akai-mpc.json) | 官方默认 |
@@ -23,6 +24,7 @@
 | [Cakewalk Sonar 默认键位](../../keymaps/audio/cakewalk-sonar.json) | 2024+ | [`keymaps/audio/cakewalk-sonar.json`](../../keymaps/audio/cakewalk-sonar.json) | 官方默认 |
 | [Capstan 键位](../../keymaps/audio/celemony-capstan.json) | 1.x | [`keymaps/audio/celemony-capstan.json`](../../keymaps/audio/celemony-capstan.json) | 官方默认 |
 | [Steinberg Cubase](../../keymaps/audio/cubase.json) | 14 | [`keymaps/audio/cubase.json`](../../keymaps/audio/cubase.json) | 官方默认 |
+| [Control Room 键位](../../keymaps/audio/cubase-control-room.json) | 14.x | [`keymaps/audio/cubase-control-room.json`](../../keymaps/audio/cubase-control-room.json) | 官方默认 |
 | [Cubase Logical 键位](../../keymaps/audio/cubase-logical.json) | 13/14 | [`keymaps/audio/cubase-logical.json`](../../keymaps/audio/cubase-logical.json) | 官方默认 |
 | [Decent Sampler 键位](../../keymaps/audio/decent-sampler.json) | 1.x | [`keymaps/audio/decent-sampler.json`](../../keymaps/audio/decent-sampler.json) | 官方默认 |
 | [MOTU Digital Performer 默认键位](../../keymaps/audio/digital-performer.json) | 11.x | [`keymaps/audio/digital-performer.json`](../../keymaps/audio/digital-performer.json) | 官方默认 |
@@ -46,6 +48,7 @@
 | [LMMS 开源编曲默认键位](../../keymaps/audio/lmms.json) | 1.2 / 1.3 | [`keymaps/audio/lmms.json`](../../keymaps/audio/lmms.json) | 官方默认 |
 | [Logic Articulations 键位](../../keymaps/audio/logic-articulations.json) | 11.x | [`keymaps/audio/logic-articulations.json`](../../keymaps/audio/logic-articulations.json) | 官方默认 |
 | [Logic Pro](../../keymaps/audio/logic-pro.json) | 11.x | [`keymaps/audio/logic-pro.json`](../../keymaps/audio/logic-pro.json) | 官方默认 |
+| [Smart Tempo 键位](../../keymaps/audio/logic-smart-tempo.json) | 11.x | [`keymaps/audio/logic-smart-tempo.json`](../../keymaps/audio/logic-smart-tempo.json) | 官方默认 |
 | [Celemony Melodyne 默认键位](../../keymaps/audio/melodyne.json) | 5.x | [`keymaps/audio/melodyne.json`](../../keymaps/audio/melodyne.json) | 官方默认 |
 | [Mixxx 开源 DJ 默认键位](../../keymaps/audio/mixxx.json) | 2.4 / 2.5 | [`keymaps/audio/mixxx.json`](../../keymaps/audio/mixxx.json) | 官方默认 |
 | [Mixxx Pro 键位](../../keymaps/audio/mixxx-dj.json) | 2.5 | [`keymaps/audio/mixxx-dj.json`](../../keymaps/audio/mixxx-dj.json) | 官方默认 |
@@ -58,8 +61,10 @@
 | [Steinberg Nuendo 默认键位](../../keymaps/audio/nuendo.json) | 13 / 14 | [`keymaps/audio/nuendo.json`](../../keymaps/audio/nuendo.json) | 官方默认 |
 | [ocenaudio 音频编辑默认键位](../../keymaps/audio/ocenaudio.json) | 3.14+ | [`keymaps/audio/ocenaudio.json`](../../keymaps/audio/ocenaudio.json) | 官方默认 |
 | [Avid Pro Tools](../../keymaps/audio/pro-tools.json) | 2024 | [`keymaps/audio/pro-tools.json`](../../keymaps/audio/pro-tools.json) | 官方默认 |
+| [Clip Gain 键位](../../keymaps/audio/pro-tools-clip-gain.json) | 2024+ | [`keymaps/audio/pro-tools-clip-gain.json`](../../keymaps/audio/pro-tools-clip-gain.json) | 官方默认 |
 | [Pro Tools Playlists 键位](../../keymaps/audio/pro-tools-playlists.json) | 2024+ | [`keymaps/audio/pro-tools-playlists.json`](../../keymaps/audio/pro-tools-playlists.json) | 官方默认 |
 | [REAPER](../../keymaps/audio/reaper.json) | 7.x | [`keymaps/audio/reaper.json`](../../keymaps/audio/reaper.json) | 官方默认 |
+| [REAPER FX Chains 键位](../../keymaps/audio/reaper-fx-chains.json) | 7.x | [`keymaps/audio/reaper-fx-chains.json`](../../keymaps/audio/reaper-fx-chains.json) | 官方默认 |
 | [REAPER SWS 键位](../../keymaps/audio/reaper-sws.json) | 7.x | [`keymaps/audio/reaper-sws.json`](../../keymaps/audio/reaper-sws.json) | 官方默认 |
 | [Reason Studios 默认键位](../../keymaps/audio/reason.json) | 13.x | [`keymaps/audio/reason.json`](../../keymaps/audio/reason.json) | 官方默认 |
 | [Reason Combinator 键位](../../keymaps/audio/reason-combinator.json) | 13.x | [`keymaps/audio/reason-combinator.json`](../../keymaps/audio/reason-combinator.json) | 官方默认 |
@@ -77,6 +82,7 @@
 | [Spotify 桌面端默认键位](../../keymaps/audio/spotify.json) | Desktop 1.2x | [`keymaps/audio/spotify.json`](../../keymaps/audio/spotify.json) | 官方默认 |
 | [Studio One](../../keymaps/audio/studio-one.json) | 7 | [`keymaps/audio/studio-one.json`](../../keymaps/audio/studio-one.json) | 官方默认 |
 | [Studio One Macros 键位](../../keymaps/audio/studio-one-macros.json) | 7.x | [`keymaps/audio/studio-one-macros.json`](../../keymaps/audio/studio-one-macros.json) | 官方默认 |
+| [Show Page 键位](../../keymaps/audio/studio-one-show-page.json) | 7.x | [`keymaps/audio/studio-one-show-page.json`](../../keymaps/audio/studio-one-show-page.json) | 官方默认 |
 | [Surge XT 键位](../../keymaps/audio/surge-xt.json) | 1.3+ | [`keymaps/audio/surge-xt.json`](../../keymaps/audio/surge-xt.json) | 官方默认 |
 | [Synthesizer V 键位](../../keymaps/audio/synthesizer-v.json) | 2.x | [`keymaps/audio/synthesizer-v.json`](../../keymaps/audio/synthesizer-v.json) | 官方默认 |
 | [Tracktion Waveform 默认键位](../../keymaps/audio/tracktion-waveform.json) | 13 | [`keymaps/audio/tracktion-waveform.json`](../../keymaps/audio/tracktion-waveform.json) | 官方默认 |

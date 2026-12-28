@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **100** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **140** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -8,10 +8,14 @@
 | --- | --- | --- | --- |
 | [1Password 8 默认键位](../../keymaps/other/1password.json) | 8.x | [`keymaps/other/1password.json`](../../keymaps/other/1password.json) | 官方默认 |
 | [7-Zip 25.01 默认键位](../../keymaps/other/7-zip.json) | 25.01 | [`keymaps/other/7-zip.json`](../../keymaps/other/7-zip.json) | 官方默认 |
+| [7zip-zs 键位](../../keymaps/other/7zip-zs.json) | OSS | [`keymaps/other/7zip-zs.json`](../../keymaps/other/7zip-zs.json) | 官方默认 |
 | [Alfred 5 默认键位](../../keymaps/other/alfred.json) | 5.x | [`keymaps/other/alfred.json`](../../keymaps/other/alfred.json) | 官方默认 |
 | [Alfred AI 键位](../../keymaps/other/alfred-ai.json) | 5.x | [`keymaps/other/alfred-ai.json`](../../keymaps/other/alfred-ai.json) | 官方默认 |
 | [Alfred Workflows 键位](../../keymaps/other/alfred-workflows.json) | 5.x | [`keymaps/other/alfred-workflows.json`](../../keymaps/other/alfred-workflows.json) | 官方默认 |
 | [Arc 浏览器默认键位](../../keymaps/other/arc-browser.json) | 1.x | [`keymaps/other/arc-browser.json`](../../keymaps/other/arc-browser.json) | 官方默认 |
+| [aria2 键位](../../keymaps/other/aria2.json) | OSS | [`keymaps/other/aria2.json`](../../keymaps/other/aria2.json) | 官方默认 |
+| [ark 键位](../../keymaps/other/ark.json) | OSS | [`keymaps/other/ark.json`](../../keymaps/other/ark.json) | 官方默认 |
+| [axel 键位](../../keymaps/other/axel.json) | OSS | [`keymaps/other/axel.json`](../../keymaps/other/axel.json) | 官方默认 |
 | [百度网盘 默认键位](../../keymaps/other/baidu-netdisk.json) | 8.5.5.103 | [`keymaps/other/baidu-netdisk.json`](../../keymaps/other/baidu-netdisk.json) | 官方默认 |
 | [balenaEtcher 键位](../../keymaps/other/balena-etcher.json) | 1.19+ | [`keymaps/other/balena-etcher.json`](../../keymaps/other/balena-etcher.json) | 官方默认 |
 | [Bandizip 键位](../../keymaps/other/bandizip.json) | 7.x | [`keymaps/other/bandizip.json`](../../keymaps/other/bandizip.json) | 官方默认 |
@@ -19,24 +23,34 @@
 | [哔哩哔哩直播姬 默认键位](../../keymaps/other/bilibili-live-studio.json) | 7.54.0.10521 | [`keymaps/other/bilibili-live-studio.json`](../../keymaps/other/bilibili-live-studio.json) | 官方默认 |
 | [Bitwarden 默认键位](../../keymaps/other/bitwarden.json) | 2024 / 2025 | [`keymaps/other/bitwarden.json`](../../keymaps/other/bitwarden.json) | 官方默认 |
 | [Bitwarden CLI 键位](../../keymaps/other/bitwarden-cli.json) | 2025 | [`keymaps/other/bitwarden-cli.json`](../../keymaps/other/bitwarden-cli.json) | 官方默认 |
+| [bleachbit 键位](../../keymaps/other/bleachbit.json) | OSS | [`keymaps/other/bleachbit.json`](../../keymaps/other/bleachbit.json) | 官方默认 |
 | [BorgBackup 键位](../../keymaps/other/borgbackup.json) | 1.4+ | [`keymaps/other/borgbackup.json`](../../keymaps/other/borgbackup.json) | 官方默认 |
 | [Brave 浏览器默认键位](../../keymaps/other/brave.json) | 1.7x | [`keymaps/other/brave.json`](../../keymaps/other/brave.json) | 官方默认 |
 | [Caesium Image Compressor 2.8.5 默认键位](../../keymaps/other/caesium-image-compressor.json) | 2.8.5 | [`keymaps/other/caesium-image-compressor.json`](../../keymaps/other/caesium-image-compressor.json) | 官方默认 |
 | [Google Chrome](../../keymaps/other/chrome.json) | 13x | [`keymaps/other/chrome.json`](../../keymaps/other/chrome.json) | 官方默认 |
 | [Clash Verge Rev 社区推荐键位](../../keymaps/other/clash-verge.json) | 2.6.0 | [`keymaps/other/clash-verge.json`](../../keymaps/other/clash-verge.json) | 社区推荐 |
 | [cloudflared 社区推荐键位](../../keymaps/other/cloudflared.json) | 2026.12.0 | [`keymaps/other/cloudflared.json`](../../keymaps/other/cloudflared.json) | 社区推荐 |
+| [ddrescue 键位](../../keymaps/other/ddrescue.json) | OSS | [`keymaps/other/ddrescue.json`](../../keymaps/other/ddrescue.json) | 官方默认 |
 | [钉钉桌面端 默认键位](../../keymaps/other/dingtalk.json) | 7.x | [`keymaps/other/dingtalk.json`](../../keymaps/other/dingtalk.json) | 官方默认 |
 | [Directory Opus 默认键位](../../keymaps/other/directory-opus.json) | 13.x | [`keymaps/other/directory-opus.json`](../../keymaps/other/directory-opus.json) | 官方默认 |
 | [Discord](../../keymaps/other/discord.json) | Desktop | [`keymaps/other/discord.json`](../../keymaps/other/discord.json) | 官方默认 |
+| [dolphin 键位](../../keymaps/other/dolphin.json) | OSS | [`keymaps/other/dolphin.json`](../../keymaps/other/dolphin.json) | 官方默认 |
 | [Double Commander 双栏文件默认键位](../../keymaps/other/double-commander.json) | 1.1+ | [`keymaps/other/double-commander.json`](../../keymaps/other/double-commander.json) | 官方默认 |
+| [doublecmd 键位](../../keymaps/other/doublecmd.json) | OSS | [`keymaps/other/doublecmd.json`](../../keymaps/other/doublecmd.json) | 官方默认 |
+| [duplicati 键位](../../keymaps/other/duplicati.json) | OSS | [`keymaps/other/duplicati.json`](../../keymaps/other/duplicati.json) | 官方默认 |
 | [EasyKiConverter 默认键位](../../keymaps/other/easyki-converter.json) | 3.1.13 | [`keymaps/other/easyki-converter.json`](../../keymaps/other/easyki-converter.json) | 官方默认 |
+| [etcher-cli 键位](../../keymaps/other/etcher-cli.json) | OSS | [`keymaps/other/etcher-cli.json`](../../keymaps/other/etcher-cli.json) | 官方默认 |
 | [Everything 默认键位](../../keymaps/other/everything.json) | 1.4.1 | [`keymaps/other/everything.json`](../../keymaps/other/everything.json) | 官方默认 |
 | [Everything CLI 键位](../../keymaps/other/everything-es.json) | 1.5+ | [`keymaps/other/everything-es.json`](../../keymaps/other/everything-es.json) | 官方默认 |
+| [fdm-oss 键位](../../keymaps/other/fdm-oss.json) | OSS | [`keymaps/other/fdm-oss.json`](../../keymaps/other/fdm-oss.json) | 官方默认 |
 | [飞书客户端 默认键位](../../keymaps/other/feishu.json) | 7.x | [`keymaps/other/feishu.json`](../../keymaps/other/feishu.json) | 官方默认 |
+| [file-roller 键位](../../keymaps/other/file-roller.json) | OSS | [`keymaps/other/file-roller.json`](../../keymaps/other/file-roller.json) | 官方默认 |
 | [FileZilla FTP/SFTP 默认键位](../../keymaps/other/filezilla.json) | 3.67+ | [`keymaps/other/filezilla.json`](../../keymaps/other/filezilla.json) | 官方默认 |
 | [Mozilla Firefox](../../keymaps/other/firefox.json) | 13x | [`keymaps/other/firefox.json`](../../keymaps/other/firefox.json) | 官方默认 |
 | [Flameshot 键位](../../keymaps/other/flameshot.json) | 12.x | [`keymaps/other/flameshot.json`](../../keymaps/other/flameshot.json) | 官方默认 |
 | [Foliate 键位](../../keymaps/other/foliate.json) | 3.x | [`keymaps/other/foliate.json`](../../keymaps/other/foliate.json) | 官方默认 |
+| [gallery-dl 键位](../../keymaps/other/gallery-dl.json) | OSS | [`keymaps/other/gallery-dl.json`](../../keymaps/other/gallery-dl.json) | 官方默认 |
+| [gparted 键位](../../keymaps/other/gparted.json) | OSS | [`keymaps/other/gparted.json`](../../keymaps/other/gparted.json) | 官方默认 |
 | [Greenshot 键位](../../keymaps/other/greenshot.json) | 1.2+ | [`keymaps/other/greenshot.json`](../../keymaps/other/greenshot.json) | 官方默认 |
 | [Immich 键位](../../keymaps/other/immich.json) | 1.x | [`keymaps/other/immich.json`](../../keymaps/other/immich.json) | 官方默认 |
 | [JabRef 键位](../../keymaps/other/jabref.json) | 5.x | [`keymaps/other/jabref.json`](../../keymaps/other/jabref.json) | 官方默认 |
@@ -45,7 +59,10 @@
 | [KeePassXC 默认键位](../../keymaps/other/keepassxc.json) | 2.7.x | [`keymaps/other/keepassxc.json`](../../keymaps/other/keepassxc.json) | 官方默认 |
 | [Keka 键位](../../keymaps/other/keka.json) | 1.x | [`keymaps/other/keka.json`](../../keymaps/other/keka.json) | 官方默认 |
 | [KingstVIS 默认键位](../../keymaps/other/kingstvis.json) | 3.6.6 | [`keymaps/other/kingstvis.json`](../../keymaps/other/kingstvis.json) | 官方默认 |
+| [kodi-remote 键位](../../keymaps/other/kodi-remote.json) | OSS | [`keymaps/other/kodi-remote.json`](../../keymaps/other/kodi-remote.json) | 官方默认 |
 | [KOOK 默认键位](../../keymaps/other/kook.json) | 0.114.3 | [`keymaps/other/kook.json`](../../keymaps/other/kook.json) | 官方默认 |
+| [kopia 键位](../../keymaps/other/kopia.json) | OSS | [`keymaps/other/kopia.json`](../../keymaps/other/kopia.json) | 官方默认 |
+| [krusader 键位](../../keymaps/other/krusader.json) | OSS | [`keymaps/other/krusader.json`](../../keymaps/other/krusader.json) | 官方默认 |
 | [Linear 项目管理默认键位](../../keymaps/other/linear.json) | Web / Desktop | [`keymaps/other/linear.json`](../../keymaps/other/linear.json) | 官方默认 |
 | [Linux GNOME 桌面默认键位](../../keymaps/other/linux-gnome.json) | GNOME 46 / 47 | [`keymaps/other/linux-gnome.json`](../../keymaps/other/linux-gnome.json) | 官方默认 |
 | [Listary 默认键位](../../keymaps/other/listary.json) | 6.x | [`keymaps/other/listary.json`](../../keymaps/other/listary.json) | 官方默认 |
@@ -54,12 +71,21 @@
 | [macOS 系统快捷键](../../keymaps/other/macos.json) | 15 Sequoia | [`keymaps/other/macos.json`](../../keymaps/other/macos.json) | 官方默认 |
 | [Microsoft Edge 默认键位](../../keymaps/other/microsoft-edge.json) | Windows 当前版本 | [`keymaps/other/microsoft-edge.json`](../../keymaps/other/microsoft-edge.json) | 官方默认 |
 | [Microsoft Teams 默认键位](../../keymaps/other/microsoft-teams.json) | Desktop 2.x | [`keymaps/other/microsoft-teams.json`](../../keymaps/other/microsoft-teams.json) | 官方默认 |
+| [motrix 键位](../../keymaps/other/motrix.json) | OSS | [`keymaps/other/motrix.json`](../../keymaps/other/motrix.json) | 官方默认 |
 | [Mp3tag 音乐标签默认键位](../../keymaps/other/mp3tag.json) | 3.x | [`keymaps/other/mp3tag.json`](../../keymaps/other/mp3tag.json) | 官方默认 |
+| [mpv-net 键位](../../keymaps/other/mpv-net.json) | OSS | [`keymaps/other/mpv-net.json`](../../keymaps/other/mpv-net.json) | 官方默认 |
+| [nanazip 键位](../../keymaps/other/nanazip.json) | OSS | [`keymaps/other/nanazip.json`](../../keymaps/other/nanazip.json) | 官方默认 |
 | [Navidrome 键位](../../keymaps/other/navidrome.json) | 0.54+ | [`keymaps/other/navidrome.json`](../../keymaps/other/navidrome.json) | 官方默认 |
 | [网易云音乐默认键位](../../keymaps/other/netease-cloud-music.json) | PC 3.x | [`keymaps/other/netease-cloud-music.json`](../../keymaps/other/netease-cloud-music.json) | 官方默认 |
+| [nextcloud-client 键位](../../keymaps/other/nextcloud-client.json) | OSS | [`keymaps/other/nextcloud-client.json`](../../keymaps/other/nextcloud-client.json) | 官方默认 |
 | [坚果云 搜索快捷键社区示例](../../keymaps/other/nutstore.json) | 7.2.12 | [`keymaps/other/nutstore.json`](../../keymaps/other/nutstore.json) | 社区推荐 |
 | [Obsidian CLI 键位](../../keymaps/other/obsidian-cli.json) | 1.x | [`keymaps/other/obsidian-cli.json`](../../keymaps/other/obsidian-cli.json) | 官方默认 |
 | [Opera 浏览器默认键位](../../keymaps/other/opera.json) | 11x | [`keymaps/other/opera.json`](../../keymaps/other/opera.json) | 官方默认 |
+| [owncloud-client 键位](../../keymaps/other/owncloud-client.json) | OSS | [`keymaps/other/owncloud-client.json`](../../keymaps/other/owncloud-client.json) | 官方默认 |
+| [p7zip 键位](../../keymaps/other/p7zip.json) | OSS | [`keymaps/other/p7zip.json`](../../keymaps/other/p7zip.json) | 官方默认 |
+| [pcmanfm 键位](../../keymaps/other/pcmanfm.json) | OSS | [`keymaps/other/pcmanfm.json`](../../keymaps/other/pcmanfm.json) | 官方默认 |
+| [peazip 键位](../../keymaps/other/peazip.json) | OSS | [`keymaps/other/peazip.json`](../../keymaps/other/peazip.json) | 官方默认 |
+| [photorec 键位](../../keymaps/other/photorec.json) | OSS | [`keymaps/other/photorec.json`](../../keymaps/other/photorec.json) | 官方默认 |
 | [PixPin 默认键位](../../keymaps/other/pixpin.json) | 1.x | [`keymaps/other/pixpin.json`](../../keymaps/other/pixpin.json) | 官方默认 |
 | [PixPin OCR 键位](../../keymaps/other/pixpin-ocr.json) | 1.x | [`keymaps/other/pixpin-ocr.json`](../../keymaps/other/pixpin-ocr.json) | 官方默认 |
 | [PowerToys (Preview) x64 默认键位](../../keymaps/other/powertoys.json) | Preview x64 | [`keymaps/other/powertoys.json`](../../keymaps/other/powertoys.json) | 官方默认 |
@@ -78,19 +104,31 @@
 | [Safari 浏览器默认键位](../../keymaps/other/safari.json) | 18.x | [`keymaps/other/safari.json`](../../keymaps/other/safari.json) | 官方默认 |
 | [SageThumbs 2K 默认键位](../../keymaps/other/sagethumbs-2k.json) | 2.x | [`keymaps/other/sagethumbs-2k.json`](../../keymaps/other/sagethumbs-2k.json) | 官方默认 |
 | [scrcpy 键位](../../keymaps/other/scrcpy.json) | 3.x | [`keymaps/other/scrcpy.json`](../../keymaps/other/scrcpy.json) | 官方默认 |
+| [seafile-client 键位](../../keymaps/other/seafile-client.json) | OSS | [`keymaps/other/seafile-client.json`](../../keymaps/other/seafile-client.json) | 官方默认 |
 | [ShareX 截图录屏默认键位](../../keymaps/other/sharex.json) | 16.x | [`keymaps/other/sharex.json`](../../keymaps/other/sharex.json) | 官方默认 |
 | [Slack](../../keymaps/other/slack.json) | 4.x | [`keymaps/other/slack.json`](../../keymaps/other/slack.json) | 官方默认 |
+| [snapper 键位](../../keymaps/other/snapper.json) | OSS | [`keymaps/other/snapper.json`](../../keymaps/other/snapper.json) | 官方默认 |
 | [Snipaste 默认键位](../../keymaps/other/snipaste.json) | 2.x | [`keymaps/other/snipaste.json`](../../keymaps/other/snipaste.json) | 官方默认 |
 | [Snipaste Pro 键位](../../keymaps/other/snipaste-pro.json) | 2.x | [`keymaps/other/snipaste-pro.json`](../../keymaps/other/snipaste-pro.json) | 官方默认 |
 | [Snow Shot 默认键位](../../keymaps/other/snow-shot.json) | 1.x | [`keymaps/other/snow-shot.json`](../../keymaps/other/snow-shot.json) | 官方默认 |
+| [spacefm 键位](../../keymaps/other/spacefm.json) | OSS | [`keymaps/other/spacefm.json`](../../keymaps/other/spacefm.json) | 官方默认 |
 | [SpaceSniffer 默认键位](../../keymaps/other/spacesniffer.json) | 2.x | [`keymaps/other/spacesniffer.json`](../../keymaps/other/spacesniffer.json) | 官方默认 |
+| [stacer 键位](../../keymaps/other/stacer.json) | OSS | [`keymaps/other/stacer.json`](../../keymaps/other/stacer.json) | 官方默认 |
+| [streamlink 键位](../../keymaps/other/streamlink.json) | OSS | [`keymaps/other/streamlink.json`](../../keymaps/other/streamlink.json) | 官方默认 |
 | [Syncthing 键位](../../keymaps/other/syncthing.json) | 1.28+ | [`keymaps/other/syncthing.json`](../../keymaps/other/syncthing.json) | 官方默认 |
+| [syncthing-gui 键位](../../keymaps/other/syncthing-gui.json) | OSS | [`keymaps/other/syncthing-gui.json`](../../keymaps/other/syncthing-gui.json) | 官方默认 |
 | [Telegram Desktop 默认键位](../../keymaps/other/telegram-desktop.json) | Desktop | [`keymaps/other/telegram-desktop.json`](../../keymaps/other/telegram-desktop.json) | 官方默认 |
 | [腾讯会议 默认键位](../../keymaps/other/tencent-meeting.json) | 3.x | [`keymaps/other/tencent-meeting.json`](../../keymaps/other/tencent-meeting.json) | 官方默认 |
+| [testdisk 键位](../../keymaps/other/testdisk.json) | OSS | [`keymaps/other/testdisk.json`](../../keymaps/other/testdisk.json) | 官方默认 |
+| [thunar 键位](../../keymaps/other/thunar.json) | OSS | [`keymaps/other/thunar.json`](../../keymaps/other/thunar.json) | 官方默认 |
+| [timeshift 键位](../../keymaps/other/timeshift.json) | OSS | [`keymaps/other/timeshift.json`](../../keymaps/other/timeshift.json) | 官方默认 |
 | [ToDesk 默认键位](../../keymaps/other/todesk.json) | 4.x | [`keymaps/other/todesk.json`](../../keymaps/other/todesk.json) | 官方默认 |
 | [Total Commander 默认键位](../../keymaps/other/total-commander.json) | 11.x | [`keymaps/other/total-commander.json`](../../keymaps/other/total-commander.json) | 官方默认 |
+| [uget 键位](../../keymaps/other/uget.json) | OSS | [`keymaps/other/uget.json`](../../keymaps/other/uget.json) | 官方默认 |
+| [urbackup 键位](../../keymaps/other/urbackup.json) | OSS | [`keymaps/other/urbackup.json`](../../keymaps/other/urbackup.json) | 官方默认 |
 | [网易UU远程默认键位](../../keymaps/other/uu-remote.json) | 4.40.0+ | [`keymaps/other/uu-remote.json`](../../keymaps/other/uu-remote.json) | 官方默认 |
 | [Ventoy 键位](../../keymaps/other/ventoy.json) | 1.1+ | [`keymaps/other/ventoy.json`](../../keymaps/other/ventoy.json) | 官方默认 |
+| [ventoy-gui 键位](../../keymaps/other/ventoy-gui.json) | OSS | [`keymaps/other/ventoy-gui.json`](../../keymaps/other/ventoy-gui.json) | 官方默认 |
 | [Vivaldi 浏览器默认键位](../../keymaps/other/vivaldi.json) | 7.x | [`keymaps/other/vivaldi.json`](../../keymaps/other/vivaldi.json) | 官方默认 |
 | [微信 4.2.1.11 默认键位](../../keymaps/other/wechat.json) | 4.2.1.11 | [`keymaps/other/wechat.json`](../../keymaps/other/wechat.json) | 官方默认 |
 | [企业微信 默认键位](../../keymaps/other/wecom.json) | 4.x | [`keymaps/other/wecom.json`](../../keymaps/other/wecom.json) | 官方默认 |
@@ -101,8 +139,10 @@
 | [WinSCP SFTP/FTP 默认键位](../../keymaps/other/winscp.json) | 6.x | [`keymaps/other/winscp.json`](../../keymaps/other/winscp.json) | 官方默认 |
 | [WireGuard 默认键位](../../keymaps/other/wireguard.json) | 1.1.1 (Windows) | [`keymaps/other/wireguard.json`](../../keymaps/other/wireguard.json) | 官方默认 |
 | [WizTree v4.33 默认键位](../../keymaps/other/wiztree.json) | 4.33 | [`keymaps/other/wiztree.json`](../../keymaps/other/wiztree.json) | 官方默认 |
+| [xarchiver 键位](../../keymaps/other/xarchiver.json) | OSS | [`keymaps/other/xarchiver.json`](../../keymaps/other/xarchiver.json) | 官方默认 |
 | [星布终端 社区推荐键位](../../keymaps/other/xingbu-terminal.json) | 0.3.78 | [`keymaps/other/xingbu-terminal.json`](../../keymaps/other/xingbu-terminal.json) | 社区推荐 |
 | [迅雷 默认键位](../../keymaps/other/xunlei.json) | Windows 客户端（迅雷X / 5.9 官方键位） | [`keymaps/other/xunlei.json`](../../keymaps/other/xunlei.json) | 官方默认 |
+| [yt-dlp 键位](../../keymaps/other/yt-dlp.json) | OSS | [`keymaps/other/yt-dlp.json`](../../keymaps/other/yt-dlp.json) | 官方默认 |
 | [Zen Browser 默认键位](../../keymaps/other/zen-browser.json) | 1.x | [`keymaps/other/zen-browser.json`](../../keymaps/other/zen-browser.json) | 官方默认 |
 | [ZeroTier 社区推荐快捷键](../../keymaps/other/zerotier.json) | 1.16.x | [`keymaps/other/zerotier.json`](../../keymaps/other/zerotier.json) | 社区推荐 |
 | [Zoom](../../keymaps/other/zoom.json) | 6.x | [`keymaps/other/zoom.json`](../../keymaps/other/zoom.json) | 官方默认 |

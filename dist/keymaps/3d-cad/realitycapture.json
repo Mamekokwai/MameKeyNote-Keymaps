@@ -4,9 +4,19 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
+    "文件与流程": "#059669",
+    "编辑与选择": "#d97706",
     "视图": "#2563eb"
   },
   "categoryLabels": {
+    "文件与流程": {
+      "zh": "文件与流程",
+      "en": "Workflow"
+    },
+    "编辑与选择": {
+      "zh": "编辑与选择",
+      "en": "Edit & Select"
+    },
     "视图": {
       "zh": "视图",
       "en": "视图"
@@ -14,19 +24,793 @@
   },
   "bindings": [
     {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "开始新工程（New Project）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Start a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有工程（Open Project）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存当前工程（Save Project）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Project",
+          "short": "Save",
+          "note": "Save the currently opened project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为工程",
+      "note": "将当前工程保存到其他位置（Save As Project）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As Project",
+          "short": "Save As",
+          "note": "Save project into a different location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "添加影像",
+      "note": "添加一张、多张或全部影像（Add Images）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "加影像"
+        },
+        "en": {
+          "action": "Add Images",
+          "short": "Add Images",
+          "note": "Add one, more or all images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "添加文件夹",
+      "note": "添加所选文件夹中的全部影像（Add Folder）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "加目录"
+        },
+        "en": {
+          "action": "Add Folder",
+          "short": "Add Folder",
+          "note": "Add all images in the selected folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开官方帮助（Help）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open this help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "控制点",
+      "note": "添加地面控制点与匹配像点（Control Points）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "控制点"
+        },
+        "en": {
+          "action": "Control Points",
+          "short": "Ctrl Points",
+          "note": "Add ground control points and matching image points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "约束",
+      "note": "定义控制点间距离（Constraints）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "约束"
+        },
+        "en": {
+          "action": "Constraints",
+          "short": "Constraints",
+          "note": "Define distance between control points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "开始重建",
+      "note": "创建完整三维模型（Start）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "开始"
+        },
+        "en": {
+          "action": "Start",
+          "short": "Start",
+          "note": "Create a complete 3D model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "中止处理",
+      "note": "中止当前运行的处理（Abort Processing）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "中止"
+        },
+        "en": {
+          "action": "Abort Processing",
+          "short": "Abort",
+          "note": "Abort the currently running process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "对齐影像",
+      "note": "计算所有输入的位姿（Align Images）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "对齐"
+        },
+        "en": {
+          "action": "Align Images",
+          "short": "Align",
+          "note": "Calculate poses for all inputs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F6",
+      "action": "草稿对齐",
+      "note": "快速估计所有输入位姿（Draft Alignment）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "草稿对齐"
+        },
+        "en": {
+          "action": "Draft Alignment",
+          "short": "Draft Align",
+          "note": "Quickly estimate poses for all inputs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "重建模型",
+      "note": "以常规细节创建三维模型（Reconstruct Model）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "重建"
+        },
+        "en": {
+          "action": "Reconstruct Model",
+          "short": "Reconstruct",
+          "note": "Create a 3D model in normal detail"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F7",
+      "action": "预览重建",
+      "note": "快速创建低细节三维模型（Preview Reconstruction）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "预览重建"
+        },
+        "en": {
+          "action": "Preview Reconstruction",
+          "short": "Preview",
+          "note": "Create a low detail 3D model very quickly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "着色模型",
+      "note": "计算每个三角面顶点的颜色（Color Model）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "着色"
+        },
+        "en": {
+          "action": "Color Model",
+          "short": "Color",
+          "note": "Calculate a color for every triangle vertex"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "纹理模型",
+      "note": "计算模型纹理（Texture Model）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "纹理"
+        },
+        "en": {
+          "action": "Texture Model",
+          "short": "Texture",
+          "note": "Calculate a model texture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "正交投影",
+      "note": "打开正交投影工具／面板（Ortho Projection）",
+      "category": "文件与流程",
+      "i18n": {
+        "zh": {
+          "short": "正交"
+        },
+        "en": {
+          "action": "Ortho Projection",
+          "short": "Ortho",
+          "note": "Open the ortho projection tool/panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作（Undo）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复撤销的操作（Redo）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Revert the effects of the undo action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中所有相机或其他对象（Select all）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all cameras or other objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反选当前选择（Invert selection）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert",
+          "note": "Invert current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "清除选择",
+      "note": "取消所有选择（Clear selection）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "清选"
+        },
+        "en": {
+          "action": "Clear Selection",
+          "short": "Clear",
+          "note": "Deselect all objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出操作",
+      "note": "退出当前动作或停用上下文控件（Exit an action）",
+      "category": "编辑与选择",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Action",
+          "short": "Exit",
+          "note": "Deactivate the current context widget"
+        }
+      }
+    },
+    {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "适配视图",
+      "action": "聚焦选中",
+      "note": "将枢轴置于选中对象中心；无选中时缩放至枢轴（Frame selection）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "聚焦"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
+          "action": "Frame Selection",
+          "short": "Frame",
+          "note": "Place pivot in the middle of selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "适配全部",
+      "note": "移动相机以查看全部内容（Frame all）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全览"
+        },
+        "en": {
+          "action": "Frame All",
+          "short": "Frame All",
+          "note": "Move the camera to see all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置视图",
+      "note": "将三维视图恢复至初始位置与旋转（View reset）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "View Reset",
+          "short": "Reset",
+          "note": "Reset the 3D view to its original position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "组件检查",
+      "note": "激活检查工具（Component inspector）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "检查"
+        },
+        "en": {
+          "action": "Component Inspector",
+          "short": "Inspect",
+          "note": "Activate the Inspect tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "枢轴居中",
+      "note": "将枢轴置于选中对象中心（Center the pivot）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "定枢轴"
+        },
+        "en": {
+          "action": "Center Pivot",
+          "short": "Pivot",
+          "note": "Set the pivot in the middle of a selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "清除枢轴",
+      "note": "从场景中完全移除枢轴（Clear the pivot）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清枢轴"
+        },
+        "en": {
+          "action": "Clear Pivot",
+          "short": "Clear Pivot",
+          "note": "Completely remove the pivot from the scene"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "创建裁切盒",
+      "note": "将渲染限制在裁切盒内（Create a clipping box）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "裁切盒"
+        },
+        "en": {
+          "action": "Create Clipping Box",
+          "short": "Clip Box",
+          "note": "Restrict rendering to a box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "清除裁切盒",
+      "note": "移除已创建的裁切盒（Clear the clipping box）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清裁切"
+        },
+        "en": {
+          "action": "Clear Clipping Box",
+          "short": "Clear Clip",
+          "note": "Remove the created clipping box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "编辑裁切盒",
+      "note": "显示并调整裁切盒（Edit the clipping box）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "编裁切"
+        },
+        "en": {
+          "action": "Edit Clipping Box",
+          "short": "Edit Clip",
+          "note": "Show and adjust the created clipping box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "重建区域",
+      "note": "显示并调整重建区域（Show the reconstruction region）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重建区"
+        },
+        "en": {
+          "action": "Reconstruction Region",
+          "short": "Region",
+          "note": "Show and adjust the reconstruction region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "套索选相机",
+      "note": "用套索工具选择相机（Select camera by a lasso）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "套选机"
+        },
+        "en": {
+          "action": "Lasso Cameras",
+          "short": "Lasso Cam",
+          "note": "Select cameras by lasso tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "矩形选相机",
+      "note": "用矩形工具选择相机（Select camera by a rectangle）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "框选机"
+        },
+        "en": {
+          "action": "Rectangle Cameras",
+          "short": "Rect Cam",
+          "note": "Select cameras by rectangle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "查找相机",
+      "note": "标记看到所选稀疏点的所有相机（Find cameras）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "找相机"
+        },
+        "en": {
+          "action": "Find Cameras",
+          "short": "Find Cam",
+          "note": "Mark all cameras seeing selected sparse points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "查找相机点",
+      "note": "标记所选相机可见的全部稀疏点（Find points from cameras）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "找点"
+        },
+        "en": {
+          "action": "Find Points",
+          "short": "Find Pts",
+          "note": "Mark sparse points seen by selected cameras"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "套索选点",
+      "note": "用套索选择三维点（Select points by a lasso）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "套选点"
+        },
+        "en": {
+          "action": "Lasso Points",
+          "short": "Lasso Pts",
+          "note": "Select points by lasso tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "矩形选点",
+      "note": "用矩形选择三维点（Select points by a rectangle）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "框选点"
+        },
+        "en": {
+          "action": "Rectangle Points",
+          "short": "Rect Pts",
+          "note": "Select points by rectangle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "扩展点选",
+      "note": "扩展所选三维点范围（Expand point selection）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "扩选"
+        },
+        "en": {
+          "action": "Expand Selection",
+          "short": "Expand",
+          "note": "Expand your selection of 3D points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张影像",
+      "note": "在二维影像视图中显示下一张（Next）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Next Image",
+          "short": "Next",
+          "note": "Show next image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张影像",
+      "note": "在二维影像视图中显示上一张（Previous）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Previous Image",
+          "short": "Prev",
+          "note": "Show previous image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换图层",
+      "note": "在影像、强度图、纹理或深度图间切换（Switch Layer）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切图层"
+        },
+        "en": {
+          "action": "Switch Layer",
+          "short": "Layer",
+          "note": "Switch between image layers"
         }
       }
     }
@@ -57,11 +841,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 RealityCapture 官方文档整理。",
-    "sourceNoteEn": "Compiled from official RealityCapture docs.",
+    "sourceNote": "核对官方帮助《List of Shortcuts》(https://rshelp.capturingreality.com/en-US/appbasics/shortcuts.htm)：原 F 键「适配视图」对应官方 F=Frame selection，已更正命名，并按该表补齐至 44 条；略过小键盘与鼠标手势。",
+    "sourceNoteEn": "Verified against official help 'List of Shortcuts' (https://rshelp.capturingreality.com/en-US/appbasics/shortcuts.htm): original F 'Fit View' corrected to official F=Frame selection; expanded to 44 official defaults, excluding numpad and mouse gestures.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

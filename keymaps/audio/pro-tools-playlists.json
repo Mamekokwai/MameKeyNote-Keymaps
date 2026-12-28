@@ -15,20 +15,514 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "code": "KeyS",
+      "action": "独奏含编辑光标的播放列表轨",
+      "note": "仅试听当前编辑光标所在的 Playlist lane",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "独奏列表轨"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Solo Playlist Lane",
+          "short": "Solo Lane",
+          "note": "Solo the Playlist lane containing the Edit cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyP",
+      "action": "编辑光标上移一个播放列表轨",
+      "note": "在 Playlist lanes 间向上移动编辑光标（Windows Start+P）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移列表轨"
+        },
+        "en": {
+          "action": "Move Edit Cursor Up Playlist Lanes",
+          "short": "Lane Up",
+          "note": "Move Edit cursor up through Playlist lanes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Semicolon",
+      "action": "编辑光标下移一个播放列表轨",
+      "note": "在 Playlist lanes 间向下移动编辑光标（Windows Start+;）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移列表轨"
+        },
+        "en": {
+          "action": "Move Edit Cursor Down Playlist Lanes",
+          "short": "Lane Dn",
+          "note": "Move Edit cursor down through Playlist lanes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "显示上一个播放列表",
+      "note": "切换含编辑光标轨道的主播放列表为前一个",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一列表"
+        },
+        "en": {
+          "action": "Show Previous Playlist",
+          "short": "Prev List",
+          "note": "Show previous playlist in the main playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "显示下一个播放列表",
+      "note": "切换含编辑光标轨道的主播放列表为后一个",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一列表"
+        },
+        "en": {
+          "action": "Show Next Playlist",
+          "short": "Next List",
+          "note": "Show next playlist in the main playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "指定当前播放列表为目标播放列表",
+      "note": "将含编辑插入点的播放列表设为 Target playlist",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设为目标"
+        },
+        "en": {
+          "action": "Designate Target Playlist",
+          "short": "Set Target",
+          "note": "Designate Target playlist for current Edit insertion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "指定全部轨道的目标播放列表",
+      "note": "将含编辑插入点的播放列表设为所有轨道的 Target playlist",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨目标"
+        },
+        "en": {
+          "action": "Designate Target Playlist All Tracks",
+          "short": "Target All",
+          "note": "Designate Target playlist for all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "将目标播放列表显示为主播放列表",
+      "note": "在编辑窗口切回已设定的 Target playlist",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "显示目标"
+        },
+        "en": {
+          "action": "Show Target as Main Playlist",
+          "short": "Show Target",
+          "note": "Show the Target playlist as the Main Playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "切换最近查看的主播放列表",
+      "note": "在当前与最近一次 Main playlist 间来回切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "最近列表"
+        },
+        "en": {
+          "action": "Toggle Recent Main Playlist",
+          "short": "Recent List",
+          "note": "Toggle between current and most recent Main playlists"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "复制选区至目标播放列表",
+      "note": "将编辑选区拷贝到 Target playlist",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制到目标"
+        },
+        "en": {
+          "action": "Copy Selection to Target Playlist",
+          "short": "Copy Tgt",
+          "note": "Copy the selection to the Target playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "复制选区至目标播放列表（替代）",
+      "note": "Alt+Start+V，与 Alt+Shift+Up 等效",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制到目标"
+        },
+        "en": {
+          "action": "Copy Selection to Target Playlist Alt",
+          "short": "Copy Tgt",
+          "note": "Alternate key for copying selection to Target playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "移动选区至目标播放列表",
+      "note": "剪切并粘贴选区到 Target playlist",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动到目标"
+        },
+        "en": {
+          "action": "Move Selection to Target Playlist",
+          "short": "Move Tgt",
+          "note": "Move the selection to the Target playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "复制选区至新播放列表",
+      "note": "新建播放列表并将当前选区复制过去",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制到新表"
+        },
+        "en": {
+          "action": "Copy Selection to New Playlist",
+          "short": "Copy New",
+          "note": "Copy the selection to a new playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "移动选区至新播放列表",
+      "note": "新建播放列表并将当前选区移动过去",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动到新表"
+        },
+        "en": {
+          "action": "Move Selection to New Playlist",
+          "short": "Move New",
+          "note": "Move the selection to a new playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "循环上一播放列表素材",
+      "note": "将编辑选区内的素材切换为前一播放列表内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "循环上一表"
+        },
+        "en": {
+          "action": "Cycle In Material from Previous Playlist",
+          "short": "Cycle Prev",
+          "note": "Cycle in Edit selection material from previous playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "循环下一播放列表素材",
+      "note": "将编辑选区内的素材切换为后一播放列表内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "循环下一表"
+        },
+        "en": {
+          "action": "Cycle In Material from Next Playlist",
+          "short": "Cycle Next",
+          "note": "Cycle in Edit selection material from next playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "为首条选中轨道新建播放列表",
+      "note": "Windows Start+\\，为会话中第一条选中轨道创建新播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建列表"
+        },
+        "en": {
+          "action": "New Playlist for First Selected Track",
+          "short": "New List",
+          "note": "Create a new playlist for the first selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Backslash",
+      "action": "为所有轨道新建播放列表",
+      "note": "Windows Start+Alt+\\，为会话中每条轨道创建新播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨新建"
+        },
+        "en": {
+          "action": "New Playlist for Each Track",
+          "short": "New All",
+          "note": "Create a new playlist for each track in the session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "为所有选中轨道新建播放列表",
+      "note": "Windows Start+Alt+Shift+\\，为每条选中轨道创建新播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中轨新建"
+        },
+        "en": {
+          "action": "New Playlist for Each Selected Track",
+          "short": "New Sel",
+          "note": "Create a new playlist for each selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "复制首条选中轨道主播放列表",
+      "note": "Windows Ctrl+Start+\\，为第一条选中轨道复制主播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制列表"
+        },
+        "en": {
+          "action": "Duplicate Main Playlist First Track",
+          "short": "Dup List",
+          "note": "Duplicate Main playlist for the first selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "复制所有轨道主播放列表",
+      "note": "Windows Ctrl+Alt+Start+\\，为每条轨道复制主播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨复制"
+        },
+        "en": {
+          "action": "Duplicate Main Playlist Each Track",
+          "short": "Dup All",
+          "note": "Duplicate Main playlist for each track in the session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "复制所有选中轨道主播放列表",
+      "note": "Windows Ctrl+Alt+Start+Shift+\\，为每条选中轨道复制主播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中轨复制"
+        },
+        "en": {
+          "action": "Duplicate Main Playlist Selected Tracks",
+          "short": "Dup Sel",
+          "note": "Duplicate Main playlist for each selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "聚焦首个播放列表",
+      "note": "编辑选区位于主播放列表时跳至第一个播放列表（全尺寸键盘）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "首个列表"
+        },
+        "en": {
+          "action": "Focus First Playlist",
+          "short": "First List",
+          "note": "Focus the first playlist with Edit selection in Main playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "聚焦最后一个播放列表",
+      "note": "编辑选区位于主播放列表时跳至最后一个播放列表（全尺寸键盘）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "末个列表"
+        },
+        "en": {
+          "action": "Focus Last Playlist",
+          "short": "Last List",
+          "note": "Focus the last playlist with Edit selection in Main playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "前进五个播放列表",
+      "note": "编辑选区位于主播放列表时向前跳转五个播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前进五表"
+        },
+        "en": {
+          "action": "Move Ahead Five Playlists",
+          "short": "Ahead 5",
+          "note": "Move ahead five playlists from Main playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "后退五个播放列表",
+      "note": "编辑选区位于主播放列表时向后跳转五个播放列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后退五表"
+        },
+        "en": {
+          "action": "Move Back Five Playlists",
+          "short": "Back 5",
+          "note": "Move back five playlists from Main playlist"
         }
       }
     }
@@ -58,16 +552,19 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl+Shift::ArrowRight",
+      "Ctrl+Shift+Alt::ArrowRight",
+      "Ctrl+Shift::ArrowUp",
+      "Ctrl+Shift::ArrowDown"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Pro Tools Playlists 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Pro Tools Playlists docs.",
+    "sourceNote": "核验 Avid 官方 Pro Tools Shortcuts Guide《Track Compositing》表（https://apps.avid.com/ProToolsHelp/versioncurrent/enu/Content/Pro%20Tools%20Shortcuts/Track_Compositing.htm），收录 Windows 列纯键盘播放列表轨道默认键位；原模板 Ctrl+Z 撤销非播放列表专属，已剔除。",
+    "sourceNoteEn": "Verified against Avid's official Pro Tools Shortcuts Guide, Track Compositing table (Windows column, playlist lane shortcuts); removed template Ctrl+Z Undo filler.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

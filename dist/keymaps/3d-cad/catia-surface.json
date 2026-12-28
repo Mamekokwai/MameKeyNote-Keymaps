@@ -4,31 +4,619 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图": "#0d9488",
+    "工具": "#059669",
+    "帮助": "#d97706"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "帮助": {
+      "zh": "帮助",
+      "en": "Help"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出当前对话框",
+      "note": "退出当前对话框或中止当前操作",
+      "category": "帮助",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Current Dialog",
+          "short": "Exit",
+          "note": "Exit the current dialog box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "上下文在线帮助",
+      "note": "打开当前命令的上下文帮助",
+      "category": "帮助",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Contextual Help",
+          "short": "Help",
+          "note": "Get contextual online help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "工具栏图标帮助",
+      "note": "获取工具栏图标的上下文说明",
+      "category": "帮助",
+      "i18n": {
+        "zh": {
+          "short": "图标帮助"
+        },
+        "en": {
+          "action": "Help on Icons",
+          "short": "Icon Help",
+          "note": "Get help on toolbar icons"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "切换结构树总览",
+      "note": "打开或关闭规格结构树总览窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "树总览"
+        },
+        "en": {
+          "action": "Toggle Tree Overview",
+          "short": "Overview",
+          "note": "Toggle specification tree overview"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "显示/隐藏结构树",
+      "note": "切换左侧规格结构树显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显隐结构树"
+        },
+        "en": {
+          "action": "Toggle Spec Tree",
+          "short": "Spec Tree",
+          "note": "Toggle specification tree display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "激活/退出结构树",
+      "note": "在模型与结构树之间切换激活状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "激活树"
+        },
+        "en": {
+          "action": "Activate Graph",
+          "short": "Active Tree",
+          "note": "Activate graph if model is active and inversely"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F8",
+      "action": "运行宏",
+      "note": "打开宏运行对话框",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "运行宏"
+        },
+        "en": {
+          "action": "Run Macros",
+          "short": "Macros",
+          "note": "Run macros"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至结构树顶部",
+      "note": "显示结构树（graph）顶部",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "树顶"
+        },
+        "en": {
+          "action": "Top of Graph",
+          "short": "Tree Top",
+          "note": "Display the top of the graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至结构树底部",
+      "note": "显示结构树（graph）底部",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "树底"
+        },
+        "en": {
+          "action": "Bottom of Graph",
+          "short": "Tree End",
+          "note": "Display the bottom of the graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "结构上翻一页",
+      "note": "将结构树上移一页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Graph Page Up",
+          "short": "Page Up",
+          "note": "Relocate the graph one page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "结构下翻一页",
+      "note": "将结构树下移一页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Graph Page Down",
+          "short": "Page Down",
+          "note": "Relocate the graph one page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "放大视图",
+      "note": "放大当前激活的模型或结构树",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in the graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "缩小视图",
+      "note": "缩小当前激活的模型或结构树",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out the graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "结构上移十分之一页",
+      "note": "将结构上移 1/10 页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Relocate Graph Up",
+          "short": "Move Up",
+          "note": "Relocate the graph 1/10th of a page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "结构下移十分之一页",
+      "note": "将结构下移 1/10 页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Relocate Graph Down",
+          "short": "Move Down",
+          "note": "Relocate the graph 1/10th of a page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "结构左移十分之一页",
+      "note": "将结构左移 1/10 页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Relocate Graph Left",
+          "short": "Move Left",
+          "note": "Relocate the graph 1/10th of a page left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "结构右移十分之一页",
+      "note": "将结构右移 1/10 页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Relocate Graph Right",
+          "short": "Move Right",
+          "note": "Relocate the graph 1/10th of a page right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换活动文档窗口",
+      "note": "在多个打开的文档窗口间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换窗口"
+        },
+        "en": {
+          "action": "Swap Document Windows",
+          "short": "Swap Win",
+          "note": "Swap active document windows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选列表行",
+      "note": "在支持多选的列表中选中全部行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all lines in a list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "打开对象属性",
+      "note": "运行 Properties... 命令",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Properties",
+          "note": "Run the Properties command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "运行 Copy 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Run the Copy command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "运行 Find... 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Run the Find command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "选择集",
+      "note": "运行 Selection Sets... 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择集"
+        },
+        "en": {
+          "action": "Selection Sets",
+          "short": "Sel Sets",
+          "note": "Run the Selection Sets command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "运行 New... 命令",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Run the New command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "运行 Print... 命令",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Run the Print command"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "传播（带界面）",
+      "note": "运行 Propagate... 命令（带用户界面）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "传播"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Propagate with UI",
+          "short": "Propagate",
+          "note": "Run Propagate with the user interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "运行 Paste 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Run the Paste command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "运行 Cut 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Run the Cut command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "运行 Redo 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Run the Redo command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "运行 Undo 命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Run the Undo command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "传播（无界面）",
+      "note": "运行 Propagate... 命令（无用户界面）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快速传播"
+        },
+        "en": {
+          "action": "Propagate No UI",
+          "short": "Propagate",
+          "note": "Run Propagate without the user interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F11",
+      "action": "预选导航器",
+      "note": "聚焦几何区域并启用预选导航器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预选导航"
+        },
+        "en": {
+          "action": "Preselection Navigator",
+          "short": "Preselect",
+          "note": "Focus geometry area and use preselection navigator"
         }
       }
     }
@@ -59,11 +647,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 CATIA GSD 官方文档整理。",
-    "sourceNoteEn": "Compiled from official CATIA GSD docs.",
+    "sourceNote": "依据 Dassault Systèmes CATIA 官方帮助《Keyboard Shortcuts》表 https://catiahelp.azurewebsites.net/English/ComUserMap/com-r-ui-KeyboardShortcuts.htm 及预选导航文档整理；原模板 Ctrl+S=保存与官方表(Propagate)不符，已剔除重列。",
+    "sourceNoteEn": "Verified against the official Dassault Systèmes CATIA help 'Keyboard Shortcuts' table (https://catiahelp.azurewebsites.net/English/ComUserMap/com-r-ui-KeyboardShortcuts.htm) and Preselection Navigator topic; the template Ctrl+S=Save entry was removed as the table maps it to Propagate.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

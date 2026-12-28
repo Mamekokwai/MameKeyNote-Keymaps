@@ -4,12 +4,47 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "视口": "#0d9488",
+    "工具": "#7c3aed",
+    "选择": "#db2777",
+    "动画": "#059669",
+    "时间轴": "#ea580c",
+    "面板": "#475569",
+    "节点网络": "#6d28d9"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "视口": {
+      "zh": "视口",
+      "en": "Viewport"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "Selection"
+    },
+    "动画": {
+      "zh": "动画",
+      "en": "Animation"
+    },
+    "时间轴": {
+      "zh": "时间轴",
+      "en": "Timeline"
+    },
+    "面板": {
+      "zh": "面板",
+      "en": "Panes"
+    },
+    "节点网络": {
+      "zh": "节点网络",
+      "en": "Network"
     }
   },
   "bindings": [
@@ -18,17 +53,778 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存场景",
+      "note": "保存当前 .hip 工程（Solaris 沿用 Houdini 全局默认键位）",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save File",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current .hip scene"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "临时视图模式",
+      "note": "按住 Space 临时进入视图模式，配合鼠标旋转/平移/推拉",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "视图模式"
+        },
+        "en": {
+          "action": "Temporary View Mode",
+          "short": "View Mode",
+          "note": "Hold Space to enter view mode temporarily"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "视图工具",
+      "note": "退出当前工具并切换到 View 工具",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "视图工具"
+        },
+        "en": {
+          "action": "View Tool",
+          "short": "View Tool",
+          "note": "Switch to the View tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换着色/线框",
+      "note": "鼠标悬停于视口时切换 Smooth Shaded 与 Wireframe",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "线框着色"
+        },
+        "en": {
+          "action": "Switch Shaded/Wireframe",
+          "short": "Wire/Shaded",
+          "note": "Toggle shaded and wireframe display in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "显示选项窗口",
+      "note": "鼠标悬停于视口时打开 Display Options 窗口",
+      "category": "视口",
+      "i18n": {
+        "zh": {
+          "short": "显示选项"
+        },
+        "en": {
+          "action": "Display Options",
+          "short": "Disp Opt",
+          "note": "Show viewport display options window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择工具",
+      "note": "激活 Select 工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select",
+          "short": "Select",
+          "note": "Activate Select tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "移动工具",
+      "note": "激活 Move 工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Activate Move tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转工具",
+      "note": "激活 Rotate 工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Activate Rotate tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "缩放工具",
+      "note": "激活 Scale 工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale",
+          "short": "Scale",
+          "note": "Activate Scale tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "节点专用手柄",
+      "note": "显示当前节点特定的交互手柄",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "节点手柄"
+        },
+        "en": {
+          "action": "Node-Specific Handles",
+          "short": "Handles",
+          "note": "Show node-specific handles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "切换物体/组件选择",
+      "note": "在 Object 与 Component 选择层级间切换",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "层级切换"
+        },
+        "en": {
+          "action": "Toggle Object/Component",
+          "short": "Sel Mode",
+          "note": "Toggle object/component selection mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "选择物体",
+      "note": "切换为物体级选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "物体选择"
+        },
+        "en": {
+          "action": "Select Objects",
+          "short": "Objects",
+          "note": "Select objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "选择点",
+      "note": "切换为点级选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "点选择"
+        },
+        "en": {
+          "action": "Select Points",
+          "short": "Points",
+          "note": "Select points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "选择边",
+      "note": "切换为边级选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "边选择"
+        },
+        "en": {
+          "action": "Select Edges",
+          "short": "Edges",
+          "note": "Select edges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "选择面元",
+      "note": "切换为面元（Primitives/Faces）级选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "面元选择"
+        },
+        "en": {
+          "action": "Select Primitives",
+          "short": "Prims",
+          "note": "Select primitives (faces)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "全选",
+      "note": "选中当前上下文中的全部元素",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select everything"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "取消全选",
+      "note": "清除当前选择",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Select Nothing",
+          "short": "Sel None",
+          "note": "Deselect everything"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "设置关键帧",
+      "note": "在当前帧为选中通道设置关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "设关键帧"
+        },
+        "en": {
+          "action": "Set Keyframe",
+          "short": "Set Key",
+          "note": "Set keyframe at current frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "切换自动关键帧",
+      "note": "开启或关闭 Auto Keying",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "自动关键帧"
+        },
+        "en": {
+          "action": "Toggle Auto-Keying",
+          "short": "Auto Key",
+          "note": "Toggle automatic keyframing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "关键帧平移",
+      "note": "为平移通道设置关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "平移打帧"
+        },
+        "en": {
+          "action": "Key Translations",
+          "short": "Key Move",
+          "note": "Key translation channels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "关键帧旋转",
+      "note": "为旋转通道设置关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "旋转打帧"
+        },
+        "en": {
+          "action": "Key Rotations",
+          "short": "Key Rot",
+          "note": "Key rotation channels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "关键帧缩放",
+      "note": "为缩放通道设置关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "缩放打帧"
+        },
+        "en": {
+          "action": "Key Scale",
+          "short": "Key Scale",
+          "note": "Key scale channels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向前播放",
+      "note": "时间线正向播放",
+      "category": "时间轴",
+      "i18n": {
+        "zh": {
+          "short": "向前播放"
+        },
+        "en": {
+          "action": "Play Forward",
+          "short": "Play Fwd",
+          "note": "Play timeline forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向后播放",
+      "note": "时间线反向播放",
+      "category": "时间轴",
+      "i18n": {
+        "zh": {
+          "short": "向后播放"
+        },
+        "en": {
+          "action": "Play Backward",
+          "short": "Play Back",
+          "note": "Play timeline backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "时间线回退一帧",
+      "category": "时间轴",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frm",
+          "note": "Step back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "时间线前进一帧",
+      "category": "时间轴",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "第一帧",
+      "note": "跳转至时间线起始帧",
+      "category": "时间轴",
+      "i18n": {
+        "zh": {
+          "short": "第一帧"
+        },
+        "en": {
+          "action": "First Frame",
+          "short": "First Frm",
+          "note": "Jump to first frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "场景视图面板",
+      "note": "切换到 Scene View 面板类型",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "场景视图"
+        },
+        "en": {
+          "action": "Scene View Pane",
+          "short": "Scene View",
+          "note": "Switch pane to Scene View"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "网络编辑器面板",
+      "note": "切换到 Network Editor 面板类型",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "网络编辑"
+        },
+        "en": {
+          "action": "Network Editor Pane",
+          "short": "Network",
+          "note": "Switch pane to Network Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "参数面板",
+      "note": "切换到 Parameters 面板类型",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "参数面板"
+        },
+        "en": {
+          "action": "Parameters Pane",
+          "short": "Params",
+          "note": "Switch pane to Parameters"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "树视图面板",
+      "note": "切换到 Tree View 面板类型",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "树视图"
+        },
+        "en": {
+          "action": "Tree View Pane",
+          "short": "Tree View",
+          "note": "Switch pane to Tree View"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前面板中新建标签页",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Open a new pane tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前面板标签页",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close current pane tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "打开 Tab 节点菜单",
+      "note": "在视口或网络编辑器中搜索并创建节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "节点菜单"
+        },
+        "en": {
+          "action": "Open Tab Menu",
+          "short": "Tab Menu",
+          "note": "Open tab menu of available nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "框显全部节点",
+      "note": "网络编辑器中平移缩放以显示所有节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "全部节点"
+        },
+        "en": {
+          "action": "Home All Nodes",
+          "short": "Home All",
+          "note": "Pan and zoom to show all nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "框显选中节点",
+      "note": "网络编辑器中平移缩放以显示选中节点",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "选中节点"
+        },
+        "en": {
+          "action": "Home Selected",
+          "short": "Home Sel",
+          "note": "Pan and zoom to show selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "添加网络框",
+      "note": "将选中节点放入新建的 Network Box",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "网络框"
+        },
+        "en": {
+          "action": "Add Network Box",
+          "short": "Net Box",
+          "note": "Add a network box to the current network"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "添加便签",
+      "note": "在当前网络中添加 Sticky Note 注释",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "添加便签"
+        },
+        "en": {
+          "action": "Add Sticky Note",
+          "short": "Sticky Note",
+          "note": "Add a sticky note to the current network"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换参数浮窗",
+      "note": "在网络右上角切换浮动参数编辑器窗格",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "参数浮窗"
+        },
+        "en": {
+          "action": "Toggle Parameters Pane",
+          "short": "Net Params",
+          "note": "Toggle floating parameter editor pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "切换网络概览",
+      "note": "显示或隐藏网络左下角概览图",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "网络概览"
+        },
+        "en": {
+          "action": "Toggle Network Overview",
+          "short": "Overview",
+          "note": "Toggle network overview in bottom left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换颜色面板",
+      "note": "显示或隐藏网络右下角节点颜色面板",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "颜色面板"
+        },
+        "en": {
+          "action": "Toggle Color Palette",
+          "short": "Colors",
+          "note": "Toggle color palette in bottom right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "返回上级网络",
+      "note": "向上跳转一级网络层级",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "上级网络"
+        },
+        "en": {
+          "action": "Go Up a Level",
+          "short": "Jump Up",
+          "note": "Navigate up one network level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "返回上一视图",
+      "note": "在两个网络/视图位置间快速来回切换",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "上一视图"
+        },
+        "en": {
+          "action": "Go Back to Previous View",
+          "short": "Prev View",
+          "note": "Return to previous view position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找节点",
+      "note": "打开网络编辑器查找对话框",
+      "category": "节点网络",
+      "i18n": {
+        "zh": {
+          "short": "查找节点"
+        },
+        "en": {
+          "action": "Open Find Dialog",
+          "short": "Find Nodes",
+          "note": "Open the find dialog in network editor"
         }
       }
     }
@@ -64,11 +860,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Houdini Solaris 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Houdini Solaris docs.",
+    "sourceNote": "Solaris 沿用 Houdini 全局默认键位；核验官方文档 https://www.sidefx.com/docs/houdini/start/hotkeys.html 与 https://www.sidefx.com/docs/houdini/network/shortcuts.html；Ctrl+S 保存经官方论坛及 DefKey 实测证实，原条目属真实默认并保留。",
+    "sourceNoteEn": "Solaris uses Houdini's global default hotkeys; verified against https://www.sidefx.com/docs/houdini/start/hotkeys.html and https://www.sidefx.com/docs/houdini/network/shortcuts.html, with Ctrl+S Save confirmed by official forum and DefKey.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

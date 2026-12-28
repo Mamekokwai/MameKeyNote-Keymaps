@@ -4,32 +4,440 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图与面板": "#0d9488",
+    "工具": "#059669",
+    "走带与网格": "#d97706"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图与面板": {
+      "zh": "视图与面板",
+      "en": "Views & Panels"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "走带与网格": {
+      "zh": "走带与网格",
+      "en": "Transport & Grid"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
       "note": "保存工程",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "新建 Bitwig Studio 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建" },
+        "en": { "action": "New Project", "short": "New", "note": "Create a new project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open", "short": "Open", "note": "Open an existing project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前工程另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "Save project under a new name" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭工程",
+      "note": "关闭当前工程窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close", "short": "Close", "note": "Close current project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Enter",
+      "action": "打开命令面板 (Commander)",
+      "note": "搜索并执行 Bitwig 菜单与命令",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "命令搜索" },
+        "en": { "action": "Commander", "short": "Commander", "note": "Open Commander search" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last undone action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的轨道、片段或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy selected item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的轨道、片段或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut selected item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的轨道或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste copied item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "重复复制",
+      "note": "紧接着原对象复制一份",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重复" },
+        "en": { "action": "Duplicate", "short": "Duplicate", "note": "Duplicate selected item" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前编辑器内全部事件或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all events in editor" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "在光标处切分",
+      "note": "沿播放指针切分选中的片段或事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "切分" },
+        "en": { "action": "Split", "short": "Split", "note": "Split clip or event at cursor" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "合并片段",
+      "note": "将选定范围合并为单个片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "合并" },
+        "en": { "action": "Consolidate", "short": "Consolidate", "note": "Consolidate selected clips" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "编组轨道",
+      "note": "将选中音轨编为编组轨",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "编组" },
+        "en": { "action": "Group", "short": "Group", "note": "Group selected tracks" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解组并移除编组轨",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "解组" },
+        "en": { "action": "Ungroup", "short": "Ungroup", "note": "Unpack and remove group track" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "重命名",
+      "note": "重命名选中轨道、片段或设备",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重命名" },
+        "en": { "action": "Rename", "short": "Rename", "note": "Rename selected item" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中模块或对象",
+      "note": "删除 Grid 编辑器中选中模块及其连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Delete", "short": "Delete", "note": "Delete selected module or item" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除选中模块或对象",
+      "note": "官方与 Delete 并列的删除键位",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "退格删除" },
+        "en": { "action": "Delete", "short": "Delete", "note": "Alternate delete key" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "显示模块帮助",
+      "note": "Show Help Item：打开所选 Grid 模块的交互帮助",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "模块帮助" },
+        "en": { "action": "Show Help Item", "short": "Help", "note": "Open interactive module help" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "设备面板",
+      "note": "切换设备链面板以打开 Grid 设备",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "设备链" },
+        "en": { "action": "Device Panel", "short": "Devices", "note": "Toggle Device Panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "检查器面板",
+      "note": "切换左侧检查器面板（含模块示波器）",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "检查器" },
+        "en": { "action": "Inspector Panel", "short": "Inspector", "note": "Toggle Inspector Panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "详细编辑器面板",
+      "note": "切换底部详细编辑器面板",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "详细编辑" },
+        "en": { "action": "Detail Editor", "short": "Editor", "note": "Toggle Detail Editor Panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "自动化面板",
+      "note": "切换自动化编辑器面板",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "自动化" },
+        "en": { "action": "Automation Panel", "short": "Automation", "note": "Toggle Automation Editor Panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "混音面板",
+      "note": "切换 Mix 调音台面板",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "混音台" },
+        "en": { "action": "Mixer Panel", "short": "Mixer", "note": "Toggle Mixer Panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyB",
+      "action": "浏览器面板",
+      "note": "切换资源浏览器面板",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": { "short": "浏览器" },
+        "en": { "action": "Browser Panel", "short": "Browser", "note": "Toggle Browser Panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "指针工具",
+      "note": "切换或临时启用指针工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "指针" },
+        "en": { "action": "Pointer Tool", "short": "Pointer", "note": "Select Pointer tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "时间选择工具",
+      "note": "切换或临时启用时间范围选择工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "范围选择" },
+        "en": { "action": "Time Selection Tool", "short": "Range", "note": "Select Time Selection tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "画笔工具",
+      "note": "切换或临时启用绘制工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "画笔" },
+        "en": { "action": "Pen Tool", "short": "Pencil", "note": "Select Pen tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "橡皮擦工具",
+      "note": "切换或临时启用擦除工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "橡皮擦" },
+        "en": { "action": "Eraser Tool", "short": "Eraser", "note": "Select Eraser tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "裁切刀工具",
+      "note": "切换或临时启用切分工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "裁切刀" },
+        "en": { "action": "Knife Tool", "short": "Knife", "note": "Select Knife tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "启停全局走带播放",
+      "category": "走带与网格",
+      "i18n": {
+        "zh": { "short": "播放停止" },
+        "en": { "action": "Play / Stop", "short": "Play/Stop", "note": "Toggle transport playback" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Space",
+      "action": "从头播放",
+      "note": "从工程起始处播放编曲",
+      "category": "走带与网格",
+      "i18n": {
+        "zh": { "short": "从头播放" },
+        "en": { "action": "Play from Start", "short": "Play Start", "note": "Play timeline from beginning" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Space",
+      "action": "从指针播放",
+      "note": "从当前播放指针位置开始播放",
+      "category": "走带与网格",
+      "i18n": {
+        "zh": { "short": "指针播放" },
+        "en": { "action": "Play from Playhead", "short": "Play Head", "note": "Play from Global Playhead" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Comma",
+      "action": "降低节拍网格精度",
+      "note": "降低节拍网格分辨率",
+      "category": "走带与网格",
+      "i18n": {
+        "zh": { "short": "网格变粗" },
+        "en": { "action": "Lower Beat Grid", "short": "Grid Down", "note": "Lower beat grid resolution" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Period",
+      "action": "提高节拍网格精度",
+      "note": "提高节拍网格分辨率",
+      "category": "走带与网格",
+      "i18n": {
+        "zh": { "short": "网格变细" },
+        "en": { "action": "Raise Beat Grid", "short": "Grid Up", "note": "Raise beat grid resolution" }
       }
     }
   ],
@@ -64,11 +472,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Bitwig Grid 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Bitwig Grid docs.",
+    "sourceNote": "The Grid 为 Bitwig Studio 内置模块化环境，无独立键位表；依据官方《Bitwig Studio 5.3 User Guide》(https://www.bitwig.com/media/bitwig_userguide/pdf/Bitwig_Studio_User_Guide_English_XfuP7Nz.pdf) §17 及全局默认键位，并核对默认映射表(http://www.defkey.com/bitwig-studio-4-2-shortcuts)补全，剔除无来源模板项。",
+    "sourceNoteEn": "The Grid is Bitwig Studio's built-in modular environment with no separate keymap; compiled from official Bitwig Studio 5.3 User Guide (https://www.bitwig.com/media/bitwig_userguide/pdf/Bitwig_Studio_User_Guide_English_XfuP7Nz.pdf) section 17 and default keyboard mappings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -19,7 +19,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "沿当前 SubTool 的历史时间轴撤销一步",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -28,7 +28,734 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last sculpting action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的雕刻步骤",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目（ZPR）",
+      "note": "加载现有 ZBrush 项目文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "打开项目"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open Proj",
+          "note": "Open an existing ZBrush project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存项目（ZPR）",
+      "note": "保存包含模型、材质、灯光与撤销历史的完整项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存项目"
+        },
+        "en": {
+          "action": "Save Project",
+          "short": "Save Proj",
+          "note": "Save full ZBrush project file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "快速保存",
+      "note": "将当前工程增量保存为编号 QuickSave 备份",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快速保存"
+        },
+        "en": {
+          "action": "QuickSave",
+          "short": "QuickSave",
+          "note": "Save incremental numbered project backup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "清空画布 / 清除图层",
+      "note": "清除画布像素或当前图层内容，不影响编辑模式下的 3D 模型",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清空画布"
+        },
+        "en": {
+          "action": "Clear Canvas / Layer",
+          "short": "Clear",
+          "note": "Clear canvas background or active layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "保存工具（ZTL）",
+      "note": "仅保存当前 ZTool 几何体与 SubTool 列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存ZTL"
+        },
+        "en": {
+          "action": "Save Tool (.ztl)",
+          "short": "Save ZTL",
+          "note": "Save active ZTool mesh and SubTools"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换 3D 编辑模式",
+      "note": "在画布拖出模型后按 T 进入或退出三维雕刻编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑模式"
+        },
+        "en": {
+          "action": "Toggle Edit Mode",
+          "short": "Edit Mode",
+          "note": "Enter or exit 3D Edit mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "绘制指针（Draw）",
+      "note": "从变换模式切回笔刷雕刻状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "雕刻模式"
+        },
+        "en": {
+          "action": "Draw Pointer",
+          "short": "Draw",
+          "note": "Return to brush sculpting mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "移动模式",
+      "note": "激活 Transpose 移动操作线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Activate Move transform mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "缩放模式",
+      "note": "激活 Transpose 缩放操作线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale",
+          "short": "Scale",
+          "note": "Activate Scale transform mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转模式",
+      "note": "激活 Transpose 旋转操作线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Activate Rotate transform mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换对称雕刻",
+      "note": "开启或关闭 X 轴镜像对称（Activate Symmetry）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对称雕刻"
+        },
+        "en": {
+          "action": "Activate Symmetry",
+          "short": "Symmetry",
+          "note": "Toggle X-axis sculpting symmetry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "打开笔刷弹出面板",
+      "note": "呼出笔刷库，可继续按首字母筛选笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "笔刷库"
+        },
+        "en": {
+          "action": "Show Brush Pop-up",
+          "short": "Brushes",
+          "note": "Open brush selection popup palette"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "调整笔刷大小",
+      "note": "在光标处呼出 Draw Size 滑块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "笔刷大小"
+        },
+        "en": {
+          "action": "Draw Size",
+          "short": "Draw Size",
+          "note": "Popup Draw Size slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "调整 Z 雕刻强度",
+      "note": "在光标处呼出 Z Intensity 滑块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "雕刻强度"
+        },
+        "en": {
+          "action": "Z Intensity",
+          "short": "Z Intensity",
+          "note": "Popup Z Intensity slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "调整笔刷焦点衰减",
+      "note": "在光标处呼出 Focal Shift 滑块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "焦点衰减"
+        },
+        "en": {
+          "action": "Focal Shift",
+          "short": "Focal Shift",
+          "note": "Popup Focal Shift falloff slider"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "调整 RGB 上色强度",
+      "note": "在光标处呼出 RGB Intensity 滑块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上色强度"
+        },
+        "en": {
+          "action": "RGB Intensity",
+          "short": "RGB Intensity",
+          "note": "Popup RGB Intensity slider at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换延迟鼠标",
+      "note": "开关 LazyMouse 以绘制平滑笔触",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "延迟鼠标"
+        },
+        "en": {
+          "action": "Lazy Mouse",
+          "short": "LazyMouse",
+          "note": "Toggle LazyMouse stroke smoothing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "缩小笔刷尺寸",
+      "note": "按设定步长减小 Draw Size",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小笔刷"
+        },
+        "en": {
+          "action": "Decrease Draw Size",
+          "short": "Brush -",
+          "note": "Decrease brush size by set units"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷尺寸",
+      "note": "按设定步长增大 Draw Size",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增大笔刷"
+        },
+        "en": {
+          "action": "Increase Draw Size",
+          "short": "Brush +",
+          "note": "Increase brush size by set units"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "重放上一笔触",
+      "note": "重复最后一次雕刻笔触（Replay Last Stroke）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重放笔触"
+        },
+        "en": {
+          "action": "Replay Last Stroke",
+          "short": "Replay",
+          "note": "Repeat the last sculpting stroke"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "吸取画布颜色",
+      "note": "选取光标下的 PolyPaint 颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "吸取颜色"
+        },
+        "en": {
+          "action": "Select Color under Cursor",
+          "short": "Pick Color",
+          "note": "Sample color beneath cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换主/副颜色",
+      "note": "交换主色与副色（Switch Color）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换颜色"
+        },
+        "en": {
+          "action": "Switch Color",
+          "short": "Swap Color",
+          "note": "Swap Main and Secondary colors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "升高细分级别",
+      "note": "切换至更高一级的细分曲面层级（Higher Res）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升高细分"
+        },
+        "en": {
+          "action": "Higher Res",
+          "short": "High Res",
+          "note": "Step up to higher subdivision level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "降低细分级别",
+      "note": "切换至更低一级的细分曲面层级（Lower Res）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降低细分"
+        },
+        "en": {
+          "action": "Lower Res",
+          "short": "Low Res",
+          "note": "Step down to lower subdivision level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "细分网格",
+      "note": "为当前网格增加一级几何细分（Divide）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "细分网格"
+        },
+        "en": {
+          "action": "Divide",
+          "short": "Divide",
+          "note": "Add a new subdivision level to mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "居中适配模型",
+      "note": "在编辑模式下将模型居中并适配视图（Frame）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "居中适配"
+        },
+        "en": {
+          "action": "Center Mesh in Canvas",
+          "short": "Frame",
+          "note": "Center and fit active mesh in canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换透视视图",
+      "note": "开启或关闭透视畸变（Perspective）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "透视切换"
+        },
+        "en": {
+          "action": "Perspective",
+          "short": "Perspective",
+          "note": "Toggle Perspective view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "切换地面网格",
+      "note": "显示或隐藏参考地面网格（Floor Grid）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "地面网格"
+        },
+        "en": {
+          "action": "Floor Grid",
+          "short": "Floor Grid",
+          "note": "Show or hide reference floor grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "显示快捷菜单",
+      "note": "呼出 QuickMenu 快速调节笔刷、强度与颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快捷菜单"
+        },
+        "en": {
+          "action": "Show QuickMenu",
+          "short": "QuickMenu",
+          "note": "Show QuickMenu popup at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示/隐藏浮动面板",
+      "note": "切换左右停靠面板以获得最大雕刻画布",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏界面"
+        },
+        "en": {
+          "action": "Toggle Floating Palettes",
+          "short": "Floating UI",
+          "note": "Show or hide floating palettes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "显示/隐藏 LightBox",
+      "note": "打开或关闭底部 LightBox 资产浏览器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "LightBox"
+        },
+        "en": {
+          "action": "Show/hide Lightbox",
+          "short": "LightBox",
+          "note": "Toggle LightBox asset browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "切换线框与多边形组显示",
+      "note": "显示网格布线与 Polygroup 分组（Polyframe）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "线框分组"
+        },
+        "en": {
+          "action": "Draw Polyframe",
+          "short": "Polyframe",
+          "note": "Show wireframe and Polygroup shading"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "快照当前模型",
+      "note": "将当前模型作为 2.5D 快照投放到画布（Snapshot）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "画布快照"
+        },
+        "en": {
+          "action": "Snapshot Object",
+          "short": "Snapshot",
+          "note": "Drop a 2.5D snapshot onto canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "执行 BPR 最佳预览渲染",
+      "note": "运行 Best Preview Render 高质量预览渲染",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "BPR渲染"
+        },
+        "en": {
+          "action": "Best Preview Render",
+          "short": "BPR",
+          "note": "Run Best Preview Render"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全部遮罩",
+      "note": "对当前模型所有顶点应用遮罩（Mask All）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全部遮罩"
+        },
+        "en": {
+          "action": "Mask All",
+          "short": "Mask All",
+          "note": "Apply mask to entire active mesh"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反转遮罩",
+      "note": "互换已遮罩与未遮罩区域（Invert Mask）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反转遮罩"
+        },
+        "en": {
+          "action": "Invert Mask",
+          "short": "Invert Mask",
+          "note": "Invert current mesh mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "由遮罩创建分组并清除遮罩",
+      "note": "将遮罩区域设为新 Polygroup 并清空遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "遮罩分组"
+        },
+        "en": {
+          "action": "Group Masked",
+          "short": "Group Mask",
+          "note": "Create Polygroup from mask and clear mask"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "Projection Master",
+      "note": "打开/关闭 Projection Master 以投射细节",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "投射大师"
+        },
+        "en": {
+          "action": "Projection Master",
+          "short": "Proj Master",
+          "note": "Toggle Projection Master"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "工具弹出选择",
+      "note": "打开 Tools 弹出式选择面板（仅 PC）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "工具面板"
+        },
+        "en": {
+          "action": "Tools Popup",
+          "short": "Tools",
+          "note": "Open Tools popup selection (PC only)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "笔刷弹出选择",
+      "note": "打开 Brushes 弹出式选择面板（仅 PC）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "笔刷选择"
+        },
+        "en": {
+          "action": "Brushes Popup",
+          "short": "Brushes",
+          "note": "Open Brushes popup selection (PC only)"
         }
       }
     }
@@ -58,16 +785,21 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyN",
+      "Ctrl+Shift::KeyT"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 ZBrush 雕刻 官方文档整理。",
-    "sourceNoteEn": "Compiled from official ZBrush 雕刻 docs.",
+    "sourceNote": "核对：原 Ctrl+Z 属官方默认予以保留；按官方键位表补齐核心默认键位，剔除鼠标组合。来源 https://help.maxon.net/zbr/en-us/Content/html/user-guide/keyboard-shortcuts/shortcuts-by-palette/shortcuts-by-palette.html 及 https://help.maxon.net/zbr/en-us/Content/Resources/Uploads/ZBrush2021_CheatSheet.pdf",
+    "sourceNoteEn": "Verified: existing Ctrl+Z Undo is an official ZBrush default and retained; core defaults added from Maxon's official Shortcuts by Palette and ZBrush 2021 CheatSheet.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

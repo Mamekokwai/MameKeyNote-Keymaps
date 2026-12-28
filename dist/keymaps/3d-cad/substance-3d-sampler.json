@@ -4,15 +4,69 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#059669",
+    "视图": "#0d9488",
+    "2D工具": "#7c3aed"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "2D工具": {
+      "zh": "2D工具",
+      "en": "2D Tools"
     }
   },
   "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
@@ -29,6 +83,255 @@
           "action": "Save",
           "short": "Save",
           "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前工程另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出",
+      "note": "导出当前材质资源",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export current asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "仅 3D 视图",
+      "note": "切换到仅显示 3D 视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D视图"
+        },
+        "en": {
+          "action": "3D View Only",
+          "short": "3D View",
+          "note": "Show only the 3D viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "仅 2D 视图",
+      "note": "切换到仅显示 2D 视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "2D视图"
+        },
+        "en": {
+          "action": "2D View Only",
+          "short": "2D View",
+          "note": "Show only the 2D viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "切换环境可见性",
+      "note": "显示或隐藏 3D 视图中的环境",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "环境显隐"
+        },
+        "en": {
+          "action": "Environment Visibility",
+          "short": "Environment",
+          "note": "Toggle environment visibility in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦",
+      "note": "在 2D/3D 视口中聚焦当前素材",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "聚焦"
+        },
+        "en": {
+          "action": "Focus",
+          "short": "Focus",
+          "note": "Focus on asset in 2D/3D viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "纹理平铺",
+      "note": "在 2D 视图中平铺显示纹理",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "纹理平铺"
+        },
+        "en": {
+          "action": "Texture Tiling",
+          "short": "Tiling",
+          "note": "Toggle texture tiling in 2D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "循环切换通道",
+      "note": "在 2D 视图中循环切换贴图通道",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "切换通道"
+        },
+        "en": {
+          "action": "Cycle Through Channels",
+          "short": "Channel",
+          "note": "Cycle through channels in 2D view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "循环切换通道（Shift+C）",
+      "note": "以 Shift+C 方式在 2D 视图中切换通道",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "切换通道"
+        },
+        "en": {
+          "action": "Cycle Through Channels (Shift+C)",
+          "short": "Cycle Ch",
+          "note": "Cycle through channels via Shift+C in 2D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "擦除/画笔模式",
+      "note": "在擦除模式与画笔模式之间切换",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "擦除画笔"
+        },
+        "en": {
+          "action": "Erase Mode / Brush Mode",
+          "short": "Brush Mode",
+          "note": "Toggle erase and brush modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "反色",
+      "note": "反转画笔或遮罩颜色",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "反色"
+        },
+        "en": {
+          "action": "Invert Color",
+          "short": "Invert",
+          "note": "Invert color in 2D view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "添加基础材质",
+      "note": "向图层堆叠添加基础材质",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加基础材质"
+        },
+        "en": {
+          "action": "Add a Base Material",
+          "short": "Base Material",
+          "note": "Add a base material layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "滤镜菜单",
+      "note": "打开滤镜选择菜单",
+      "category": "2D工具",
+      "i18n": {
+        "zh": {
+          "short": "滤镜菜单"
+        },
+        "en": {
+          "action": "Filters Menu",
+          "short": "Filters",
+          "note": "Open the Filters menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "合并图层",
+      "note": "将图层堆叠扁平化合并",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并图层"
+        },
+        "en": {
+          "action": "Flatten Layers",
+          "short": "Flatten",
+          "note": "Flatten the layer stack"
         }
       }
     }
@@ -64,11 +367,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Substance Sampler 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Substance Sampler docs.",
+    "sourceNote": "依据 Adobe 官方 Shortcuts 文档（https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/getting-started/shortcuts）逐条核对；17 条键盘快捷键均见官方全局/3D/2D/图层键位表，仅保留键盘可达项，剔除鼠标组合。原 Ctrl+S 保存确属官方默认。",
+    "sourceNoteEn": "Verified against official Adobe Substance 3D Sampler Shortcuts docs (https://experienceleague.adobe.com/en/docs/substance-3d-sampler/using/getting-started/shortcuts); 17 keyboard-only defaults, mouse combos excluded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

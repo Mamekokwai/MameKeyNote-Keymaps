@@ -4,32 +4,543 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#0284c7",
+    "图层": "#ea580c",
+    "选区": "#0d9488",
+    "视图": "#7c3aed",
+    "窗口": "#475569",
+    "工具": "#db2777",
+    "色彩": "#d97706"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "图层": {
+      "zh": "图层",
+      "en": "Layer"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "色彩": {
+      "zh": "色彩",
+      "en": "Color"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建插画、漫画或动画工程",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "New", "short": "New", "note": "Create new canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开 CLIP、PSD 或图片文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open", "short": "Open", "note": "Open existing file" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭",
+      "note": "关闭当前画布窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭画布" },
+        "en": { "action": "Close", "short": "Close", "note": "Close current canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存当前工程",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save current canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名或格式另存（亦可用 Shift+Alt+S）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "Save with new name or format" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前作品",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print", "short": "Print", "note": "Print current artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "首选项",
+      "note": "打开环境设置（Windows）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "环境设置" },
+        "en": { "action": "Preferences", "short": "Prefs", "note": "Open Preferences (Windows)" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步绘制或操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作（亦可用 Ctrl+Shift+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo undone action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中区域内容（亦可用 F2）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut selected area" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中区域内容（亦可用 F3）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy selected area" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容（亦可用 F4）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste clipboard content" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "粘贴到显示位置",
+      "note": "按当前画布显示倍率粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "原位粘贴" },
+        "en": { "action": "Paste to shown position", "short": "Paste Pos", "note": "Paste at displayed position" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "清除",
+      "note": "清空当前图层或选区内像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "清除" },
+        "en": { "action": "Erase", "short": "Erase", "note": "Clear pixels in layer or selection" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Delete",
+      "action": "填充",
+      "note": "用当前绘制色填充图层或选区（亦可用 Alt+Backspace）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "填充" },
+        "en": { "action": "Fill", "short": "Fill", "note": "Fill with drawing color" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "色相/饱和度/亮度",
+      "note": "色调补偿：调整当前图层色相与明暗",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "色相饱和" },
+        "en": { "action": "Hue/Saturation/Luminosity", "short": "Hue/Sat", "note": "Adjust hue and saturation" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "缩放/旋转",
+      "note": "对当前图层或选区进行放大缩小与旋转",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "缩放旋转" },
+        "en": { "action": "Scale/Rotate", "short": "Transform", "note": "Scale and rotate layer" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyT",
+      "action": "自由变形",
+      "note": "自由拖动四角调整形状",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "自由变形" },
+        "en": { "action": "Free Transform", "short": "Free Xfrm", "note": "Free transform layer" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "新建栅格图层",
+      "note": "在当前图层上方新建绘画图层",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "新建图层" },
+        "en": { "action": "New Raster Layer", "short": "New Layer", "note": "Create new raster layer" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "建立文件夹并插入图层",
+      "note": "将选中图层编入新图层文件夹",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "建文件夹" },
+        "en": { "action": "Create folder and insert layer", "short": "Group", "note": "Group selected layers" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "解除图层文件夹",
+      "note": "取消图层文件夹编组",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "取消编组" },
+        "en": { "action": "Ungroup Layer Folder", "short": "Ungroup", "note": "Ungroup layer folder" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyG",
+      "action": "剪贴到下方图层",
+      "note": "开关剪贴蒙版以限制绘制范围",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "剪贴蒙版" },
+        "en": { "action": "Clip to Layer Below", "short": "Clip", "note": "Toggle clipping mask" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "与下一图层合并",
+      "note": "将当前图层与下方图层合并",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "向下合并" },
+        "en": { "action": "Merge with layer below", "short": "Merge Dn", "note": "Merge with layer below" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyE",
+      "action": "合并显示图层",
+      "note": "合并所有可见图层",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "合并可见" },
+        "en": { "action": "Merge visible layers", "short": "Merge Vis", "note": "Merge all visible layers" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "BracketRight",
+      "action": "选择上一图层",
+      "note": "将编辑对象切换至上方图层（亦可用 Alt+[ 选下一图层）",
+      "category": "图层",
+      "i18n": {
+        "zh": { "short": "上一图层" },
+        "en": { "action": "Layer Above", "short": "Layer Up", "note": "Select layer above" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中整个画布区域",
+      "category": "选区",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select entire canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "取消选择",
+      "note": "清除当前活动选区",
+      "category": "选区",
+      "i18n": {
+        "zh": { "short": "取消选择" },
+        "en": { "action": "Deselect", "short": "Deselect", "note": "Clear active selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyI",
+      "action": "反转选区",
+      "note": "选中当前选区以外的区域（亦可用 Shift+F7）",
+      "category": "选区",
+      "i18n": {
+        "zh": { "short": "反转选区" },
+        "en": { "action": "Invert selected area", "short": "Inv Sel", "note": "Invert current selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Semicolon",
+      "action": "放大",
+      "note": "提高画布显示倍率（官方对应 Ctrl+; 或 Ctrl+Num+）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "放大" },
+        "en": { "action": "Zoom in", "short": "Zoom In", "note": "Increase canvas zoom" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "降低画布显示倍率（官方对应 Ctrl+- 或 Ctrl+Num-）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩小" },
+        "en": { "action": "Zoom out", "short": "Zoom Out", "note": "Decrease canvas zoom" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Digit0",
+      "action": "100% 显示",
+      "note": "以原始像素尺寸 100% 显示画布",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "100%显示" },
+        "en": { "action": "100%", "short": "100%", "note": "Show canvas at 100%" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "整体显示",
+      "note": "缩放画布以适合窗口（适合屏幕）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "适合屏幕" },
+        "en": { "action": "Fit to Screen", "short": "Fit Screen", "note": "Fit entire canvas in window" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "显示标尺",
+      "note": "开关画布标尺（PRO/EX）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "标尺" },
+        "en": { "action": "Ruler", "short": "Ruler", "note": "Toggle ruler (PRO/EX)" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Tab",
+      "action": "下一画布",
+      "note": "切换到下一个已打开的画布（Windows）",
+      "category": "窗口",
+      "i18n": {
+        "zh": { "short": "下一画布" },
+        "en": { "action": "Next canvas", "short": "Next Canvas", "note": "Switch to next canvas" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示/隐藏所有面板",
+      "note": "一键收起或展开所有调色板",
+      "category": "窗口",
+      "i18n": {
+        "zh": { "short": "切换面板" },
+        "en": { "action": "Show/Hide All Palettes", "short": "Palettes", "note": "Toggle all palettes" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "钢笔/铅笔工具",
+      "note": "在蘸水笔与铅笔等工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "钢笔铅笔" },
+        "en": { "action": "Pen / Pencil Tool", "short": "Pen", "note": "Select Pen or Pencil tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "画笔/喷枪/装饰工具",
+      "note": "在画笔、喷枪与装饰工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "画笔工具" },
+        "en": { "action": "Brush / Airbrush / Decoration", "short": "Brush", "note": "Select Brush or Airbrush" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦工具",
+      "note": "擦除当前图层绘制内容",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "橡皮擦" },
+        "en": { "action": "Eraser Tool", "short": "Eraser", "note": "Select Eraser tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "填充/渐变工具",
+      "note": "在填充与渐变工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "填充渐变" },
+        "en": { "action": "Fill / Gradient Tool", "short": "Fill/Grad", "note": "Select Fill or Gradient" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "吸管工具",
+      "note": "从画布吸取目标颜色",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "吸管工具" },
+        "en": { "action": "Eyedropper Tool", "short": "Eyedrop", "note": "Sample color from canvas" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "选区工具",
+      "note": "矩形、椭圆与套索选区工具",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "选区工具" },
+        "en": { "action": "Selection Tool", "short": "Select", "note": "Select marquee or lasso tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "自动选择工具",
+      "note": "魔棒式按颜色自动选取区域",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "自动选择" },
+        "en": { "action": "Auto select Tool", "short": "Auto Sel", "note": "Select by color" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "移动（抓手）",
+      "note": "平移画布视图",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "抓手工具" },
+        "en": { "action": "Move (Hand)", "short": "Hand", "note": "Pan canvas view" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换主色与辅色",
+      "note": "互换主绘制色与副绘制色",
+      "category": "色彩",
+      "i18n": {
+        "zh": { "short": "切换主辅" },
+        "en": { "action": "Switch main and sub color", "short": "Swap Col", "note": "Swap main and sub color" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换绘制色与透明色",
+      "note": "用当前笔刷形状绘制透明色",
+      "category": "色彩",
+      "i18n": {
+        "zh": { "short": "透明色" },
+        "en": { "action": "Switch drawing color and transparent", "short": "Transp", "note": "Paint with transparency" }
       }
     }
   ],
@@ -58,16 +569,43 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyW",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyP",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::KeyU",
+      "Ctrl::KeyT",
+      "Ctrl+Shift::KeyT",
+      "Ctrl+Shift::KeyN",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Alt::KeyG",
+      "Ctrl::KeyE",
+      "Ctrl+Shift::KeyE",
+      "Ctrl::KeyA",
+      "Ctrl::KeyD",
+      "Ctrl+Shift::KeyI",
+      "Ctrl::Semicolon",
+      "Ctrl::Minus",
+      "Ctrl+Alt::Digit0",
+      "Ctrl::Digit0"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 CSP AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official CSP AI docs.",
+    "sourceNote": "核对 CELSYS 官方帮助中心 https://help.clip-studio.com/en-us/manual_en/780_shortcuts/Menu_Shortcuts.htm 及 Tool_Shortcuts.htm、Optional_Shortcuts.htm：CSP AI 为 CLIP STUDIO PAINT 3.x 内置 AI 功能集，共用其默认快捷键；原 Ctrl+S 保存属实，剔除模板注释并补齐 45 条核心官方默认键位。",
+    "sourceNoteEn": "Verified against CELSYS official user guide (Menu_Shortcuts.htm, Tool_Shortcuts.htm, Optional_Shortcuts.htm): CSP AI shares Clip Studio Paint 3.x default shortcuts; original Ctrl+S Save confirmed, 45 core defaults compiled.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

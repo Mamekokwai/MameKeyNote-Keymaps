@@ -4,33 +4,354 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑与选择": "#7c3aed",
+    "显隐与图层": "#0d9488",
+    "视图与定向": "#059669",
+    "应用模块与工具": "#d97706"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑与选择": {
+      "zh": "编辑与选择",
+      "en": "Edit & Select"
+    },
+    "显隐与图层": {
+      "zh": "显隐与图层",
+      "en": "Show & Layers"
+    },
+    "视图与定向": {
+      "zh": "视图与定向",
+      "en": "View & Orient"
+    },
+    "应用模块与工具": {
+      "zh": "应用模块与工具",
+      "en": "Modules & Tools"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建 (New)",
+      "note": "新建部件、装配或加工模型文件",
       "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
-      }
+      "i18n": { "zh": { "short": "新建" }, "en": { "action": "New", "short": "New", "note": "Create a new part or assembly" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开 (Open)",
+      "note": "打开已有的 NX 部件文件",
+      "category": "文件",
+      "i18n": { "zh": { "short": "打开" }, "en": { "action": "Open", "short": "Open", "note": "Open an existing NX part" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存 (Save)",
+      "note": "保存当前 NX 部件/加工文件",
+      "category": "文件",
+      "i18n": { "zh": { "short": "保存" }, "en": { "action": "Save", "short": "Save", "note": "Save active part" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyA",
+      "action": "另存为 (Save As)",
+      "note": "以新名称或路径另存当前部件",
+      "category": "文件",
+      "i18n": { "zh": { "short": "另存为" }, "en": { "action": "Save As", "short": "Save As", "note": "Save part under a new name" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "绘图/打印 (Plot)",
+      "note": "调用打印绘图输出对话框",
+      "category": "文件",
+      "i18n": { "zh": { "short": "打印" }, "en": { "action": "Plot", "short": "Plot", "note": "Open plot dialog" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "执行 NX Open (Execute NX Open)",
+      "note": "运行 NX Open 程序脚本",
+      "category": "文件",
+      "i18n": { "zh": { "short": "NX Open" }, "en": { "action": "Execute NX Open", "short": "NX Open", "note": "Run an NX Open program" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销 (Undo)",
+      "note": "撤销上一步操作",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "撤销" }, "en": { "action": "Undo", "short": "Undo", "note": "Undo last operation" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做 (Redo)",
+      "note": "重做已撤销的操作",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "重做" }, "en": { "action": "Redo", "short": "Redo", "note": "Redo last undone operation" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切 (Cut)",
+      "note": "剪切所选对象",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "剪切" }, "en": { "action": "Cut", "short": "Cut", "note": "Cut selected objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制 (Copy)",
+      "note": "复制所选对象",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "复制" }, "en": { "action": "Copy", "short": "Copy", "note": "Copy selected objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴 (Paste)",
+      "note": "粘贴剪贴板中的对象",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "粘贴" }, "en": { "action": "Paste", "short": "Paste", "note": "Paste objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "删除 (Delete)",
+      "note": "删除所选对象",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "删除" }, "en": { "action": "Delete", "short": "Delete", "note": "Delete selected objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选 (Select All)",
+      "note": "选中当前全部可选对象",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "全选" }, "en": { "action": "Select All", "short": "Select All", "note": "Select all objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "对象显示 (Object Display)",
+      "note": "编辑所选对象的颜色、线型与透明度",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "对象显示" }, "en": { "action": "Object Display", "short": "Obj Display", "note": "Edit color, line and translucency" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "移动对象 (Move Object)",
+      "note": "平移、旋转或复制所选几何体",
+      "category": "编辑与选择",
+      "i18n": { "zh": { "short": "移动对象" }, "en": { "action": "Move Object", "short": "Move Obj", "note": "Translate or rotate objects" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "显示和隐藏 (Show/Hide)",
+      "note": "打开显示和隐藏对话框",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "显示隐藏" }, "en": { "action": "Show / Hide", "short": "Show/Hide", "note": "Open Show and Hide dialog" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "隐藏 (Hide)",
+      "note": "隐藏所选对象",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "隐藏" }, "en": { "action": "Hide", "short": "Hide", "note": "Hide selected objects" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyK",
+      "action": "显示 (Show)",
+      "note": "显示所选隐藏对象",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "显示" }, "en": { "action": "Show", "short": "Show", "note": "Show selected objects" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyU",
+      "action": "全部显示 (Show All)",
+      "note": "恢复显示所有被隐藏的对象",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "全部显示" }, "en": { "action": "Show All", "short": "Show All", "note": "Unhide all objects" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyB",
+      "action": "反转显示和隐藏 (Invert Shown/Hidden)",
+      "note": "互换显示与隐藏的对象",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "反转显隐" }, "en": { "action": "Invert Visibility", "short": "Invert Vis", "note": "Swap shown and hidden" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "图层设置 (Layer Settings)",
+      "note": "管理图层可见性与工作层",
+      "category": "显隐与图层",
+      "i18n": { "zh": { "short": "图层设置" }, "en": { "action": "Layer Settings", "short": "Layers", "note": "Manage layer visibility" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "适合窗口 (Fit)",
+      "note": "缩放居中以完整显示几何体",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "适合窗口" }, "en": { "action": "Fit View", "short": "Fit View", "note": "Fit geometry to graphics window" } }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "正三轴测图 (Trimetric)",
+      "note": "将视图定向至正三轴测图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "正三轴测" }, "en": { "action": "Trimetric View", "short": "Trimetric", "note": "Orient view trimetric" } }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "正等测图 (Isometric)",
+      "note": "将视图定向至正等测图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "正等测" }, "en": { "action": "Isometric View", "short": "Isometric", "note": "Orient view isometric" } }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "摆正视图 (Snap View)",
+      "note": "将当前视角吸附对齐至最近正交视图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "摆正视图" }, "en": { "action": "Snap View", "short": "Snap View", "note": "Align to nearest ortho view" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F8",
+      "action": "重置方向 (Reset Orientation)",
+      "note": "将模型视图方向恢复为默认",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "重置方向" }, "en": { "action": "Reset Orientation", "short": "Reset View", "note": "Reset view orientation" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "全屏显示切换 (Full Screen)",
+      "note": "在标准显示与全屏显示之间切换",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "全屏显示" }, "en": { "action": "Full Screen", "short": "Full Screen", "note": "Toggle standard and full screen" } }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新 (Refresh)",
+      "note": "刷新图形窗口显示",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "刷新" }, "en": { "action": "Refresh", "short": "Refresh", "note": "Refresh graphics display" } }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "上下文帮助 (Contextual Help)",
+      "note": "查看当前上下文相关的帮助",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "帮助" }, "en": { "action": "Context Help", "short": "Help", "note": "View help on context" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "信息窗口 (Information Window)",
+      "note": "打开 NX 信息窗口",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "信息窗口" }, "en": { "action": "Information", "short": "Info", "note": "View Information window" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyT",
+      "action": "俯视图 (Top View)",
+      "note": "将视图定向至俯视图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "俯视图" }, "en": { "action": "Top View", "short": "Top View", "note": "Orient view to top" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyF",
+      "action": "前视图 (Front View)",
+      "note": "将视图定向至前视图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "前视图" }, "en": { "action": "Front View", "short": "Front View", "note": "Orient view to front" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyR",
+      "action": "右视图 (Right View)",
+      "note": "将视图定向至右视图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "右视图" }, "en": { "action": "Right View", "short": "Right View", "note": "Orient view to right" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyL",
+      "action": "左视图 (Left View)",
+      "note": "将视图定向至左视图",
+      "category": "视图与定向",
+      "i18n": { "zh": { "short": "左视图" }, "en": { "action": "Left View", "short": "Left View", "note": "Orient view to left" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyM",
+      "action": "进入加工模块 (Manufacturing / CAM)",
+      "note": "切换到 NX 加工（CAM）应用模块",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "加工模块" }, "en": { "action": "Manufacturing", "short": "Manufacturing", "note": "Switch to CAM application" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "建模模块 (Modeling)",
+      "note": "切换到 NX 建模应用模块",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "建模模块" }, "en": { "action": "Modeling", "short": "Modeling", "note": "Switch to Modeling application" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyD",
+      "action": "制图模块 (Drafting)",
+      "note": "切换到 NX 工程制图应用模块",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "制图模块" }, "en": { "action": "Drafting", "short": "Drafting", "note": "Switch to Drafting application" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "表达式 (Expressions)",
+      "note": "打开表达式编辑器查看参数化公式",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "表达式" }, "en": { "action": "Expressions", "short": "Expressions", "note": "Open expressions editor" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "定制 (Customize)",
+      "note": "打开 NX 界面定制对话框",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "定制" }, "en": { "action": "Customize", "short": "Customize", "note": "Open Customize dialog" } }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "重复命令 (Repeat Command)",
+      "note": "重复执行最近使用的命令或快捷键",
+      "category": "应用模块与工具",
+      "i18n": { "zh": { "short": "重复命令" }, "en": { "action": "Repeat Command", "short": "Repeat", "note": "Repeat last command" } }
     }
   ],
   "meta": {
@@ -60,11 +381,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 NX CAM 官方文档整理。",
-    "sourceNoteEn": "Compiled from official NX CAM docs.",
+    "sourceNote": "原 Ctrl+S 属 NX 真实默认键位，保留。NX CAM 沿用 NX 全局默认加速键：官方帮助 https://docs.sw.siemens.com/documentation/external/PL20241101461013487/en-US/nx_help/nx_interface/uiu_nav_key_ov_r.html 核实 6 项，并对照 https://ugnx.net/fx/654 与 https://defkey.com/siemens-nx-shortcuts 交叉补全。",
+    "sourceNoteEn": "Original Ctrl+S is a genuine NX default and kept. NX CAM shares NX global accelerators: 6 keys verified from official Siemens docs docs.sw.siemens.com (uiu_nav_key_ov_r.html), cross-checked with ugnx.net/fx/654 and defkey.com/siemens-nx-shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

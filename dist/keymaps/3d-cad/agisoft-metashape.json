@@ -4,15 +4,59 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "视图与导航": "#7c3aed",
+    "预设视角": "#0891b2",
+    "旋转视图": "#0d9488",
+    "照片视图": "#d97706",
+    "编辑与选区": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "视图与导航": {
+      "zh": "视图与导航",
+      "en": "View & Nav"
+    },
+    "预设视角": {
+      "zh": "预设视角",
+      "en": "Predefined"
+    },
+    "旋转视图": {
+      "zh": "旋转视图",
+      "en": "Rotate View"
+    },
+    "照片视图": {
+      "zh": "照片视图",
+      "en": "Photo View"
+    },
+    "编辑与选区": {
+      "zh": "编辑与选区",
+      "en": "Edit & Select"
     }
   },
   "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的 Metashape 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "Create New Project",
+          "short": "New",
+          "note": "Create new project"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
@@ -29,6 +73,578 @@
           "action": "Save",
           "short": "Save",
           "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "运行脚本",
+      "note": "执行 Python 脚本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "运行脚本"
+        },
+        "en": {
+          "action": "Run Script",
+          "short": "Run Script",
+          "note": "Run Python script"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏切换",
+      "note": "在全屏与窗口模式间切换",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销删除、指定类别/分类地面点、蒙版与补洞操作",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo delete, class assignment, masking, close holes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做删除、指定类别/分类地面点、蒙版与补洞操作",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo delete, class assignment, masking, close holes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换导航模式",
+      "note": "在导航模式与上一个所选模式间切换",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "导航切换"
+        },
+        "en": {
+          "action": "Toggle Navigation Mode",
+          "short": "Toggle Nav",
+          "note": "Switch between navigation and previous mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "重置视图",
+      "note": "重置视图以显示完整内容",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "重置视图"
+        },
+        "en": {
+          "action": "Reset View",
+          "short": "Reset View",
+          "note": "Reset viewport to display full extent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "立体视图",
+      "note": "切换至立体视图模式",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "立体视图"
+        },
+        "en": {
+          "action": "Switch to Stereoview",
+          "short": "Stereo",
+          "note": "Switch to stereoview mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "正交/透视切换",
+      "note": "切换正交与透视投影模式",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "正交透视"
+        },
+        "en": {
+          "action": "Toggle Ortho/Perspective",
+          "short": "Ortho/Persp",
+          "note": "Switch between orthographic and perspective modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "顶视图",
+      "note": "切换到顶视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "顶视"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Top predefined view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "底视图",
+      "note": "切换到底视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "底视"
+        },
+        "en": {
+          "action": "Bottom View",
+          "short": "Bottom",
+          "note": "Bottom predefined view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "右视图",
+      "note": "切换到右视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "右视"
+        },
+        "en": {
+          "action": "Right View",
+          "short": "Right",
+          "note": "Right predefined view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "左视图",
+      "note": "切换到左视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "左视"
+        },
+        "en": {
+          "action": "Left View",
+          "short": "Left",
+          "note": "Left predefined view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "前视图",
+      "note": "切换到前视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "前视"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Front predefined view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "后视图",
+      "note": "切换到后视图",
+      "category": "预设视角",
+      "i18n": {
+        "zh": {
+          "short": "后视"
+        },
+        "en": {
+          "action": "Back View",
+          "short": "Back",
+          "note": "Back predefined view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "向上旋转",
+      "note": "视图向上旋转一个步进",
+      "category": "旋转视图",
+      "i18n": {
+        "zh": {
+          "short": "上旋"
+        },
+        "en": {
+          "action": "Rotate View Up",
+          "short": "Rotate Up",
+          "note": "Rotate view up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "向下旋转",
+      "note": "视图向下旋转一个步进",
+      "category": "旋转视图",
+      "i18n": {
+        "zh": {
+          "short": "下旋"
+        },
+        "en": {
+          "action": "Rotate View Down",
+          "short": "Rotate Down",
+          "note": "Rotate view down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "向左旋转",
+      "note": "视图向左旋转一个步进",
+      "category": "旋转视图",
+      "i18n": {
+        "zh": {
+          "short": "左旋"
+        },
+        "en": {
+          "action": "Rotate View Left",
+          "short": "Rotate Left",
+          "note": "Rotate view left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "向右旋转",
+      "note": "视图向右旋转一个步进",
+      "category": "旋转视图",
+      "i18n": {
+        "zh": {
+          "short": "右旋"
+        },
+        "en": {
+          "action": "Rotate View Right",
+          "short": "Rotate Right",
+          "note": "Rotate view right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "下一张照片",
+      "note": "按照片面板顺序切换到下一张照片",
+      "category": "照片视图",
+      "i18n": {
+        "zh": {
+          "short": "下张照片"
+        },
+        "en": {
+          "action": "Next Photo",
+          "short": "Next Photo",
+          "note": "Next photo in Photos pane order"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "上一张照片",
+      "note": "按照片面板顺序切换到上一张照片",
+      "category": "照片视图",
+      "i18n": {
+        "zh": {
+          "short": "上张照片"
+        },
+        "en": {
+          "action": "Previous Photo",
+          "short": "Prev Photo",
+          "note": "Previous photo in Photos pane order"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一个标记",
+      "note": "跳转到当前照片上的下一个标记",
+      "category": "照片视图",
+      "i18n": {
+        "zh": {
+          "short": "下个标记"
+        },
+        "en": {
+          "action": "Next Marker",
+          "short": "Next Marker",
+          "note": "Go to next marker on the same photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个标记",
+      "note": "跳转到当前照片上的上一个标记",
+      "category": "照片视图",
+      "i18n": {
+        "zh": {
+          "short": "上个标记"
+        },
+        "en": {
+          "action": "Previous Marker",
+          "short": "Prev Marker",
+          "note": "Go to previous marker on the same photo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "导航模式",
+      "note": "在照片视图中启用导航模式",
+      "category": "照片视图",
+      "i18n": {
+        "zh": {
+          "short": "导航"
+        },
+        "en": {
+          "action": "Navigation Mode",
+          "short": "Navigate",
+          "note": "Navigation mode in Photo view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "指定点类别",
+      "note": "为已选中点指定密集点云类别",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "指定类别"
+        },
+        "en": {
+          "action": "Assign Dense Cloud Class",
+          "short": "Assign Class",
+          "note": "Assign dense cloud class to selected points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "矩形选择",
+      "note": "启用矩形框选工具",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "矩形框选"
+        },
+        "en": {
+          "action": "Rectangle Selection",
+          "short": "Rect Select",
+          "note": "Rectangle selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "智能剪刀",
+      "note": "启用智能剪刀选区工具",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "智能剪刀"
+        },
+        "en": {
+          "action": "Intelligent Scissors",
+          "short": "Scissors",
+          "note": "Intelligent scissors tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "智能绘制",
+      "note": "启用智能绘制选区工具",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "智能绘制"
+        },
+        "en": {
+          "action": "Intelligent Paint",
+          "short": "Smart Paint",
+          "note": "Intelligent paint tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "魔棒",
+      "note": "启用魔棒选区工具",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "魔棒"
+        },
+        "en": {
+          "action": "Magic Wand",
+          "short": "Magic Wand",
+          "note": "Magic wand tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "增加选区",
+      "note": "将新区域添加到当前选区",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "增加选区"
+        },
+        "en": {
+          "action": "Add Selection",
+          "short": "Add Select",
+          "note": "Add to current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "减去选区",
+      "note": "从当前选区中减去区域",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "减去选区"
+        },
+        "en": {
+          "action": "Subtract Selection",
+          "short": "Sub Select",
+          "note": "Subtract from current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选区",
+      "category": "编辑与选区",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert",
+          "note": "Invert current selection"
         }
       }
     }
@@ -64,11 +680,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Metashape 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Metashape docs.",
+    "sourceNote": "核对 Agisoft 官方《Metashape User Manual Professional Edition v2.3》第 209–210 页 Hot keys 表（https://agisoft.com/pdf/metashape-pro_2_3_en.pdf）：原 Ctrl+S 保存工程属实，按官方默认表补齐 34 条，略过鼠标滚轮及歧义 +/- 缩放项。",
+    "sourceNoteEn": "Verified against Agisoft Metashape User Manual Professional v2.3, pp. 209-210 'Hot keys' (https://agisoft.com/pdf/metashape-pro_2_3_en.pdf): original Ctrl+S Save confirmed; expanded to 34 official defaults, excluding mouse-wheel and ambiguous +/- zoom entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

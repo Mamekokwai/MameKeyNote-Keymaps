@@ -4,12 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "检查": "#d97706",
+    "放置": "#059669",
+    "视图": "#0d9488"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "检查": {
+      "zh": "检查",
+      "en": "Inspect"
+    },
+    "放置": {
+      "zh": "放置",
+      "en": "Place"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -19,7 +39,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存当前原理图或文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +48,618 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开已有原理图文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "快捷键列表",
+      "note": "显示当前所有默认热键列表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "热键表"
+        },
+        "en": {
+          "action": "List Hotkeys",
+          "short": "Hotkeys",
+          "note": "Show current hotkey list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的原理图对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的原理图对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste items from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "原地复制选中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Dup",
+          "note": "Duplicate selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "属性",
+      "note": "打开悬停或选中对象的属性对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Open item properties dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "逆时针旋转",
+      "note": "逆时针旋转选中的符号或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "逆时针转"
+        },
+        "en": {
+          "action": "Rotate CCW",
+          "short": "Rotate",
+          "note": "Rotate selected item counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "顺时针旋转",
+      "note": "顺时针旋转选中的符号或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "顺时针转"
+        },
+        "en": {
+          "action": "Rotate CW",
+          "short": "Rot CW",
+          "note": "Rotate selected item clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动选中的原理图对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "拖动",
+      "note": "拖动对象并保持原有导线连接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拖动"
+        },
+        "en": {
+          "action": "Drag",
+          "short": "Drag",
+          "note": "Drag item while keeping connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "水平镜像",
+      "note": "将选中对象左右镜像翻转",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "水平镜像"
+        },
+        "en": {
+          "action": "Mirror H",
+          "short": "Mirror X",
+          "note": "Mirror selected items horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "跳至下一违规标记",
+      "note": "定位下一个 ERC/DRC 违规标记",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "下一标记"
+        },
+        "en": {
+          "action": "Find Next Marker",
+          "short": "Next Mkr",
+          "note": "Jump to next ERC/DRC violation marker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "查找位号、网络或文本内容",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Search in schematic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "重复上一次查找并跳至下一处",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Next",
+          "note": "Find next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一个",
+      "note": "重复上一次查找并跳至上一处",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Prev",
+          "note": "Find previous match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "查找和替换",
+      "note": "打开原理图文本查找替换对话框",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "测量工具",
+      "note": "交互测量两点间距离",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "测量"
+        },
+        "en": {
+          "action": "Measure Tool",
+          "short": "Measure",
+          "note": "Measure distance between points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "高亮网络",
+      "note": "高亮光标所在引脚或导线所属网络",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "高亮网络"
+        },
+        "en": {
+          "action": "Highlight Net",
+          "short": "Hi-Net",
+          "note": "Highlight net under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "放置未连接标志",
+      "note": "标记故意悬空引脚以免 ERC 报告未连接错误",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "未连标志"
+        },
+        "en": {
+          "action": "No Connect Flag",
+          "short": "No-Conn",
+          "note": "Mark intentionally unconnected pin for ERC"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "放置电源符号",
+      "note": "放置电源端口或 PWR_FLAG 供 ERC 校验",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "电源符号"
+        },
+        "en": {
+          "action": "Power Symbol",
+          "short": "Power",
+          "note": "Place power port or PWR_FLAG"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "放置符号",
+      "note": "打开符号选择器放置元件符号",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "放置符号"
+        },
+        "en": {
+          "action": "Place Symbols",
+          "short": "Symbol",
+          "note": "Place schematic symbol"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "绘制导线",
+      "note": "绘制电气连接导线",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "绘制导线"
+        },
+        "en": {
+          "action": "Draw Wires",
+          "short": "Wire",
+          "note": "Draw electrical wire"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "绘制总线",
+      "note": "绘制电气总线",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "绘制总线"
+        },
+        "en": {
+          "action": "Draw Buses",
+          "short": "Bus",
+          "note": "Draw electrical bus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "放置网络标签",
+      "note": "放置局部网络标签",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "网络标签"
+        },
+        "en": {
+          "action": "Net Labels",
+          "short": "Net Label",
+          "note": "Place local net label"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "放置全局标签",
+      "note": "放置跨图纸连通的全局标签",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "全局标签"
+        },
+        "en": {
+          "action": "Global Labels",
+          "short": "Glob Lbl",
+          "note": "Place global label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "缩放适配",
+      "note": "将图纸适配到视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配视图"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Fit worksheet in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "放大",
+      "note": "以光标为中心放大视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "缩小",
+      "note": "以光标为中心缩小视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "视图居中光标",
+      "note": "将光标位置移至视图中央",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中光标"
+        },
+        "en": {
+          "action": "Center on Cursor",
+          "short": "Center",
+          "note": "Center view on cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新视图",
+      "note": "强制重绘画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Redraw",
+          "note": "Refresh canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "重置相对坐标",
+      "note": "将状态栏 dx/dy 相对原点归零",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "相对归零"
+        },
+        "en": {
+          "action": "Reset Coordinates",
+          "short": "Zero Ref",
+          "note": "Reset local coordinates"
         }
       }
     }
@@ -58,17 +689,15 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 KiCad ERC 官方文档整理。",
-    "sourceNoteEn": "Compiled from official KiCad ERC docs.",
+    "sourceNote": "核对 KiCad 官方 Actions Reference（https://gitlab.com/kicad/services/kicad-doc/-/raw/master/src/eeschema/eeschema_actions_reference.adoc，由内置 HotkeysDumper 生成）及本机 KiCad 10.0 热键：ERC 对话框无专属默认热键，故收录其宿主原理图编辑器与通用默认键位；原模板 Ctrl+S 修正为「保存」。",
+    "sourceNoteEn": "Verified against official KiCad Actions Reference (generated by HotkeysDumper) and local KiCad 10.0 hotkeys: ERC dialog has no dedicated default hotkeys, so host Schematic Editor and Common defaults are recorded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

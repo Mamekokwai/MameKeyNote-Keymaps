@@ -4,32 +4,467 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#db2777",
+    "时间校正": "#7c3aed",
+    "工具": "#0d9488",
+    "视图": "#0284c7",
+    "其他": "#475569"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "时间校正": {
+      "zh": "时间校正",
+      "en": "Time Correct"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "其他": {
+      "zh": "其他",
+      "en": "Miscellaneous"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "File Menu: New Project",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "新建工程" },
+        "en": { "action": "New Project", "short": "New", "note": "New Project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "从模板新建",
+      "note": "File Menu: New From Template",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "模板新建" },
+        "en": { "action": "New From Template", "short": "Template", "note": "New From Template" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "File Menu: Save Project",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save Project", "short": "Save", "note": "Save Project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存工程",
+      "note": "File Menu: Save Project As",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save Project As", "short": "Save As", "note": "Save Project As" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Edit Menu: Undo",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "Edit Menu: Redo",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyH",
+      "action": "历史记录",
+      "note": "Edit Menu: History",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "历史" },
+        "en": { "action": "History", "short": "History", "note": "Edit History" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Edit Menu: Cut",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "Edit Menu: Copy",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "Edit Menu: Paste",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "选择",
+      "note": "Edit Menu: Select",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "选择" },
+        "en": { "action": "Select", "short": "Select", "note": "Select" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "Edit Menu: Select All",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select All" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "BracketRight",
+      "action": "下一序列",
+      "note": "Edit Menu: Next Sequence (Ctrl+Shift+})",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下个序列" },
+        "en": { "action": "Next Sequence", "short": "Next Seq", "note": "Next Sequence" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "BracketLeft",
+      "action": "上一序列",
+      "note": "Edit Menu: Previous Sequence (Ctrl+Shift+{)",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上个序列" },
+        "en": { "action": "Previous Sequence", "short": "Prev Seq", "note": "Previous Sequence" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "BracketRight",
+      "action": "下一轨道",
+      "note": "Edit Menu: Next Track (Ctrl+])",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下个轨道" },
+        "en": { "action": "Next Track", "short": "Next Track", "note": "Next Track" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "BracketLeft",
+      "action": "上一轨道",
+      "note": "Edit Menu: Previous Track (Ctrl+[)",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上个轨道" },
+        "en": { "action": "Previous Track", "short": "Prev Track", "note": "Previous Track" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "Edit Menu: Preferences (Ctrl+,)",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "首选项" },
+        "en": { "action": "Preferences", "short": "Prefs", "note": "Preferences" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "应用时间校正",
+      "note": "Time Correct Menu: Apply Time Correction",
+      "category": "时间校正",
+      "i18n": {
+        "zh": { "short": "时间校正" },
+        "en": { "action": "Apply Time Correction", "short": "Apply T.C.", "note": "Apply Time Correction" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyK",
+      "action": "打开时间校正",
+      "note": "Time Correct Menu: Open Time Correct",
+      "category": "时间校正",
+      "i18n": {
+        "zh": { "short": "打开校正" },
+        "en": { "action": "Open Time Correct", "short": "Open T.C.", "note": "Open Time Correct" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "显示/隐藏 MIDI 键盘",
+      "note": "Tools Menu: Show/Hide MIDI Keyboard",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "MIDI键盘" },
+        "en": { "action": "Show/Hide MIDI Keyboard", "short": "MIDI Keys", "note": "Toggle MIDI Keyboard" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyW",
+      "action": "启用/禁用 MIDI 键",
+      "note": "Tools Menu: Enable/Disable MIDI Keys",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "MIDI键开关" },
+        "en": { "action": "Enable/Disable MIDI Keys", "short": "Keys On", "note": "Toggle computer MIDI keys" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyL",
+      "action": "MIDI 学习",
+      "note": "Official MPC Beats support: MIDI Learn panel (Ctrl+Shift+L)",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "MIDI学习" },
+        "en": { "action": "MIDI Learn", "short": "MIDI Learn", "note": "Open MIDI Learn panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "媒体浏览器",
+      "note": "Official MPC Beats support: Media Browser (B)",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "媒体浏览" },
+        "en": { "action": "Media Browser", "short": "Browser", "note": "Open Media Browser" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyF",
+      "action": "底部面板",
+      "note": "Official MPC Beats support: Bottom Panel (Shift+F)",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "底部面板" },
+        "en": { "action": "Bottom Panel", "short": "Bottom Panel", "note": "Open Bottom Panel" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "主模式",
+      "note": "View Menu: Main Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "主模式" },
+        "en": { "action": "Main Mode", "short": "Main", "note": "Main Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "程序编辑模式",
+      "note": "View Menu: Program Edit Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "程序编辑" },
+        "en": { "action": "Program Edit Mode", "short": "Prog Edit", "note": "Program Edit Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "程序混音模式",
+      "note": "View Menu: Program Mixer Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "程序混音" },
+        "en": { "action": "Program Mixer Mode", "short": "Prog Mix", "note": "Program Mixer Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit4",
+      "action": "轨道混音模式",
+      "note": "View Menu: Track Mixer Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "轨道混音" },
+        "en": { "action": "Track Mixer Mode", "short": "Track Mix", "note": "Track Mixer Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit5",
+      "action": "轨道视图模式",
+      "note": "View Menu: Track View Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "轨道视图" },
+        "en": { "action": "Track View Mode", "short": "Track View", "note": "Track View Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "打击垫静音模式",
+      "note": "View Menu: Pad Mute Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "垫静音" },
+        "en": { "action": "Pad Mute Mode", "short": "Pad Mute", "note": "Pad Mute Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "轨道静音模式",
+      "note": "View Menu: Track Mute Mode (Ctrl+-)",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "轨静音" },
+        "en": { "action": "Track Mute Mode", "short": "Track Mute", "note": "Track Mute Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "步进音序模式",
+      "note": "View Menu: Step Sequence Mode (Ctrl+=)",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "步进音序" },
+        "en": { "action": "Step Sequence Mode", "short": "Step Seq", "note": "Step Sequence Mode" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyG",
+      "action": "网格编辑器",
+      "note": "View Menu: Grid Editor",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "网格编辑" },
+        "en": { "action": "Grid Editor", "short": "Grid", "note": "Open Grid Editor" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyL",
+      "action": "列表编辑器",
+      "note": "View Menu: List Editor",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "列表编辑" },
+        "en": { "action": "List Editor", "short": "List", "note": "Open List Editor" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "从头播放",
+      "note": "Transport Controls: Play from Start (Space)",
+      "category": "其他",
+      "i18n": {
+        "zh": { "short": "从头播放" },
+        "en": { "action": "Play from Start", "short": "Play Start", "note": "Play from Start" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Space",
+      "action": "播放",
+      "note": "Transport Controls: Play (Space+Shift)",
+      "category": "其他",
+      "i18n": {
+        "zh": { "short": "播放" },
+        "en": { "action": "Play", "short": "Play", "note": "Play" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "复制音符事件",
+      "note": "Miscellaneous: Duplicate Note Event(s)",
+      "category": "其他",
+      "i18n": {
+        "zh": { "short": "复制音符" },
+        "en": { "action": "Duplicate Note Event(s)", "short": "Duplicate", "note": "Duplicate selected notes" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "擦除",
+      "note": "Miscellaneous: Erase",
+      "category": "其他",
+      "i18n": {
+        "zh": { "short": "擦除" },
+        "en": { "action": "Erase", "short": "Erase", "note": "Erase tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "音符重复",
+      "note": "Miscellaneous: Note Repeat",
+      "category": "其他",
+      "i18n": {
+        "zh": { "short": "音符重复" },
+        "en": { "action": "Note Repeat", "short": "Note Repeat", "note": "Toggle Note Repeat" }
       }
     }
   ],
@@ -63,11 +498,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 MPC Beats 官方文档整理。",
-    "sourceNoteEn": "Compiled from official MPC Beats docs.",
+    "sourceNote": "核对 Akai 官方《MPC Software User Guide v1.9》附录 Keyboard Shortcuts（pp.238-241）：https://cdn.inmusicbrands.com/akai/mpc-studio-mk1/MPCSoftware-UserGuide-v1.9.pdf_35e1aaa7680332a099ebe6b5c3aeef04.pdf ，及 Akai/inMusic 官方 MPC Beats 支持文章；原 Ctrl+S 保存属实，据此补齐 39 条官方默认键位。",
+    "sourceNoteEn": "Verified against Akai MPC Software User Guide v1.9, Appendix > Keyboard Shortcuts (pp.238-241): https://cdn.inmusicbrands.com/akai/mpc-studio-mk1/MPCSoftware-UserGuide-v1.9.pdf_35e1aaa7680332a099ebe6b5c3aeef04.pdf ; original Ctrl+S Save confirmed, 39 default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

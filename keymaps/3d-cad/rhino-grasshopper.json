@@ -4,32 +4,358 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#0284c7",
+    "视图与显示": "#0d9488",
+    "画布与导航": "#7c3aed"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图与显示": {
+      "zh": "视图与显示",
+      "en": "View & Display"
+    },
+    "画布与导航": {
+      "zh": "画布与导航",
+      "en": "Canvas & Navigation"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新的 Grasshopper 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建" },
+        "en": { "action": "New Document", "short": "New", "note": "Create a new document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开已有的 .gh 或 .ghx 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open Document", "short": "Open", "note": "Open an existing document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
       "note": "保存工程",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前文档另存为指定文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "Save document as a new file" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyS",
+      "action": "保存备份",
+      "note": "带时间戳保存备份文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "备份" },
+        "en": { "action": "Save Backup", "short": "Backup", "note": "Save backup with timestamp" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyQ",
+      "action": "导出快速图像",
+      "note": "导出当前画布的快速图像",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "快速导图" },
+        "en": { "action": "Export Quick Image", "short": "Quick Image", "note": "Export a quick image of the canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "切换预览",
+      "note": "切换所选对象的预览状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "预览" },
+        "en": { "action": "Toggle Preview", "short": "Preview", "note": "Toggle preview of selected objects" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "切换启用",
+      "note": "启用或禁用所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "启用" },
+        "en": { "action": "Toggle Enabled", "short": "Enabled", "note": "Toggle enabled state of selected objects" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "群组",
+      "note": "将所选对象编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "群组" },
+        "en": { "action": "Group", "short": "Group", "note": "Group selected objects" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "取消群组",
+      "note": "解散所选群组",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "解组" },
+        "en": { "action": "Ungroup", "short": "Ungroup", "note": "Ungroup selected objects" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "粘贴至视图中心",
+      "note": "将复制的对象粘贴到当前视图中心",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "居中粘贴" },
+        "en": { "action": "Paste at Center", "short": "Paste Center", "note": "Paste objects in the center of the view" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选择集",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "反选" },
+        "en": { "action": "Invert Selection", "short": "Invert", "note": "Invert current selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "置于底层",
+      "note": "将所选对象移至最底层",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "置底" },
+        "en": { "action": "Send to Back", "short": "Send Back", "note": "Send selection to back" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "置于顶层",
+      "note": "将所选对象移至最顶层",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "置顶" },
+        "en": { "action": "Bring to Front", "short": "Bring Front", "note": "Bring selection to front" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyB",
+      "action": "下移一层",
+      "note": "将所选对象向下移动一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下移" },
+        "en": { "action": "Move Backwards", "short": "Backward", "note": "Move selection backwards" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyF",
+      "action": "上移一层",
+      "note": "将所选对象向上移动一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Move Forwards", "short": "Forward", "note": "Move selection forwards" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "烘焙选中",
+      "note": "将所选对象烘焙到 Rhino 场景",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "烘焙" },
+        "en": { "action": "Bake Selected", "short": "Bake", "note": "Bake selected objects to Rhino" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "网格边显示",
+      "note": "切换 Rhino 视口中网格边的预览",
+      "category": "视图与显示",
+      "i18n": {
+        "zh": { "short": "网格边" },
+        "en": { "action": "Mesh Edge Display", "short": "Mesh Edges", "note": "Toggle preview of mesh edges" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找",
+      "note": "打开查找对话框",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "查找" },
+        "en": { "action": "Find", "short": "Find", "note": "Open Find dialog" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "画布搜索",
+      "note": "打开画布组件搜索",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Canvas Search", "short": "Search", "note": "Open canvas search" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "画布搜索",
+      "note": "打开画布搜索以插入组件",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Canvas Search", "short": "Search", "note": "Open canvas search" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "径向菜单",
+      "note": "显示画布径向菜单",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "径向菜单" },
+        "en": { "action": "Radial Menu", "short": "Radial Menu", "note": "Show radial menu" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Tab",
+      "action": "切换文档",
+      "note": "在打开的 Grasshopper 文档间循环切换",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "切换文档" },
+        "en": { "action": "Cycle Documents", "short": "Cycle Docs", "note": "Cycle between open documents" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开 Grasshopper 首选项设置",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "首选项" },
+        "en": { "action": "Preferences", "short": "Preferences", "note": "Open preferences" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "重新计算",
+      "note": "强制重新计算所有组件",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "重算" },
+        "en": { "action": "Recompute", "short": "Recompute", "note": "Recompute the definition" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowLeft",
+      "action": "上游移位",
+      "note": "将选择沿数据流向上游移动",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "上游" },
+        "en": { "action": "Shift Upstream", "short": "Upstream", "note": "Shift selection upstream" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowRight",
+      "action": "下游移位",
+      "note": "将选择沿数据流向下游移动",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "下游" },
+        "en": { "action": "Shift Downstream", "short": "Downstream", "note": "Shift selection downstream" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "ArrowLeft",
+      "action": "扩展上游",
+      "note": "向上游扩展当前选择",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "扩上游" },
+        "en": { "action": "Grow Upstream", "short": "Grow Up", "note": "Grow selection upstream" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "ArrowRight",
+      "action": "扩展下游",
+      "note": "向下游扩展当前选择",
+      "category": "画布与导航",
+      "i18n": {
+        "zh": { "short": "扩下游" },
+        "en": { "action": "Grow Downstream", "short": "Grow Down", "note": "Grow selection downstream" }
       }
     }
   ],
@@ -63,11 +389,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Grasshopper 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Grasshopper docs.",
+    "sourceNote": "原 Ctrl+S 核验为真实默认并保留；其余依据 McNeel 官方 https://discourse.mcneel.com/t/grasshopper-macos-keyboard-shortcuts/80562 与 https://parametricbydesign.com/grasshopper/how-tos/keyboard-and-mouse-shortcuts/ 交叉核对，共 30 条。",
+    "sourceNoteEn": "Original Ctrl+S confirmed as a genuine default and kept; remaining bindings cross-checked from the official McNeel forum list and parametricbydesign.com.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

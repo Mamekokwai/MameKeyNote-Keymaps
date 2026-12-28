@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "工具": "#ea580c",
+    "对象参数": "#0d9488",
+    "预设": "#7c3aed"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "对象参数": {
+      "zh": "对象参数",
+      "en": "Object Controls"
+    },
+    "预设": {
+      "zh": "预设",
+      "en": "Presets"
     }
   },
   "bindings": [
@@ -19,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步编辑（官方 Keyboard Shortcuts p.162）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -28,7 +43,409 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作（官方 Keyboard Shortcuts p.162）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选修正对象",
+      "note": "选中全部修正对象（官方 Keyboard Shortcuts p.163）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Correction Objects",
+          "short": "Select All",
+          "note": "Select all correction objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切修正对象",
+      "note": "剪切并复制所选修正对象（官方 Keyboard Shortcuts p.163）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Correction Objects",
+          "short": "Cut",
+          "note": "Cut selected correction objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制修正对象",
+      "note": "复制所选修正对象（官方 Keyboard Shortcuts p.163）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Correction Objects",
+          "short": "Copy",
+          "note": "Copy selected correction objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴修正对象",
+      "note": "从内部剪贴板粘贴修正对象（官方 Keyboard Shortcuts p.163）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Correction Objects",
+          "short": "Paste",
+          "note": "Paste from internal clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除修正对象",
+      "note": "删除所选修正对象（官方 Keyboard Shortcuts p.163）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Correction Objects",
+          "short": "Delete",
+          "note": "Delete selected correction objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除上一锚点",
+      "note": "Windows 下绘制线条时删除上一锚点（官方 Line Tool p.83）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删锚点"
+        },
+        "en": {
+          "action": "Erase Last Anchor",
+          "short": "Erase Anchor",
+          "note": "Erase last line anchor point (Windows)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "结束线条绘制",
+      "note": "完成当前 Lines 对象绘制（官方 Line Tool p.82）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "结束绘制"
+        },
+        "en": {
+          "action": "Finish Line",
+          "short": "End Line",
+          "note": "End the current line object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "线条工具",
+      "note": "默认绑定 1：Tool: Draw Lines（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "线条"
+        },
+        "en": {
+          "action": "Tool: Draw Lines",
+          "short": "Draw Lines",
+          "note": "Switch to Line tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "曲线工具",
+      "note": "默认绑定 2：Tool: Draw Curves（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "曲线"
+        },
+        "en": {
+          "action": "Tool: Draw Curves",
+          "short": "Draw Curves",
+          "note": "Switch to Curve tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "音符工具",
+      "note": "默认绑定 3：Tool: Draw Notes（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "音符"
+        },
+        "en": {
+          "action": "Tool: Draw Notes",
+          "short": "Draw Notes",
+          "note": "Switch to Note tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "多用途工具",
+      "note": "默认绑定 4：Tool: Multi（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "多用"
+        },
+        "en": {
+          "action": "Tool: Multi",
+          "short": "Multi Tool",
+          "note": "Switch to Multi tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "分割工具",
+      "note": "默认绑定 5：Tool: Split（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Tool: Split",
+          "short": "Split Tool",
+          "note": "Switch to Split tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "缩放工具",
+      "note": "默认绑定 6：Tool: Zoom（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Tool: Zoom",
+          "short": "Zoom Tool",
+          "note": "Switch to Zoom tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "范围工具",
+      "note": "默认绑定 7：Tool: Range（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "范围"
+        },
+        "en": {
+          "action": "Tool: Range",
+          "short": "Range Tool",
+          "note": "Switch to Range tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "手形滚动工具",
+      "note": "默认绑定 8：Tool: Hand Scroll（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "手形"
+        },
+        "en": {
+          "action": "Tool: Hand Scroll",
+          "short": "Hand Scroll",
+          "note": "Switch to Hand Scroll tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "移动点工具",
+      "note": "默认绑定 9：Tool: Move Point（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动点"
+        },
+        "en": {
+          "action": "Tool: Move Point",
+          "short": "Move Point",
+          "note": "Switch to Move Point tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "移动区域工具",
+      "note": "默认绑定 0：Tool: Move Region（官方 Key Binding Preferences）",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动区域"
+        },
+        "en": {
+          "action": "Tool: Move Region",
+          "short": "Move Region",
+          "note": "Switch to Move Region tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "调整重调速度",
+      "note": "按住 R 并拖动/滚动调整对象 Retune Speed（官方 Keyboard Shortcuts p.163）",
+      "category": "对象参数",
+      "i18n": {
+        "zh": {
+          "short": "重调速度"
+        },
+        "en": {
+          "action": "Adjust Per-Object Retune Speed",
+          "short": "Retune Speed",
+          "note": "Hold R and scroll to adjust retune speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "调整颤音",
+      "note": "按住 V 并拖动/滚动调整对象 Vibrato（官方 Keyboard Shortcuts p.163）",
+      "category": "对象参数",
+      "i18n": {
+        "zh": {
+          "short": "颤音"
+        },
+        "en": {
+          "action": "Adjust Per-Object Vibrato",
+          "short": "Vibrato",
+          "note": "Hold V and scroll to adjust vibrato"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "调整共振峰",
+      "note": "按住 F 并拖动/滚动调整对象 Formant（官方 Keyboard Shortcuts p.163）",
+      "category": "对象参数",
+      "i18n": {
+        "zh": {
+          "short": "共振峰"
+        },
+        "en": {
+          "action": "Adjust Per-Object Formant",
+          "short": "Formant",
+          "note": "Hold F and scroll to adjust formant"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一预设",
+      "note": "左右方向键按顺序加载预设（官方 Preset Manager p.33）",
+      "category": "预设",
+      "i18n": {
+        "zh": {
+          "short": "上预设"
+        },
+        "en": {
+          "action": "Previous Preset",
+          "short": "Prev Preset",
+          "note": "Load previous preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一预设",
+      "note": "左右方向键按顺序加载预设（官方 Preset Manager p.33）",
+      "category": "预设",
+      "i18n": {
+        "zh": {
+          "short": "下预设"
+        },
+        "en": {
+          "action": "Next Preset",
+          "short": "Next Preset",
+          "note": "Load next preset"
         }
       }
     }
@@ -58,16 +475,21 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyA",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Auto-Tune Pro 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Auto-Tune Pro docs.",
+    "sourceNote": "核验来源：AutoTune Pro 11 官方用户指南 Keyboard Shortcuts pp.162-163 与 1-0 默认键位（https://antarestech.com/documentation/auto-tune-pro-11/quick-settings-and-preferences ；PDF https://antares-web-frontend.sfo3.cdn.digitaloceanspaces.com/documentation/pdfs/Auto-Tune_Pro_11_User_Guide.pdf）。原 Ctrl+Z 撤销属实，余为官方默认。",
+    "sourceNoteEn": "Verified against official AutoTune Pro 11 User Guide (Keyboard Shortcuts pp.162-163, default 1-0 key bindings); original Ctrl+Z Undo confirmed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

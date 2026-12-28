@@ -14,21 +14,104 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "下移 LRA 目标范围",
+      "note": "LRA 目标调整：按左方向键，上下目标值各减 1 LU（Insight 2 官方帮助）",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "LRA 下移"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Shift LRA Range Down",
+          "short": "LRA Down",
+          "note": "Left arrow shifts LRA target range down by 1 LU"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "上移 LRA 目标范围",
+      "note": "LRA 目标调整：按右方向键，上下目标值各加 1 LU（Insight 2 官方帮助）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "LRA 上移"
+        },
+        "en": {
+          "action": "Shift LRA Range Up",
+          "short": "LRA Up",
+          "note": "Right arrow shifts LRA target range up by 1 LU"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "扩大 LRA 目标范围",
+      "note": "LRA 目标调整：按上方向键，最小值减 1 LU、最大值加 1 LU（Insight 2 官方帮助）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩大 LRA"
+        },
+        "en": {
+          "action": "Widen LRA Target Range",
+          "short": "Widen LRA",
+          "note": "Up arrow widens the LRA target range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "缩小 LRA 目标范围",
+      "note": "LRA 目标调整：按下方向键，最小值加 1 LU、最大值减 1 LU（Insight 2 官方帮助）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小 LRA"
+        },
+        "en": {
+          "action": "Narrow LRA Target Range",
+          "short": "Narrow LRA",
+          "note": "Down arrow narrows the LRA target range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认内联编辑",
+      "note": "峰值和响度目标值或布局预设批注编辑后按 Return/Enter 保存并退出（Insight 2 官方帮助）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认输入"
+        },
+        "en": {
+          "action": "Confirm Inline Edit",
+          "short": "Confirm Edit",
+          "note": "Press return/enter to save and exit inline edit field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换键盘焦点",
+      "note": "Keyboard Support 为 Minimal 时仅支持 TAB、方向键与 ENTER（Insight 官方帮助 PDF）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一控件"
+        },
+        "en": {
+          "action": "Next Control",
+          "short": "Next Field",
+          "note": "Tab navigates controls under Minimal keyboard support"
         }
       }
     }
@@ -57,17 +140,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 iZotope Insight 官方文档整理。",
-    "sourceNoteEn": "Compiled from official iZotope Insight docs.",
+    "sourceNote": "核验官方 Insight 2 帮助 https://s3.amazonaws.com/izotopedownloads/docs/insight200/en/print/index.html（LRA 目标方向键与 Enter 内联编辑）与 Insight 帮助 https://help.izotope.com/docs/izotope-insight-help.pdf（Minimal 支持 TAB/方向键/ENTER）；官方未公布 Ctrl/Shift 组合键表，原 Ctrl+Z 模板项无据已剔除。",
+    "sourceNoteEn": "Verified official Insight 2 Help (arrow-key LRA target adjustments, Enter confirms inline edit) and Insight Help PDF (Minimal: Tab, arrow keys, Enter). No official Ctrl/Shift shortcut table; unverified Ctrl+Z template entry removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

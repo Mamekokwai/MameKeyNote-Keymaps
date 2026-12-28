@@ -4,12 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#0891b2",
+    "布线": "#059669",
+    "视图": "#0d9488",
+    "放置": "#7c3aed",
+    "检查": "#d97706"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "布线": {
+      "zh": "布线",
+      "en": "Routing"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "放置": {
+      "zh": "放置",
+      "en": "Place"
+    },
+    "检查": {
+      "zh": "检查",
+      "en": "Inspect"
     }
   },
   "bindings": [
@@ -29,6 +54,761 @@
           "action": "Save",
           "short": "Save",
           "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前 PCB 板另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save board under a new file name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "搜索位号、封装或网络",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find footprint, reference, or net"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "从原理图更新 PCB",
+      "note": "将原理图中的封装与网表变更同步至 PCB",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "更新PCB"
+        },
+        "en": {
+          "action": "Update PCB from Schematic",
+          "short": "Update PCB",
+          "note": "Sync schematic changes into the PCB"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑属性",
+      "note": "打开选中对象的属性对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑属性"
+        },
+        "en": {
+          "action": "Edit Properties",
+          "short": "Props",
+          "note": "Edit properties of selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动对象",
+      "note": "移动选中的封装、走线或文本，不保持连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动对象"
+        },
+        "en": {
+          "action": "Move Item",
+          "short": "Move",
+          "note": "Move selected item without maintaining connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "拖动对象",
+      "note": "使用交互式布线器拖动并保持走线连接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拖动对象"
+        },
+        "en": {
+          "action": "Drag Item",
+          "short": "Drag",
+          "note": "Drag item while maintaining track connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "自由角度拖动",
+      "note": "以任意角度拖动走线并拆分线段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自由拖动"
+        },
+        "en": {
+          "action": "Drag Free Angle",
+          "short": "Drag Free",
+          "note": "Drag tracks at free angle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "逆时针旋转",
+      "note": "逆时针旋转选中对象 90°",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "逆时针转"
+        },
+        "en": {
+          "action": "Rotate Counter-Clockwise",
+          "short": "Rotate",
+          "note": "Rotate selected item counter-clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "顺时针旋转",
+      "note": "顺时针旋转选中对象 90°",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "顺时针转"
+        },
+        "en": {
+          "action": "Rotate Clockwise",
+          "short": "Rotate CW",
+          "note": "Rotate selected item clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "翻转封装",
+      "note": "将选中封装翻转到电路板另一面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "翻转封装"
+        },
+        "en": {
+          "action": "Flip Footprint",
+          "short": "Flip",
+          "note": "Flip selected footprint to opposite side"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "精确移动",
+      "note": "输入精确 X/Y 偏移或角度移动选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "精确移动"
+        },
+        "en": {
+          "action": "Move Exactly",
+          "short": "Move Exact",
+          "note": "Move selection by exact numeric offset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "扩展选中连线",
+      "note": "将选中项扩展至同网络相连的所有铜箔对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选整条线"
+        },
+        "en": {
+          "action": "Expand Selection to Connection",
+          "short": "Expand Sel",
+          "note": "Expand selection to connected copper items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "原地复制一份选中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制副本"
+        },
+        "en": {
+          "action": "Duplicate Item",
+          "short": "Duplicate",
+          "note": "Duplicate selected item in place"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste items from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除选中的封装、走线或过孔",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除选中"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消当前工具",
+      "note": "结束当前操作并返回选择工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消工具"
+        },
+        "en": {
+          "action": "Cancel Active Tool",
+          "short": "Cancel",
+          "note": "Cancel current tool or operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前画布上的所有对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "放置封装",
+      "note": "启动添加封装工具",
+      "category": "放置",
+      "i18n": {
+        "zh": {
+          "short": "放置封装"
+        },
+        "en": {
+          "action": "Add Footprint",
+          "short": "Add Fp",
+          "note": "Start Add Footprint tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "单线布线",
+      "note": "启动交互式走线布线工具",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "单线布线"
+        },
+        "en": {
+          "action": "Route Tracks",
+          "short": "Route",
+          "note": "Start interactive track routing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "选中项布线",
+      "note": "依次从选中的焊盘开始布线",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "选中布线"
+        },
+        "en": {
+          "action": "Route Selected",
+          "short": "Route Sel",
+          "note": "Route from each selected pad in sequence"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "放置过孔并切层",
+      "note": "布线中插入过孔并切换到当前层对的另一层",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "放置过孔"
+        },
+        "en": {
+          "action": "Place Via",
+          "short": "Place Via",
+          "note": "Place via and switch to next layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "填充全部敷铜区",
+      "note": "重新计算并填充 PCB 上所有铜箔敷铜区",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "填充敷铜"
+        },
+        "en": {
+          "action": "Fill All Zones",
+          "short": "Fill Zones",
+          "note": "Refill all copper zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "取消填充敷铜区",
+      "note": "清除所有敷铜区的填充显示",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "取消敷铜"
+        },
+        "en": {
+          "action": "Unfill All Zones",
+          "short": "Unfill Zn",
+          "note": "Unfill all copper zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "添加敷铜填充区",
+      "note": "绘制多边形铜箔敷铜区域",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "绘制敷铜"
+        },
+        "en": {
+          "action": "Add Filled Zone",
+          "short": "Add Zone",
+          "note": "Draw a filled copper zone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "切换走线姿态",
+      "note": "布线中切换拐角走向姿态",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "走线姿态"
+        },
+        "en": {
+          "action": "Switch Track Posture",
+          "short": "Posture",
+          "note": "Switch interactive routing posture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换拐角模式",
+      "note": "在尖角与圆弧拐角模式间切换",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "拐角模式"
+        },
+        "en": {
+          "action": "Switch Corner Mode",
+          "short": "Corners",
+          "note": "Switch sharp and rounded track corners"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换到下一档线宽",
+      "note": "布线中按预设列表切换到更宽的走线宽度",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "下一线宽"
+        },
+        "en": {
+          "action": "Next Track Width",
+          "short": "Next Width",
+          "note": "Step to next configured track width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "切换到上一档线宽",
+      "note": "布线中按预设列表切换到更窄的走线宽度",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "上一线宽"
+        },
+        "en": {
+          "action": "Previous Track Width",
+          "short": "Prev Width",
+          "note": "Step to previous configured track width"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "完成当前布线",
+      "note": "固定全部走线并退出交互式布线器",
+      "category": "布线",
+      "i18n": {
+        "zh": {
+          "short": "完成布线"
+        },
+        "en": {
+          "action": "Finish Route",
+          "short": "Finish",
+          "note": "Fix tracks and exit router"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "切换至顶层 F.Cu",
+      "note": "在 PCB 编辑器中快速切换到顶层铜层",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶层铜层"
+        },
+        "en": {
+          "action": "Select Front Copper",
+          "short": "Top Layer",
+          "note": "Switch to F.Cu layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "切换至底层 B.Cu",
+      "note": "在 PCB 编辑器中快速切换到底层铜层",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底层铜层"
+        },
+        "en": {
+          "action": "Select Back Copper",
+          "short": "Bot Layer",
+          "note": "Switch to B.Cu layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "缩放适配全部",
+      "note": "将整个 PCB 板适配到当前视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配全部"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Fit board inside viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "放大视图",
+      "note": "以光标为中心逐步放大画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大视图"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in centered on cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "缩小视图",
+      "note": "以光标为中心逐步缩小画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小视图"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out centered on cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "重置相对坐标原点",
+      "note": "将状态栏 dx/dy 相对坐标原点归零于当前光标",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "相对归零"
+        },
+        "en": {
+          "action": "Reset Local Coordinates",
+          "short": "Zero Ref",
+          "note": "Reset relative coordinate origin to cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换 45° 模式",
+      "note": "在自由角度与 45° 走线模式间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "45度模式"
+        },
+        "en": {
+          "action": "Toggle 45 Degree Mode",
+          "short": "45 Deg",
+          "note": "Toggle free angle and 45 degree mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "打开 3D 查看器",
+      "note": "启动 PCB 3D Viewer 预览立体板卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D预览"
+        },
+        "en": {
+          "action": "Open 3D Viewer",
+          "short": "3D View",
+          "note": "Launch interactive 3D PCB viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "测量距离",
+      "note": "使用标尺工具测量两点间精确距离与角度",
+      "category": "检查",
+      "i18n": {
+        "zh": {
+          "short": "标尺测量"
+        },
+        "en": {
+          "action": "Measure Distance",
+          "short": "Measure",
+          "note": "Measure exact distance and angle"
         }
       }
     }
@@ -64,11 +844,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 PCB Editor 官方文档整理。",
-    "sourceNoteEn": "Compiled from official PCB Editor docs.",
+    "sourceNote": "核验来源：KiCad 8.0 官方 PCB Editor 手册 https://docs.kicad.org/8.0/en/pcbnew/pcbnew.html 及本机 KiCad 默认 user.hotkeys；确认 Ctrl+S 属真实默认，剔除模板凑数项并按官方默认键位补齐。",
+    "sourceNoteEn": "Verified against KiCad 8.0 official PCB Editor manual (https://docs.kicad.org/8.0/en/pcbnew/pcbnew.html) and local KiCad default user.hotkeys; confirmed Ctrl+S and completed core official default hotkeys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

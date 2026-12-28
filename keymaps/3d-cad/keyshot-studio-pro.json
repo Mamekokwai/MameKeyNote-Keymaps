@@ -4,19 +4,86 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "相机": "#0d9488",
+    "环境": "#059669",
+    "界面": "#d97706",
+    "渲染与实时": "#dc2626",
+    "灯光与工具": "#4f46e5",
+    "模型与动画": "#0891b2"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "相机": {
+      "zh": "相机",
+      "en": "Camera"
+    },
+    "环境": {
+      "zh": "环境",
+      "en": "Environment"
+    },
+    "界面": {
+      "zh": "界面",
+      "en": "Interface"
+    },
+    "渲染与实时": {
+      "zh": "渲染与实时",
+      "en": "Render & Real-time"
+    },
+    "灯光与工具": {
+      "zh": "灯光与工具",
+      "en": "Lights & Tools"
+    },
+    "模型与动画": {
+      "zh": "模型与动画",
+      "en": "Models & Animation"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "新建 KeyShot 场景工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有 .bip 场景工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
       "note": "保存工程",
@@ -29,6 +96,669 @@
           "action": "Save",
           "short": "Save",
           "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前工程另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project as a new file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "导入模型",
+      "note": "导入 CAD 或 3D 模型到场景",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import Model",
+          "short": "Import",
+          "note": "Import a 3D model"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied object"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选部件或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyN",
+      "action": "切换相机",
+      "note": "循环切换到下一个已保存相机",
+      "category": "相机",
+      "i18n": {
+        "zh": {
+          "short": "下个相机"
+        },
+        "en": {
+          "action": "Cycle Camera",
+          "short": "Next Cam",
+          "note": "Toggle through saved cameras"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "重置相机",
+      "note": "将当前相机重置到已保存状态",
+      "category": "相机",
+      "i18n": {
+        "zh": {
+          "short": "重置相机"
+        },
+        "en": {
+          "action": "Reset Camera",
+          "short": "Reset Cam",
+          "note": "Reset active camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "景深开关",
+      "note": "切换相机景深 (Depth of Field)",
+      "category": "相机",
+      "i18n": {
+        "zh": {
+          "short": "景深"
+        },
+        "en": {
+          "action": "Toggle DOF",
+          "short": "DOF",
+          "note": "Toggle depth of field"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Digit1",
+      "action": "标准视图",
+      "note": "Ctrl+Alt+1~7 切换前/后/左/右/顶/底/等轴测标准视角",
+      "category": "相机",
+      "i18n": {
+        "zh": {
+          "short": "标准视图"
+        },
+        "en": {
+          "action": "Standard Views",
+          "short": "Std Views",
+          "note": "Ctrl+Alt+1-7 for standard views"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "打开环境贴图",
+      "note": "打开 HDRI 环境贴图",
+      "category": "环境",
+      "i18n": {
+        "zh": {
+          "short": "打开环境"
+        },
+        "en": {
+          "action": "Open Environment",
+          "short": "Open HDRI",
+          "note": "Open environment map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "环境显示",
+      "note": "切换照明环境显示",
+      "category": "环境",
+      "i18n": {
+        "zh": {
+          "short": "环境"
+        },
+        "en": {
+          "action": "Environment",
+          "short": "Env",
+          "note": "Toggle environment visibility"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "打开背景贴图",
+      "note": "打开背景板贴图",
+      "category": "环境",
+      "i18n": {
+        "zh": {
+          "short": "打开背景"
+        },
+        "en": {
+          "action": "Open Backplate",
+          "short": "Open Bg",
+          "note": "Open backplate image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "背景板显示",
+      "note": "切换背景板显示",
+      "category": "环境",
+      "i18n": {
+        "zh": {
+          "short": "背景板"
+        },
+        "en": {
+          "action": "Backplate",
+          "short": "Backplate",
+          "note": "Toggle backplate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "展平地面",
+      "note": "将地面展平",
+      "category": "环境",
+      "i18n": {
+        "zh": {
+          "short": "展平地面"
+        },
+        "en": {
+          "action": "Flatten Ground",
+          "short": "Flat Ground",
+          "note": "Flatten the ground plane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "快捷键总览",
+      "note": "显示/隐藏 KeyShot 内置快捷键总览窗口",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Hotkeys Overview",
+          "short": "Hotkeys",
+          "note": "Toggle hotkey overview"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "素材库",
+      "note": "显示/隐藏素材库 (Library) 面板",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "素材库"
+        },
+        "en": {
+          "action": "Library",
+          "short": "Library",
+          "note": "Toggle Library panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抬头显示",
+      "note": "显示/隐藏帧率、采样等实时渲染统计 HUD",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "抬头显示"
+        },
+        "en": {
+          "action": "Heads-Up Display",
+          "short": "HUD",
+          "note": "Toggle heads-up display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "全屏模式",
+      "note": "切换全屏显示",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Scr",
+          "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyF",
+      "action": "演示模式",
+      "note": "切换演示模式 (Presentation Mode)",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "演示模式"
+        },
+        "en": {
+          "action": "Presentation Mode",
+          "short": "Present",
+          "note": "Toggle presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "坐标图例",
+      "note": "显示/隐藏坐标图例 (Coordinate Legend)",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "坐标图例"
+        },
+        "en": {
+          "action": "Coordinate Legend",
+          "short": "Axes",
+          "note": "Toggle coordinate legend"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "几何视图",
+      "note": "打开/隐藏几何视图 (Geometry View) 辅助窗口",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "几何视图"
+        },
+        "en": {
+          "action": "Geometry View",
+          "short": "Geo View",
+          "note": "Toggle geometry view window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "功能区",
+      "note": "显示/隐藏功能区 (Ribbon)",
+      "category": "界面",
+      "i18n": {
+        "zh": {
+          "short": "功能区"
+        },
+        "en": {
+          "action": "Ribbon",
+          "short": "Ribbon",
+          "note": "Toggle ribbon"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "视口截图",
+      "note": "截取当前实时视口画面 (Screenshot)",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "截图"
+        },
+        "en": {
+          "action": "Screenshot",
+          "short": "Snapshot",
+          "note": "Take viewport screenshot"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "渲染输出",
+      "note": "打开最终渲染 (Render) 对话框",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "渲染"
+        },
+        "en": {
+          "action": "Render",
+          "short": "Render",
+          "note": "Open render dialog"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyP",
+      "action": "暂停渲染",
+      "note": "暂停/恢复实时视图渲染",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "暂停渲染"
+        },
+        "en": {
+          "action": "Pause",
+          "short": "Pause",
+          "note": "Pause or resume real-time view"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyP",
+      "action": "性能模式",
+      "note": "切换性能模式 (Performance Mode) 提升交互帧率",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "性能模式"
+        },
+        "en": {
+          "action": "Performance Mode",
+          "short": "Perf Mode",
+          "note": "Toggle performance mode"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyS",
+      "action": "选择轮廓",
+      "note": "显示/隐藏所选部件轮廓 (Selection Outlines)",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "选择轮廓"
+        },
+        "en": {
+          "action": "Selection Outlines",
+          "short": "Outlines",
+          "note": "Toggle selection outlines"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyR",
+      "action": "区域渲染",
+      "note": "切换实时视图区域渲染 (Render Region)",
+      "category": "渲染与实时",
+      "i18n": {
+        "zh": {
+          "short": "区域渲染"
+        },
+        "en": {
+          "action": "Render Region",
+          "short": "Region",
+          "note": "Toggle render region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "光源",
+      "note": "显示/隐藏光源 (Light Sources)",
+      "category": "灯光与工具",
+      "i18n": {
+        "zh": {
+          "short": "光源"
+        },
+        "en": {
+          "action": "Light Sources",
+          "short": "Lights",
+          "note": "Toggle light sources"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyL",
+      "action": "灯光管理器",
+      "note": "显示/隐藏灯光管理器 (Light Manager)",
+      "category": "灯光与工具",
+      "i18n": {
+        "zh": {
+          "short": "灯光管理"
+        },
+        "en": {
+          "action": "Light Manager",
+          "short": "Light Mgr",
+          "note": "Toggle light manager"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "移动工具",
+      "note": "打开所选部件的移动工具 (Move Tool)",
+      "category": "灯光与工具",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move Tool",
+          "note": "Open move tool"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyG",
+      "action": "执行几何",
+      "note": "在实时视图中更新几何节点 (Execute Geometry)",
+      "category": "灯光与工具",
+      "i18n": {
+        "zh": {
+          "short": "执行几何"
+        },
+        "en": {
+          "action": "Execute Geometry",
+          "short": "Exec Geo",
+          "note": "Execute geometry updates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "独奏模式",
+      "note": "临时隔离所选部件 (Solo Mode)",
+      "category": "模型与动画",
+      "i18n": {
+        "zh": {
+          "short": "独奏模式"
+        },
+        "en": {
+          "action": "Solo Mode",
+          "short": "Solo",
+          "note": "Toggle solo mode"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "播放或暂停动画",
+      "category": "模型与动画",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play",
+          "note": "Play or pause animation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "动画时间轴",
+      "note": "显示/隐藏动画时间轴 (Animation Timeline)",
+      "category": "模型与动画",
+      "i18n": {
+        "zh": {
+          "short": "动画轴"
+        },
+        "en": {
+          "action": "Animation Timeline",
+          "short": "Timeline",
+          "note": "Toggle animation timeline"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyM",
+      "action": "切换模型集",
+      "note": "循环切换模型集 (Cycle Model Sets)",
+      "category": "模型与动画",
+      "i18n": {
+        "zh": {
+          "short": "模型集"
+        },
+        "en": {
+          "action": "Cycle Model Sets",
+          "short": "Model Sets",
+          "note": "Cycle through model sets"
         }
       }
     }
@@ -63,11 +793,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 KeyShot 进阶 官方文档整理。",
-    "sourceNoteEn": "Compiled from official KeyShot 进阶 docs.",
+    "sourceNote": "核验官方热键总览 https://manual.keyshot.com/keyshot11?p=2900 及官方手册 https://manual.keyshot.com/keyshot11/manual/cameras/navigating-your-scene/ 、2024 手册与官方博客 https://www.keyshot.com/blog/5-must-know-keyshot-hotkeys/ ：原 Ctrl+S 确为官方默认予以保留，补齐 42 条纯键盘默认键位。",
+    "sourceNoteEn": "Verified against official KeyShot Hotkey Overview (https://manual.keyshot.com/keyshot11?p=2900), navigation manual, 2024 manual and official blog; kept the valid Ctrl+S default and completed 42 keyboard-only defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

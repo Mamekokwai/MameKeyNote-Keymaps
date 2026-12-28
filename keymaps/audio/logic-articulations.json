@@ -4,31 +4,291 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "运音法": "#2563eb",
+    "选择": "#0d9488",
+    "编辑": "#7c3aed",
+    "视图": "#059669"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "运音法": {
+      "zh": "运音法",
+      "en": "Articulation"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "Selection"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Meta"
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyA",
+      "action": "选择相同运音法",
+      "note": "选择所有运音法 ID 相同的事件（各种编辑器）",
+      "category": "运音法",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "同运音法"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Select Same Articulation",
+          "short": "Same Articulation",
+          "note": "Select events with the same articulation ID"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "运音法 ID",
+      "note": "在事件编辑器中编辑运音法 ID",
+      "category": "运音法",
+      "i18n": {
+        "zh": {
+          "short": "运音法ID"
+        },
+        "en": {
+          "action": "Articulation ID",
+          "short": "Articulation ID",
+          "note": "Edit the articulation ID in the Event Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "选择相同通道",
+      "note": "选择所有通道相同的事件",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "同通道"
+        },
+        "en": {
+          "action": "Select Same Channels",
+          "short": "Same Channel",
+          "note": "Select events with the same channel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "选定最高音符",
+      "note": "选择音高最高的音符",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "最高音"
+        },
+        "en": {
+          "action": "Select Highest Notes",
+          "short": "Highest Note",
+          "note": "Select the highest notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "选定最低音符",
+      "note": "选择音高最低的音符",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "最低音"
+        },
+        "en": {
+          "action": "Select Lowest Notes",
+          "short": "Lowest Note",
+          "note": "Select the lowest notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "修剪重叠音符",
+      "note": "修剪音符结尾以移除与后续音符重叠的部分（8 音位间隔）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "去重叠"
+        },
+        "en": {
+          "action": "Trim Note End to Remove Overlaps",
+          "short": "Trim Overlap",
+          "note": "Trim note end to remove overlaps with following notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "修剪至后续音符",
+      "note": "将音符结尾修剪到后续音符（强制连音）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "强制连音"
+        },
+        "en": {
+          "action": "Trim Note End to Following Notes",
+          "short": "Force Legato",
+          "note": "Trim note end to following notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "事件时值显示格式",
+      "note": "将事件位置和长度显示为时间或小节/节拍",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "时值格式"
+        },
+        "en": {
+          "action": "Show Event Position and Length as Time or Bars/Beats",
+          "short": "Time Format",
+          "note": "Show event position and length as time or bars/beats"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "选择上一个事件",
+      "note": "在事件编辑器中选择上一个事件",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "上事件"
+        },
+        "en": {
+          "action": "Select Previous Event",
+          "short": "Prev Event",
+          "note": "Select the previous event"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "选择下一个事件",
+      "note": "在事件编辑器中选择下一个事件",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "下事件"
+        },
+        "en": {
+          "action": "Select Next Event",
+          "short": "Next Event",
+          "note": "Select the next event"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "绝对位置长度",
+      "note": "将事件长度设为绝对位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "绝对长度"
+        },
+        "en": {
+          "action": "Length as Absolute Position",
+          "short": "Absolute Length",
+          "note": "Edit event length as absolute position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "相对位置",
+      "note": "将事件位置设为相对位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "相对位置"
+        },
+        "en": {
+          "action": "Relative Position",
+          "short": "Relative Pos",
+          "note": "Edit event position as relative position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "复制事件并数值编辑",
+      "note": "复制事件并进行数字编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制编辑"
+        },
+        "en": {
+          "action": "Duplicate Event and Numerical Edit",
+          "short": "Duplicate Event",
+          "note": "Duplicate event and numerical edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "拷贝值到后续事件",
+      "note": "将当前值拷贝到所有后续事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后续拷贝"
+        },
+        "en": {
+          "action": "Copy Value to All Following Events",
+          "short": "Copy Value",
+          "note": "Copy the value to all following events"
         }
       }
     }
@@ -59,11 +319,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Logic Articulations 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Logic Articulations docs.",
+    "sourceNote": "核验 Apple 官方 Logic Pro 手册 lgcp205eef3d（各种编辑器）与 lgcp359efbac（事件编辑器）美国默认预设；原模板 Meta+S 保存已剔除。https://support.apple.com/en-cn/guide/logicpro/lgcp205eef3d/mac https://support.apple.com/en-cn/guide/logicpro/lgcp359efbac/mac",
+    "sourceNoteEn": "Verified against Apple Logic Pro official US default key command tables lgcp205eef3d and lgcp359efbac; template Meta+S entry removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

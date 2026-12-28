@@ -14,21 +14,55 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "mods": [],
+      "code": "KeyC",
+      "action": "打开 ReaConsole",
+      "note": "SWS 唯一全局默认键位：按键 c 打开 ReaConsole 命令行",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "控制台"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Open console",
+          "short": "Console",
+          "note": "Open ReaConsole (default 'c' key)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "SWS/S&M 查找窗口聚焦时按 F3 查找下一个",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找下个"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Find Next",
+          "note": "Find next when SWS/S&M Find window is focused"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一个",
+      "note": "SWS/S&M 查找窗口聚焦时按 Shift+F3 查找上一个",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找上个"
+        },
+        "en": {
+          "action": "Find previous",
+          "short": "Find Prev",
+          "note": "Find previous when SWS/S&M Find window is focused"
         }
       }
     }
@@ -58,17 +92,15 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 REAPER SWS 官方文档整理。",
-    "sourceNoteEn": "Compiled from official REAPER SWS docs.",
+    "sourceNote": "核验官方源码 https://github.com/reaper-oss/sws（Console/Console.cpp:811、SnM/SnM_Find.cpp:267）及 https://sws-extension.org/whatsnew.php、https://standingwaterstudios.com/reaconsole.php：SWS 默认仅 'c' 打开 ReaConsole，查找窗聚焦时 F3/Shift+F3；其余动作无默认键位。原 Ctrl+Z 属 REAPER 原生撤销，已剔除。",
+    "sourceNoteEn": "Verified against official source https://github.com/reaper-oss/sws and https://sws-extension.org/whatsnew.php: SWS has one global default ('c' opens ReaConsole) plus F3/Shift+F3 in the focused Find window. Removed template Ctrl+Z (REAPER native Undo).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

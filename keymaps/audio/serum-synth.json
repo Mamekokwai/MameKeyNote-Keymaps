@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "预设": "#2563eb",
+    "片段": "#7c3aed",
+    "视图": "#0d9488"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "预设": {
+      "zh": "预设",
+      "en": "Presets"
+    },
+    "片段": {
+      "zh": "片段",
+      "en": "Clips"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -17,18 +27,335 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyF",
+      "action": "定位预设搜索框",
+      "note": "预设浏览器中定位光标到搜索框",
+      "category": "预设",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "搜索"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Focus Preset Search",
+          "short": "Search",
+          "note": "Position cursor in the preset search field (presets browser only)."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "停止预设预听",
+      "note": "停止 Shift 点击预设触发的预听",
+      "category": "预设",
+      "i18n": {
+        "zh": {
+          "short": "停预听"
+        },
+        "en": {
+          "action": "Stop Preview",
+          "short": "Stop Preview",
+          "note": "Stop preset preview."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "展开或还原视图",
+      "note": "切换 FX 机架/列表视图或矩阵视图大小（macOS 为 Option-F）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展视图"
+        },
+        "en": {
+          "action": "Toggle FX/Matrix View",
+          "short": "Expand View",
+          "note": "Expand or revert FX rack and list view / matrix view."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中音符",
+      "note": "在片段钢琴卷帘中剪切选中音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Notes",
+          "short": "Cut",
+          "note": "Cut selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中音符",
+      "note": "在片段钢琴卷帘中复制选中音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Notes",
+          "short": "Copy",
+          "note": "Copy selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴音符到时间线",
+      "note": "将音符粘贴到时间线位置",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Notes",
+          "short": "Paste",
+          "note": "Paste selected notes at timeline."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "重复音符到时间线",
+      "note": "在选区末端再制选中音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "再制"
+        },
+        "en": {
+          "action": "Duplicate Notes",
+          "short": "Duplicate",
+          "note": "Duplicate selected notes at timeline."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除选中音符",
+      "note": "删除片段中选中的音符（Windows）",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Notes",
+          "short": "Delete",
+          "note": "Delete selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "切分选中音符",
+      "note": "在选区末端切分音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "切分"
+        },
+        "en": {
+          "action": "Chop Notes",
+          "short": "Chop",
+          "note": "Chop selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "音符贴合音阶",
+      "note": "将选中音符移至选定音阶",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "贴音阶"
+        },
+        "en": {
+          "action": "Conform to Scale",
+          "short": "Conform",
+          "note": "Conform selected notes to the selected scale."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "应用连奏",
+      "note": "延长选中音符以连接下一个音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "连奏"
+        },
+        "en": {
+          "action": "Apply Legato",
+          "short": "Legato",
+          "note": "Apply legato to selected notes."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "静音选中音符",
+      "note": "静音的音符显示为灰色",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute Notes",
+          "short": "Mute",
+          "note": "Mute selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "量化选中音符",
+      "note": "按当前网格设置量化选中音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "量化"
+        },
+        "en": {
+          "action": "Quantize Notes",
+          "short": "Quantize",
+          "note": "Quantize selected notes to current grid setting."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反转音符顺序",
+      "note": "反转选中音符的排列顺序",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "反转"
+        },
+        "en": {
+          "action": "Reverse Notes",
+          "short": "Reverse",
+          "note": "Reverse the order of selected notes."
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "音符时间缩至 50%",
+      "note": "将选中音符时间与时长减半，不改变片段长度",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "减半"
+        },
+        "en": {
+          "action": "Scale Time 50%",
+          "short": "Time 50%",
+          "note": "Halve time and duration of selected notes."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "音符时间增至 200%",
+      "note": "官方记为 *（US ANSI 为 Shift+8），将选中音符时间与时长加倍",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "加倍"
+        },
+        "en": {
+          "action": "Scale Time 200%",
+          "short": "Time 200%",
+          "note": "Double time and duration of selected notes (* key)."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "整段片段加倍",
+      "note": "追加一份片段副本并使片段长度加倍",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "倍长"
+        },
+        "en": {
+          "action": "Double Entire Clip",
+          "short": "Double Clip",
+          "note": "Append a duplicate of the clip and double clip length."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选音符",
+      "note": "选中片段内所有音符",
+      "category": "片段",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Notes",
+          "short": "Select All",
+          "note": "Select all notes in the clip."
         }
       }
     }
@@ -58,16 +385,27 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyF",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyD",
+      "Ctrl::KeyU",
+      "Ctrl::KeyK",
+      "Ctrl::KeyL",
+      "Ctrl::KeyQ",
+      "Ctrl::KeyR",
+      "Ctrl::KeyE",
+      "Ctrl::KeyA"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Serum Synth 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Serum Synth docs.",
+    "sourceNote": "依据 Xfer 官方《Serum 2 User Guide》(https://xferrecords.com/manual/serum-2/docs) Appendix G 与 Using Clips 核验：剔除无官方依据的模板 Ctrl+S，补入 18 条 Windows 默认键盘快捷键（片段卷帘按键需 GLOBAL 开启 Keyboard shortcuts）；官方多数为鼠标修饰键，未收录。",
+    "sourceNoteEn": "Verified against Xfer's official Serum 2 User Guide (https://xferrecords.com/manual/serum-2/docs), Appendix G and Using Clips. Removed the unsubstantiated template Ctrl+S and added 18 official Windows default keyboard shortcuts; mouse-modifier gestures are excluded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

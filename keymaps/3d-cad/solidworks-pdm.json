@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#0284c7",
+    "搜索": "#0d9488",
+    "视图": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -17,18 +32,184 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "code": "KeyI",
+      "action": "检入",
+      "note": "将检出文件检入库中",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "检入"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Check In",
+          "short": "Check In",
+          "note": "Check in the selected file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "检出",
+      "note": "检出文件以进行编辑",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "检出"
+        },
+        "en": {
+          "action": "Check Out",
+          "short": "Check Out",
+          "note": "Check out the selected file for editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "撤消检出",
+      "note": "取消检出且不保存更改",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "撤消检出"
+        },
+        "en": {
+          "action": "Undo Check Out",
+          "short": "Undo Checkout",
+          "note": "Cancel check out without saving changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "更改状态",
+      "note": "应用工作流状态转换",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "更改状态"
+        },
+        "en": {
+          "action": "Change State",
+          "short": "Change State",
+          "note": "Apply a workflow state transition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "快速搜索",
+      "note": "选中快速搜索框",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "快速搜索"
+        },
+        "en": {
+          "action": "Quick Search",
+          "short": "Quick Search",
+          "note": "Select the quick search field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "打开搜索表单",
+      "note": "打开最近使用的搜索表",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索表单"
+        },
+        "en": {
+          "action": "Open Search Form",
+          "short": "Open Search",
+          "note": "Open the most recently used search form"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "开始搜索",
+      "note": "在快速搜索框中执行搜索",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "开始搜索"
+        },
+        "en": {
+          "action": "Start Search",
+          "short": "Search",
+          "note": "Start the quick search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭搜索",
+      "note": "关闭快速搜索并返回文件列表",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "关闭搜索"
+        },
+        "en": {
+          "action": "Close Search",
+          "short": "Close",
+          "note": "Close the quick search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新视图",
+      "note": "刷新资源管理器视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh View",
+          "short": "Refresh",
+          "note": "Refresh the Explorer view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤消",
+      "note": "撤消数据卡编辑器中的更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤消"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo changes in the Data Card Editor"
         }
       }
     }
@@ -59,11 +240,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 SW PDM 官方文档整理。",
-    "sourceNoteEn": "Compiled from official SW PDM docs.",
+    "sourceNote": "剔模板Ctrl+S；核验自help.solidworks.com官方帮助：/2021/Chinese-simplified/WhatsNew/c_wn2021_pdm_windows_explorer_integration.htm（Ctrl+I/O/U/T）、c_search_ui_enhancements.htm、t_Searching_in_Vaults_explorer.htm、r_File_View_Shortcut_Menu.htm（F5）、c_undo_card_editor_changes.htm（Ctrl+Z）；官方仅公开10条。",
+    "sourceNoteEn": "Removed template Ctrl+S entry. Verified 10 official defaults against SOLIDWORKS Help (help.solidworks.com): 2021 PDM Explorer Enhancements, 2023 Quick Search UI, 2024 Searching in Vaults & File View shortcut menu, 2018 Card Editor Undo. No further official defaults published.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

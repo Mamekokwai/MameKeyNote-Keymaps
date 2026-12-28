@@ -4,31 +4,635 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "地图": "#0891b2",
+    "编辑": "#2563eb",
+    "文件": "#7c3aed",
+    "走带": "#0284c7",
+    "窗口": "#0d9488",
+    "工具": "#d97706"
   },
   "categoryLabels": {
+    "地图": {
+      "zh": "地图",
+      "en": "Map"
+    },
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "走带": {
+      "zh": "走带",
+      "en": "Transport"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Windows"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换小地图显示",
+      "note": "Patcher 小地图：显示/隐藏小地图 (m)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "小地图"
+        },
+        "en": {
+          "action": "Toggle Mini-map",
+          "short": "Map Toggle",
+          "note": "Toggle Patcher mini-map visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "循环切换小地图尺寸",
+      "note": "Patcher 小地图：循环 Tiny/Medium/Large (Shift+m)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "地图尺寸"
+        },
+        "en": {
+          "action": "Cycle Mini-map Size",
+          "short": "Map Size",
+          "note": "Cycle Patcher mini-map sizes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "小地图定位左上",
+      "note": "Patcher 小地图：预设位置 1 左上角 (1)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "地图左上"
+        },
+        "en": {
+          "action": "Mini-map Top-Left",
+          "short": "Map TL",
+          "note": "Position mini-map at top-left corner"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "小地图定位右上",
+      "note": "Patcher 小地图：预设位置 2 右上角 (2)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "地图右上"
+        },
+        "en": {
+          "action": "Mini-map Top-Right",
+          "short": "Map TR",
+          "note": "Position mini-map at top-right corner"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "小地图定位右下",
+      "note": "Patcher 小地图：预设位置 3 右下角 (3)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "地图右下"
+        },
+        "en": {
+          "action": "Mini-map Bottom-Right",
+          "short": "Map BR",
+          "note": "Position mini-map at bottom-right corner"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "小地图定位左下",
+      "note": "Patcher 小地图：预设位置 4 左下角 (4)",
+      "category": "地图",
+      "i18n": {
+        "zh": {
+          "short": "地图左下"
+        },
+        "en": {
+          "action": "Mini-map Bottom-Left",
+          "short": "Map BL",
+          "note": "Position mini-map at bottom-left corner"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "打开插件挑选器",
+      "note": "Patcher Map 与 FL Studio：打开插件挑选器 (F8)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "插件挑选"
+        },
+        "en": {
+          "action": "Open Plugin Picker",
+          "short": "Plugins",
+          "note": "Open the Plugin Picker"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "action": "撤销/重做上次编辑",
+      "note": "FL Studio 全局：撤销或重做上次编辑 (Ctrl+Z)",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
         },
         "en": {
-          "action": "Undo",
+          "action": "Undo / Redo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo or redo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "逐步撤销",
+      "note": "FL Studio 全局：逐步回退编辑历史 (Ctrl+Alt+Z)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "逐步撤销"
+        },
+        "en": {
+          "action": "Undo Step-by-Step",
+          "short": "Step Undo",
+          "note": "Step back through edit history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前工程文件 (Ctrl+S)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save the current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "保存新版本",
+      "note": "保存为新的工程版本 (Ctrl+N)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新版本"
+        },
+        "en": {
+          "action": "Save New Version",
+          "short": "New Ver",
+          "note": "Save a new project version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开工程文件 (Ctrl+O)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open a project file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将工程另存为 (Ctrl+Shift+S)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "导出 WAV",
+      "note": "导出 Wave 音频文件 (Ctrl+R)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出WAV"
+        },
+        "en": {
+          "action": "Export WAV",
+          "short": "WAV",
+          "note": "Export wave file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "导出 MP3",
+      "note": "导出 mp3 音频文件 (Ctrl+Shift+R)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出MP3"
+        },
+        "en": {
+          "action": "Export MP3",
+          "short": "MP3",
+          "note": "Export mp3 file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "导出 MIDI",
+      "note": "导出 MIDI 文件 (Ctrl+Shift+M)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出MIDI"
+        },
+        "en": {
+          "action": "Export MIDI",
+          "short": "MIDI",
+          "note": "Export MIDI file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "排列窗口",
+      "note": "（重新）排列窗口 (Ctrl+Shift+H)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "排列窗口"
+        },
+        "en": {
+          "action": "Arrange Windows",
+          "short": "Arrange",
+          "note": "Rearrange open windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "开始/停止播放 (Space)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Play / Stop",
+          "short": "Play/Stop",
+          "note": "Start or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "开始/暂停播放 (Ctrl+Space)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Start or pause playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换样式/歌曲",
+      "note": "切换 Pattern / Song 模式 (L)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "样式歌曲"
+        },
+        "en": {
+          "action": "Pattern / Song",
+          "short": "Pat/Song",
+          "note": "Switch Pattern or Song mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "开关录制",
+      "note": "打开/关闭录制 (R)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "录制"
+        },
+        "en": {
+          "action": "Toggle Record",
+          "short": "Record",
+          "note": "Turn recording on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "切换节拍器",
+      "note": "开关节拍器 (Ctrl+M)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "节拍器"
+        },
+        "en": {
+          "action": "Toggle Metronome",
+          "short": "Metronome",
+          "note": "Toggle metronome"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "停止声音",
+      "note": "停止所有声音（应急）(Ctrl+H)",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "停止声音"
+        },
+        "en": {
+          "action": "Stop Sound",
+          "short": "Panic",
+          "note": "Stop all sound (panic)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换钢琴键盘",
+      "note": "将输入小键盘切换成钢琴小键盘 (Ctrl+T)",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "钢琴键盘"
+        },
+        "en": {
+          "action": "Typing to Piano",
+          "short": "Piano Keys",
+          "note": "Toggle typing keypad to piano keypad"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换播放列表",
+      "note": "显示/隐藏播放列表 (F5)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "播放列表"
+        },
+        "en": {
+          "action": "Toggle Playlist",
+          "short": "Playlist",
+          "note": "Show or hide Playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换通道机架",
+      "note": "显示/隐藏步进音序器/通道机架 (F6)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "通道机架"
+        },
+        "en": {
+          "action": "Toggle Channel Rack",
+          "short": "Chan Rack",
+          "note": "Show or hide Channel Rack"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "切换钢琴卷帘",
+      "note": "显示/隐藏钢琴卷帘 (F7)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "钢琴卷帘"
+        },
+        "en": {
+          "action": "Toggle Piano Roll",
+          "short": "Piano Roll",
+          "note": "Show or hide Piano Roll"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换混音器",
+      "note": "显示/隐藏混音器 (F9)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "混音器"
+        },
+        "en": {
+          "action": "Toggle Mixer",
+          "short": "Mixer",
+          "note": "Show or hide Mixer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "切换 MIDI 设置",
+      "note": "显示/隐藏 MIDI 设置 (F10)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "MIDI设置"
+        },
+        "en": {
+          "action": "MIDI Settings",
+          "short": "MIDI Set",
+          "note": "Show or hide MIDI settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "关闭所有窗口",
+      "note": "关闭所有窗口 (F12)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "全关窗口"
+        },
+        "en": {
+          "action": "Close All Windows",
+          "short": "Close All",
+          "note": "Close all windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭窗口",
+      "note": "关闭当前窗口 (Esc)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close a window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换嵌套窗口",
+      "note": "循环浏览嵌套窗口 (Tab)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "切换窗口"
+        },
+        "en": {
+          "action": "Cycle Windows",
+          "short": "Cycle Win",
+          "note": "Cycle nested windows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F8",
+      "action": "切换样本浏览器",
+      "note": "显示/隐藏样本浏览器 (Alt+F8)",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "Toggle Browser",
+          "short": "Browser",
+          "note": "Show or hide Sample Browser"
         }
       }
     }
@@ -58,16 +662,29 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl::KeyZ",
+      "Ctrl+Alt::KeyZ",
+      "Ctrl::KeyS",
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyR",
+      "Ctrl+Shift::KeyR",
+      "Ctrl+Shift::KeyM",
+      "Ctrl+Shift::KeyH",
+      "Ctrl::Space",
+      "Ctrl::KeyM",
+      "Ctrl::KeyH",
+      "Ctrl::KeyT"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 FL Patcher 官方文档整理。",
-    "sourceNoteEn": "Compiled from official FL Patcher docs.",
+    "sourceNote": "依据 Image-Line 官方 Patcher 手册 https://www.image-line.com/support/FLHelp/html/plugins/Patcher.htm 与 FL Studio 官方快捷键表 https://www.image-line.com/fl-studio-learning/fl-studio-online-manual-zh/html/basics_shortcuts.htm 核对：原有 Ctrl+Z 属真实全局默认予以保留，补齐 Patcher 小地图键及 FL Studio 全局默认键位。",
+    "sourceNoteEn": "Verified against the official Image-Line Patcher manual and FL Studio keyboard shortcuts; the original Ctrl+Z is a genuine global default and was kept while Patcher mini-map and FL Studio global defaults were completed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#db2777",
+    "视图": "#0d9488"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -29,6 +39,540 @@
           "action": "Open",
           "short": "Open",
           "note": "Open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存预设",
+      "note": "保存当前预设（Cmd+S；官方更新日志 Command+S / Ctrl+S）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Preset",
+          "short": "Save",
+          "note": "Save current preset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "选项窗口",
+      "note": "Preset Editor（独立版）中按 Cmd+, / Ctrl+, 打开选项窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选项"
+        },
+        "en": {
+          "action": "Options",
+          "short": "Options",
+          "note": "Open Options window from Preset Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "显示预设 XML",
+      "note": "Preset Editor 中显示正在编辑的预设 XML（Show Preset XML…）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示XML"
+        },
+        "en": {
+          "action": "Show Preset XML",
+          "short": "Show XML",
+          "note": "Show preset XML being built"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "切换预设编辑器",
+      "note": "打开 Preset Editor；再按一次返回播放器（File > Developer Tools > Preset Editor）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "编辑器"
+        },
+        "en": {
+          "action": "Toggle Preset Editor",
+          "short": "Editor",
+          "note": "Toggle Preset Editor / back to player"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑（Cmd+Z；Preset Editor / UI Designer）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做上一步撤销的编辑（Cmd+Shift+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "UI Designer 中选中全部控件（Cmd+A）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all controls in UI Designer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择",
+      "note": "UI Designer 中清除当前选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Clear Selection",
+          "short": "Deselect",
+          "note": "Clear current selection in UI Designer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制所选",
+      "note": "UI Designer 中复制所选控件（Cmd+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected controls"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "UI Designer 中复制所选控件为 XML（Cmd+C）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected controls as XML"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "UI Designer 中剪切所选控件（Cmd+X）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected controls"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "UI Designer 中粘贴控件 XML（Cmd+V）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste controls or XML"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选",
+      "note": "UI Designer 中删除所选控件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected controls"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除所选",
+      "note": "UI Designer 中删除所选控件（Delete 的替代键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete (Backspace)",
+          "short": "Delete",
+          "note": "Delete selected controls (Backspace)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "试听采样",
+      "note": "Preset Editor 中播放/停止所选采样（v1.47.1 官方更新日志）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "试听"
+        },
+        "en": {
+          "action": "Audition Sample",
+          "short": "Audition",
+          "note": "Play/stop selected sample in Preset Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "前移一层",
+      "note": "UI Designer 中将所选控件前移一层（Cmd+]）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前移"
+        },
+        "en": {
+          "action": "Bring Forward",
+          "short": "Forward",
+          "note": "Bring selection forward one layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "后移一层",
+      "note": "UI Designer 中将所选控件后移一层（Cmd+[）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后移"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Backward",
+          "note": "Send selection back one layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "置于顶层",
+      "note": "UI Designer 中将所选控件移到最前（Shift+Cmd+]）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置顶"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "To Front",
+          "note": "Bring selection to front"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "置于底层",
+      "note": "UI Designer 中将所选控件移到最后（Shift+Cmd+[）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置底"
+        },
+        "en": {
+          "action": "Send to Back",
+          "short": "To Back",
+          "note": "Send selection to back"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移 1px",
+      "note": "UI Designer 中将所选控件上移 1 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Nudge Up",
+          "short": "Nudge Up",
+          "note": "Move selection up 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移 1px",
+      "note": "UI Designer 中将所选控件下移 1 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Nudge Down",
+          "short": "Nudge Down",
+          "note": "Move selection down 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移 1px",
+      "note": "UI Designer 中将所选控件左移 1 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Nudge Left",
+          "short": "Nudge Left",
+          "note": "Move selection left 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移 1px",
+      "note": "UI Designer 中将所选控件右移 1 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Nudge Right",
+          "short": "Nudge Right",
+          "note": "Move selection right 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移 10px",
+      "note": "UI Designer 中按住 Shift 将所选控件上移 10 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移10px"
+        },
+        "en": {
+          "action": "Nudge Up 10px",
+          "short": "Up 10px",
+          "note": "Move selection up 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移 10px",
+      "note": "UI Designer 中按住 Shift 将所选控件下移 10 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移10px"
+        },
+        "en": {
+          "action": "Nudge Down 10px",
+          "short": "Down 10px",
+          "note": "Move selection down 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移 10px",
+      "note": "UI Designer 中按住 Shift 将所选控件左移 10 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移10px"
+        },
+        "en": {
+          "action": "Nudge Left 10px",
+          "short": "Left 10px",
+          "note": "Move selection left 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "右移 10px",
+      "note": "UI Designer 中按住 Shift 将所选控件右移 10 像素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移10px"
+        },
+        "en": {
+          "action": "Nudge Right 10px",
+          "short": "Right 10px",
+          "note": "Move selection right 10 pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "数值大步增",
+      "note": "UI Designer 数字字段中按 Cmd/Ctrl + 上箭头大步增大数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "数值增"
+        },
+        "en": {
+          "action": "Big Step Up",
+          "short": "Step Up",
+          "note": "Big step increase in number field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "数值大步减",
+      "note": "UI Designer 数字字段中按 Cmd/Ctrl + 下箭头大步减小数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "数值减"
+        },
+        "en": {
+          "action": "Big Step Down",
+          "short": "Step Down",
+          "note": "Big step decrease in number field"
         }
       }
     }
@@ -64,11 +608,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Decent Sampler 官方文档整理（https://www.decentsamples.com/）。",
-    "sourceNoteEn": "Compiled from official Decent Sampler docs (https://www.decentsamples.com/).",
+    "sourceNote": "原 Ctrl+O 经官方更新日志证实为预设加载键，予以保留。其余键位依据官方开发指南（https://decentsampler-developers-guide.readthedocs.io/en/latest/ 的 Preset Editor / UI Designer 章节）与官方更新日志（https://store.decentsamples.com/downloads/decent-sampler/versions）；文档 Mac Cmd 按说明映射为 Windows/Linux Ctrl。",
+    "sourceNoteEn": "Ctrl+O confirmed as preset load in official release notes. Other shortcuts from official Developer's Guide (https://decentsampler-developers-guide.readthedocs.io/en/latest/) and release notes; Mac Cmd mapped to Ctrl.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

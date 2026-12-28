@@ -4,12 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "走带": "#0284c7",
+    "工具": "#ea580c",
+    "文件": "#7c3aed",
+    "视图": "#059669"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "走带": {
+      "zh": "走带",
+      "en": "走带"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "工具"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "文件"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "视图"
     }
   },
   "bindings": [
@@ -29,6 +49,708 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "将选中事件或音符剪切至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中事件或音符至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标位置粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "副本复制",
+      "note": "紧接原事件尾部创建副本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "重复",
+      "note": "按指定次数重复选中事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat",
+          "short": "Repeat",
+          "note": "Repeat selected events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前窗口全部事件或音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "取消选择",
+      "note": "取消当前全部选中项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Select None",
+          "short": "Select None",
+          "note": "Deselect all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中的事件或音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected events"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "开关吸附",
+      "note": "开启或关闭网格吸附",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "开关吸附"
+        },
+        "en": {
+          "action": "Snap On/Off",
+          "short": "Snap",
+          "note": "Toggle snapping"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "量化",
+      "note": "按量化网格对齐选中音符或事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "量化"
+        },
+        "en": {
+          "action": "Quantize",
+          "short": "Quantize",
+          "note": "Quantize selected notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "交叉淡化",
+      "note": "在重叠音频事件间创建交叉淡化",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "交叉淡化"
+        },
+        "en": {
+          "action": "Crossfade",
+          "short": "Crossfade",
+          "note": "Create crossfade"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "在光标处分割",
+      "note": "沿项目光标位置分割选中事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "光标分割"
+        },
+        "en": {
+          "action": "Split At Cursor",
+          "short": "Split Cursor",
+          "note": "Split events at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "分割范围",
+      "note": "按当前范围选择分割事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分割范围"
+        },
+        "en": {
+          "action": "Split Range",
+          "short": "Split Range",
+          "note": "Split at range selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音",
+      "note": "静音或取消静音选中轨道",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute",
+          "short": "Mute",
+          "note": "Mute selected track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "独奏",
+      "note": "独奏或取消独奏选中轨道",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "独奏"
+        },
+        "en": {
+          "action": "Solo",
+          "short": "Solo",
+          "note": "Solo selected track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "启用录音",
+      "note": "为选中轨道开启或关闭录音准备",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "录音准备"
+        },
+        "en": {
+          "action": "Record Enable",
+          "short": "Record",
+          "note": "Toggle record enable"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "静音事件",
+      "note": "静音选中的音频或 MIDI 事件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "静音事件"
+        },
+        "en": {
+          "action": "Mute Events",
+          "short": "Mute Events",
+          "note": "Mute selected events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "取消静音事件",
+      "note": "恢复选中事件的静音状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消静音"
+        },
+        "en": {
+          "action": "Unmute Events",
+          "short": "Unmute Events",
+          "note": "Unmute selected events"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "开始或停止走带播放",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Start / Stop",
+          "short": "Play/Stop",
+          "note": "Start or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "开关节拍器",
+      "note": "开启或关闭节拍器点击音",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "节拍器"
+        },
+        "en": {
+          "action": "Activate Metronome",
+          "short": "Metronome",
+          "note": "Toggle metronome"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "定位器对齐选区",
+      "note": "将左右定位器设至选区范围",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "设定位器"
+        },
+        "en": {
+          "action": "Locators to Selection",
+          "short": "Locators",
+          "note": "Set locators to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "循环播放选区",
+      "note": "定位器对齐选区并开启循环播放",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "循环选区"
+        },
+        "en": {
+          "action": "Loop Selection",
+          "short": "Loop Sel",
+          "note": "Loop selection range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "定位至选区开头",
+      "note": "将项目光标移至选区起点",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "选区起点"
+        },
+        "en": {
+          "action": "Locate Selection Start",
+          "short": "Loc Start",
+          "note": "Go to selection start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "敲击速度",
+      "note": "按敲击节奏设定工程速度",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "敲击速度"
+        },
+        "en": {
+          "action": "Tap Tempo",
+          "short": "Tap Tempo",
+          "note": "Set tempo by tapping"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "对象选择工具",
+      "note": "选择并移动事件的对象选择工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "对象选择"
+        },
+        "en": {
+          "action": "Object Selection Tool",
+          "short": "Select",
+          "note": "Object selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "范围选择工具",
+      "note": "跨轨道选择时间范围",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "范围选择"
+        },
+        "en": {
+          "action": "Range Selection Tool",
+          "short": "Range",
+          "note": "Range selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "分割工具",
+      "note": "在点击位置切分事件",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "分割工具"
+        },
+        "en": {
+          "action": "Split Tool",
+          "short": "Split",
+          "note": "Split events at click"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "胶水工具",
+      "note": "合并相邻事件或片段",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "胶水工具"
+        },
+        "en": {
+          "action": "Glue Tool",
+          "short": "Glue",
+          "note": "Glue adjacent events"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "橡皮擦工具",
+      "note": "点击删除事件或音符",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Erase Tool",
+          "short": "Erase",
+          "note": "Erase events on click"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "绘制工具",
+      "note": "绘制 MIDI 片段与自动化曲线",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "绘制工具"
+        },
+        "en": {
+          "action": "Draw Tool",
+          "short": "Draw",
+          "note": "Draw parts and curves"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的 Cubase 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建工程"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开工程"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存当前工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存工程"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under new name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开混音台",
+      "note": "打开 MixConsole 混音台",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "混音台"
+        },
+        "en": {
+          "action": "MixConsole",
+          "short": "MixConsole",
+          "note": "Open MixConsole"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "音频连接",
+      "note": "打开音频连接设置窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "音频连接"
+        },
+        "en": {
+          "action": "Audio Connections",
+          "short": "Audio I/O",
+          "note": "Open audio connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "水平放大",
+      "note": "放大工程时间轴视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "水平放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "水平缩小",
+      "note": "缩小工程时间轴视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "水平缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out horizontally"
         }
       }
     }
@@ -63,11 +785,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Cubase Logical 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Cubase Logical docs.",
+    "sourceNote": "核对结论：现有 Ctrl+Z（撤销）属 Cubase 官方默认键位，予以保留；Cubase 逻辑编辑器无独立默认键表，沿用 Cubase 默认键命令。来源：Steinberg「Default Key Commands」https://www.steinberg.help/r/cubase-pro/15.0/en/cubase_nuendo/topics/key_commands/key_commands_default_c.html 及 Cubase Pro 14 分类页，补全 40 条。",
+    "sourceNoteEn": "Verified: Ctrl+Z (Undo) is an official Cubase default. The Logical Editor has no separate default key table and uses Cubase default commands; 40 bindings verified against Steinberg Cubase Pro 14/15 official 'Default Key Commands'.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

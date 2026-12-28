@@ -4,19 +4,42 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "工作室": "#7c3aed",
+    "编辑": "#0284c7",
+    "图层": "#ea580c",
+    "视图": "#0d9488",
+    "调整": "#db2777"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "工作室": {
+      "zh": "工作室",
+      "en": "Studio"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "图层": {
+      "zh": "图层",
+      "en": "Layers"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "调整": {
+      "zh": "调整",
+      "en": "Adjust"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
       "note": "保存工程",
@@ -28,7 +51,738 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存为新文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save as new document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "新建文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Document",
+          "short": "New",
+          "note": "Create new document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开或导入文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open/Import Document",
+          "short": "Open",
+          "note": "Open or import document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭文档",
+      "note": "关闭当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Document",
+          "short": "Close",
+          "note": "Close current document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyW",
+      "action": "关闭全部文档",
+      "note": "关闭所有打开的文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全部关闭"
+        },
+        "en": {
+          "action": "Close All Documents",
+          "short": "Close All",
+          "note": "Close all documents"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print document"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyW",
+      "action": "导出",
+      "note": "导出到文件或 Canva",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export to file or Canva"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyT",
+      "action": "显示隐藏工具栏",
+      "note": "显示或隐藏工具栏",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Show/Hide Toolbar",
+          "short": "Toolbar",
+          "note": "Show or hide toolbar"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Comma",
+      "action": "应用设置",
+      "note": "打开应用设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "App Settings",
+          "short": "Settings",
+          "note": "Open app settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "Canva AI 工作室",
+      "note": "切换至 Canva AI 工作室",
+      "category": "工作室",
+      "i18n": {
+        "zh": {
+          "short": "AI 工作室"
+        },
+        "en": {
+          "action": "Canva AI Studio",
+          "short": "AI Studio",
+          "note": "Switch to Canva AI Studio"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "矢量工作室",
+      "note": "切换至矢量工作室",
+      "category": "工作室",
+      "i18n": {
+        "zh": {
+          "short": "矢量"
+        },
+        "en": {
+          "action": "Vector Studio",
+          "short": "Vector",
+          "note": "Switch to Vector Studio"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "像素工作室",
+      "note": "切换至像素工作室",
+      "category": "工作室",
+      "i18n": {
+        "zh": {
+          "short": "像素"
+        },
+        "en": {
+          "action": "Pixel Studio",
+          "short": "Pixel",
+          "note": "Switch to Pixel Studio"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "布局工作室",
+      "note": "切换至布局工作室",
+      "category": "工作室",
+      "i18n": {
+        "zh": {
+          "short": "布局"
+        },
+        "en": {
+          "action": "Layout Studio",
+          "short": "Layout",
+          "note": "Switch to Layout Studio"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyA",
+      "action": "显影工作室",
+      "note": "切换至显影工作室",
+      "category": "工作室",
+      "i18n": {
+        "zh": {
+          "short": "显影"
+        },
+        "en": {
+          "action": "Develop Studio",
+          "short": "Develop",
+          "note": "Switch to Develop Studio"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo action"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选取项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选取项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyC",
+      "action": "合并复制",
+      "note": "合并可见内容复制",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并复制"
+        },
+        "en": {
+          "action": "Copy Merged",
+          "short": "Copy Merged",
+          "note": "Copy merged visible content"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "粘贴样式",
+      "note": "粘贴样式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴样式"
+        },
+        "en": {
+          "action": "Paste Style",
+          "short": "Paste Style",
+          "note": "Paste style"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyV",
+      "action": "粘贴到内部",
+      "note": "粘贴到选中对象内部",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "内部粘贴"
+        },
+        "en": {
+          "action": "Paste Inside",
+          "short": "Paste Inside",
+          "note": "Paste inside selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyV",
+      "action": "无格式粘贴",
+      "note": "无格式粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯文本"
+        },
+        "en": {
+          "action": "Paste without Format",
+          "short": "Paste Plain",
+          "note": "Paste without format"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消操作",
+      "note": "取消缩放、移动或创建操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel Operation",
+          "short": "Cancel",
+          "note": "Cancel sizing, moving, or creating"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "分组",
+      "note": "分组选中对象",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected objects"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "取消分组",
+      "note": "取消对象分组",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "取消分组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup objects"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "复制选取项",
+      "note": "复制选中对象",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "复制图层"
+        },
+        "en": {
+          "action": "Duplicate Selection",
+          "short": "Duplicate",
+          "note": "Duplicate selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyG",
+      "action": "移到内部",
+      "note": "移到容器内部",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "移入"
+        },
+        "en": {
+          "action": "Move Inside",
+          "short": "Move Inside",
+          "note": "Move inside container"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyH",
+      "action": "全部显示",
+      "note": "显示所有隐藏图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "全部显示"
+        },
+        "en": {
+          "action": "Show All",
+          "short": "Show All",
+          "note": "Show all hidden layers"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyL",
+      "action": "全部解锁",
+      "note": "解锁所有图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "全部解锁"
+        },
+        "en": {
+          "action": "Unlock All",
+          "short": "Unlock All",
+          "note": "Unlock all layers"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "新建像素图层",
+      "note": "新建像素图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "像素图层"
+        },
+        "en": {
+          "action": "New Pixel Layer",
+          "short": "Pixel Layer",
+          "note": "Create new pixel layer"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyR",
+      "action": "重命名图层",
+      "note": "重命名选中图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Layer",
+          "short": "Rename",
+          "note": "Rename selected layer"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "向下合并",
+      "note": "与下方图层合并",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "向下合并"
+        },
+        "en": {
+          "action": "Merge Down",
+          "short": "Merge Down",
+          "note": "Merge with layer below"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "缩放适应",
+      "note": "缩放以适应窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适应窗口"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom to fit window"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "缩放至 100%",
+      "note": "缩放至 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Zoom to 100%",
+          "short": "100%",
+          "note": "Zoom to 100 percent"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in view"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out view"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyH",
+      "action": "显示隐藏面板",
+      "note": "显示或隐藏面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "面板"
+        },
+        "en": {
+          "action": "Show/Hide Panels",
+          "short": "Panels",
+          "note": "Show or hide panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换界面",
+      "note": "显示或隐藏界面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "界面"
+        },
+        "en": {
+          "action": "Toggle UI",
+          "short": "Toggle UI",
+          "note": "Show or hide UI"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "剪切到画布",
+      "note": "剪切到画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "画布剪切"
+        },
+        "en": {
+          "action": "Clip to Canvas",
+          "short": "Clip Canvas",
+          "note": "Clip to canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "切换吸附",
+      "note": "开启或关闭吸附",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Toggle Snapping",
+          "short": "Snapping",
+          "note": "Toggle snapping"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "显示标尺",
+      "note": "显示或隐藏标尺",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标尺"
+        },
+        "en": {
+          "action": "Show/Hide Rulers",
+          "short": "Rulers",
+          "note": "Show or hide rulers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换前景背景色",
+      "note": "切换前景与背景色选择器",
+      "category": "调整",
+      "i18n": {
+        "zh": {
+          "short": "切换颜色"
+        },
+        "en": {
+          "action": "Switch Color Selectors",
+          "short": "Swap Color",
+          "note": "Switch foreground/background colors"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "亮度对比度调整",
+      "note": "应用亮度/对比度调整",
+      "category": "调整",
+      "i18n": {
+        "zh": {
+          "short": "亮度对比"
+        },
+        "en": {
+          "action": "Brightness/Contrast",
+          "short": "Brightness",
+          "note": "Apply brightness/contrast adjustment"
         }
       }
     }
@@ -63,11 +817,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Affinity AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Affinity AI docs.",
+    "sourceNote": "核验结论：无独立「Affinity AI」软件，AI 工具位于 Canva AI Studio（F6）；原 Ctrl+S 属实保留。按 Affinity 官方帮助中心 https://www.affinity.studio/help/workspace-shortcuts-workspace 与 https://www.affinity.studio/help/workspace-shortcuts-editing 默认表补全 44 条。",
+    "sourceNoteEn": "No standalone 'Affinity AI' app exists; AI tools live in Canva AI Studio (F6). Kept valid Ctrl+S; completed 44 defaults from https://www.affinity.studio/help/workspace-shortcuts-workspace and https://www.affinity.studio/help/workspace-shortcuts-editing",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

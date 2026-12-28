@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "app": "Aegisub",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "音频打轴": "#2563eb",
+    "字幕行编辑": "#7c3aed",
+    "视频预览": "#0d9488",
+    "文件与查找": "#059669"
+  },
+  "categoryLabels": {
+    "音频打轴": {
+      "zh": "音频打轴",
+      "en": "Audio Timing"
+    },
+    "字幕行编辑": {
+      "zh": "字幕行编辑",
+      "en": "Line Editing"
+    },
+    "视频预览": {
+      "zh": "视频预览",
+      "en": "Video Preview"
+    },
+    "文件与查找": {
+      "zh": "文件与查找",
+      "en": "File & Find"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "播放当前选中字幕行音频",
+      "note": "在音频频谱区快速试听当前行起止区间声音",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "播当前行"
+        },
+        "en": {
+          "action": "Play Selected Audio Line",
+          "short": "Play Line",
+          "note": "Play audio for active subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "提交当前行时间轴并跳下一行",
+      "note": "打轴核心键：确认本行起止时间并自动切入下一句",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "提交跳下"
+        },
+        "en": {
+          "action": "Commit Audio & Next",
+          "short": "Commit",
+          "note": "Save line timing and advance to next line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "试听入点前 500ms",
+      "note": "检查当前字幕开始时间之前的人声切入点",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听入点前"
+        },
+        "en": {
+          "action": "Play Before Start",
+          "short": "Pre-Start",
+          "note": "Play 500ms before line start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "试听出点后 500ms",
+      "note": "检查当前字幕结束时间之后的尾音残留",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听出点后"
+        },
+        "en": {
+          "action": "Play After End",
+          "short": "Post-End",
+          "note": "Play 500ms after line end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "试听入点后 500ms",
+      "note": "确认句子开头第一个音节是否卡准",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听入点后"
+        },
+        "en": {
+          "action": "Play First 500ms",
+          "short": "Line Head",
+          "note": "Play first 500ms of active line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "试听出点前 500ms",
+      "note": "确认句子末尾最后一个音节是否完整",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听出点前"
+        },
+        "en": {
+          "action": "Play Last 500ms",
+          "short": "Line Tail",
+          "note": "Play last 500ms of active line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "切换到上一条字幕行",
+      "note": "在音频打轴状态下快速回看前一句",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "上一行"
+        },
+        "en": {
+          "action": "Previous Subtitle Line",
+          "short": "Prev Line",
+          "note": "Move to previous subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换到下一条字幕行",
+      "note": "在音频打轴状态下向后浏览下一句",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "下一行"
+        },
+        "en": {
+          "action": "Next Subtitle Line",
+          "short": "Next Line",
+          "note": "Move to next subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "将当前视频帧设为字幕开始时间",
+      "note": "看图打轴：将当前画面帧精确绑定为本行 Start",
+      "category": "字幕行编辑",
+      "i18n": {
+        "zh": {
+          "short": "帧设开始"
+        },
+        "en": {
+          "action": "Set Start to Video Frame",
+          "short": "Set Start",
+          "note": "Snap line start time to current video frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "将当前视频帧设为字幕结束时间",
+      "note": "看图打轴：将当前画面帧精确绑定为本行 End",
+      "category": "字幕行编辑",
+      "i18n": {
+        "zh": {
+          "short": "帧设结束"
+        },
+        "en": {
+          "action": "Set End to Video Frame",
+          "short": "Set End",
+          "note": "Snap line end time to current video frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "打开时间整体平移 (Shift Times)",
+      "note": "批量前移或后移选定字幕行时间轴",
+      "category": "字幕行编辑",
+      "i18n": {
+        "zh": {
+          "short": "平移时间"
+        },
+        "en": {
+          "action": "Shift Subtitle Times",
+          "short": "Shift Time",
+          "note": "Open Shift Times dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "播放当前视频画面",
+      "note": "从当前帧开始连续播放视频预览字幕效果",
+      "category": "视频预览",
+      "i18n": {
+        "zh": {
+          "short": "播放视频"
+        },
+        "en": {
+          "action": "Play Video from Frame",
+          "short": "Play Video",
+          "note": "Play video from current frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "视频后退一帧",
+      "note": "在视频预览区逐帧向左寻找切镜关键帧",
+      "category": "视频预览",
+      "i18n": {
+        "zh": {
+          "short": "退一帧"
+        },
+        "en": {
+          "action": "Step Video Back 1 Frame",
+          "short": "Prev Frame",
+          "note": "Move video back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "视频前进一帧",
+      "note": "在视频预览区逐帧向右寻找切镜关键帧",
+      "category": "视频预览",
+      "i18n": {
+        "zh": {
+          "short": "进一帧"
+        },
+        "en": {
+          "action": "Step Video Forward 1 Frame",
+          "short": "Next Frame",
+          "note": "Move video forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找字幕文本",
+      "note": "在字幕网格中按关键字或正则检索对白",
+      "category": "文件与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找文本"
+        },
+        "en": {
+          "action": "Find in Subtitles",
+          "short": "Find",
+          "note": "Search subtitle lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找并替换文本",
+      "note": "批量校对替换错别字或人名译法",
+      "category": "文件与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Find and replace text across lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存 ASS 字幕文件",
+      "note": "将字幕脚本保存到磁盘",
+      "category": "文件与查找",
+      "i18n": {
+        "zh": {
+          "short": "保存字幕"
+        },
+        "en": {
+          "action": "Save Subtitles (.ass)",
+          "short": "Save",
+          "note": "Save active ASS subtitle script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步字幕文本或时间轴改动",
+      "category": "文件与查找",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last subtitle edit"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "aegisub",
+    "appId": "aegisub",
+    "appVersion": "3.x",
+    "name": "Aegisub 字幕制作默认键位",
+    "nameEn": "Aegisub Default",
+    "category": "video",
+    "categoryTags": [
+      "video"
+    ],
+    "homepage": "https://aegisub.org/",
+    "aliases": [
+      "ASS 字幕"
+    ],
+    "tags": [
+      "字幕制作",
+      "ASS特效",
+      "打轴",
+      "开源"
+    ],
+    "tagsEn": [
+      "Subtitles",
+      "ASS",
+      "Timing",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyF",
+      "Ctrl::KeyH",
+      "Ctrl::KeyI"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Aegisub 官方文档《Hotkeys / Audio Timing》（https://aegisub.org/）整理。",
+    "sourceNoteEn": "Compiled from official Aegisub documentation 'Hotkeys & Audio Timing' (https://aegisub.org/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

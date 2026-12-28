@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "app": "GNU nano",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与退出": "#2563eb",
+    "剪贴与编辑": "#7c3aed",
+    "搜索与替换": "#0d9488",
+    "光标导航": "#059669"
+  },
+  "categoryLabels": {
+    "文件与退出": {
+      "zh": "文件与退出",
+      "en": "File & Exit"
+    },
+    "剪贴与编辑": {
+      "zh": "剪贴与编辑",
+      "en": "Edit & Cut"
+    },
+    "搜索与替换": {
+      "zh": "搜索与替换",
+      "en": "Search & Replace"
+    },
+    "光标导航": {
+      "zh": "光标导航",
+      "en": "Navigation"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "写入保存文件 (Write Out)",
+      "note": "将当前缓冲区修改保存到磁盘文件",
+      "category": "文件与退出",
+      "i18n": {
+        "zh": {
+          "short": "保存文件"
+        },
+        "en": {
+          "action": "Write Out (Save)",
+          "short": "Save",
+          "note": "Save current buffer to file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "退出 nano (Exit)",
+      "note": "关闭编辑器，若有未保存修改将提示是否保存",
+      "category": "文件与退出",
+      "i18n": {
+        "zh": {
+          "short": "退出编辑"
+        },
+        "en": {
+          "action": "Exit nano",
+          "short": "Exit",
+          "note": "Close active buffer or exit nano"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "读取并插入外部文件 (Read File)",
+      "note": "将另一文本文件的内容插入当前光标位置",
+      "category": "文件与退出",
+      "i18n": {
+        "zh": {
+          "short": "插入文件"
+        },
+        "en": {
+          "action": "Read / Insert File",
+          "short": "Read File",
+          "note": "Insert contents of another file at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打开内置帮助文档 (Get Help)",
+      "note": "查看 nano 完整快捷键列表与说明",
+      "category": "文件与退出",
+      "i18n": {
+        "zh": {
+          "short": "帮助文档"
+        },
+        "en": {
+          "action": "Display Help Text",
+          "short": "Help",
+          "note": "Show built-in nano help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "剪切当前整行或选中文本 (Cut)",
+      "note": "将整行或已标记区域剪入剪贴缓冲区（连续按可累加）",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切整行"
+        },
+        "en": {
+          "action": "Cut Current Line / Region",
+          "short": "Cut Line",
+          "note": "Cut active line or marked region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "粘贴剪贴缓冲区内容 (Paste / Uncut)",
+      "note": "在光标处粘贴先前 Ctrl+K 或 Alt+6 复制的内容",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Cutbuffer",
+          "short": "Paste",
+          "note": "Paste text from cutbuffer at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "开启 / 取消选区标记 (Set Mark)",
+      "note": "设置起点后移动光标即可自由框选文本块",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "开始选区"
+        },
+        "en": {
+          "action": "Toggle Selection Mark",
+          "short": "Set Mark",
+          "note": "Start or cancel text selection mark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "复制当前行或选区 (Copy)",
+      "note": "不删除原文将选区或当前行拷贝进剪贴缓冲",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制选区"
+        },
+        "en": {
+          "action": "Copy Line / Selection",
+          "short": "Copy",
+          "note": "Copy current line or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "撤销上一步编辑 (Undo)",
+      "note": "回退最近一次插入、删除或剪切操作",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo Last Edit",
+          "short": "Undo",
+          "note": "Undo last editing action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "重做已撤销编辑 (Redo)",
+      "note": "恢复刚撤销的文本修改",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo Last Edit",
+          "short": "Redo",
+          "note": "Redo previously undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "注释 / 取消注释当前行或选区",
+      "note": "按文件语法自动添加或移除行首注释符",
+      "category": "剪贴与编辑",
+      "i18n": {
+        "zh": {
+          "short": "行注释"
+        },
+        "en": {
+          "action": "Comment / Uncomment Line",
+          "short": "Comment",
+          "note": "Toggle comment on current line or region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "正向搜索文本 (Where Is)",
+      "note": "按关键字或正则向下查找匹配字符串",
+      "category": "搜索与替换",
+      "i18n": {
+        "zh": {
+          "short": "搜索文本"
+        },
+        "en": {
+          "action": "Search Forward (Where Is)",
+          "short": "Search",
+          "note": "Search forward for text or regex"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "查找下一个匹配项",
+      "note": "重复上一次 Ctrl+W 搜索跳转至下一处",
+      "category": "搜索与替换",
+      "i18n": {
+        "zh": {
+          "short": "找下一个"
+        },
+        "en": {
+          "action": "Find Next Occurrence",
+          "short": "Find Next",
+          "note": "Repeat last search forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "查找并替换文本 (Replace)",
+      "note": "交互式逐处或全部替换匹配文本",
+      "category": "搜索与替换",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Search and Replace",
+          "short": "Replace",
+          "note": "Find and replace matching text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "跳转到当前行首",
+      "note": "移动光标到本行最开头（Ctrl+E 跳至行尾）",
+      "category": "光标导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至行首"
+        },
+        "en": {
+          "action": "Move to Start of Line",
+          "short": "Line Start",
+          "note": "Jump cursor to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "跳转到当前行尾",
+      "note": "移动光标到本行最末尾",
+      "category": "光标导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至行尾"
+        },
+        "en": {
+          "action": "Move to End of Line",
+          "short": "Line End",
+          "note": "Jump cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "向上翻一页 (Prev Page)",
+      "note": "将视图向上滚动一屏（Ctrl+V 向下翻一页）",
+      "category": "光标导航",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Scroll Up One Page",
+          "short": "Page Up",
+          "note": "Move up one screen page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "向下翻一页 (Next Page)",
+      "note": "将视图向下滚动一屏",
+      "category": "光标导航",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Scroll Down One Page",
+          "short": "Page Down",
+          "note": "Move down one screen page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backslash",
+      "action": "跳转到文件第一行",
+      "note": "快速回到文档开头（Alt+/ 跳至文件末尾）",
+      "category": "光标导航",
+      "i18n": {
+        "zh": {
+          "short": "文件开头"
+        },
+        "en": {
+          "action": "Go to First Line",
+          "short": "File Top",
+          "note": "Jump to very beginning of file"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "nano",
+    "appId": "nano",
+    "appVersion": "8.x",
+    "name": "GNU nano 终端编辑器默认键位",
+    "nameEn": "GNU nano Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.nano-editor.org/",
+    "aliases": [
+      "nano",
+      "nano editor"
+    ],
+    "tags": [
+      "终端编辑器",
+      "Linux",
+      "开源",
+      "CLI"
+    ],
+    "tagsEn": [
+      "Terminal Editor",
+      "Linux",
+      "CLI",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux",
+      "mac",
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 GNU nano 官方文档《Cheatsheet / Default Keybindings》（https://www.nano-editor.org/）整理；全平台均使用 Ctrl 与 Alt/Meta。",
+    "sourceNoteEn": "Compiled from official GNU nano docs 'Cheatsheet' (https://www.nano-editor.org/); uses Ctrl and Alt across all platforms.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

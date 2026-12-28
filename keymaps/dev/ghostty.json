@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "app": "Ghostty",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "标签与窗口": "#2563eb",
+    "分屏管理": "#7c3aed",
+    "剪贴板与字体": "#0d9488",
+    "配置与检视": "#059669"
+  },
+  "categoryLabels": {
+    "标签与窗口": {
+      "zh": "标签与窗口",
+      "en": "Tabs & Windows"
+    },
+    "分屏管理": {
+      "zh": "分屏管理",
+      "en": "Splits"
+    },
+    "剪贴板与字体": {
+      "zh": "剪贴板与字体",
+      "en": "Clipboard & Font"
+    },
+    "配置与检视": {
+      "zh": "配置与检视",
+      "en": "Config & Inspect"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "新建终端标签页 (New Tab)",
+      "note": "在当前窗口打开新的原生标签页",
+      "category": "标签与窗口",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Terminal Tab",
+          "short": "New Tab",
+          "note": "Open a new tab in current window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建终端窗口 (New Window)",
+      "note": "打开独立的 Ghostty 终端窗口",
+      "category": "标签与窗口",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Terminal Window",
+          "short": "New Window",
+          "note": "Open a new Ghostty window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前分屏或标签页",
+      "note": "关闭当前聚焦的终端会话面板",
+      "category": "标签与窗口",
+      "i18n": {
+        "zh": {
+          "short": "关闭面板"
+        },
+        "en": {
+          "action": "Close Active Surface",
+          "short": "Close",
+          "note": "Close current split pane or tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "切换到上一个标签页",
+      "note": "向左循环切换已打开的终端标签",
+      "category": "标签与窗口",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous terminal tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "切换到下一个标签页",
+      "note": "向右循环切换已打开的终端标签",
+      "category": "标签与窗口",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next terminal tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "向右垂直分屏 (New Split Right)",
+      "note": "在当前终端右侧切分出新会话窗格",
+      "category": "分屏管理",
+      "i18n": {
+        "zh": {
+          "short": "向右分屏"
+        },
+        "en": {
+          "action": "Split Pane Right",
+          "short": "Split Right",
+          "note": "Create a new terminal split to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "向下水平分屏 (New Split Down)",
+      "note": "在当前终端下方切分出新会话窗格",
+      "category": "分屏管理",
+      "i18n": {
+        "zh": {
+          "short": "向下分屏"
+        },
+        "en": {
+          "action": "Split Pane Down",
+          "short": "Split Down",
+          "note": "Create a new terminal split below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "最大化 / 还原当前分屏 (Toggle Split Zoom)",
+      "note": "临时全窗展开当前分屏查看长日志后再一键还原",
+      "category": "分屏管理",
+      "i18n": {
+        "zh": {
+          "short": "分屏缩放"
+        },
+        "en": {
+          "action": "Toggle Split Zoom",
+          "short": "Zoom Split",
+          "note": "Zoom active split to fill tab or restore"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "焦点移至左侧分屏",
+      "note": "Cmd+Option+方向键在各分屏窗格间瞬时切焦点",
+      "category": "分屏管理",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左屏"
+        },
+        "en": {
+          "action": "Focus Left Split",
+          "short": "Focus Left",
+          "note": "Move focus to split on the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "焦点移至右侧分屏",
+      "note": "将键盘焦点切至右侧分屏终端",
+      "category": "分屏管理",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右屏"
+        },
+        "en": {
+          "action": "Focus Right Split",
+          "short": "Focus Right",
+          "note": "Move focus to split on the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "复制选中终端文本",
+      "note": "复制高亮选中的命令行输出",
+      "category": "剪贴板与字体",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selected Text",
+          "short": "Copy",
+          "note": "Copy highlighted terminal text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴剪贴板文本",
+      "note": "将剪贴板内容安全粘贴至终端（支持括号粘贴）",
+      "category": "剪贴板与字体",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Clipboard",
+          "short": "Paste",
+          "note": "Paste text into terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "清空终端屏幕与回滚缓冲",
+      "note": "一键清屏保持终端输出干净整洁",
+      "category": "剪贴板与字体",
+      "i18n": {
+        "zh": {
+          "short": "清空屏幕"
+        },
+        "en": {
+          "action": "Clear Screen & Scrollback",
+          "short": "Clear",
+          "note": "Clear terminal display and scrollback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "增大终端字体字号",
+      "note": "放大终端显示字体（Cmd+- 缩小，Cmd+0 重置）",
+      "category": "剪贴板与字体",
+      "i18n": {
+        "zh": {
+          "short": "放大字体"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Font +",
+          "note": "Increase terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit0",
+      "action": "重置终端默认字体大小",
+      "note": "恢复配置文件中指定的标准字号",
+      "category": "剪贴板与字体",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Font Reset",
+          "note": "Reset terminal font to configured size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "打开 Ghostty 配置文件",
+      "note": "直接用默认编辑器打开 config 文本配置",
+      "category": "配置与检视",
+      "i18n": {
+        "zh": {
+          "short": "打开配置"
+        },
+        "en": {
+          "action": "Open Config File",
+          "short": "Open Config",
+          "note": "Open Ghostty configuration file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "实时热重载配置文件 (Reload Config)",
+      "note": "无需重启终端立即生效最新主题与快捷键配置",
+      "category": "配置与检视",
+      "i18n": {
+        "zh": {
+          "short": "重载配置"
+        },
+        "en": {
+          "action": "Reload Configuration",
+          "short": "Reload Cfg",
+          "note": "Hot-reload Ghostty config without restart"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "打开终端检视器 (Terminal Inspector)",
+      "note": "实时查看按键序列、字形、渲染帧率与 VT 状态",
+      "category": "配置与检视",
+      "i18n": {
+        "zh": {
+          "short": "终端检视"
+        },
+        "en": {
+          "action": "Toggle Terminal Inspector",
+          "short": "Inspector",
+          "note": "Open Ghostty debugging inspector"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "ghostty",
+    "appId": "ghostty",
+    "appVersion": "1.x",
+    "name": "Ghostty 终端默认键位",
+    "nameEn": "Ghostty Terminal Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://ghostty.org/",
+    "aliases": [
+      "Ghostty Terminal"
+    ],
+    "tags": [
+      "GPU终端",
+      "终端模拟器",
+      "Zig",
+      "跨平台"
+    ],
+    "tagsEn": [
+      "Terminal",
+      "GPU Accelerated",
+      "CLI",
+      "DevTools"
+    ],
+    "platforms": [
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "mac",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Ghostty 官方文档《Keybindings & Default Actions》（https://ghostty.org/）整理，以 macOS 原生默认键位为基准。",
+    "sourceNoteEn": "Compiled from official Ghostty docs 'Keybindings & Default Actions' (https://ghostty.org/), based on native macOS defaults.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

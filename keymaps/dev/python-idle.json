@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "app": "Python IDLE",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "运行与交互Shell": "#2563eb",
+    "代码缩进与注释": "#7c3aed",
+    "查找与跳转": "#0d9488",
+    "文件与编辑": "#059669"
+  },
+  "categoryLabels": {
+    "运行与交互Shell": {
+      "zh": "运行与交互Shell",
+      "en": "Run & Shell"
+    },
+    "代码缩进与注释": {
+      "zh": "代码缩进与注释",
+      "en": "Indent & Comment"
+    },
+    "查找与跳转": {
+      "zh": "查找与跳转",
+      "en": "Find & Go To"
+    },
+    "文件与编辑": {
+      "zh": "文件与编辑",
+      "en": "File & Edit"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "运行当前 Python 模块 (Run Module)",
+      "note": "自动保存并在 IDLE Shell 中执行当前 .py 脚本",
+      "category": "运行与交互Shell",
+      "i18n": {
+        "zh": {
+          "short": "运行脚本"
+        },
+        "en": {
+          "action": "Run Current Module",
+          "short": "Run Module",
+          "note": "Save and execute active Python script in Shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F6",
+      "action": "重启交互式 Shell 进程 (Restart Shell)",
+      "note": "清空当前内存变量并启动全新的 Python 解释器会话",
+      "category": "运行与交互Shell",
+      "i18n": {
+        "zh": {
+          "short": "重启Shell"
+        },
+        "en": {
+          "action": "Restart Python Shell",
+          "short": "Restart",
+          "note": "Reset interpreter state and restart Shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "Shell 中召回上一条历史命令",
+      "note": "在交互式提示符下向上翻找之前执行过的语句",
+      "category": "运行与交互Shell",
+      "i18n": {
+        "zh": {
+          "short": "上条历史"
+        },
+        "en": {
+          "action": "Previous History Command",
+          "short": "Prev Hist",
+          "note": "Recall previous command in IDLE Shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "Shell 中召回下一条历史命令",
+      "note": "在交互式历史记录中向下切换命令",
+      "category": "运行与交互Shell",
+      "i18n": {
+        "zh": {
+          "short": "下条历史"
+        },
+        "en": {
+          "action": "Next History Command",
+          "short": "Next Hist",
+          "note": "Recall next command in IDLE Shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "中断正在运行的脚本 (KeyboardInterrupt)",
+      "note": "在 Shell 中强制终止死循环或长耗时脚本",
+      "category": "运行与交互Shell",
+      "i18n": {
+        "zh": {
+          "short": "中断运行"
+        },
+        "en": {
+          "action": "Interrupt Execution / Copy",
+          "short": "Interrupt",
+          "note": "Stop running script in Shell or copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增加选中代码块缩进 (Indent Region)",
+      "note": "将所选多行 Python 代码统一右移 4 个空格",
+      "category": "代码缩进与注释",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Selected Region",
+          "short": "Indent",
+          "note": "Shift selected lines right by one indent level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减少选中代码块缩进 (Dedent Region)",
+      "note": "将所选多行 Python 代码统一左移一个缩进层级",
+      "category": "代码缩进与注释",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Dedent Selected Region",
+          "short": "Dedent",
+          "note": "Shift selected lines left by one indent level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "批量注释选中代码块 (Comment Out)",
+      "note": "为选中多行行首统一添加 ## 注释符",
+      "category": "代码缩进与注释",
+      "i18n": {
+        "zh": {
+          "short": "批量注释"
+        },
+        "en": {
+          "action": "Comment Out Region",
+          "short": "Comment",
+          "note": "Prefix selected lines with ## comments"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "取消选中代码块注释 (Uncomment)",
+      "note": "移除选中多行代码行首的注释符号",
+      "category": "代码缩进与注释",
+      "i18n": {
+        "zh": {
+          "short": "取消注释"
+        },
+        "en": {
+          "action": "Uncomment Region",
+          "short": "Uncomment",
+          "note": "Remove leading # comments from region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "触发代码自动补全 (Show Completions)",
+      "note": "列出当前模块属性、函数名与本地变量补全候选",
+      "category": "代码缩进与注释",
+      "i18n": {
+        "zh": {
+          "short": "代码补全"
+        },
+        "en": {
+          "action": "Show Code Completions",
+          "short": "Complete",
+          "note": "Open autocomplete popup for attributes/names"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "跳转到指定行号 (Go to Line)",
+      "note": "按报错堆栈行号迅速定位到对应代码行",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳转行号"
+        },
+        "en": {
+          "action": "Go to Line Number",
+          "short": "Go Line",
+          "note": "Jump cursor to specified line number"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "打开类与函数结构浏览器 (Module Browser)",
+      "note": "以树状大纲浏览当前文件的 class 与 def 定义",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "结构浏览"
+        },
+        "en": {
+          "action": "Open Module Browser",
+          "short": "Mod Browse",
+          "note": "Open class and function outline browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "在当前文件内查找",
+      "note": "打开查找对话框检索关键字或正则",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in File",
+          "short": "Find",
+          "note": "Open Find dialog in active editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找并替换文本",
+      "note": "在当前编辑器内批量替换标识符或文本",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Open Replace dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建编辑器代码文件",
+      "note": "打开空白 Python 脚本编辑窗口",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建文件"
+        },
+        "en": {
+          "action": "New Editor File",
+          "short": "New File",
+          "note": "Open a new blank editor window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开本地 .py 文件",
+      "note": "从磁盘载入 Python 源码文件",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open an existing Python source file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存当前脚本",
+      "note": "将代码修改写入磁盘",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save current Python file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步代码编辑",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last code edit"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "python-idle",
+    "appId": "python-idle",
+    "appVersion": "3.12+",
+    "name": "Python IDLE 默认键位",
+    "nameEn": "Python IDLE Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://docs.python.org/",
+    "aliases": [
+      "IDLE",
+      "Python 3.12 IDLE"
+    ],
+    "tags": [
+      "Python",
+      "标准库IDE",
+      "交互REPL",
+      "编程"
+    ],
+    "tagsEn": [
+      "Python",
+      "IDLE",
+      "REPL",
+      "Programming"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyF",
+      "Ctrl::KeyH",
+      "Ctrl::KeyC"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Python 官方文档《IDLE — Python editor and shell》（https://docs.python.org/）整理。",
+    "sourceNoteEn": "Compiled from official Python documentation 'IDLE — Python editor and shell' (https://docs.python.org/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

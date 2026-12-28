@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "app": "CloudCompare",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "标准视角与投影": "#2563eb",
+    "点云裁剪与分割": "#7c3aed",
+    "标量场与显示": "#0d9488",
+    "文件操作": "#059669"
+  },
+  "categoryLabels": {
+    "标准视角与投影": {
+      "zh": "标准视角与投影",
+      "en": "Views & Proj"
+    },
+    "点云裁剪与分割": {
+      "zh": "点云裁剪与分割",
+      "en": "Segment & Edit"
+    },
+    "标量场与显示": {
+      "zh": "标量场与显示",
+      "en": "Display & SF"
+    },
+    "文件操作": {
+      "zh": "文件操作",
+      "en": "File"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "居中聚焦当前选中点云 (Zoom on Selected)",
+      "note": "一键将相机缩放居中到 DB Tree 中高亮的点云或网格",
+      "category": "标准视角与投影",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Zoom on Selected Entity",
+          "short": "Zoom Fit",
+          "note": "Center 3D view on selected cloud or mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "切换正交投影 / 透视投影",
+      "note": "在工程测绘正交视图与人眼透视视图间切换",
+      "category": "标准视角与投影",
+      "i18n": {
+        "zh": {
+          "short": "正交透视"
+        },
+        "en": {
+          "action": "Toggle Ortho / Perspective",
+          "short": "Ortho/Persp",
+          "note": "Switch between orthographic and perspective view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "切换中心透视 / 物体居中透视",
+      "note": "调整 3D 视口旋转中心观察模式",
+      "category": "标准视角与投影",
+      "i18n": {
+        "zh": {
+          "short": "透视模式"
+        },
+        "en": {
+          "action": "Toggle Viewer Perspective",
+          "short": "Persp Mode",
+          "note": "Toggle viewer-centered perspective"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "进入 / 退出 3D 视口全屏",
+      "note": "最大化三维点云展示区域",
+      "category": "标准视角与投影",
+      "i18n": {
+        "zh": {
+          "short": "视口全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen 3D",
+          "short": "Full Scr",
+          "note": "Toggle full-screen 3D viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "交互式多边形裁剪工具 (Segment)",
+      "note": "手绘闭合多边形将噪点或目标区域从点云中切出",
+      "category": "点云裁剪与分割",
+      "i18n": {
+        "zh": {
+          "short": "多边形裁剪"
+        },
+        "en": {
+          "action": "Interactive Segmentation",
+          "short": "Segment",
+          "note": "Launch polygon segmentation tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "裁剪模式下暂停 / 恢复视角旋转",
+      "note": "在多边形框选期间按空格临时旋转模型继续裁切",
+      "category": "点云裁剪与分割",
+      "i18n": {
+        "zh": {
+          "short": "暂停裁剪"
+        },
+        "en": {
+          "action": "Pause Segmentation (Rotate)",
+          "short": "Pause Seg",
+          "note": "Temporarily rotate view during segmentation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "确认保留多边形内部点云 (Segment In)",
+      "note": "在分割工具中提取圈选区域内的点云数据",
+      "category": "点云裁剪与分割",
+      "i18n": {
+        "zh": {
+          "short": "保留内部"
+        },
+        "en": {
+          "action": "Segment In (Keep Inside)",
+          "short": "Seg In",
+          "note": "Keep points inside drawn polygon"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "确认保留多边形外部点云 (Segment Out)",
+      "note": "在分割工具中剔除圈选噪点并保留其余点云",
+      "category": "点云裁剪与分割",
+      "i18n": {
+        "zh": {
+          "short": "剔除内部"
+        },
+        "en": {
+          "action": "Segment Out (Keep Outside)",
+          "short": "Seg Out",
+          "note": "Remove points inside drawn polygon"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换选中实体的可见性 (Visible)",
+      "note": "快速开关 DB Tree 中某块点云或网格显示",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "显隐切换"
+        },
+        "en": {
+          "action": "Toggle Entity Visibility",
+          "short": "Visible",
+          "note": "Show or hide selected entity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "显示 / 隐藏点云 RGB 颜色",
+      "note": "在真彩色点云与默认纯色着色间切换",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "RGB颜色"
+        },
+        "en": {
+          "action": "Toggle RGB Colors",
+          "short": "RGB Color",
+          "note": "Toggle true RGB color display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "显示 / 隐藏标量场色阶 (Scalar Field)",
+      "note": "切换高程、强度或点云距离偏差热力图显示",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "标量场"
+        },
+        "en": {
+          "action": "Toggle Scalar Field",
+          "short": "Scalar Fld",
+          "note": "Toggle scalar field color ramp"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "显示 / 隐藏法线光照 (Normals)",
+      "note": "开启或关闭点云/网格表面法向量着色",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "法线光照"
+        },
+        "en": {
+          "action": "Toggle Surface Normals",
+          "short": "Normals",
+          "note": "Toggle surface normal shading"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "增大点云像素渲染尺寸",
+      "note": "调大屏幕点径以便稀疏激光点云更易辨认（- 减小）",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "增大点径"
+        },
+        "en": {
+          "action": "Increase Point Size",
+          "short": "Point +",
+          "note": "Increase rendered point size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减小点云像素渲染尺寸",
+      "note": "调小点径清晰查看高密度扫描细节",
+      "category": "标量场与显示",
+      "i18n": {
+        "zh": {
+          "short": "减小点径"
+        },
+        "en": {
+          "action": "Decrease Point Size",
+          "short": "Point -",
+          "note": "Decrease rendered point size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开点云 / 网格文件",
+      "note": "加载 LAS / LAZ / E57 / PLY / PCD / BIN 数据",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open Point Cloud / Mesh",
+          "short": "Open",
+          "note": "Load LAS, LAZ, E57, PLY, or PCD file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存选中点云或工程",
+      "note": "导出选中点云或保存为 CloudCompare .bin 工程",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "保存数据"
+        },
+        "en": {
+          "action": "Save Selected Entities",
+          "short": "Save",
+          "note": "Save selected clouds or .bin project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "从目录树删除选中实体",
+      "note": "移除选中点云、网格或临时标注",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "删除实体"
+        },
+        "en": {
+          "action": "Delete Selected Entity",
+          "short": "Delete",
+          "note": "Remove selected items from DB Tree"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "cloudcompare",
+    "appId": "cloudcompare",
+    "appVersion": "2.13+",
+    "name": "CloudCompare 点云默认键位",
+    "nameEn": "CloudCompare Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://www.cloudcompare.org/",
+    "aliases": [
+      "CC Point Cloud"
+    ],
+    "tags": [
+      "点云处理",
+      "激光雷达",
+      "测绘",
+      "开源3D"
+    ],
+    "tagsEn": [
+      "Point Cloud",
+      "LiDAR",
+      "3D Inspection",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyO",
+      "Ctrl::KeyS"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 CloudCompare 官方 Wiki《Shortcuts & Views》（https://www.cloudcompare.org/）整理。",
+    "sourceNoteEn": "Compiled from official CloudCompare Wiki 'Shortcuts & Views' (https://www.cloudcompare.org/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

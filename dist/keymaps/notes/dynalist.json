@@ -1,0 +1,389 @@
+{
+  "version": 1,
+  "app": "Dynalist",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "大纲层级": "#2563eb",
+    "节点操作": "#7c3aed",
+    "缩放与导航": "#0d9488",
+    "文本格式": "#059669"
+  },
+  "categoryLabels": {
+    "大纲层级": {
+      "zh": "大纲层级",
+      "en": "Outline Hierarchy"
+    },
+    "节点操作": {
+      "zh": "节点操作",
+      "en": "Item Actions"
+    },
+    "缩放与导航": {
+      "zh": "缩放与导航",
+      "en": "Zoom & Nav"
+    },
+    "文本格式": {
+      "zh": "文本格式",
+      "en": "Formatting"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "增加节点缩进（降为子级）",
+      "note": "将当前条目缩进成为上一条目的子节点",
+      "category": "大纲层级",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Item",
+          "short": "Indent",
+          "note": "Indent item as child of previous item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "减少节点缩进（升为父级）",
+      "note": "将当前条目向外提升一级层级",
+      "category": "大纲层级",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Unindent Item",
+          "short": "Unindent",
+          "note": "Outdent item one hierarchy level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "将当前节点向上移动",
+      "note": "连同全部子节点在同级大纲中上移",
+      "category": "大纲层级",
+      "i18n": {
+        "zh": {
+          "short": "上移节点"
+        },
+        "en": {
+          "action": "Move Item Up",
+          "short": "Move Up",
+          "note": "Move item and children up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "将当前节点向下移动",
+      "note": "连同全部子节点在同级大纲中下移",
+      "category": "大纲层级",
+      "i18n": {
+        "zh": {
+          "short": "下移节点"
+        },
+        "en": {
+          "action": "Move Item Down",
+          "short": "Move Down",
+          "note": "Move item and children down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "折叠 / 展开当前节点的子项",
+      "note": "一键收起或展开当前大纲分支",
+      "category": "大纲层级",
+      "i18n": {
+        "zh": {
+          "short": "折叠展开"
+        },
+        "en": {
+          "action": "Collapse / Expand Item",
+          "short": "Fold/Unfold",
+          "note": "Toggle collapse state of current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "标记当前节点为已完成",
+      "note": "勾选或划掉当前任务节点（Ctrl+Shift+C 切换复选框）",
+      "category": "节点操作",
+      "i18n": {
+        "zh": {
+          "short": "标记完成"
+        },
+        "en": {
+          "action": "Toggle Item Checked",
+          "short": "Complete",
+          "note": "Mark current outline item as completed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "进入 / 退出节点备注 (Note)",
+      "note": "在当前大纲条目下方编写补充说明文本",
+      "category": "节点操作",
+      "i18n": {
+        "zh": {
+          "short": "编辑备注"
+        },
+        "en": {
+          "action": "Edit Item Note",
+          "short": "Edit Note",
+          "note": "Jump to or exit item note field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "删除当前整个节点及子项",
+      "note": "快速移除当前大纲条目",
+      "category": "节点操作",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Delete Current Item",
+          "short": "Delete Item",
+          "note": "Delete active outline item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "将节点移动到其他文档或位置",
+      "note": "弹出目标选择器把当前分支归档转移",
+      "category": "节点操作",
+      "i18n": {
+        "zh": {
+          "short": "移动归档"
+        },
+        "en": {
+          "action": "Move Item to Location",
+          "short": "Move To",
+          "note": "Move item to another document or node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "聚焦放大进入当前节点 (Zoom In)",
+      "note": "将当前节点作为根节点全屏展开专注编辑",
+      "category": "缩放与导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦进入"
+        },
+        "en": {
+          "action": "Zoom Into Current Item",
+          "short": "Zoom In",
+          "note": "Focus view on active item as root"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "退回上一层父节点 (Zoom Out)",
+      "note": "从子分支退回上一级视图",
+      "category": "缩放与导航",
+      "i18n": {
+        "zh": {
+          "short": "退出聚焦"
+        },
+        "en": {
+          "action": "Zoom Out to Parent",
+          "short": "Zoom Out",
+          "note": "Step up to parent outline node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "快速打开文档或书签 (File Finder)",
+      "note": "模糊搜索所有大纲文件、节点与书签",
+      "category": "缩放与导航",
+      "i18n": {
+        "zh": {
+          "short": "快速打开"
+        },
+        "en": {
+          "action": "Open File Finder",
+          "short": "Quick Open",
+          "note": "Search and jump to any document or item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "在当前文档内搜索过滤",
+      "note": "仅显示匹配关键词的节点与上下文",
+      "category": "缩放与导航",
+      "i18n": {
+        "zh": {
+          "short": "文档搜索"
+        },
+        "en": {
+          "action": "Search in Document",
+          "short": "Search",
+          "note": "Filter active document by query"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗选中文字",
+      "note": "套用 Markdown 粗体标记",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Toggle Bold",
+          "short": "Bold",
+          "note": "Bold selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体选中文字",
+      "note": "套用 Markdown 斜体标记",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Toggle Italic",
+          "short": "Italic",
+          "note": "Italicize selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步大纲或文字改动",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "dynalist",
+    "appId": "dynalist",
+    "appVersion": "Web / Desktop",
+    "name": "Dynalist 大纲笔记默认键位",
+    "nameEn": "Dynalist Default",
+    "category": "notes",
+    "categoryTags": [
+      "notes"
+    ],
+    "homepage": "https://dynalist.io/",
+    "aliases": [
+      "Dynalist Outliner"
+    ],
+    "tags": [
+      "大纲笔记",
+      "Outliner",
+      "任务清单",
+      "笔记"
+    ],
+    "tagsEn": [
+      "Outliner",
+      "Notes",
+      "Tasks",
+      "Lists"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyO",
+      "Ctrl::KeyF",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyZ",
+      "Ctrl::Enter",
+      "Ctrl::BracketRight",
+      "Ctrl::BracketLeft"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Dynalist 官方帮助文档《Keyboard shortcut reference》（https://dynalist.io/）整理。",
+    "sourceNoteEn": "Compiled from official Dynalist Help 'Keyboard shortcut reference' (https://dynalist.io/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T01:30:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

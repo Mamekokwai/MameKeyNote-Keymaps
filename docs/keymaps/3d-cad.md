@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **163** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **168** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -28,6 +28,7 @@
 | [Blender UV 键位](../../keymaps/3d-cad/blender-uv.json) | 4.x | [`keymaps/3d-cad/blender-uv.json`](../../keymaps/3d-cad/blender-uv.json) | 官方默认 |
 | [BricsCAD 键位](../../keymaps/3d-cad/bricsys-bricscad.json) | 25.x | [`keymaps/3d-cad/bricsys-bricscad.json`](../../keymaps/3d-cad/bricsys-bricscad.json) | 官方默认 |
 | [cad-js 键位](../../keymaps/3d-cad/cad-js.json) | OSS | [`keymaps/3d-cad/cad-js.json`](../../keymaps/3d-cad/cad-js.json) | 官方默认 |
+| [CadQuery 键位](../../keymaps/3d-cad/cadquery-cad.json) | OSS | [`keymaps/3d-cad/cadquery-cad.json`](../../keymaps/3d-cad/cadquery-cad.json) | 官方默认 |
 | [calculix 键位](../../keymaps/3d-cad/calculix.json) | OSS | [`keymaps/3d-cad/calculix.json`](../../keymaps/3d-cad/calculix.json) | 官方默认 |
 | [cascadestudio 键位](../../keymaps/3d-cad/cascadestudio.json) | OSS | [`keymaps/3d-cad/cascadestudio.json`](../../keymaps/3d-cad/cascadestudio.json) | 官方默认 |
 | [CATIA V5 默认键位](../../keymaps/3d-cad/catia.json) | V5 | [`keymaps/3d-cad/catia.json`](../../keymaps/3d-cad/catia.json) | 官方默认 |
@@ -59,6 +60,7 @@
 | [FreeCAD FEM 键位](../../keymaps/3d-cad/freecad-fem.json) | 1.0+ | [`keymaps/3d-cad/freecad-fem.json`](../../keymaps/3d-cad/freecad-fem.json) | 官方默认 |
 | [FreeCAD Path 键位](../../keymaps/3d-cad/freecad-path.json) | 1.0+ | [`keymaps/3d-cad/freecad-path.json`](../../keymaps/3d-cad/freecad-path.json) | 官方默认 |
 | [TechDraw 键位](../../keymaps/3d-cad/freecad-techdraw.json) | 1.0+ | [`keymaps/3d-cad/freecad-techdraw.json`](../../keymaps/3d-cad/freecad-techdraw.json) | 官方默认 |
+| [Fritzing 键位](../../keymaps/3d-cad/fritzing-cad.json) | OSS | [`keymaps/3d-cad/fritzing-cad.json`](../../keymaps/3d-cad/fritzing-cad.json) | 官方默认 |
 | [Autodesk Fusion 默认键位](../../keymaps/3d-cad/fusion-360.json) | 2024 / 2025 | [`keymaps/3d-cad/fusion-360.json`](../../keymaps/3d-cad/fusion-360.json) | 官方默认 |
 | [Fusion CAM 键位](../../keymaps/3d-cad/fusion-cam.json) | 2025 | [`keymaps/3d-cad/fusion-cam.json`](../../keymaps/3d-cad/fusion-cam.json) | 官方默认 |
 | [Fusion Electronics 键位](../../keymaps/3d-cad/fusion-electronics.json) | 2025 | [`keymaps/3d-cad/fusion-electronics.json`](../../keymaps/3d-cad/fusion-electronics.json) | 官方默认 |
@@ -69,6 +71,7 @@
 | [gmsh-gui 键位](../../keymaps/3d-cad/gmsh-gui.json) | OSS | [`keymaps/3d-cad/gmsh-gui.json`](../../keymaps/3d-cad/gmsh-gui.json) | 官方默认 |
 | [Godot Engine 4 默认键位](../../keymaps/3d-cad/godot.json) | 4.x | [`keymaps/3d-cad/godot.json`](../../keymaps/3d-cad/godot.json) | 官方默认 |
 | [gtkwave 键位](../../keymaps/3d-cad/gtkwave.json) | OSS | [`keymaps/3d-cad/gtkwave.json`](../../keymaps/3d-cad/gtkwave.json) | 官方默认 |
+| [Horizon EDA 键位](../../keymaps/3d-cad/horizon-eda.json) | OSS | [`keymaps/3d-cad/horizon-eda.json`](../../keymaps/3d-cad/horizon-eda.json) | 官方默认 |
 | [SideFX Houdini 默认键位](../../keymaps/3d-cad/houdini.json) | 20.x | [`keymaps/3d-cad/houdini.json`](../../keymaps/3d-cad/houdini.json) | 官方默认 |
 | [Houdini Solaris 键位](../../keymaps/3d-cad/houdini-solaris.json) | 20.5+ | [`keymaps/3d-cad/houdini-solaris.json`](../../keymaps/3d-cad/houdini-solaris.json) | 官方默认 |
 | [implicitcad 键位](../../keymaps/3d-cad/implicitcad.json) | OSS | [`keymaps/3d-cad/implicitcad.json`](../../keymaps/3d-cad/implicitcad.json) | 官方默认 |
@@ -91,6 +94,7 @@
 | [libfive 键位](../../keymaps/3d-cad/libfive.json) | OSS | [`keymaps/3d-cad/libfive.json`](../../keymaps/3d-cad/libfive.json) | 官方默认 |
 | [LibreCAD 2D 制图默认键位](../../keymaps/3d-cad/librecad.json) | 2.2+ | [`keymaps/3d-cad/librecad.json`](../../keymaps/3d-cad/librecad.json) | 官方默认 |
 | [librecad-cli 键位](../../keymaps/3d-cad/librecad-cli.json) | OSS | [`keymaps/3d-cad/librecad-cli.json`](../../keymaps/3d-cad/librecad-cli.json) | 官方默认 |
+| [LibrePCB 键位](../../keymaps/3d-cad/librepcb.json) | OSS | [`keymaps/3d-cad/librepcb.json`](../../keymaps/3d-cad/librepcb.json) | 官方默认 |
 | [luxcorerender 键位](../../keymaps/3d-cad/luxcorerender.json) | OSS | [`keymaps/3d-cad/luxcorerender.json`](../../keymaps/3d-cad/luxcorerender.json) | 官方默认 |
 | [Lychee Slicer 切片默认键位](../../keymaps/3d-cad/lychee-slicer.json) | 6.x | [`keymaps/3d-cad/lychee-slicer.json`](../../keymaps/3d-cad/lychee-slicer.json) | 官方默认 |
 | [mainsail 键位](../../keymaps/3d-cad/mainsail.json) | OSS | [`keymaps/3d-cad/mainsail.json`](../../keymaps/3d-cad/mainsail.json) | 官方默认 |
@@ -150,6 +154,7 @@
 | [SW PDM 键位](../../keymaps/3d-cad/solidworks-pdm.json) | 2025 | [`keymaps/3d-cad/solidworks-pdm.json`](../../keymaps/3d-cad/solidworks-pdm.json) | 官方默认 |
 | [SW Sim 键位](../../keymaps/3d-cad/solidworks-simulation.json) | 2025 | [`keymaps/3d-cad/solidworks-simulation.json`](../../keymaps/3d-cad/solidworks-simulation.json) | 官方默认 |
 | [SolveSpace 参数化建模默认键位](../../keymaps/3d-cad/solvespace.json) | 3.1+ | [`keymaps/3d-cad/solvespace.json`](../../keymaps/3d-cad/solvespace.json) | 官方默认 |
+| [SolveSpace 键位](../../keymaps/3d-cad/solvespace-cad.json) | OSS | [`keymaps/3d-cad/solvespace-cad.json`](../../keymaps/3d-cad/solvespace-cad.json) | 官方默认 |
 | [solvespace-cli 键位](../../keymaps/3d-cad/solvespace-cli.json) | OSS | [`keymaps/3d-cad/solvespace-cli.json`](../../keymaps/3d-cad/solvespace-cli.json) | 官方默认 |
 | [spice-ngspice 键位](../../keymaps/3d-cad/spice-ngspice.json) | OSS | [`keymaps/3d-cad/spice-ngspice.json`](../../keymaps/3d-cad/spice-ngspice.json) | 官方默认 |
 | [su2 键位](../../keymaps/3d-cad/su2.json) | OSS | [`keymaps/3d-cad/su2.json`](../../keymaps/3d-cad/su2.json) | 官方默认 |

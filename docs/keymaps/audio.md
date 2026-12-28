@@ -1,6 +1,6 @@
 # 音频编曲与宿主 (audio)
 
-共收录 **157** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **158** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -18,6 +18,7 @@
 | [Apple Music 默认键位](../../keymaps/audio/apple-music.json) | macOS Music 1.x | [`keymaps/audio/apple-music.json`](../../keymaps/audio/apple-music.json) | 官方默认 |
 | [Ardour 开源 DAW 默认键位](../../keymaps/audio/ardour.json) | 8.x | [`keymaps/audio/ardour.json`](../../keymaps/audio/ardour.json) | 官方默认 |
 | [ardour-cli 键位](../../keymaps/audio/ardour-cli.json) | OSS | [`keymaps/audio/ardour-cli.json`](../../keymaps/audio/ardour-cli.json) | 官方默认 |
+| [Ardour 键位](../../keymaps/audio/ardour-daw.json) | OSS | [`keymaps/audio/ardour-daw.json`](../../keymaps/audio/ardour-daw.json) | 官方默认 |
 | [ardour-mixbus-oss 键位](../../keymaps/audio/ardour-mixbus-oss.json) | OSS | [`keymaps/audio/ardour-mixbus-oss.json`](../../keymaps/audio/ardour-mixbus-oss.json) | 官方默认 |
 | [aubio 键位](../../keymaps/audio/aubio.json) | OSS | [`keymaps/audio/aubio.json`](../../keymaps/audio/aubio.json) | 官方默认 |
 | [aubio-cli 键位](../../keymaps/audio/aubio-cli.json) | OSS | [`keymaps/audio/aubio-cli.json`](../../keymaps/audio/aubio-cli.json) | 官方默认 |

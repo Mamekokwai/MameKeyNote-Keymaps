@@ -1,6 +1,6 @@
 # 视频剪辑与后期 (video)
 
-共收录 **155** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **160** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -63,6 +63,7 @@
 | [gal-dl 键位](../../keymaps/video/gal-dl.json) | OSS | [`keymaps/video/gal-dl.json`](../../keymaps/video/gal-dl.json) | 官方默认 |
 | [gaupol 键位](../../keymaps/video/gaupol.json) | OSS | [`keymaps/video/gaupol.json`](../../keymaps/video/gaupol.json) | 官方默认 |
 | [gifski-cli 键位](../../keymaps/video/gifski-cli.json) | OSS | [`keymaps/video/gifski-cli.json`](../../keymaps/video/gifski-cli.json) | 官方默认 |
+| [Glaxnimate 键位](../../keymaps/video/glaxnimate.json) | OSS | [`keymaps/video/glaxnimate.json`](../../keymaps/video/glaxnimate.json) | 官方默认 |
 | [HandBrake 转码默认键位](../../keymaps/video/handbrake.json) | 1.8+ | [`keymaps/video/handbrake.json`](../../keymaps/video/handbrake.json) | 官方默认 |
 | [handbrake-cli 键位](../../keymaps/video/handbrake-cli.json) | OSS | [`keymaps/video/handbrake-cli.json`](../../keymaps/video/handbrake-cli.json) | 官方默认 |
 | [HandBrake Presets 键位](../../keymaps/video/handbrake-presets.json) | 1.8+ | [`keymaps/video/handbrake-presets.json`](../../keymaps/video/handbrake-presets.json) | 官方默认 |
@@ -110,6 +111,8 @@
 | [OBS Virtual Cam 键位](../../keymaps/video/obs-virtual-cam.json) | 31.x | [`keymaps/video/obs-virtual-cam.json`](../../keymaps/video/obs-virtual-cam.json) | 官方默认 |
 | [Olive Video Editor 默认键位](../../keymaps/video/olive-editor.json) | 0.2 | [`keymaps/video/olive-editor.json`](../../keymaps/video/olive-editor.json) | 官方默认 |
 | [olive-editor-oss 键位](../../keymaps/video/olive-editor-oss.json) | OSS | [`keymaps/video/olive-editor-oss.json`](../../keymaps/video/olive-editor-oss.json) | 官方默认 |
+| [Olive v2 键位](../../keymaps/video/olive-v2.json) | OSS | [`keymaps/video/olive-v2.json`](../../keymaps/video/olive-v2.json) | 官方默认 |
+| [OpenScreen 键位](../../keymaps/video/openscreen.json) | OSS | [`keymaps/video/openscreen.json`](../../keymaps/video/openscreen.json) | 官方默认 |
 | [OpenShot 默认键位](../../keymaps/video/openshot.json) | 3.x | [`keymaps/video/openshot.json`](../../keymaps/video/openshot.json) | 官方默认 |
 | [openshot-cli 键位](../../keymaps/video/openshot-cli.json) | OSS | [`keymaps/video/openshot-cli.json`](../../keymaps/video/openshot-cli.json) | 官方默认 |
 | [OpenToonz 开源动画默认键位](../../keymaps/video/opentoonz.json) | 1.7+ | [`keymaps/video/opentoonz.json`](../../keymaps/video/opentoonz.json) | 官方默认 |
@@ -124,9 +127,11 @@
 | [Premiere 25 键位](../../keymaps/video/premiere-pro-25.json) | 25.x | [`keymaps/video/premiere-pro-25.json`](../../keymaps/video/premiere-pro-25.json) | 官方默认 |
 | [rav1e 键位](../../keymaps/video/rav1e.json) | OSS | [`keymaps/video/rav1e.json`](../../keymaps/video/rav1e.json) | 官方默认 |
 | [rav1e-cli 键位](../../keymaps/video/rav1e-cli.json) | OSS | [`keymaps/video/rav1e-cli.json`](../../keymaps/video/rav1e-cli.json) | 官方默认 |
+| [Recordly 键位](../../keymaps/video/recordly.json) | OSS | [`keymaps/video/recordly.json`](../../keymaps/video/recordly.json) | 官方默认 |
 | [Resolve Color 键位](../../keymaps/video/resolve-color.json) | 19/20 | [`keymaps/video/resolve-color.json`](../../keymaps/video/resolve-color.json) | 官方默认 |
 | [Resolve Cut 键位](../../keymaps/video/resolve-cut-page.json) | 19/20 | [`keymaps/video/resolve-cut-page.json`](../../keymaps/video/resolve-cut-page.json) | 官方默认 |
 | [Sapphire 键位](../../keymaps/video/sapphire-ofx.json) | 2025+ | [`keymaps/video/sapphire-ofx.json`](../../keymaps/video/sapphire-ofx.json) | 官方默认 |
+| [SceneCut 键位](../../keymaps/video/scenecut.json) | OSS | [`keymaps/video/scenecut.json`](../../keymaps/video/scenecut.json) | 官方默认 |
 | [ScreenFlow 默认键位](../../keymaps/video/screenflow.json) | 10.x | [`keymaps/video/screenflow.json`](../../keymaps/video/screenflow.json) | 官方默认 |
 | [Shotcut 默认键位](../../keymaps/video/shotcut.json) | 24.x | [`keymaps/video/shotcut.json`](../../keymaps/video/shotcut.json) | 官方默认 |
 | [Shotcut 进阶 键位](../../keymaps/video/shotcut-advanced.json) | 24/25 | [`keymaps/video/shotcut-advanced.json`](../../keymaps/video/shotcut-advanced.json) | 官方默认 |

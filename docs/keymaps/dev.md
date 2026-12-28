@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **190** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **196** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -12,6 +12,7 @@
 | [Arduino IDE 2.3.8 默认键位](../../keymaps/dev/arduino-ide.json) | 2.3.8 | [`keymaps/dev/arduino-ide.json`](../../keymaps/dev/arduino-ide.json) | 官方默认 |
 | [asdf 键位](../../keymaps/dev/asdf.json) | OSS | [`keymaps/dev/asdf.json`](../../keymaps/dev/asdf.json) | 官方默认 |
 | [atac 键位](../../keymaps/dev/atac.json) | OSS | [`keymaps/dev/atac.json`](../../keymaps/dev/atac.json) | 官方默认 |
+| [Atuin 键位](../../keymaps/dev/atuin-shell.json) | OSS | [`keymaps/dev/atuin-shell.json`](../../keymaps/dev/atuin-shell.json) | 官方默认 |
 | [autoconf 键位](../../keymaps/dev/autoconf.json) | OSS | [`keymaps/dev/autoconf.json`](../../keymaps/dev/autoconf.json) | 官方默认 |
 | [automake 键位](../../keymaps/dev/automake.json) | OSS | [`keymaps/dev/automake.json`](../../keymaps/dev/automake.json) | 官方默认 |
 | [Linux Bash / Readline 默认键位](../../keymaps/dev/bash-readline.json) | Bash 5.x / Zsh | [`keymaps/dev/bash-readline.json`](../../keymaps/dev/bash-readline.json) | 官方默认 |
@@ -70,6 +71,7 @@
 | [hatch 键位](../../keymaps/dev/hatch.json) | OSS | [`keymaps/dev/hatch.json`](../../keymaps/dev/hatch.json) | 官方默认 |
 | [Helix 编辑器默认键位](../../keymaps/dev/helix.json) | 25.x | [`keymaps/dev/helix.json`](../../keymaps/dev/helix.json) | 官方默认 |
 | [Helix 键位](../../keymaps/dev/helix-editor.json) | 24.07+ | [`keymaps/dev/helix-editor.json`](../../keymaps/dev/helix-editor.json) | 官方默认 |
+| [Helix 键位](../../keymaps/dev/helix-modal.json) | OSS | [`keymaps/dev/helix-modal.json`](../../keymaps/dev/helix-modal.json) | 官方默认 |
 | [Helm 键位](../../keymaps/dev/helm.json) | 3.16+ | [`keymaps/dev/helm.json`](../../keymaps/dev/helm.json) | 官方默认 |
 | [hey 键位](../../keymaps/dev/hey.json) | OSS | [`keymaps/dev/hey.json`](../../keymaps/dev/hey.json) | 官方默认 |
 | [Hoppscotch 键位](../../keymaps/dev/hoppscotch.json) | 2025 | [`keymaps/dev/hoppscotch.json`](../../keymaps/dev/hoppscotch.json) | 官方默认 |
@@ -86,6 +88,7 @@
 | [k6 键位](../../keymaps/dev/k6.json) | OSS | [`keymaps/dev/k6.json`](../../keymaps/dev/k6.json) | 官方默认 |
 | [k9s 键位](../../keymaps/dev/k9s.json) | 0.32+ | [`keymaps/dev/k9s.json`](../../keymaps/dev/k9s.json) | 官方默认 |
 | [k9s Plugins 键位](../../keymaps/dev/k9s-plugins.json) | 0.32+ | [`keymaps/dev/k9s-plugins.json`](../../keymaps/dev/k9s-plugins.json) | 官方默认 |
+| [k9s 键位](../../keymaps/dev/k9s-tui.json) | OSS | [`keymaps/dev/k9s-tui.json`](../../keymaps/dev/k9s-tui.json) | 官方默认 |
 | [kdig 键位](../../keymaps/dev/kdig.json) | OSS | [`keymaps/dev/kdig.json`](../../keymaps/dev/kdig.json) | 官方默认 |
 | [Keil µVision5 / µVision4 默认键位](../../keymaps/dev/keil-uvision.json) | 5 / 4 | [`keymaps/dev/keil-uvision.json`](../../keymaps/dev/keil-uvision.json) | 官方默认 |
 | [kitty 键位](../../keymaps/dev/kitty.json) | 0.37+ | [`keymaps/dev/kitty.json`](../../keymaps/dev/kitty.json) | 官方默认 |
@@ -95,6 +98,7 @@
 | [lazydocker-tui 键位](../../keymaps/dev/lazydocker-tui.json) | OSS | [`keymaps/dev/lazydocker-tui.json`](../../keymaps/dev/lazydocker-tui.json) | 官方默认 |
 | [Lazygit 终端 Git 默认键位](../../keymaps/dev/lazygit.json) | 0.45+ | [`keymaps/dev/lazygit.json`](../../keymaps/dev/lazygit.json) | 官方默认 |
 | [lazygit Pro 键位](../../keymaps/dev/lazygit-custom.json) | 0.44+ | [`keymaps/dev/lazygit-custom.json`](../../keymaps/dev/lazygit-custom.json) | 官方默认 |
+| [lazygit 键位](../../keymaps/dev/lazygit-tui.json) | OSS | [`keymaps/dev/lazygit-tui.json`](../../keymaps/dev/lazygit-tui.json) | 官方默认 |
 | [lf 键位](../../keymaps/dev/lf.json) | r33+ | [`keymaps/dev/lf.json`](../../keymaps/dev/lf.json) | 官方默认 |
 | [libtool 键位](../../keymaps/dev/libtool.json) | OSS | [`keymaps/dev/libtool.json`](../../keymaps/dev/libtool.json) | 官方默认 |
 | [lld 键位](../../keymaps/dev/lld.json) | OSS | [`keymaps/dev/lld.json`](../../keymaps/dev/lld.json) | 官方默认 |
@@ -192,7 +196,9 @@
 | [Xcode 默认键位](../../keymaps/dev/xcode.json) | 15 / 16 | [`keymaps/dev/xcode.json`](../../keymaps/dev/xcode.json) | 官方默认 |
 | [xh 键位](../../keymaps/dev/xh.json) | OSS | [`keymaps/dev/xh.json`](../../keymaps/dev/xh.json) | 官方默认 |
 | [Yazi 键位](../../keymaps/dev/yazi.json) | 0.4+ | [`keymaps/dev/yazi.json`](../../keymaps/dev/yazi.json) | 官方默认 |
+| [Yazi 键位](../../keymaps/dev/yazi-fm.json) | OSS | [`keymaps/dev/yazi-fm.json`](../../keymaps/dev/yazi-fm.json) | 官方默认 |
 | [Zed 编辑器默认键位](../../keymaps/dev/zed.json) | 0.17x | [`keymaps/dev/zed.json`](../../keymaps/dev/zed.json) | 官方默认 |
 | [Zed 键位](../../keymaps/dev/zed-editor.json) | 0.165+ | [`keymaps/dev/zed-editor.json`](../../keymaps/dev/zed-editor.json) | 官方默认 |
 | [Zellij 键位](../../keymaps/dev/zellij.json) | 0.41+ | [`keymaps/dev/zellij.json`](../../keymaps/dev/zellij.json) | 官方默认 |
 | [zellij-cli 键位](../../keymaps/dev/zellij-cli.json) | OSS | [`keymaps/dev/zellij-cli.json`](../../keymaps/dev/zellij-cli.json) | 官方默认 |
+| [Zellij 键位](../../keymaps/dev/zellij-mux.json) | OSS | [`keymaps/dev/zellij-mux.json`](../../keymaps/dev/zellij-mux.json) | 官方默认 |

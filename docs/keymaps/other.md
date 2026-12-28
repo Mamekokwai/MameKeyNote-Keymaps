@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **190** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **195** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -53,6 +53,7 @@
 | [duplicati 键位](../../keymaps/other/duplicati.json) | OSS | [`keymaps/other/duplicati.json`](../../keymaps/other/duplicati.json) | 官方默认 |
 | [dust 键位](../../keymaps/other/dust.json) | OSS | [`keymaps/other/dust.json`](../../keymaps/other/dust.json) | 官方默认 |
 | [EasyKiConverter 默认键位](../../keymaps/other/easyki-converter.json) | 3.1.13 | [`keymaps/other/easyki-converter.json`](../../keymaps/other/easyki-converter.json) | 官方默认 |
+| [Element 键位](../../keymaps/other/element-desktop.json) | OSS | [`keymaps/other/element-desktop.json`](../../keymaps/other/element-desktop.json) | 官方默认 |
 | [etcher-cli 键位](../../keymaps/other/etcher-cli.json) | OSS | [`keymaps/other/etcher-cli.json`](../../keymaps/other/etcher-cli.json) | 官方默认 |
 | [Everything 默认键位](../../keymaps/other/everything.json) | 1.4.1 | [`keymaps/other/everything.json`](../../keymaps/other/everything.json) | 官方默认 |
 | [Everything CLI 键位](../../keymaps/other/everything-es.json) | 1.5+ | [`keymaps/other/everything-es.json`](../../keymaps/other/everything-es.json) | 官方默认 |
@@ -65,6 +66,7 @@
 | [FileZilla FTP/SFTP 默认键位](../../keymaps/other/filezilla.json) | 3.67+ | [`keymaps/other/filezilla.json`](../../keymaps/other/filezilla.json) | 官方默认 |
 | [Mozilla Firefox](../../keymaps/other/firefox.json) | 13x | [`keymaps/other/firefox.json`](../../keymaps/other/firefox.json) | 官方默认 |
 | [Flameshot 键位](../../keymaps/other/flameshot.json) | 12.x | [`keymaps/other/flameshot.json`](../../keymaps/other/flameshot.json) | 官方默认 |
+| [Flameshot 键位](../../keymaps/other/flameshot-cap.json) | OSS | [`keymaps/other/flameshot-cap.json`](../../keymaps/other/flameshot-cap.json) | 官方默认 |
 | [flatpak-cli 键位](../../keymaps/other/flatpak-cli.json) | OSS | [`keymaps/other/flatpak-cli.json`](../../keymaps/other/flatpak-cli.json) | 官方默认 |
 | [Foliate 键位](../../keymaps/other/foliate.json) | 3.x | [`keymaps/other/foliate.json`](../../keymaps/other/foliate.json) | 官方默认 |
 | [foreman 键位](../../keymaps/other/foreman.json) | OSS | [`keymaps/other/foreman.json`](../../keymaps/other/foreman.json) | 官方默认 |
@@ -82,6 +84,7 @@
 | [hyperfine 键位](../../keymaps/other/hyperfine.json) | OSS | [`keymaps/other/hyperfine.json`](../../keymaps/other/hyperfine.json) | 官方默认 |
 | [Immich 键位](../../keymaps/other/immich.json) | 1.x | [`keymaps/other/immich.json`](../../keymaps/other/immich.json) | 官方默认 |
 | [JabRef 键位](../../keymaps/other/jabref.json) | 5.x | [`keymaps/other/jabref.json`](../../keymaps/other/jabref.json) | 官方默认 |
+| [Jami 键位](../../keymaps/other/jami.json) | OSS | [`keymaps/other/jami.json`](../../keymaps/other/jami.json) | 官方默认 |
 | [Jellyfin 键位](../../keymaps/other/jellyfin.json) | 10.10+ | [`keymaps/other/jellyfin.json`](../../keymaps/other/jellyfin.json) | 官方默认 |
 | [jq 键位](../../keymaps/other/jq.json) | OSS | [`keymaps/other/jq.json`](../../keymaps/other/jq.json) | 官方默认 |
 | [KeePass 键位](../../keymaps/other/keepass.json) | 2.x | [`keymaps/other/keepass.json`](../../keymaps/other/keepass.json) | 官方默认 |
@@ -96,6 +99,7 @@
 | [Linux GNOME 桌面默认键位](../../keymaps/other/linux-gnome.json) | GNOME 46 / 47 | [`keymaps/other/linux-gnome.json`](../../keymaps/other/linux-gnome.json) | 官方默认 |
 | [Listary 默认键位](../../keymaps/other/listary.json) | 6.x | [`keymaps/other/listary.json`](../../keymaps/other/listary.json) | 官方默认 |
 | [LocalSend 键位](../../keymaps/other/localsend.json) | 1.16+ | [`keymaps/other/localsend.json`](../../keymaps/other/localsend.json) | 官方默认 |
+| [LocalSend 键位](../../keymaps/other/localsend-share.json) | OSS | [`keymaps/other/localsend-share.json`](../../keymaps/other/localsend-share.json) | 官方默认 |
 | [MaaPetit 默认键位](../../keymaps/other/maapetit.json) | 0.3.0-beta.5 | [`keymaps/other/maapetit.json`](../../keymaps/other/maapetit.json) | 官方默认 |
 | [mackup 键位](../../keymaps/other/mackup.json) | OSS | [`keymaps/other/mackup.json`](../../keymaps/other/mackup.json) | 官方默认 |
 | [macOS 系统快捷键](../../keymaps/other/macos.json) | 15 Sequoia | [`keymaps/other/macos.json`](../../keymaps/other/macos.json) | 官方默认 |
@@ -146,6 +150,7 @@
 | [sd-sed 键位](../../keymaps/other/sd-sed.json) | OSS | [`keymaps/other/sd-sed.json`](../../keymaps/other/sd-sed.json) | 官方默认 |
 | [seafile-client 键位](../../keymaps/other/seafile-client.json) | OSS | [`keymaps/other/seafile-client.json`](../../keymaps/other/seafile-client.json) | 官方默认 |
 | [ShareX 截图录屏默认键位](../../keymaps/other/sharex.json) | 16.x | [`keymaps/other/sharex.json`](../../keymaps/other/sharex.json) | 官方默认 |
+| [Signal Desktop 键位](../../keymaps/other/signal-desktop.json) | OSS | [`keymaps/other/signal-desktop.json`](../../keymaps/other/signal-desktop.json) | 官方默认 |
 | [Slack](../../keymaps/other/slack.json) | 4.x | [`keymaps/other/slack.json`](../../keymaps/other/slack.json) | 官方默认 |
 | [snap-cli 键位](../../keymaps/other/snap-cli.json) | OSS | [`keymaps/other/snap-cli.json`](../../keymaps/other/snap-cli.json) | 官方默认 |
 | [snapper 键位](../../keymaps/other/snapper.json) | OSS | [`keymaps/other/snapper.json`](../../keymaps/other/snapper.json) | 官方默认 |

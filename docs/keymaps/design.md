@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **165** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **169** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -38,6 +38,7 @@
 | [d2 键位](../../keymaps/design/d2.json) | OSS | [`keymaps/design/d2.json`](../../keymaps/design/d2.json) | 官方默认 |
 | [darktable 默认键位](../../keymaps/design/darktable.json) | 5.x | [`keymaps/design/darktable.json`](../../keymaps/design/darktable.json) | 官方默认 |
 | [darktable-lua 键位](../../keymaps/design/darktable-lua.json) | OSS | [`keymaps/design/darktable-lua.json`](../../keymaps/design/darktable-lua.json) | 官方默认 |
+| [darktable 键位](../../keymaps/design/darktable-ui.json) | OSS | [`keymaps/design/darktable-ui.json`](../../keymaps/design/darktable-ui.json) | 官方默认 |
 | [diagrams-net 键位](../../keymaps/design/diagrams-net.json) | OSS | [`keymaps/design/diagrams-net.json`](../../keymaps/design/diagrams-net.json) | 官方默认 |
 | [digiKam 图库管理默认键位](../../keymaps/design/digikam.json) | 8.x | [`keymaps/design/digikam.json`](../../keymaps/design/digikam.json) | 官方默认 |
 | [draw.io 默认键位](../../keymaps/design/draw-io.json) | 30.2.4 | [`keymaps/design/draw-io.json`](../../keymaps/design/draw-io.json) | 官方默认 |
@@ -123,6 +124,7 @@
 | [Penpot 开源 UI 设计默认键位](../../keymaps/design/penpot.json) | 2.x | [`keymaps/design/penpot.json`](../../keymaps/design/penpot.json) | 官方默认 |
 | [Penpot 进阶 键位](../../keymaps/design/penpot-advanced.json) | 2.x | [`keymaps/design/penpot-advanced.json`](../../keymaps/design/penpot-advanced.json) | 官方默认 |
 | [penpot-cli 键位](../../keymaps/design/penpot-cli.json) | OSS | [`keymaps/design/penpot-cli.json`](../../keymaps/design/penpot-cli.json) | 官方默认 |
+| [Penpot 键位](../../keymaps/design/penpot-design.json) | OSS | [`keymaps/design/penpot-design.json`](../../keymaps/design/penpot-design.json) | 官方默认 |
 | [Penpot Tokens 键位](../../keymaps/design/penpot-tokens.json) | 2.x | [`keymaps/design/penpot-tokens.json`](../../keymaps/design/penpot-tokens.json) | 官方默认 |
 | [PhotoCraft 默认键位](../../keymaps/design/photocraft.json) | 0.13+ | [`keymaps/design/photocraft.json`](../../keymaps/design/photocraft.json) | 官方默认 |
 | [Photopea 在线修图默认键位](../../keymaps/design/photopea.json) | Web | [`keymaps/design/photopea.json`](../../keymaps/design/photopea.json) | 官方默认 |
@@ -140,6 +142,7 @@
 | [PureRef 参考图板默认键位](../../keymaps/design/pureref.json) | 2.x | [`keymaps/design/pureref.json`](../../keymaps/design/pureref.json) | 官方默认 |
 | [RawTherapee RAW 修图默认键位](../../keymaps/design/rawtherapee.json) | 5.11+ | [`keymaps/design/rawtherapee.json`](../../keymaps/design/rawtherapee.json) | 官方默认 |
 | [rawtherapee-cli 键位](../../keymaps/design/rawtherapee-cli.json) | OSS | [`keymaps/design/rawtherapee-cli.json`](../../keymaps/design/rawtherapee-cli.json) | 官方默认 |
+| [RawTherapee 键位](../../keymaps/design/rawtherapee-ui.json) | OSS | [`keymaps/design/rawtherapee-ui.json`](../../keymaps/design/rawtherapee-ui.json) | 官方默认 |
 | [Rebelle 拟真绘画默认键位](../../keymaps/design/rebelle.json) | 7.x | [`keymaps/design/rebelle.json`](../../keymaps/design/rebelle.json) | 官方默认 |
 | [resvg 键位](../../keymaps/design/resvg.json) | OSS | [`keymaps/design/resvg.json`](../../keymaps/design/resvg.json) | 官方默认 |
 | [resvg-cli 键位](../../keymaps/design/resvg-cli.json) | OSS | [`keymaps/design/resvg-cli.json`](../../keymaps/design/resvg-cli.json) | 官方默认 |
@@ -148,6 +151,7 @@
 | [rive-cli 键位](../../keymaps/design/rive-cli.json) | OSS | [`keymaps/design/rive-cli.json`](../../keymaps/design/rive-cli.json) | 官方默认 |
 | [rv-oss 键位](../../keymaps/design/rv-oss.json) | OSS | [`keymaps/design/rv-oss.json`](../../keymaps/design/rv-oss.json) | 官方默认 |
 | [Scribus 桌面排版默认键位](../../keymaps/design/scribus.json) | 1.6+ | [`keymaps/design/scribus.json`](../../keymaps/design/scribus.json) | 官方默认 |
+| [Scribus 键位](../../keymaps/design/scribus-dtp.json) | OSS | [`keymaps/design/scribus-dtp.json`](../../keymaps/design/scribus-dtp.json) | 官方默认 |
 | [sfd 键位](../../keymaps/design/sfd.json) | OSS | [`keymaps/design/sfd.json`](../../keymaps/design/sfd.json) | 官方默认 |
 | [Shotwell 键位](../../keymaps/design/shotwell.json) | 0.32+ | [`keymaps/design/shotwell.json`](../../keymaps/design/shotwell.json) | 官方默认 |
 | [Sketch](../../keymaps/design/sketch.json) | 101 | [`keymaps/design/sketch.json`](../../keymaps/design/sketch.json) | 官方默认 |

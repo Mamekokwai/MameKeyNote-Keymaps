@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **157** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -59,6 +59,7 @@
 | [iA Writer 极简写作默认键位](../../keymaps/notes/ia-writer.json) | 7.x | [`keymaps/notes/ia-writer.json`](../../keymaps/notes/ia-writer.json) | 官方默认 |
 | [Joplin 开源笔记默认键位](../../keymaps/notes/joplin.json) | 3.x | [`keymaps/notes/joplin.json`](../../keymaps/notes/joplin.json) | 官方默认 |
 | [joplin-cli 键位](../../keymaps/notes/joplin-cli.json) | OSS | [`keymaps/notes/joplin-cli.json`](../../keymaps/notes/joplin-cli.json) | 官方默认 |
+| [Joplin 键位](../../keymaps/notes/joplin-desk.json) | OSS | [`keymaps/notes/joplin-desk.json`](../../keymaps/notes/joplin-desk.json) | 官方默认 |
 | [jrnl 键位](../../keymaps/notes/jrnl.json) | OSS | [`keymaps/notes/jrnl.json`](../../keymaps/notes/jrnl.json) | 官方默认 |
 | [khal 键位](../../keymaps/notes/khal.json) | OSS | [`keymaps/notes/khal.json`](../../keymaps/notes/khal.json) | 官方默认 |
 | [khronos 键位](../../keymaps/notes/khronos.json) | OSS | [`keymaps/notes/khronos.json`](../../keymaps/notes/khronos.json) | 官方默认 |
@@ -123,6 +124,7 @@
 | [Scrivener Snapshots 键位](../../keymaps/notes/scrivener-snapshots.json) | 3.x | [`keymaps/notes/scrivener-snapshots.json`](../../keymaps/notes/scrivener-snapshots.json) | 官方默认 |
 | [Simplenote 极简笔记默认键位](../../keymaps/notes/simplenote.json) | 2.x | [`keymaps/notes/simplenote.json`](../../keymaps/notes/simplenote.json) | 官方默认 |
 | [思源笔记 / SiYuan 默认键位](../../keymaps/notes/siyuan.json) | 3.x | [`keymaps/notes/siyuan.json`](../../keymaps/notes/siyuan.json) | 官方默认 |
+| [SiYuan 键位](../../keymaps/notes/siyuan-desk.json) | OSS | [`keymaps/notes/siyuan-desk.json`](../../keymaps/notes/siyuan-desk.json) | 官方默认 |
 | [SiYuan Flashcards 键位](../../keymaps/notes/siyuan-flashcards.json) | 3.x | [`keymaps/notes/siyuan-flashcards.json`](../../keymaps/notes/siyuan-flashcards.json) | 官方默认 |
 | [siyuan-note 键位](../../keymaps/notes/siyuan-note.json) | OSS | [`keymaps/notes/siyuan-note.json`](../../keymaps/notes/siyuan-note.json) | 官方默认 |
 | [SiYuan SQL 键位](../../keymaps/notes/siyuan-sql.json) | 3.x | [`keymaps/notes/siyuan-sql.json`](../../keymaps/notes/siyuan-sql.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **153** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **155** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -105,6 +105,7 @@
 | [OmniFocus 任务管理默认键位](../../keymaps/office/omnifocus.json) | 4.x | [`keymaps/office/omnifocus.json`](../../keymaps/office/omnifocus.json) | 官方默认 |
 | [ONLYOFFICE 办公套件默认键位](../../keymaps/office/onlyoffice.json) | 8.x | [`keymaps/office/onlyoffice.json`](../../keymaps/office/onlyoffice.json) | 官方默认 |
 | [onlyoffice-desktop 键位](../../keymaps/office/onlyoffice-desktop.json) | OSS | [`keymaps/office/onlyoffice-desktop.json`](../../keymaps/office/onlyoffice-desktop.json) | 官方默认 |
+| [ONLYOFFICE 键位](../../keymaps/office/onlyoffice-doc.json) | OSS | [`keymaps/office/onlyoffice-doc.json`](../../keymaps/office/onlyoffice-doc.json) | 官方默认 |
 | [Microsoft Outlook 默认键位](../../keymaps/office/outlook.json) | Microsoft 365 / 2024 | [`keymaps/office/outlook.json`](../../keymaps/office/outlook.json) | 官方默认 |
 | [Overleaf 键位](../../keymaps/office/overleaf.json) | Web | [`keymaps/office/overleaf.json`](../../keymaps/office/overleaf.json) | 官方默认 |
 | [pandoc 键位](../../keymaps/office/pandoc.json) | OSS | [`keymaps/office/pandoc.json`](../../keymaps/office/pandoc.json) | 官方默认 |
@@ -159,3 +160,4 @@
 | [Zoho Sheet 键位](../../keymaps/office/zoho-sheet.json) | Web | [`keymaps/office/zoho-sheet.json`](../../keymaps/office/zoho-sheet.json) | 官方默认 |
 | [zotero-better-bibtex 键位](../../keymaps/office/zotero-better-bibtex.json) | OSS | [`keymaps/office/zotero-better-bibtex.json`](../../keymaps/office/zotero-better-bibtex.json) | 官方默认 |
 | [zotero-oss 键位](../../keymaps/office/zotero-oss.json) | OSS | [`keymaps/office/zotero-oss.json`](../../keymaps/office/zotero-oss.json) | 官方默认 |
+| [Zotero 键位](../../keymaps/office/zotero-ref.json) | OSS | [`keymaps/office/zotero-ref.json`](../../keymaps/office/zotero-ref.json) | 官方默认 |

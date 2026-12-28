@@ -4,12 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "文件": "#7c3aed",
+    "工具": "#0284c7",
+    "选区": "#0d9488",
+    "图层": "#ea580c",
+    "视图": "#059669"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Select"
+    },
+    "图层": {
+      "zh": "图层",
+      "en": "Layers"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -19,7 +44,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -28,7 +53,781 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "变换工具",
+      "note": "变换所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "变换"
+        },
+        "en": {
+          "action": "Transform",
+          "short": "Transform",
+          "note": "Transform tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反相图像",
+      "note": "反转图像颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反相"
+        },
+        "en": {
+          "action": "Invert Image",
+          "short": "Invert",
+          "note": "Invert image colors"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "导出",
+      "note": "导出文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "文件信息",
+      "note": "查看文件信息",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "文件信息"
+        },
+        "en": {
+          "action": "File Info",
+          "short": "File Info",
+          "note": "View file info"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "设置",
+      "note": "打开首选项设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "键盘快捷键",
+      "note": "打开键盘快捷键和菜单对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Open Keyboard Shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "移动工具",
+      "note": "选择移动工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Move tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "套索工具",
+      "note": "选择套索工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "套索"
+        },
+        "en": {
+          "action": "Lasso Tool",
+          "short": "Lasso",
+          "note": "Lasso tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "快速选择工具",
+      "note": "选择快速选择工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "快速选择"
+        },
+        "en": {
+          "action": "Quick Selection",
+          "short": "Quick Sel",
+          "note": "Quick selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "矩形选框工具",
+      "note": "选择矩形或椭圆选框工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选框"
+        },
+        "en": {
+          "action": "Marquee Tool",
+          "short": "Marquee",
+          "note": "Marquee tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换选框工具",
+      "note": "在矩形与椭圆选框工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "切换选框"
+        },
+        "en": {
+          "action": "Switch Marquee",
+          "short": "Switch",
+          "note": "Switch marquee tools"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "画笔工具",
+      "note": "选择画笔工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "画笔"
+        },
+        "en": {
+          "action": "Brush Tool",
+          "short": "Brush",
+          "note": "Brush tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦工具",
+      "note": "选择橡皮擦工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Eraser Tool",
+          "short": "Eraser",
+          "note": "Eraser tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "油漆桶/渐变工具",
+      "note": "选择油漆桶或渐变工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "油漆桶"
+        },
+        "en": {
+          "action": "Paint Bucket",
+          "short": "Bucket",
+          "note": "Bucket or gradient tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "切换油漆桶与渐变",
+      "note": "在油漆桶和渐变工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "切换填充"
+        },
+        "en": {
+          "action": "Switch Bucket",
+          "short": "Switch",
+          "note": "Switch bucket and gradient"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "污点修复画笔",
+      "note": "选择污点修复画笔工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "修复画笔"
+        },
+        "en": {
+          "action": "Spot Heal",
+          "short": "Spot Heal",
+          "note": "Spot healing brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "仿制图章",
+      "note": "选择仿制图章工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "图章"
+        },
+        "en": {
+          "action": "Clone Stamp",
+          "short": "Clone",
+          "note": "Clone stamp tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "吸管工具",
+      "note": "选择吸管工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "吸管"
+        },
+        "en": {
+          "action": "Eyedropper",
+          "short": "Eyedropper",
+          "note": "Eyedropper tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换前背景色",
+      "note": "交换前景色与背景色",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "换色"
+        },
+        "en": {
+          "action": "Swap Colors",
+          "short": "Swap",
+          "note": "Swap foreground/background"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选择全部像素",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "取消选择",
+      "note": "取消当前选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "取消选区"
+        },
+        "en": {
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Deselect"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "重新选择",
+      "note": "恢复上次选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "重新选择"
+        },
+        "en": {
+          "action": "Reselect",
+          "short": "Reselect",
+          "note": "Reselect last selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选选区",
+      "note": "反转当前选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert Sel",
+          "note": "Invert selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大画布显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小画布显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适合屏幕",
+      "note": "缩放以适合屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适合屏幕"
+        },
+        "en": {
+          "action": "Fit on Screen",
+          "short": "Fit",
+          "note": "Zoom to fit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "100% 视图",
+      "note": "以实际像素显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "实际像素"
+        },
+        "en": {
+          "action": "100% View",
+          "short": "100% View",
+          "note": "Actual pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建图层",
+      "note": "添加新图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "新建图层"
+        },
+        "en": {
+          "action": "New Layer",
+          "short": "New Layer",
+          "note": "Add new layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "拷贝新图层",
+      "note": "通过拷贝建立图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "拷贝图层"
+        },
+        "en": {
+          "action": "Layer via Copy",
+          "short": "Layer Copy",
+          "note": "New layer via copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "剪切新图层",
+      "note": "通过剪切建立图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "剪切图层"
+        },
+        "en": {
+          "action": "Layer via Cut",
+          "short": "Layer Cut",
+          "note": "New layer via cut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "剪贴蒙版",
+      "note": "创建或释放剪贴蒙版",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "剪贴蒙版"
+        },
+        "en": {
+          "action": "Clipping Mask",
+          "short": "Clip Mask",
+          "note": "Create/release clipping mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "图层编组",
+      "note": "将图层编为组",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group Layers",
+          "short": "Group",
+          "note": "Group layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散图层组",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Layers",
+          "short": "Ungroup",
+          "note": "Ungroup layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "选择全部图层",
+      "note": "选中所有图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "全选图层"
+        },
+        "en": {
+          "action": "All Layers",
+          "short": "All Layers",
+          "note": "Select all layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "选择顶层图层",
+      "note": "选中顶层图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "顶层图层"
+        },
+        "en": {
+          "action": "Top Layer",
+          "short": "Top Layer",
+          "note": "Select top layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "移至最前",
+      "note": "将图层移到最前",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "移到最前"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "To Front",
+          "note": "Bring to front"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "上移一层",
+      "note": "图层上移一层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "上移一层"
+        },
+        "en": {
+          "action": "Bring Forward",
+          "short": "Forward",
+          "note": "Bring forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "下移一层",
+      "note": "图层下移一层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "下移一层"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Backward",
+          "note": "Send backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "合并图层",
+      "note": "向下合并图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "合并图层"
+        },
+        "en": {
+          "action": "Merge Layers",
+          "short": "Merge",
+          "note": "Merge layers"
         }
       }
     }
@@ -63,11 +862,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 PS Actions 官方文档整理。",
-    "sourceNoteEn": "Compiled from official PS Actions docs.",
+    "sourceNote": "核验：无独立 PS Actions 默认键位表，动作快捷键由用户自定义（Adobe 动作面板帮助）；原 Ctrl+Z 撤销属实保留，按 Adobe 官方默认表补全 42 条。来源：https://helpx.adobe.com/photoshop/web/get-set-up/preferences-and-settings/keyboard-shortcuts.html 与 https://helpx.adobe.com/cn/photoshop/using/default-keyboard-shortcuts.html",
+    "sourceNoteEn": "Verified: no standalone PS Actions default table; action playback shortcuts are user-assigned per Adobe Actions help. Kept Ctrl+Z Undo and completed 42 core defaults from Adobe official keyboard shortcut docs.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

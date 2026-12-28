@@ -4,31 +4,312 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "导航": "#059669"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "Tab",
+      "action": "查找自动补全",
+      "note": "在查找视图中按 Tab 逐级自动补全层级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "自动补全"
+        },
+        "en": {
+          "action": "Lookup Autocomplete",
+          "short": "Autocomplete",
+          "note": "Autocomplete hierarchy in note lookup"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "code": "KeyL",
+      "action": "查找笔记",
+      "note": "打开笔记查找以跳转或创建笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找笔记"
+        },
+        "en": {
+          "action": "Lookup Note",
+          "short": "Lookup Note",
+          "note": "Open note lookup to jump or create notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "查找 Schema",
+      "note": "打开 Schema 查找",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找 Schema"
+        },
+        "en": {
+          "action": "Lookup Schema",
+          "short": "Lookup Schema",
+          "note": "Initiate schema lookup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "跳转到链接笔记",
+      "note": "跳转到光标下维基链接或文件链接指向的笔记，不存在则创建",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转链接"
+        },
+        "en": {
+          "action": "Go to Note",
+          "short": "Goto Note",
+          "note": "Follow wikilink or file link under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上层级",
+      "note": "跳转到当前笔记最近的父级笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上层笔记"
+        },
+        "en": {
+          "action": "Go Up Hierarchy",
+          "short": "Go Up",
+          "note": "Go to closest non-stub parent note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下层级",
+      "note": "向下遍历笔记层级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下层笔记"
+        },
+        "en": {
+          "action": "Go Down Hierarchy",
+          "short": "Go Down",
+          "note": "Go down the note hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "下一个同级笔记",
+      "note": "跳转到层级中的下一个同级笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一同级"
+        },
+        "en": {
+          "action": "Go Next Sibling",
+          "short": "Next Sibling",
+          "note": "Go to the next sibling in the hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "上一个同级笔记",
+      "note": "跳转到层级中的上一个同级笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一同级"
+        },
+        "en": {
+          "action": "Go Previous Sibling",
+          "short": "Prev Sibling",
+          "note": "Go to the previous sibling in the hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "创建每日日志",
+      "note": "创建全局每日日志笔记",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "每日日志"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Create Daily Journal Note",
+          "short": "Daily Note",
+          "note": "Create a global daily journal note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "创建日志笔记",
+      "note": "按日志配置创建日志笔记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "日志笔记"
+        },
+        "en": {
+          "action": "Create Journal Note",
+          "short": "Journal",
+          "note": "Create a journal note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "创建草稿笔记",
+      "note": "创建临时草稿笔记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "草稿笔记"
+        },
+        "en": {
+          "action": "Create Scratch Note",
+          "short": "Scratch",
+          "note": "Create a scratch note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制笔记链接",
+      "note": "复制当前笔记的维基链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制链接"
+        },
+        "en": {
+          "action": "Copy Note Link",
+          "short": "Copy Link",
+          "note": "Copy wikilink to current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "复制笔记引用",
+      "note": "复制当前笔记的引用标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制引用"
+        },
+        "en": {
+          "action": "Copy Note Ref",
+          "short": "Copy Ref",
+          "note": "Copy reference to current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "复制笔记 URL",
+      "note": "获取已发布站点的当前笔记 URL",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制 URL"
+        },
+        "en": {
+          "action": "Copy Note URL",
+          "short": "Copy URL",
+          "note": "Copy published URL of current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "删除笔记",
+      "note": "删除当前笔记或 Schema",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除笔记"
+        },
+        "en": {
+          "action": "Delete Note",
+          "short": "Delete",
+          "note": "Delete a note or schema"
         }
       }
     }
@@ -59,16 +340,26 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyR",
+      "Ctrl+Shift::KeyD",
+      "Ctrl::KeyL",
+      "Ctrl+Shift::KeyJ",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyL",
+      "Ctrl+Shift::KeyU",
+      "Ctrl+Shift::ArrowUp",
+      "Ctrl+Shift::ArrowDown"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Dendron 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Dendron docs.",
+    "sourceNote": "剔除模板凑数的 Ctrl+Z 撤销。核验官方源码 https://raw.githubusercontent.com/dendronhq/dendron/master/packages/plugin-core/package.json 及官方 Wiki https://wiki.dendron.so/notes/eea2b078-1acc-4071-a14e-18299fc28f47/ 、https://wiki.dendron.so/notes/cphUwSPk12j4lS0tKjBdC ，补齐 15 条单键默认键位；多键序列未收录。",
+    "sourceNoteEn": "Removed template filler Ctrl+Z Undo. Verified against official source packages/plugin-core/package.json contributes.keybindings and official Wiki Commands/Navigation pages; 15 single-chord defaults added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

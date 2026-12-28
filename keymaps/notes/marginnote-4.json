@@ -4,33 +4,373 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "文档与视图": "#7c3aed",
+    "脑图与卡片": "#0d9488",
+    "复习": "#059669"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "文档与视图": {
+      "zh": "文档与视图",
+      "en": "Document & View"
+    },
+    "脑图与卡片": {
+      "zh": "脑图与卡片",
+      "en": "MindMap & Cards"
+    },
+    "复习": {
+      "zh": "复习",
+      "en": "Review"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销修改",
+      "mods": ["Shift"],
+      "code": "KeyJ",
+      "action": "文档置于左侧",
+      "note": "将文档阅读区停靠在左侧",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "左侧文档" }, "en": { "action": "Documents on Left", "short": "Left Dock", "note": "Dock documents on the left" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyK",
+      "action": "文档置于底部",
+      "note": "将文档阅读区停靠在底部",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "底部文档" }, "en": { "action": "Documents on Bottom", "short": "Bottom Dock", "note": "Dock documents at the bottom" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyH",
+      "action": "显示文档标签栏",
+      "note": "显示或恢复顶部导航栏与标签页栏",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "标签栏" }, "en": { "action": "Show Document Tabs", "short": "Show Tabs", "note": "Show or restore document tab bar" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyF",
+      "action": "添加文档",
+      "note": "向当前学习集添加文档",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "添加文档" }, "en": { "action": "Add Document", "short": "Add Doc", "note": "Add a document to study set" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "ArrowRight",
+      "action": "下一文档",
+      "note": "切换到学习集中的下一个文档",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "下一文档" }, "en": { "action": "Next Document", "short": "Next Doc", "note": "Switch to next document" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "ArrowLeft",
+      "action": "上一文档",
+      "note": "切换到学习集中的上一个文档",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "上一文档" }, "en": { "action": "Previous Document", "short": "Prev Doc", "note": "Switch to previous document" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "目录",
+      "note": "打开或关闭文档目录",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "目录" }, "en": { "action": "Table of Contents", "short": "Contents", "note": "Toggle document contents" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyG",
+      "action": "缩略图",
+      "note": "打开或关闭页面缩略图",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "缩略图" }, "en": { "action": "Thumbnails", "short": "Thumbnails", "note": "Toggle page thumbnails" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyW",
+      "action": "书签",
+      "note": "打开或关闭书签列表",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "书签" }, "en": { "action": "Bookmarks", "short": "Bookmarks", "note": "Toggle bookmarks list" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyE",
+      "action": "标注列表",
+      "note": "打开或关闭标注列表",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "标注" }, "en": { "action": "Annotations", "short": "Annotations", "note": "Toggle annotations list" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyR",
+      "action": "卡片列表",
+      "note": "打开或关闭卡片列表",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "卡片" }, "en": { "action": "Cards", "short": "Cards", "note": "Toggle cards list" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyF",
+      "action": "搜索当前文档",
+      "note": "在当前文档中搜索内容",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "搜索" }, "en": { "action": "Search", "short": "Search", "note": "Search current document" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyP",
+      "action": "跳转页码",
+      "note": "跳转到指定页面",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "跳页" }, "en": { "action": "Go to Page", "short": "Page Jump", "note": "Jump to a specific page" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyY",
+      "action": "后退",
+      "note": "返回上一浏览位置",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "后退" }, "en": { "action": "Back", "short": "Back", "note": "Navigate back" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyU",
+      "action": "前进",
+      "note": "前往下一浏览位置",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "前进" }, "en": { "action": "Forward", "short": "Forward", "note": "Navigate forward" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyI",
+      "action": "添加书签",
+      "note": "为当前页添加书签",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "加书签" }, "en": { "action": "Add Bookmark", "short": "Bookmark", "note": "Bookmark current page" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyI",
+      "action": "移除书签",
+      "note": "移除当前页书签",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "删书签" }, "en": { "action": "Remove Bookmark", "short": "Unbookmark", "note": "Remove current bookmark" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyB",
+      "action": "编辑 PDF 页面",
+      "note": "进入 PDF 页面编辑模式",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "编辑页面" }, "en": { "action": "Edit PDF Pages", "short": "Edit PDF", "note": "Edit PDF pages" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyP",
+      "action": "水平翻页",
+      "note": "按页水平翻转阅读",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "水平翻页" }, "en": { "action": "Horizontal Flip", "short": "Flip H", "note": "Page-by-page horizontal reading" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyO",
+      "action": "垂直滚动",
+      "note": "切换为垂直滚动阅读",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "垂直滚动" }, "en": { "action": "Vertical Scroll", "short": "Vert Scroll", "note": "Vertical scrolling mode" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit9",
+      "action": "展开脑图",
+      "note": "展开脑图节点层级",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "展开" }, "en": { "action": "Expand", "short": "Expand", "note": "Expand MindMap nodes" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit0",
+      "action": "折叠脑图",
+      "note": "折叠脑图节点层级",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "折叠" }, "en": { "action": "Collapse", "short": "Collapse", "note": "Collapse MindMap nodes" } }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "KeyR",
+      "action": "重新排版",
+      "note": "重新排列脑图布局",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "重排" }, "en": { "action": "Rearrange", "short": "Rearrange", "note": "Rearrange MindMap layout" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyL",
+      "action": "仅显示标题",
+      "note": "脑图卡片仅显示标题",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "仅标题" }, "en": { "action": "Title-Only", "short": "Title Only", "note": "Show card titles only" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyB",
+      "action": "选中整条分支",
+      "note": "选中当前卡片所在的整条分支",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "选分支" }, "en": { "action": "Select Entire Branch", "short": "Select Branch", "note": "Select the whole branch" } }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "缩进为子节点",
+      "note": "在大纲中将选中卡片缩进成为子节点",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "缩进" }, "en": { "action": "Indent to Child", "short": "Indent", "note": "Indent card as child node" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "减少缩进",
+      "note": "在大纲中提升选中卡片的层级",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "提级" }, "en": { "action": "Outdent Level", "short": "Outdent", "note": "Raise card one level" } }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "切分节点",
+      "note": "在大纲中切分或新建同级节点",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "切分节点" }, "en": { "action": "Split Node", "short": "Split Node", "note": "Split or add sibling node" } }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyC",
+      "action": "复制卡片 URL",
+      "note": "将选中卡片的回源链接复制到剪贴板",
+      "category": "脑图与卡片",
+      "i18n": { "zh": { "short": "卡片链接" }, "en": { "action": "Copy Card URL", "short": "Card URL", "note": "Copy card URL to clipboard" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "Digit0",
+      "action": "复制界面状态 URL",
+      "note": "将当前 UI 状态链接复制到剪贴板",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "界面链接" }, "en": { "action": "UI State URL", "short": "UI URL", "note": "Copy UI state URL" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyP",
+      "action": "开始复习",
+      "note": "开始卡片复习",
+      "category": "复习",
+      "i18n": { "zh": { "short": "开始复习" }, "en": { "action": "Start Review", "short": "Start Review", "note": "Start card review" } }
+    },
+    {
+      "mods": ["Alt", "Shift"],
+      "code": "KeyP",
+      "action": "停止复习",
+      "note": "结束当前复习",
+      "category": "复习",
+      "i18n": { "zh": { "short": "停止复习" }, "en": { "action": "Stop Review", "short": "Stop Review", "note": "Stop card review" } }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "翻转卡片",
+      "note": "复习时翻转卡片查看答案",
+      "category": "复习",
+      "i18n": { "zh": { "short": "翻转" }, "en": { "action": "Flip", "short": "Flip", "note": "Flip review card" } }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "Digit1",
+      "action": "星标卡片",
+      "note": "为复习卡片添加星标",
+      "category": "复习",
+      "i18n": { "zh": { "short": "星标" }, "en": { "action": "Starred", "short": "Starred", "note": "Star current card" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyE",
+      "action": "橡皮擦切换",
+      "note": "切换手写橡皮擦工具（4.2.2 起）",
+      "category": "复习",
+      "i18n": { "zh": { "short": "橡皮擦" }, "en": { "action": "Eraser Toggle", "short": "Eraser", "note": "Toggle handwriting eraser" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyK",
+      "action": "AI 对话",
+      "note": "打开 AI 聊天窗口",
       "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
-      }
+      "i18n": { "zh": { "short": "AI 对话" }, "en": { "action": "Chat", "short": "AI Chat", "note": "Open AI chat" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyT",
+      "action": "显示字体",
+      "note": "打开字体设置",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "字体" }, "en": { "action": "Show Fonts", "short": "Fonts", "note": "Show fonts panel" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文字添加下划线",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "下划线" }, "en": { "action": "Underline", "short": "Underline", "note": "Underline selected text" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Equal",
+      "action": "放大字号",
+      "note": "增大文字字号",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "放大字号" }, "en": { "action": "Bigger", "short": "Bigger", "note": "Increase font size" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Minus",
+      "action": "缩小字号",
+      "note": "减小文字字号",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "缩小字号" }, "en": { "action": "Smaller", "short": "Smaller", "note": "Decrease font size" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "BracketLeft",
+      "action": "左对齐",
+      "note": "将文字左对齐",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "左对齐" }, "en": { "action": "Align Left", "short": "Align Left", "note": "Align text left" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "BracketRight",
+      "action": "右对齐",
+      "note": "将文字右对齐",
+      "category": "编辑",
+      "i18n": { "zh": { "short": "右对齐" }, "en": { "action": "Align Right", "short": "Align Right", "note": "Align text right" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyM",
+      "action": "最小化窗口",
+      "note": "最小化 MarginNote 窗口",
+      "category": "文档与视图",
+      "i18n": { "zh": { "short": "最小化" }, "en": { "action": "Minimize", "short": "Minimize", "note": "Minimize window" } }
     }
   ],
   "meta": {
@@ -60,11 +400,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 MarginNote 4 官方文档整理。",
-    "sourceNoteEn": "Compiled from official MarginNote 4 docs.",
+    "sourceNote": "核验来源：官方论坛支持团队快捷键清单 https://forum.marginnote.com/t/list-of-keyboard-shortcuts-for-mn4/12106 ；官方手册 https://manual.marginnote.com.cn/mn4/outline-editing-indentation 及 4.2.2 公告 https://bbs.marginnote.com.cn/t/topic/65532 。结论：原 Meta+KeyZ 撤销属模板条目，官方清单未收录，已剔除；补齐 43 条可核验默认键位。",
+    "sourceNoteEn": "Verified against the official MarginNote support-team shortcut list (https://forum.marginnote.com/t/list-of-keyboard-shortcuts-for-mn4/12106) plus official manual and 4.2.2 release notes. Removed unverified template Undo entry; added 43 documented macOS defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

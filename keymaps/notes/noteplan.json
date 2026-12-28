@@ -14,22 +14,498 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Meta"],
       "code": "KeyT",
       "action": "今天",
-      "note": "今天",
+      "note": "打开今天的日记（Command-T）",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "今天"
-        },
-        "en": {
-          "action": "Today",
-          "short": "Today",
-          "note": "Today"
-        }
+        "zh": { "short": "今天" },
+        "en": { "action": "Open Today", "short": "Today", "note": "Jump to Today's note" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyT",
+      "action": "明天",
+      "note": "打开明天的日记（Command-Shift-T）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "明天" },
+        "en": { "action": "Open Tomorrow", "short": "Tomorrow", "note": "Open Tomorrow's note" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyY",
+      "action": "昨天",
+      "note": "打开昨天的日记（Command-Y，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "昨天" },
+        "en": { "action": "Open Yesterday", "short": "Yesterday", "note": "Open Yesterday's note" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyJ",
+      "action": "命令栏",
+      "note": "打开命令栏搜索笔记（Command-J）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "命令栏" },
+        "en": { "action": "Command Bar", "short": "Command Bar", "note": "Open Command Bar to find notes" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyF",
+      "action": "搜索",
+      "note": "搜索日历与笔记（Command-F）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Search", "short": "Search", "note": "Search Calendar & Notes" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyF",
+      "action": "全文搜索",
+      "note": "按内容搜索笔记中的行（Command-Shift-F）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "全文搜索" },
+        "en": { "action": "Search Content", "short": "Full Search", "note": "Search text inside notes" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyN",
+      "action": "新建笔记",
+      "note": "创建普通笔记（Command-N）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新建笔记" },
+        "en": { "action": "New Note", "short": "New Note", "note": "Create a new regular note" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyN",
+      "action": "新建文件夹",
+      "note": "创建新文件夹（Command-Shift-N）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新建文件夹" },
+        "en": { "action": "New Folder", "short": "New Folder", "note": "Create a new folder" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyE",
+      "action": "新建事件",
+      "note": "创建日历事件（Command-E）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新建事件" },
+        "en": { "action": "Create Event", "short": "New Event", "note": "Create a calendar event" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyE",
+      "action": "新建提醒",
+      "note": "创建提醒事项（Command-Shift-E，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新建提醒" },
+        "en": { "action": "Create Reminder", "short": "Reminder", "note": "Create a reminder" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Comma",
+      "action": "偏好设置",
+      "note": "打开偏好设置（Command-逗号，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "偏好设置" },
+        "en": { "action": "Preferences", "short": "Settings", "note": "Open Preferences" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyW",
+      "action": "关闭",
+      "note": "关闭分屏或窗口（Command-W，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close", "short": "Close", "note": "Close split view or window" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyW",
+      "action": "新窗口打开",
+      "note": "在新窗口打开笔记（Command-Shift-W，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新窗口打开" },
+        "en": { "action": "Open in New Window", "short": "New Window", "note": "Open note in new window" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印笔记（Command-P，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print", "short": "Print", "note": "Print note" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyS",
+      "action": "访达中显示",
+      "note": "在 Finder 中显示笔记文件（Command-Shift-S，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "访达中显示" },
+        "en": { "action": "Show in Finder", "short": "Finder", "note": "Reveal note in Finder" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "标记完成",
+      "note": "将选中待办标记为已完成（Command-D）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "标记完成" },
+        "en": { "action": "Mark as Done", "short": "Done", "note": "Mark todo(s) as done" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyD",
+      "action": "重新安排",
+      "note": "重新安排选中待办的日期（Command-Shift-D）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "重新安排" },
+        "en": { "action": "Reschedule Todo", "short": "Reschedule", "note": "Reschedule selected todo(s)" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyR",
+      "action": "取消待办",
+      "note": "将选中待办标记为已取消（Command-R）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "取消待办" },
+        "en": { "action": "Mark as Cancelled", "short": "Cancel Todo", "note": "Cancel todo(s)" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit0",
+      "action": "移至今天",
+      "note": "将待办改期至今天（Command-0，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至今天" },
+        "en": { "action": "Move Tasks to Today", "short": "To Today", "note": "Move tasks to today" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit1",
+      "action": "移至明天",
+      "note": "将待办改期至明天（Command-1，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至明天" },
+        "en": { "action": "Move Tasks to Tomorrow", "short": "Tomorrow", "note": "Move tasks to tomorrow" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit2",
+      "action": "移至后天",
+      "note": "将待办改期至后天（Command-2，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至后天" },
+        "en": { "action": "Move Tasks to Day After", "short": "Day After", "note": "Move tasks to day after tomorrow" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit3",
+      "action": "移至下周",
+      "note": "将待办改期至下周（Command-3，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至下周" },
+        "en": { "action": "Move Tasks to Next Week", "short": "Next Week", "note": "Move tasks to next week" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyA",
+      "action": "归档任务",
+      "note": "归档已处理任务（Command-Shift-A，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "归档任务" },
+        "en": { "action": "Archive Processed Tasks", "short": "Archive", "note": "Archive processed tasks" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "将选中文本设为粗体（Command-B）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "粗体" },
+        "en": { "action": "Bold", "short": "Bold", "note": "Bold selected text" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将选中文本设为斜体（Command-I）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "斜体" },
+        "en": { "action": "Italic", "short": "Italic", "note": "Italicize selected text" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyM",
+      "action": "高亮",
+      "note": "高亮选中文本（Command-Shift-M）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "高亮" },
+        "en": { "action": "Highlight", "short": "Highlight", "note": "Highlight text" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "KeyM",
+      "action": "删除线",
+      "note": "为选中文本添加删除线（Command-Control-M）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "删除线" },
+        "en": { "action": "Strikethrough", "short": "Strike", "note": "Strikethrough text" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyK",
+      "action": "链接",
+      "note": "插入或转换 Markdown 链接（Command-K）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "链接" },
+        "en": { "action": "Link", "short": "Link", "note": "Insert or convert link" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyL",
+      "action": "待办",
+      "note": "将当前行设为待办（Command-L）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "待办" },
+        "en": { "action": "Todo", "short": "Todo", "note": "Turn line into a todo" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyL",
+      "action": "无序列表",
+      "note": "将当前行设为无序列表（Command-Shift-L）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "无序列表" },
+        "en": { "action": "Unordered List", "short": "Bullet List", "note": "Unordered list" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "KeyL",
+      "action": "有序列表",
+      "note": "将当前行设为有序列表（Command-Control-L）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "有序列表" },
+        "en": { "action": "Ordered List", "short": "Number List", "note": "Ordered list" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyU",
+      "action": "引用",
+      "note": "将当前行设为引用（Command-Shift-U）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "引用" },
+        "en": { "action": "Quote", "short": "Quote", "note": "Quote line" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyJ",
+      "action": "行内代码",
+      "note": "将选中文本设为行内代码（Command-Shift-J）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行内代码" },
+        "en": { "action": "Inline Code", "short": "Inline Code", "note": "Inline code formatting" }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyS",
+      "action": "分隔线",
+      "note": "插入分隔线（Command-Option-S，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "分隔线" },
+        "en": { "action": "Line Separator", "short": "Separator", "note": "Insert line separator" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "Digit1",
+      "action": "一级标题",
+      "note": "设为一级标题（Command-Control-1，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "一级标题" },
+        "en": { "action": "Heading 1", "short": "Heading 1", "note": "Format as Heading 1" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "Digit2",
+      "action": "二级标题",
+      "note": "设为二级标题（Command-Control-2，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "二级标题" },
+        "en": { "action": "Heading 2", "short": "Heading 2", "note": "Format as Heading 2" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "Digit3",
+      "action": "三级标题",
+      "note": "设为三级标题（Command-Control-3，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "三级标题" },
+        "en": { "action": "Heading 3", "short": "Heading 3", "note": "Format as Heading 3" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Slash",
+      "action": "切换折叠",
+      "note": "折叠或展开当前标题（Command-/）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换折叠" },
+        "en": { "action": "Toggle Folding", "short": "Folding", "note": "Toggle heading folding" }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "Digit1",
+      "action": "切换侧边栏",
+      "note": "显示或隐藏侧边栏（Command-Option-1，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换侧边栏" },
+        "en": { "action": "Toggle Sidebar", "short": "Sidebar", "note": "Toggle sidebar" }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "Digit2",
+      "action": "全屏编辑器",
+      "note": "切换全屏编辑器（Command-Option-2，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "全屏编辑器" },
+        "en": { "action": "Fullscreen Editor", "short": "Fullscreen", "note": "Toggle fullscreen editor" }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "ArrowLeft",
+      "action": "上一篇笔记",
+      "note": "显示上一篇笔记（Command-Option-左箭头，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一篇笔记" },
+        "en": { "action": "Show Previous Note", "short": "Prev Note", "note": "Show previous note" }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "ArrowRight",
+      "action": "下一篇笔记",
+      "note": "显示下一篇笔记（Command-Option-右箭头，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一篇笔记" },
+        "en": { "action": "Show Next Note", "short": "Next Note", "note": "Show next note" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyU",
+      "action": "复制链接",
+      "note": "复制指向当前笔记的链接（Command-U，macOS）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "复制链接" },
+        "en": { "action": "Copy URL to Note", "short": "Copy URL", "note": "Copy URL to current note" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作（Command-Z）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last change" }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做操作（Command-Shift-Z）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last undone change" }
       }
     }
   ],
@@ -59,11 +535,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 NotePlan 官方文档整理。",
-    "sourceNoteEn": "Compiled from official NotePlan docs.",
+    "sourceNote": "核对：原 ⌘T（今天）属官方默认，保留。据官方知识库 https://help.noteplan.co/article/40-keyboard-shortcuts 所附 macOS/iPadOS 键位表、https://help.noteplan.co/article/78-change-keyboard-shortcuts 菜单栏截图及文章 52/74/94/111/153/210/269 补全 macOS 默认；无本机安装，未编造。",
+    "sourceNoteEn": "Verified: original Cmd-T (Today) is an official default and kept. Compiled from the official NotePlan Knowledge Base shortcuts sheet (help.noteplan.co/article/40-keyboard-shortcuts), menubar screenshot (article 78), and official articles 52/74/94/111/153/210/269. macOS defaults; no local install.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

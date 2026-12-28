@@ -14,22 +14,487 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyL",
       "action": "清屏",
-      "note": "清空终端",
+      "note": "清空并重绘屏幕（clear-screen）",
       "category": "终端",
       "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
-        }
+        "zh": { "short": "清屏" },
+        "en": { "action": "Clear", "short": "Clear", "note": "Clear screen" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "光标移到行首（beginning-of-line）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "行首" },
+        "en": { "action": "Beginning of line", "short": "Line Start", "note": "Move to start of line" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "移至行尾",
+      "note": "光标移到行尾或接受建议（end-of-line）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "行尾" },
+        "en": { "action": "End of line", "short": "Line End", "note": "Move to end of line" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "左移一字符",
+      "note": "光标后退一个字符（backward-char）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "左移" },
+        "en": { "action": "Backward character", "short": "Char Left", "note": "Move one character left" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "右移一字符",
+      "note": "光标前进一个字符（forward-char）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "右移" },
+        "en": { "action": "Forward character", "short": "Char Right", "note": "Move one character right" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowLeft",
+      "action": "左移一词或目录历史",
+      "note": "按词后移；空行时切换到上一条目录（prevd-or-backward-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "上一词" },
+        "en": { "action": "Backward word or directory", "short": "Word Left", "note": "Move back one word or directory" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowRight",
+      "action": "右移一词或目录历史",
+      "note": "按词前移；空行时切换到下一条目录（nextd-or-forward-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "下一词" },
+        "en": { "action": "Forward word or directory", "short": "Word Right", "note": "Move forward one word or directory" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "上条历史命令",
+      "note": "向上搜索命令历史（up-or-search）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "上条历史" },
+        "en": { "action": "Previous history", "short": "Prev History", "note": "Search older history" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "下条历史命令",
+      "note": "向下搜索命令历史（down-or-search）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "下条历史" },
+        "en": { "action": "Next history", "short": "Next History", "note": "Search newer history" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowUp",
+      "action": "回溯历史词",
+      "note": "搜索包含光标处词的历史记录（history-token-search-backward）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "词回溯" },
+        "en": { "action": "History token backward", "short": "Token Back", "note": "Search history for previous token" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowDown",
+      "action": "前进历史词",
+      "note": "向前搜索包含光标处词的历史记录（history-token-search-forward）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "词前进" },
+        "en": { "action": "History token forward", "short": "Token Fwd", "note": "Search history for next token" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "交换两字符",
+      "note": "交换光标前的最后两个字符（transpose-chars）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "换字符" },
+        "en": { "action": "Transpose characters", "short": "Swap Chars", "note": "Swap last two characters" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyT",
+      "action": "交换两单词",
+      "note": "交换光标前的最后两个单词（transpose-words）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "换单词" },
+        "en": { "action": "Transpose words", "short": "Swap Words", "note": "Swap last two words" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyU",
+      "action": "当前词转大写",
+      "note": "将当前单词转为大写（upcase-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "大写" },
+        "en": { "action": "Uppercase word", "short": "Uppercase", "note": "Uppercase current word" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyC",
+      "action": "首字母大写",
+      "note": "将当前单词首字母大写（capitalize-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "首字母" },
+        "en": { "action": "Capitalize word", "short": "Capitalize", "note": "Capitalize current word" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "取消当前操作",
+      "note": "取消操作或撤销刚完成的补全（cancel）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Cancel", "short": "Cancel", "note": "Cancel current operation" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消当前操作",
+      "note": "取消当前操作或撤销补全（cancel）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Cancel", "short": "Cancel", "note": "Cancel current operation" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销编辑",
+      "note": "撤销最近一次命令行编辑（undo）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last edit" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做编辑",
+      "note": "恢复最近一次撤销（redo）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last undo" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Backspace",
+      "action": "删除前一单词",
+      "note": "向后删除一个单词并放入 kill 区（backward-kill-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删前词" },
+        "en": { "action": "Kill word backward", "short": "Kill Word", "note": "Delete word backward" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Backspace",
+      "action": "删除前一参数",
+      "note": "向后删除一个参数（backward-kill-token）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删前参" },
+        "en": { "action": "Kill token backward", "short": "Kill Token", "note": "Delete token backward" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Delete",
+      "action": "删除后一单词",
+      "note": "向前删除一个单词并放入 kill 区（kill-word）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删后词" },
+        "en": { "action": "Kill word forward", "short": "Kill Word", "note": "Delete word forward" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Delete",
+      "action": "删除后一参数",
+      "note": "向前删除一个参数并放入 kill 区（kill-token）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删后参" },
+        "en": { "action": "Kill token forward", "short": "Kill Token", "note": "Delete token forward" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "删除至行首",
+      "note": "删除行首到光标的内容并放入 kill 区（backward-kill-line）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删至首" },
+        "en": { "action": "Kill to line start", "short": "Kill Start", "note": "Delete from line start" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "删除至行尾",
+      "note": "删除光标到行尾的内容并放入 kill 区（kill-line）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删至尾" },
+        "en": { "action": "Kill to line end", "short": "Kill End", "note": "Delete to line end" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "删除前一路径段",
+      "note": "删除到上一个 / 、: 或 @ 之前（backward-kill-path-component）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删路径" },
+        "en": { "action": "Kill path component", "short": "Kill Path", "note": "Delete previous path component" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "删除字符或退出",
+      "note": "删除光标右侧字符；命令行空时退出 fish（delete-or-exit）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删或退" },
+        "en": { "action": "Delete or exit", "short": "Delete Exit", "note": "Delete char or exit shell" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "清空命令行",
+      "note": "清空当前命令行并换行（clear-commandline）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "清行" },
+        "en": { "action": "Clear commandline", "short": "Clear Line", "note": "Clear current commandline" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "粘贴 kill 区",
+      "note": "粘贴最近删除的文本（yank）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Yank", "short": "Yank", "note": "Insert killring text" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyY",
+      "action": "轮换粘贴",
+      "note": "轮换粘贴 kill 区中更早的文本（yank-pop）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "换粘贴" },
+        "en": { "action": "Yank pop", "short": "Yank Pop", "note": "Cycle killring entries" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "复制到剪贴板",
+      "note": "将当前缓冲区复制到系统剪贴板（fish_clipboard_copy）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy to clipboard", "short": "Copy", "note": "Copy buffer to clipboard" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴剪贴板",
+      "note": "插入系统剪贴板内容（fish_clipboard_paste）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "剪贴板" },
+        "en": { "action": "Paste from clipboard", "short": "Paste", "note": "Paste clipboard contents" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "打开历史分页",
+      "note": "在分页器中交互式搜索命令历史（history-pager）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "历史搜索" },
+        "en": { "action": "History pager", "short": "History Pager", "note": "Search history in pager" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全",
+      "note": "补全当前词（complete）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "补全" },
+        "en": { "action": "Complete", "short": "Complete", "note": "Complete current token" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "补全并搜索",
+      "note": "补全后进入分页器搜索模式（complete-and-search）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "补搜" },
+        "en": { "action": "Complete and search", "short": "Complete Search", "note": "Complete and start pager search" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "执行命令",
+      "note": "执行当前命令行（execute）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "执行" },
+        "en": { "action": "Execute", "short": "Execute", "note": "Execute commandline" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "插入换行",
+      "note": "在光标处插入换行而不执行（commandline -i \\n）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "换行" },
+        "en": { "action": "Insert newline", "short": "Newline", "note": "Insert newline at cursor" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyH",
+      "action": "查看命令手册",
+      "note": "显示光标所在命令的手册页（__fish_man_page）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "手册" },
+        "en": { "action": "Open man page", "short": "Man Page", "note": "Show man page for command" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyL",
+      "action": "列出目录内容",
+      "note": "列出当前目录或光标处目录的内容（__fish_list_current_token）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "列目录" },
+        "en": { "action": "List directory", "short": "List Dir", "note": "List current directory" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyW",
+      "action": "查看命令说明",
+      "note": "打印光标处命令的简短描述（__fish_whatis_current_token）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "命令说明" },
+        "en": { "action": "Describe command", "short": "Whatis", "note": "Describe command under cursor" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyS",
+      "action": "命令前加 sudo",
+      "note": "在当前命令行前加 sudo（或 doas 等）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "加 sudo" },
+        "en": { "action": "Prepend sudo", "short": "Add Sudo", "note": "Prepend sudo to commandline" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyP",
+      "action": "分页显示输出",
+      "note": "在命令末尾追加管道分页器（__fish_paginate）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "分页" },
+        "en": { "action": "Paginate output", "short": "Paginate", "note": "Page command output" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyE",
+      "action": "外部编辑器编辑",
+      "note": "在 $VISUAL 或 $EDITOR 中编辑当前命令行（edit_command_buffer）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "外编" },
+        "en": { "action": "Edit in editor", "short": "Edit Line", "note": "Edit commandline externally" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Period",
+      "action": "插入上条命令末词",
+      "note": "插入上一条命令的最后一个参数（history-token-search-backward）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "末参数" },
+        "en": { "action": "Last history token", "short": "Token Search", "note": "Insert previous command's last token" }
       }
     }
   ],
@@ -60,11 +525,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 fish shell 官方文档整理。",
-    "sourceNoteEn": "Compiled from official fish shell docs.",
+    "sourceNote": "核验官方文档 https://fishshell.com/docs/current/interactive.html 及官方源码 fish_default_key_bindings.fish、__fish_shared_key_bindings.fish（github.com/fish-shell/fish-shell）：原 Ctrl+L 清屏属真实默认，予以保留；据默认 emacs 模式补齐核心键位至 44 条。",
+    "sourceNoteEn": "Verified against official docs https://fishshell.com/docs/current/interactive.html and fish-shell source fish_default_key_bindings.fish / __fish_shared_key_bindings.fish. Ctrl+L clear-screen is genuine; expanded to 44 official default emacs-mode bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

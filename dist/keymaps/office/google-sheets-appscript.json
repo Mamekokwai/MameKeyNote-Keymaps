@@ -4,12 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "导航": "#0d9488",
+    "运行": "#d97706",
+    "搜索": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "编辑"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "导航"
+    },
+    "运行": {
+      "zh": "运行",
+      "en": "运行"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "搜索"
     }
   },
   "bindings": [
@@ -19,7 +39,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存 Apps Script 工程",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +48,518 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save script project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换注释",
+      "note": "注释或取消注释选中行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Toggle Comment",
+          "short": "Comment",
+          "note": "Toggle line comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "自动补全",
+      "note": "弹出代码自动补全提示",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Autocomplete",
+          "short": "Complete",
+          "note": "Trigger suggestions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前文件全部代码",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切整行",
+      "note": "无选区时剪切当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Line",
+          "short": "Cut",
+          "note": "Cut current line when nothing selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "格式化文档",
+      "note": "格式化当前脚本文档",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Format Document",
+          "short": "Format",
+          "note": "Format document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "选中下一处",
+      "note": "添加下一处相同词为选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一选区"
+        },
+        "en": {
+          "action": "Select Next",
+          "short": "Next Match",
+          "note": "Select next occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "删除当前行",
+      "note": "删除光标所在行，不写入剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Delete Line",
+          "note": "Delete current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移代码行",
+      "note": "将当前行或选中行上移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "Move line up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移代码行",
+      "note": "将当前行或选中行下移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Line Down",
+          "note": "Move line down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "折叠代码块",
+      "note": "折叠光标处代码块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "折叠"
+        },
+        "en": {
+          "action": "Fold Region",
+          "short": "Fold",
+          "note": "Fold code region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "展开代码块",
+      "note": "展开光标处代码块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Unfold Region",
+          "short": "Unfold",
+          "note": "Unfold code region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名符号",
+      "note": "重命名光标处变量或函数符号",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Symbol",
+          "short": "Rename",
+          "note": "Rename symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找替换",
+      "note": "打开当前文件查找与替换框",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find in current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "在项目所有文件中搜索",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜"
+        },
+        "en": {
+          "action": "Find in Files",
+          "short": "Find Files",
+          "note": "Search all project files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到行",
+      "note": "按行号跳转到指定位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Goto Line",
+          "note": "Jump to line number"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打开文件",
+      "note": "快速打开项目中的脚本文件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开文件"
+        },
+        "en": {
+          "action": "Go to File",
+          "short": "Goto File",
+          "note": "Quick open file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "返回上一编辑位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate Back",
+          "short": "Back",
+          "note": "Navigate back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "前进到下一编辑位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate Forward",
+          "short": "Forward",
+          "note": "Navigate forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开编辑器命令面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Open command palette"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "命令面板",
+      "note": "打开命令面板并查看可用快捷键",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "View available shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F12",
+      "action": "速览定义",
+      "note": "在当前位置预览符号定义",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "看定义"
+        },
+        "en": {
+          "action": "Peek Definition",
+          "short": "Peek Def",
+          "note": "Peek definition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "项目设置",
+      "note": "打开脚本项目设置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Open project settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "运行函数",
+      "note": "运行工具栏所选函数",
+      "category": "运行",
+      "i18n": {
+        "zh": {
+          "short": "运行"
+        },
+        "en": {
+          "action": "Run",
+          "short": "Run",
+          "note": "Run selected function"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "执行并查看日志",
+      "note": "执行光标处函数或查看运行日志",
+      "category": "运行",
+      "i18n": {
+        "zh": {
+          "short": "执行日志"
+        },
+        "en": {
+          "action": "Run Logs",
+          "short": "Run Logs",
+          "note": "Run function or view logs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换断点",
+      "note": "在当前行设置或取消断点",
+      "category": "运行",
+      "i18n": {
+        "zh": {
+          "short": "断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint",
+          "short": "Breakpoint",
+          "note": "Toggle breakpoint on line"
         }
       }
     }
@@ -64,11 +595,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Apps Script 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Apps Script docs.",
+    "sourceNote": "核验：官方 Monaco 编辑器及 F1 说明见 developers.google.com/apps-script/releases 与 workspaceupdates.googleblog.com/2020/12/google-apps-script-ide-better-code-editing.html；键位据 spreadsheet.dev/google-apps-script-editor-keyboard-shortcuts 等社区实测交叉核对；原 Ctrl+S 确为真实默认。",
+    "sourceNoteEn": "Verified: official Monaco IDE and F1 notes at developers.google.com/apps-script/releases and workspaceupdates.googleblog.com/2020/12/google-apps-script-ide-better-code-editing.html; keys cross-checked with spreadsheet.dev and basescripts.com community tests. Ctrl+S is a genuine default.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

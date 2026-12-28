@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "对话": "#7c3aed",
+    "视图": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "对话": {
+      "zh": "对话",
+      "en": "对话"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "视图"
     }
   },
   "bindings": [
@@ -17,18 +27,549 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyI",
+      "action": "切换侧边栏",
+      "note": "打开或关闭 Agent 侧边栏（除非绑定到模式）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidepanel",
+          "short": "Sidepanel",
+          "note": "Toggle sidepanel unless bound to mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "切换侧边栏",
+      "note": "打开或关闭侧边栏（除非绑定到模式）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidepanel",
+          "short": "Sidepanel",
+          "note": "Toggle sidepanel unless bound to mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "action": "选中代码新建对话",
+      "note": "选中代码后按 Ctrl+K 将选区加入新对话；未选中时切换侧边栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新对话"
+        },
+        "en": {
+          "action": "Add selection to new chat",
+          "short": "New Chat",
+          "note": "Add selection to new chat or toggle sidepanel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开命令面板，可搜索 Keyboard Shortcuts",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "命令"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Command palette",
+          "short": "Commands",
+          "note": "Open command palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建对话",
+      "note": "创建新的 Agent 对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New chat",
+          "short": "New Chat",
+          "note": "Create new chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "新建对话",
+      "note": "与 Ctrl+N 同为新建对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New chat",
+          "short": "New Chat",
+          "note": "Create new chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建对话标签",
+      "note": "在新标签页打开对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New chat tab",
+          "short": "New Tab",
+          "note": "Open new chat tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "上一个对话",
+      "note": "切换到上一条对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一对话"
+        },
+        "en": {
+          "action": "Previous chat",
+          "short": "Previous",
+          "note": "Open previous chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "下一个对话",
+      "note": "切换到下一条对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一对话"
+        },
+        "en": {
+          "action": "Next chat",
+          "short": "Next",
+          "note": "Open next chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭对话",
+      "note": "关闭当前对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close chat",
+          "short": "Close",
+          "note": "Close current chat"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送消息",
+      "note": "默认将输入消息加入队列",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Queue message",
+          "short": "Send",
+          "note": "Queue message by default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "强制发送",
+      "note": "输入时立即发送消息；有建议更改时接受全部更改；也可搜索代码库",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "强发送"
+        },
+        "en": {
+          "action": "Force send",
+          "short": "Force Send",
+          "note": "Force send or accept all changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "取消生成",
+      "note": "取消当前生成；有建议更改时拒绝全部更改",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel generation",
+          "short": "Cancel",
+          "note": "Cancel generation or reject all changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "添加上下文",
+      "note": "将选中代码添加到对话上下文",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "加上下文"
+        },
+        "en": {
+          "action": "Add selected code as context",
+          "short": "Add Context",
+          "note": "Add selection to chat context"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "剪贴板上下文",
+      "note": "剪贴板含代码或日志时添加为上下文",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "剪贴板"
+        },
+        "en": {
+          "action": "Add clipboard as context",
+          "short": "Clipboard",
+          "note": "Add clipboard as context"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴到输入框",
+      "note": "将剪贴板代码或日志粘贴到输入框",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Add clipboard to input box",
+          "short": "Paste",
+          "note": "Add clipboard to input box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一条消息",
+      "note": "循环到下一条消息；有补全建议时接受建议",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "下一消息"
+        },
+        "en": {
+          "action": "Cycle to next message",
+          "short": "Next Msg",
+          "note": "Cycle to next message or accept suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换模式",
+      "note": "在 Agent / Plan / Ask 等模式间轮换",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "切模式"
+        },
+        "en": {
+          "action": "Rotate between Agent modes",
+          "short": "Modes",
+          "note": "Rotate between Agent modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消焦点",
+      "note": "退出输入框焦点",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Unfocus field",
+          "short": "Unfocus",
+          "note": "Unfocus the input field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "引用文件",
+      "note": "输入 @ 呼出 @-mentions 选择文件或符号",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "引用"
+        },
+        "en": {
+          "action": "@-mentions",
+          "short": "Mention",
+          "note": "Trigger @-mentions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "快捷命令",
+      "note": "输入 / 呼出斜杠快捷命令",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "命令"
+        },
+        "en": {
+          "action": "Shortcut Commands",
+          "short": "Commands",
+          "note": "Open slash shortcut commands"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "切换布局",
+      "note": "切换 Agent 布局",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "布局"
+        },
+        "en": {
+          "action": "Toggle Agent layout",
+          "short": "Layout",
+          "note": "Toggle Agent layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "模式菜单",
+      "note": "打开模式选择菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "模式菜单"
+        },
+        "en": {
+          "action": "Mode Menu",
+          "short": "Mode Menu",
+          "note": "Open mode menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换模型",
+      "note": "循环切换 AI 模型",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "换模型"
+        },
+        "en": {
+          "action": "Loop between AI models",
+          "short": "Models",
+          "note": "Loop between AI models"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Slash",
+      "action": "模型切换",
+      "note": "打开模型切换器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "模型切换"
+        },
+        "en": {
+          "action": "Model toggle",
+          "short": "Model Toggle",
+          "note": "Open model toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "语音模式",
+      "note": "切换语音听写模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "语音"
+        },
+        "en": {
+          "action": "Toggle Voice Mode",
+          "short": "Voice",
+          "note": "Toggle voice dictation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "Cursor 设置",
+      "note": "打开 Cursor 专属设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Cursor settings",
+          "short": "Settings",
+          "note": "Open Cursor settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "通用设置",
+      "note": "打开通用设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "通用设置"
+        },
+        "en": {
+          "action": "General settings",
+          "short": "General",
+          "note": "Open general settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "接受下个词",
+      "note": "接受补全建议的下一个词",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一词"
+        },
+        "en": {
+          "action": "Accept next word",
+          "short": "Next Word",
+          "note": "Accept next word of suggestion"
         }
       }
     }
@@ -64,11 +605,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Cursor Agent 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Cursor Agent docs.",
+    "sourceNote": "核对官方快捷键表 https://www.cursor.com/docs/reference/keyboard-shortcuts（现跳转 https://docs.grok.com/build/agents-window/reference/keyboard-shortcuts）：剔除原 Ctrl+K「命令面板」误标（命令面板实为 Ctrl+Shift+P），按 Windows(Ctrl) 补齐 29 条 Agent/Composer 官方默认键位。",
+    "sourceNoteEn": "Verified against official shortcut table https://www.cursor.com/docs/reference/keyboard-shortcuts (now https://docs.grok.com/build/agents-window/reference/keyboard-shortcuts); removed mislabeled Ctrl+K Command Palette entry and added 29 official Windows (Ctrl) defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

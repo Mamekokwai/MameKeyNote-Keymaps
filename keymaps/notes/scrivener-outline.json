@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "视图": "#7c3aed",
+    "导航": "#0d9488",
+    "文稿": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigate"
+    },
+    "文稿": {
+      "zh": "文稿",
+      "en": "Documents"
     }
   },
   "bindings": [
@@ -18,17 +33,695 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存项目",
+      "note": "File ▸ Save：Scrivener 自动保存，此键可立即强制保存",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Project",
           "short": "Save",
-          "note": "Save"
+          "note": "Save active Scrivener project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "打开编译窗口",
+      "note": "File ▸ Compile...：将手稿编译为 DOCX/EPUB/PDF",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编译"
+        },
+        "en": {
+          "action": "Compile",
+          "short": "Compile",
+          "note": "Open compile dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "File ▸ Save As...：指定新项目名称与位置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "File ▸ Open...：选择已有 Scrivener 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开选项设置",
+      "note": "File ▸ Options...：含快捷键自定义 Keyboard 面板",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选项"
+        },
+        "en": {
+          "action": "Options",
+          "short": "Options",
+          "note": "Open application options"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "切换到大纲视图",
+      "note": "View ▸ Outline：以表格形式查看章节与元数据",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "大纲视图"
+        },
+        "en": {
+          "action": "Outline View",
+          "short": "Outline",
+          "note": "Display editor as an outline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换到文稿/长文视图",
+      "note": "View ▸ Document/Scrivenings",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文稿视图"
+        },
+        "en": {
+          "action": "Document View",
+          "short": "Document",
+          "note": "Switch to document or Scrivenings view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "切换到软木板视图",
+      "note": "View ▸ Corkboard",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "软木板"
+        },
+        "en": {
+          "action": "Corkboard View",
+          "short": "Corkboard",
+          "note": "Display editor as a corkboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "展开全部大纲项",
+      "note": "View ▸ Outline ▸ Expand All：递归展开当前视图或活页夹",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部展开"
+        },
+        "en": {
+          "action": "Expand All",
+          "short": "Expand All",
+          "note": "Recursively expand all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "折叠全部大纲项",
+      "note": "View ▸ Outline ▸ Collapse All",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部折叠"
+        },
+        "en": {
+          "action": "Collapse All",
+          "short": "Collapse All",
+          "note": "Recursively collapse all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "折叠至当前层级",
+      "note": "View ▸ Outline ▸ Collapse All to Current Level",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "折叠同级"
+        },
+        "en": {
+          "action": "Collapse to Level",
+          "short": "Collapse Lvl",
+          "note": "Collapse below selected item level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backslash",
+      "action": "提升活页夹",
+      "note": "View ▸ Outline ▸ Hoist Binder：仅聚焦所选容器及其子项",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "提升活页夹"
+        },
+        "en": {
+          "action": "Hoist Binder",
+          "short": "Hoist",
+          "note": "Focus binder on selected container"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "显示/隐藏活页夹",
+      "note": "View ▸ Binder",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "活页夹"
+        },
+        "en": {
+          "action": "Toggle Binder",
+          "short": "Binder",
+          "note": "Show or hide binder sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "显示/隐藏检查器",
+      "note": "View ▸ Inspector",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "检查器"
+        },
+        "en": {
+          "action": "Toggle Inspector",
+          "short": "Inspector",
+          "note": "Show or hide inspector pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "进入/退出专注写作",
+      "note": "View ▸ Enter/Exit Composition Mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注写作"
+        },
+        "en": {
+          "action": "Composition Mode",
+          "short": "Compose",
+          "note": "Toggle distraction-free writing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "View ▸ Zoom In",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase view magnification"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "View ▸ Zoom Out",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease view magnification"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "跳至上一个大纲组",
+      "note": "Navigate ▸ Outline Groups ▸ Previous Group（3.1.5 起默认）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一组"
+        },
+        "en": {
+          "action": "Previous Group",
+          "short": "Prev Group",
+          "note": "Select previous outline group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "跳至下一个大纲组",
+      "note": "Navigate ▸ Outline Groups ▸ Next Group（3.1.5 起默认）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一组"
+        },
+        "en": {
+          "action": "Next Group",
+          "short": "Next Group",
+          "note": "Select next outline group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上一文稿",
+      "note": "Navigate ▸ Go To ▸ Previous Document",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一篇"
+        },
+        "en": {
+          "action": "Previous Document",
+          "short": "Prev Doc",
+          "note": "Jump to previous binder item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下一文稿",
+      "note": "Navigate ▸ Go To ▸ Next Document",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一篇"
+        },
+        "en": {
+          "action": "Next Document",
+          "short": "Next Doc",
+          "note": "Jump to next binder item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "在活页夹中定位",
+      "note": "Navigate ▸ Reveal in Binder",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Reveal in Binder",
+          "short": "Reveal",
+          "note": "Show current doc in binder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "定位草稿文件夹",
+      "note": "Navigate ▸ Reveal Draft Folder",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "草稿夹"
+        },
+        "en": {
+          "action": "Reveal Draft",
+          "short": "Draft",
+          "note": "Reveal Draft folder in binder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "在当前编辑器打开",
+      "note": "Navigate ▸ Open ▸ In Current Editor",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "当前打开"
+        },
+        "en": {
+          "action": "Open Here",
+          "short": "Open Here",
+          "note": "Open selection in current editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "在另一编辑器打开",
+      "note": "Navigate ▸ Open ▸ in Other Editor",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "分屏打开"
+        },
+        "en": {
+          "action": "Open Other",
+          "short": "Open Other",
+          "note": "Open selection in inactive split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找/筛选",
+      "note": "Edit ▸ Find ▸ Find...；大纲与软木板视图中为 Filter...",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找筛选"
+        },
+        "en": {
+          "action": "Find / Filter",
+          "short": "Find",
+          "note": "Find text or filter outline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全项目搜索",
+      "note": "Edit ▸ Find ▸ Search in Project",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Project Search",
+          "short": "Proj Search",
+          "note": "Search across entire project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文稿",
+      "note": "Project ▸ New Text",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "新建文稿"
+        },
+        "en": {
+          "action": "New Text",
+          "short": "New Text",
+          "note": "Create new text document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建文件夹",
+      "note": "Project ▸ New Folder",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "新建文件夹"
+        },
+        "en": {
+          "action": "New Folder",
+          "short": "New Folder",
+          "note": "Create new folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "拍摄快照",
+      "note": "Documents ▸ Snapshots ▸ Take Snapshots (of Selected Documents)",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "快照"
+        },
+        "en": {
+          "action": "Take Snapshot",
+          "short": "Snapshot",
+          "note": "Save version snapshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "在光标处拆分文稿",
+      "note": "Documents ▸ Split ▸ at Selection",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "拆分文稿"
+        },
+        "en": {
+          "action": "Split at Selection",
+          "short": "Split Doc",
+          "note": "Split document at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "合并文稿",
+      "note": "Documents ▸ Merge：需选中两个及以上文稿",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "合并文稿"
+        },
+        "en": {
+          "action": "Merge Documents",
+          "short": "Merge",
+          "note": "Merge selected documents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "移至废纸篓",
+      "note": "Documents ▸ Move to Trash",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "移至废纸篓"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Trash",
+          "note": "Move selection to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Edit ▸ Undo & Redo：撤销上一步更改",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "Edit ▸ Undo & Redo：重做上一步撤销",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "Edit ▸ Select All：适用于文本、大纲与软木板",
+      "category": "文稿",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all content"
         }
       }
     }
@@ -63,11 +756,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Scrivener Outline 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Scrivener Outline docs.",
+    "sourceNote": "依据官方《Scrivener 3 User Manual for Windows》(Rev 3.1.6.0-02) 附录 A 键位表 https://www.literatureandlatte.com/docs/Scrivener_Manual-Win.pdf 及 3.1.6 发行说明 https://www.literatureandlatte.com/scrivener/release-notes?os=Windows 核验；Outline 为 Scrivener 3 大纲视图，原 Ctrl+S 属真实默认，已保留并补全。",
+    "sourceNoteEn": "Verified against official 'Scrivener 3 User Manual for Windows' Appendix A (Rev 3.1.6.0-02) and 3.1.6 release notes; Outline is Scrivener 3's Outliner view, and the original Ctrl+S is a genuine default.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

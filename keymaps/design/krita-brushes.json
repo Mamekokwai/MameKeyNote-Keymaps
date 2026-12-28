@@ -4,31 +4,614 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "笔刷工具": "#7c3aed",
+    "笔刷参数": "#0d9488",
+    "笔刷面板": "#0284c7",
+    "笔刷预设": "#db2777",
+    "笔刷色彩": "#ea580c"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "笔刷工具": {
+      "zh": "笔刷工具",
+      "en": "Brush Tools"
+    },
+    "笔刷参数": {
+      "zh": "笔刷参数",
+      "en": "Brush Settings"
+    },
+    "笔刷面板": {
+      "zh": "笔刷面板",
+      "en": "Brush Panels"
+    },
+    "笔刷预设": {
+      "zh": "笔刷预设",
+      "en": "Brush Presets"
+    },
+    "笔刷色彩": {
+      "zh": "笔刷色彩",
+      "en": "Brush Colors"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "KeyB",
+      "action": "自由手绘笔刷工具",
+      "note": "切换到手绘笔刷工具",
+      "category": "笔刷工具",
+      "i18n": {
+        "zh": {
+          "short": "手绘笔刷"
+        },
+        "en": {
+          "action": "Freehand Brush Tool",
+          "short": "Brush",
+          "note": "Activate freehand brush tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "切换橡皮擦模式",
+      "note": "将当前笔刷切换为橡皮擦",
+      "category": "笔刷工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮模式"
+        },
+        "en": {
+          "action": "Set Eraser Mode",
+          "short": "Eraser",
+          "note": "Toggle current brush as eraser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "多笔刷工具",
+      "note": "启用多笔刷绘制工具",
+      "category": "笔刷工具",
+      "i18n": {
+        "zh": {
+          "short": "多笔刷"
+        },
+        "en": {
+          "action": "Multibrush Tool",
+          "short": "Multibrush",
+          "note": "Activate multibrush tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "吸管取色工具",
+      "note": "从画布拾取颜色",
+      "category": "笔刷工具",
+      "i18n": {
+        "zh": {
+          "short": "吸管取色"
+        },
+        "en": {
+          "action": "Color Sampler",
+          "short": "Sampler",
+          "note": "Pick color from canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换吸附助手",
+      "note": "笔刷绘制时启用或关闭助手吸附",
+      "category": "笔刷工具",
+      "i18n": {
+        "zh": {
+          "short": "吸附助手"
+        },
+        "en": {
+          "action": "Toggle Snap To Assistants",
+          "short": "Assistants",
+          "note": "Toggle assistant snapping while painting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小笔刷尺寸",
+      "note": "缩小当前笔刷直径",
+      "category": "笔刷参数",
+      "i18n": {
+        "zh": {
+          "short": "缩小笔刷"
+        },
+        "en": {
+          "action": "Decrease Brush Size",
+          "short": "Smaller",
+          "note": "Decrease brush size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷尺寸",
+      "note": "放大当前笔刷直径",
+      "category": "笔刷参数",
+      "i18n": {
+        "zh": {
+          "short": "放大笔刷"
+        },
+        "en": {
+          "action": "Increase Brush Size",
+          "short": "Larger",
+          "note": "Increase brush size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "降低不透明度",
+      "note": "降低笔刷不透明度",
+      "category": "笔刷参数",
+      "i18n": {
+        "zh": {
+          "short": "降不透明"
+        },
+        "en": {
+          "action": "Decrease Opacity",
+          "short": "Less Opacity",
+          "note": "Decrease brush opacity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "提高不透明度",
+      "note": "提高笔刷不透明度",
+      "category": "笔刷参数",
+      "i18n": {
+        "zh": {
+          "short": "升不透明"
+        },
+        "en": {
+          "action": "Increase Opacity",
+          "short": "More Opacity",
+          "note": "Increase brush opacity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "显示笔刷编辑器",
+      "note": "打开当前笔刷的编辑器面板",
+      "category": "笔刷面板",
+      "i18n": {
+        "zh": {
+          "short": "笔刷编辑器"
+        },
+        "en": {
+          "action": "Show Brush Editor",
+          "short": "Brush Editor",
+          "note": "Open brush editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "显示笔刷预设面板",
+      "note": "打开笔刷预设 Docker",
+      "category": "笔刷面板",
+      "i18n": {
+        "zh": {
+          "short": "笔刷预设"
+        },
+        "en": {
+          "action": "Show Brush Presets",
+          "short": "Presets",
+          "note": "Show brush presets docker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "显示工具选项面板",
+      "note": "显示或隐藏工具选项 Docker",
+      "category": "笔刷面板",
+      "i18n": {
+        "zh": {
+          "short": "工具选项"
+        },
+        "en": {
+          "action": "Show Tool Options",
+          "short": "Tool Options",
+          "note": "Toggle tool options docker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "下一个收藏预设",
+      "note": "切换到下一个收藏笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "下个预设"
+        },
+        "en": {
+          "action": "Next Favourite Preset",
+          "short": "Next Preset",
+          "note": "Select next favourite preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "上一个收藏预设",
+      "note": "切换到上一个收藏笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "上个预设"
+        },
+        "en": {
+          "action": "Previous Favourite Preset",
+          "short": "Prev Preset",
+          "note": "Select previous favourite preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "切换到上一个预设",
+      "note": "在最近使用的两个笔刷预设间切换",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "前个预设"
+        },
+        "en": {
+          "action": "Switch to Previous Preset",
+          "short": "Last Preset",
+          "note": "Switch to previously used preset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "激活笔刷预设 0",
+      "note": "Ten Brushes 默认第 0 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 0"
+        },
+        "en": {
+          "action": "Activate Brush Preset 0",
+          "short": "Preset 0",
+          "note": "Activate brush preset 0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "激活笔刷预设 1",
+      "note": "Ten Brushes 默认第 1 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 1"
+        },
+        "en": {
+          "action": "Activate Brush Preset 1",
+          "short": "Preset 1",
+          "note": "Activate brush preset 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "激活笔刷预设 2",
+      "note": "Ten Brushes 默认第 2 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 2"
+        },
+        "en": {
+          "action": "Activate Brush Preset 2",
+          "short": "Preset 2",
+          "note": "Activate brush preset 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "激活笔刷预设 3",
+      "note": "Ten Brushes 默认第 3 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 3"
+        },
+        "en": {
+          "action": "Activate Brush Preset 3",
+          "short": "Preset 3",
+          "note": "Activate brush preset 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "激活笔刷预设 4",
+      "note": "Ten Brushes 默认第 4 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 4"
+        },
+        "en": {
+          "action": "Activate Brush Preset 4",
+          "short": "Preset 4",
+          "note": "Activate brush preset 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "激活笔刷预设 5",
+      "note": "Ten Brushes 默认第 5 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 5"
+        },
+        "en": {
+          "action": "Activate Brush Preset 5",
+          "short": "Preset 5",
+          "note": "Activate brush preset 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "激活笔刷预设 6",
+      "note": "Ten Brushes 默认第 6 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 6"
+        },
+        "en": {
+          "action": "Activate Brush Preset 6",
+          "short": "Preset 6",
+          "note": "Activate brush preset 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "激活笔刷预设 7",
+      "note": "Ten Brushes 默认第 7 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 7"
+        },
+        "en": {
+          "action": "Activate Brush Preset 7",
+          "short": "Preset 7",
+          "note": "Activate brush preset 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "激活笔刷预设 8",
+      "note": "Ten Brushes 默认第 8 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 8"
+        },
+        "en": {
+          "action": "Activate Brush Preset 8",
+          "short": "Preset 8",
+          "note": "Activate brush preset 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "激活笔刷预设 9",
+      "note": "Ten Brushes 默认第 9 号笔刷预设",
+      "category": "笔刷预设",
+      "i18n": {
+        "zh": {
+          "short": "预设 9"
+        },
+        "en": {
+          "action": "Activate Brush Preset 9",
+          "short": "Preset 9",
+          "note": "Activate brush preset 9"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "笔刷颜色变暗",
+      "note": "降低当前笔刷颜色明度",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "颜色变暗"
+        },
+        "en": {
+          "action": "Make Brush Color Darker",
+          "short": "Darker",
+          "note": "Darken brush color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "笔刷颜色变亮",
+      "note": "提高当前笔刷颜色明度",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "颜色变亮"
+        },
+        "en": {
+          "action": "Make Brush Color Lighter",
+          "short": "Lighter",
+          "note": "Lighten brush color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "重置前背景色",
+      "note": "前景与背景色恢复黑白",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "重置颜色"
+        },
+        "en": {
+          "action": "Reset FG/BG Colors",
+          "short": "Reset Colors",
+          "note": "Reset foreground/background to black and white"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "交换前景与背景色",
+      "note": "互换前景色与背景色",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "交换颜色"
+        },
+        "en": {
+          "action": "Swap FG/BG Colors",
+          "short": "Swap Colors",
+          "note": "Swap foreground and background colors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "显示颜色历史",
+      "note": "打开颜色历史选择器",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "颜色历史"
+        },
+        "en": {
+          "action": "Show Color History",
+          "short": "Color History",
+          "note": "Show color history selector"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "Backspace",
+      "action": "背景色不透明度填充",
+      "note": "以当前不透明度填充背景色",
+      "category": "笔刷色彩",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "背景填充"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Fill Background Color (Opacity)",
+          "short": "BG Fill",
+          "note": "Fill with background color at opacity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "前景色不透明度填充",
+      "note": "以当前不透明度填充前景色",
+      "category": "笔刷色彩",
+      "i18n": {
+        "zh": {
+          "short": "前景填充"
+        },
+        "en": {
+          "action": "Fill Foreground Color (Opacity)",
+          "short": "FG Fill",
+          "note": "Fill with foreground color at opacity"
         }
       }
     }
@@ -59,16 +642,17 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl+Alt::Digit1",
+      "Ctrl+Alt::Digit0"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Krita Brushes 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Krita Brushes docs.",
+    "sourceNote": "依据 Krita 官方源码默认键位核对（https://invent.kde.org/graphics/krita：krita.action、krita_default.shortcuts、tools.action、tenbrushes.action）及 docs.krita.org 手绘笔刷文档；剔除模板项 Ctrl+S，补齐 32 条笔刷相关官方默认键位。",
+    "sourceNoteEn": "Verified against official Krita source (https://invent.kde.org/graphics/krita: krita.action, krita_default.shortcuts, tools.action, tenbrushes.action) and docs.krita.org; removed template Ctrl+S and completed 32 brush-related official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

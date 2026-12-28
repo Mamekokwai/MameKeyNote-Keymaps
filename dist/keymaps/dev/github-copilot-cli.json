@@ -18,17 +18,738 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "取消",
-      "note": "取消提示",
+      "action": "取消或清除输入",
+      "note": "取消操作或清除输入；连按两次退出",
       "category": "终端",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Cancel or clear input",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Cancel operation or clear input; press twice to exit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消当前操作",
+      "note": "取消当前操作；连按两次中断运行中的回合",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel operation",
+          "short": "Cancel",
+          "note": "Cancel current operation; press twice to interrupt turn"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "关闭会话",
+      "note": "关闭 Copilot CLI；输入时删除光标后字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Shutdown",
+          "short": "Exit",
+          "note": "Shutdown CLI; delete next character when typing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "外部编辑器编辑",
+      "note": "在外部编辑器（$EDITOR）中编辑提示词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Edit in external editor",
+          "short": "Edit",
+          "note": "Edit the prompt in an external editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清屏",
+      "note": "清除屏幕",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清屏"
+        },
+        "en": {
+          "action": "Clear screen",
+          "short": "Clear",
+          "note": "Clear the screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "排队发送消息",
+      "note": "Agent 忙碌时排队发送消息",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "排队"
+        },
+        "en": {
+          "action": "Queue message",
+          "short": "Queue",
+          "note": "Queue a message while the agent is busy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "排队发送消息",
+      "note": "Ctrl+Enter 的别名，Agent 忙碌时排队发送消息",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "排队"
+        },
+        "en": {
+          "action": "Queue message",
+          "short": "Queue",
+          "note": "Alias for Ctrl+Enter to queue a message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反向搜索历史",
+      "note": "反向搜索命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "搜索历史"
+        },
+        "en": {
+          "action": "Reverse history search",
+          "short": "Search",
+          "note": "Reverse search through command history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "切换语音听写",
+      "note": "切换语音输入开关，需终端与系统支持",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "语音"
+        },
+        "en": {
+          "action": "Toggle voice dictation",
+          "short": "Voice",
+          "note": "Toggle voice dictation on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴剪贴板附件",
+      "note": "从剪贴板粘贴内容作为附件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴附件"
+        },
+        "en": {
+          "action": "Paste attachment",
+          "short": "Paste",
+          "note": "Paste from clipboard as an attachment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴图片附件",
+      "note": "从剪贴板粘贴图片作为附件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴图片"
+        },
+        "en": {
+          "action": "Paste image",
+          "short": "Image",
+          "note": "Paste image from clipboard as an attachment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "挂起进程",
+      "note": "将进程挂起到后台（Unix）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend process",
+          "short": "Suspend",
+          "note": "Suspend the process to the background (Unix)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入换行",
+      "note": "在输入框中插入换行",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Insert newline",
+          "short": "Newline",
+          "note": "Insert a newline in the input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "插入换行",
+      "note": "在输入框中插入换行（Windows/Linux；Mac 为 Option+Enter）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Insert newline",
+          "short": "Newline",
+          "note": "Insert a newline in the input (Windows/Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换交互模式",
+      "note": "在标准、计划和自动驾驶模式间循环切换",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "切换模式"
+        },
+        "en": {
+          "action": "Cycle mode",
+          "short": "Mode",
+          "note": "Cycle standard, plan, and autopilot modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "时间线搜索",
+      "note": "打开时间线搜索；输入字符时移动到下一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Timeline search",
+          "short": "Find",
+          "note": "Open timeline search; move to next character when typing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "展开最近时间线",
+      "note": "输入框为空时展开最近的时间线条目以显示更多细节",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "展开最近"
+        },
+        "en": {
+          "action": "Expand recent",
+          "short": "Expand",
+          "note": "Expand recent timeline items when input is empty"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行尾或展开全部",
+      "note": "输入时移至行尾；输入框为空时展开全部时间线条目",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "End of line",
+          "short": "Expand All",
+          "note": "Move to end of line; expand all timeline items when empty"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换推理显示",
+      "note": "展开或折叠回复中的推理过程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "推理"
+        },
+        "en": {
+          "action": "Toggle reasoning",
+          "short": "Reasoning",
+          "note": "Expand or collapse display of reasoning"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "时间线上翻页",
+      "note": "时间线向上滚动一页",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "Page Up",
+          "note": "Scroll timeline up one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "时间线下翻页",
+      "note": "时间线向下滚动一页",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page down",
+          "short": "Page Down",
+          "note": "Scroll timeline down one page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "输入时移动到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Beginning of line",
+          "short": "Line Start",
+          "note": "Move to beginning of the line when typing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "光标前移一字符",
+      "note": "移动到前一个字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "前一字符"
+        },
+        "en": {
+          "action": "Previous character",
+          "short": "Prev Char",
+          "note": "Move to the previous character"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "删除前一字符",
+      "note": "删除光标前的字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Delete previous character",
+          "short": "Del Prev",
+          "note": "Delete the previous character"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删除至行尾",
+      "note": "从光标处删除到行尾；光标在行尾时删除换行符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete to end of line",
+          "short": "Kill Line",
+          "note": "Delete from cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "删除至行首",
+      "note": "从光标处删除到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删至行首"
+        },
+        "en": {
+          "action": "Delete to start of line",
+          "short": "Kill Start",
+          "note": "Delete from cursor to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除前一个词",
+      "note": "删除光标前的单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete previous word",
+          "short": "Kill Word",
+          "note": "Delete the previous word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "可视行首",
+      "note": "移到当前可视行的开头",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Visual line start",
+          "short": "Home",
+          "note": "Move to the start of the current visual line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "可视行尾",
+      "note": "移到当前可视行的末尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Visual line end",
+          "short": "End",
+          "note": "Move to the end of the current visual line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "移至文本开头",
+      "note": "移动到文本开头",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "文本开头"
+        },
+        "en": {
+          "action": "Start of text",
+          "short": "Text Start",
+          "note": "Move to the start of the text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "移至文本末尾",
+      "note": "移动到文本末尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "文本末尾"
+        },
+        "en": {
+          "action": "End of text",
+          "short": "Text End",
+          "note": "Move to the end of the text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "按词左移光标",
+      "note": "按单词向左移动光标（Windows/Linux）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "词左移"
+        },
+        "en": {
+          "action": "Move word left",
+          "short": "Word Left",
+          "note": "Move cursor by a word to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "按词右移光标",
+      "note": "按单词向右移动光标（Windows/Linux）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "词右移"
+        },
+        "en": {
+          "action": "Move word right",
+          "short": "Word Right",
+          "note": "Move cursor by a word to the right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一条命令历史",
+      "note": "浏览上一条命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "历史上一项"
+        },
+        "en": {
+          "action": "History previous",
+          "short": "History Up",
+          "note": "Navigate command history upward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一条命令历史",
+      "note": "浏览下一条命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "历史下一项"
+        },
+        "en": {
+          "action": "History next",
+          "short": "History Down",
+          "note": "Navigate command history downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "无破坏浏览历史",
+      "note": "非破坏性浏览已提交的命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "历史"
+        },
+        "en": {
+          "action": "Browse history",
+          "short": "History",
+          "note": "Navigate submitted command history nondestructively"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "接受行内补全",
+      "note": "接受当前的行内补全建议",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "接受补全"
+        },
+        "en": {
+          "action": "Accept completion",
+          "short": "Accept",
+          "note": "Accept the current inline completion suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "接受行内补全",
+      "note": "接受当前的行内补全建议（Tab 的别名）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "接受补全"
+        },
+        "en": {
+          "action": "Accept completion",
+          "short": "Accept",
+          "note": "Accept the current inline completion suggestion"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "打开会话侧边栏",
+      "note": "从对话打开侧边栏并将焦点移入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Open sidebar",
+          "short": "Sidebar",
+          "note": "Open the sidebar and move focus into it"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "返回对话或关闭侧边栏",
+      "note": "焦点移回对话；再按一次关闭侧边栏",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "返回对话"
+        },
+        "en": {
+          "action": "Focus conversation",
+          "short": "Focus Back",
+          "note": "Return focus to conversation; press again to close sidebar"
         }
       }
     }
@@ -61,11 +782,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Copilot CLI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Copilot CLI docs.",
+    "sourceNote": "依据 GitHub 官方文档 https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference 的 Global/Navigation/Timeline/Sidebar 快捷键表核对；原 Ctrl+C 属真实默认键位，已按官方描述修订并补齐至 40 条。",
+    "sourceNoteEn": "Verified against the official GitHub Copilot CLI command reference (Global, Navigation, Timeline, Sidebar shortcut tables); the original Ctrl+C binding is genuine and was corrected, expanded to 40 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

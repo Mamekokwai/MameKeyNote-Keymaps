@@ -19,7 +19,7 @@
       ],
       "code": "KeyC",
       "action": "中断",
-      "note": "中断生成",
+      "note": "中断生成或清除当前输入",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -28,7 +28,650 @@
         "en": {
           "action": "Interrupt",
           "short": "Stop",
-          "note": "Stop"
+          "note": "Interrupt or clear input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "退出会话",
+      "note": "连按两次退出 Claude Code；输入框有文字时删除光标后字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit session",
+          "short": "Exit",
+          "note": "Exit Claude Code session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "在默认编辑器中打开",
+      "note": "在默认文本编辑器中编辑提示词或自定义回复",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Open in editor",
+          "short": "Open Editor",
+          "note": "Open prompt in default text editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "重绘屏幕",
+      "note": "强制完整重绘终端，保留输入与对话历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw screen",
+          "short": "Redraw",
+          "note": "Force full terminal redraw"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "切换记录查看器",
+      "note": "显示详细工具调用、时间戳与每条回复所用模型",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "记录视图"
+        },
+        "en": {
+          "action": "Toggle transcript viewer",
+          "short": "Transcript",
+          "note": "Toggle transcript viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反向搜索历史",
+      "note": "交互式搜索此前的命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "反查历史"
+        },
+        "en": {
+          "action": "Reverse search history",
+          "short": "Reverse Search",
+          "note": "Reverse search command history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴剪贴板图片",
+      "note": "Windows/WSL 下从剪贴板插入图片；macOS/iTerm2 用 Cmd+V 或 Ctrl+V",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘图"
+        },
+        "en": {
+          "action": "Paste image",
+          "short": "Paste Image",
+          "note": "Paste image from clipboard on Windows/WSL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "后台运行任务",
+      "note": "将 Bash 命令与子代理转入后台；tmux 用户需按两次",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "后台运行"
+        },
+        "en": {
+          "action": "Background tasks",
+          "short": "Background",
+          "note": "Background running Bash commands and agents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换任务清单",
+      "note": "在状态区显示或隐藏 Claude 的待办任务清单",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "任务清单"
+        },
+        "en": {
+          "action": "Toggle task checklist",
+          "short": "Task List",
+          "note": "Show or hide Claude's to-do checklist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "暂存或恢复输入",
+      "note": "有文字时暂存并清空输入框，空输入框时再按恢复暂存内容",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "暂存输入"
+        },
+        "en": {
+          "action": "Stash or restore prompt",
+          "short": "Stash Prompt",
+          "note": "Stash current input or restore stashed prompt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "挂起进程",
+      "note": "仅 Unix：挂起 Claude Code 到 shell，运行 fg 恢复",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend Claude Code",
+          "short": "Suspend",
+          "note": "Suspend process to shell on Unix"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "接受补全或添加评论",
+      "note": "接受选中的自动补全建议；在权限提示上打开或关闭评论框",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Accept suggestion",
+          "short": "Accept",
+          "note": "Accept autocomplete or add permission comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上移光标或历史",
+      "note": "在输入框内上移光标，到达首行后浏览上一条命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上条历史"
+        },
+        "en": {
+          "action": "Previous history",
+          "short": "History Up",
+          "note": "Move cursor up or navigate history back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下移光标或历史",
+      "note": "在输入框内下移光标，到达末行后浏览下一条命令历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下条历史"
+        },
+        "en": {
+          "action": "Next history",
+          "short": "History Down",
+          "note": "Move cursor down or navigate history forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "中断或关闭对话框",
+      "note": "停止当前回复或工具调用，或关闭当前对话框；在权限提示上等同于拒绝",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Interrupt or close",
+          "short": "Escape",
+          "note": "Interrupt Claude or close a dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "立即发送排队消息",
+      "note": "立即发送排队消息及草稿；需 Claude Code v2.1.275 及以上",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "发送队列"
+        },
+        "en": {
+          "action": "Send queued messages",
+          "short": "Send Queued",
+          "note": "Send queued messages right away"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "循环权限模式",
+      "note": "在 default、acceptEdits、plan、bypassPermissions、auto 间切换",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "权限模式"
+        },
+        "en": {
+          "action": "Cycle permission modes",
+          "short": "Perm Mode",
+          "note": "Cycle through permission modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "切换模型",
+      "note": "Windows/Linux 下切换模型且不清空当前提示词；macOS 用 Option+P",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "切模型"
+        },
+        "en": {
+          "action": "Switch model",
+          "short": "Switch Model",
+          "note": "Switch models without clearing prompt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "切换扩展思考",
+      "note": "Windows/Linux 下开关扩展思考模式；macOS 用 Option+T",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "扩展思考"
+        },
+        "en": {
+          "action": "Toggle extended thinking",
+          "short": "Think Mode",
+          "note": "Enable or disable extended thinking"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "切换快速模式",
+      "note": "Windows/Linux 下开关快速模式；macOS 用 Option+O",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "快速模式"
+        },
+        "en": {
+          "action": "Toggle fast mode",
+          "short": "Fast Mode",
+          "note": "Enable or disable fast mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "提高努力级别",
+      "note": "提升当前会话的思考/输出努力级别（亦可用 Ctrl+X 再按 =）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "提高努力"
+        },
+        "en": {
+          "action": "Increase effort level",
+          "short": "Higher Effort",
+          "note": "Move to next higher effort level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "降低努力级别",
+      "note": "降低当前会话的思考/输出努力级别（亦可用 Ctrl+X 再按 -）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "降低努力"
+        },
+        "en": {
+          "action": "Decrease effort level",
+          "short": "Lower Effort",
+          "note": "Move to next lower effort level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "将光标移到当前逻辑行开头",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "移至行首"
+        },
+        "en": {
+          "action": "Start of line",
+          "short": "Line Start",
+          "note": "Move cursor to start of current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "移至行尾",
+      "note": "将光标移到当前逻辑行末尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "移至行尾"
+        },
+        "en": {
+          "action": "End of line",
+          "short": "Line End",
+          "note": "Move cursor to end of current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删至行尾",
+      "note": "删除光标至行尾并存入可粘贴缓存",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete to end of line",
+          "short": "Kill End",
+          "note": "Delete to end of line and save for pasting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "删至行首",
+      "note": "删除光标至行首并存入可粘贴缓存，可重复跨行删除",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删至行首"
+        },
+        "en": {
+          "action": "Delete to line start",
+          "short": "Kill Start",
+          "note": "Delete from cursor to line start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删至前一空白",
+      "note": "一次删除至上一个空白，可整段删除路径或 --flag=value",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删前空白"
+        },
+        "en": {
+          "action": "Delete back to whitespace",
+          "short": "Kill Back",
+          "note": "Delete back to previous whitespace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "粘贴删除文本",
+      "note": "粘贴最近由行/词删除快捷键删去的文本",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴删除"
+        },
+        "en": {
+          "action": "Paste deleted text",
+          "short": "Paste Killed",
+          "note": "Paste last deleted text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "循环粘贴历史",
+      "note": "在 Ctrl+Y 粘贴后循环更早的删除文本；macOS 需将 Option 设为 Meta",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "循环粘贴"
+        },
+        "en": {
+          "action": "Cycle paste history",
+          "short": "Cycle Paste",
+          "note": "Cycle through previously deleted text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "后退一个单词",
+      "note": "按单词向后移动光标；macOS 需将 Option 设为 Meta",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左移一词"
+        },
+        "en": {
+          "action": "Back one word",
+          "short": "Word Left",
+          "note": "Move cursor back one word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "前进一个单词",
+      "note": "按单词向前移动光标至词尾；macOS 需将 Option 设为 Meta",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右移一词"
+        },
+        "en": {
+          "action": "Forward one word",
+          "short": "Word Right",
+          "note": "Move cursor forward one word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "删至词尾",
+      "note": "删除光标至当前词尾并存入可粘贴缓存；macOS 需将 Option 设为 Meta",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删至词尾"
+        },
+        "en": {
+          "action": "Delete to end of word",
+          "short": "Kill Word",
+          "note": "Delete to end of word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "撤销上次输入编辑",
+      "note": "即 Ctrl+_ 或 Ctrl+Shift+-，恢复上一输入文本与光标位置",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "撤销输入"
+        },
+        "en": {
+          "action": "Undo last input edit",
+          "short": "Undo Edit",
+          "note": "Undo last input edit (Ctrl+_)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "插入多行换行",
+      "note": "控制序列换行，无需额外配置即可在任意终端输入多行",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Insert newline",
+          "short": "Newline",
+          "note": "Insert newline in any terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "多行输入换行",
+      "note": "原生支持 iTerm2、WezTerm、Ghostty、Kitty、Warp、Windows Terminal 1.25+",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Multiline newline",
+          "short": "Newline",
+          "note": "Insert newline with Shift+Enter"
         }
       }
     }
@@ -61,11 +704,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Claude Code 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Claude Code docs.",
+    "sourceNote": "依据 Claude Code 官方文档 https://docs.anthropic.com/en/docs/claude-code/interactive-mode 默认快捷键表逐条核对；原有 Ctrl+C 中断属真实默认，非模板条目，予以保留并补齐核心单键默认键位。",
+    "sourceNoteEn": "Verified against official Claude Code Docs interactive-mode keyboard shortcuts; original Ctrl+C interrupt is a genuine default and retained, core single-key defaults added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

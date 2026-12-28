@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图与帮助": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图与帮助": {
+      "zh": "视图与帮助",
+      "en": "View & Help"
     }
   },
   "bindings": [
@@ -17,18 +27,603 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "code": "KeyZ",
+      "action": "撤销上一步操作",
+      "note": "官方文档 General：Ctrl+Z Undo action",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "撤销"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做上一步操作",
+      "note": "官方文档 General：Ctrl+Y Redo action",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做上一步操作",
+      "note": "官方文档 General：Ctrl+Shift+Z Redo action",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印当前表视图或展开记录",
+      "note": "官方文档 General：Ctrl+P Print the current table view or current expanded record",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print current view or expanded record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "打开当前 Base 的数据表切换器",
+      "note": "官方文档 General：Ctrl+J Opens the table switcher in the current base",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换表"
+        },
+        "en": {
+          "action": "Table Switcher",
+          "short": "Table Switcher",
+          "note": "Open table switcher in current base"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开快速切换库（Base 搜索跳转）",
+      "note": "官方文档 General：Ctrl+K Opens the quick base switcher；剔除原模板误标的「命令面板」",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换库"
+        },
+        "en": {
+          "action": "Quick Base Switcher",
+          "short": "Quick Switcher",
+          "note": "Open quick base switcher"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "打开当前表的视图切换器",
+      "note": "官方文档 General：Ctrl+Shift+K Opens the view switcher in the current base",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换视图"
+        },
+        "en": {
+          "action": "View Switcher",
+          "short": "View Switcher",
+          "note": "Open view switcher in current base"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "打开查找栏",
+      "note": "官方文档 General：Ctrl+F Opens find bar，Esc 关闭",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Bar",
+          "short": "Find",
+          "note": "Open find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打开查找栏",
+      "note": "官方文档 General：Ctrl+G Opens find bar，Esc 关闭",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Bar",
+          "short": "Find",
+          "note": "Open find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "将选中日期字段设为当前时间",
+      "note": "官方文档 General：Ctrl+; Sets the selected date/datetime field to now",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "当前时间"
+        },
+        "en": {
+          "action": "Insert Now",
+          "short": "Now",
+          "note": "Set date/datetime field to now"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制单元格或单元格区域",
+      "note": "官方文档 Grid view：Ctrl+C Copy a cell or range of cells",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy a cell or range of cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切单元格或单元格区域",
+      "note": "官方文档 Grid view：Ctrl+X Cut a cell or range of cells",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut a cell or range of cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴单元格内容",
+      "note": "官方文档 Grid view：Ctrl+V Paste a cell",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste a cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "跳至表格上缘",
+      "note": "官方文档 Grid view：Ctrl+↑ Jump to the edge of the table",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至上缘"
+        },
+        "en": {
+          "action": "Jump Up",
+          "short": "Edge Up",
+          "note": "Jump to top edge of table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "跳至表格下缘",
+      "note": "官方文档 Grid view：Ctrl+↓ Jump to the edge of the table",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至下缘"
+        },
+        "en": {
+          "action": "Jump Down",
+          "short": "Edge Down",
+          "note": "Jump to bottom edge of table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳至表格左缘",
+      "note": "官方文档 Grid view：Ctrl+← Jump to the edge of the table",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至左缘"
+        },
+        "en": {
+          "action": "Jump Left",
+          "short": "Edge Left",
+          "note": "Jump to left edge of table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "跳至表格右缘",
+      "note": "官方文档 Grid view：Ctrl+→ Jump to the edge of the table",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳至右缘"
+        },
+        "en": {
+          "action": "Jump Right",
+          "short": "Edge Right",
+          "note": "Jump to right edge of table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "在选中单元格下方插入记录",
+      "note": "官方文档 Grid view：Shift+Enter Insert a record below the selected cell",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "插入记录"
+        },
+        "en": {
+          "action": "Insert Row",
+          "short": "Insert Row",
+          "note": "Insert a record below selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "在未排序网格末尾插入记录",
+      "note": "官方文档 Grid view：Ctrl+Shift+Enter Insert a record at the end of an unsorted/ungrouped grid view",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末尾插入"
+        },
+        "en": {
+          "action": "Append Row",
+          "short": "Append Row",
+          "note": "Insert record at end of grid view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "在相似元素间向后移动焦点",
+      "note": "官方文档 General：Tab Move forth between similar elements",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一元素"
+        },
+        "en": {
+          "action": "Next Element",
+          "short": "Next Item",
+          "note": "Move forward between similar elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "在相似元素间向前移动焦点",
+      "note": "官方文档 General：Shift+Tab Move back between similar elements",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一元素"
+        },
+        "en": {
+          "action": "Previous Element",
+          "short": "Prev Item",
+          "note": "Move back between similar elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "打开当前视图筛选菜单",
+      "note": "官方文档 General：Ctrl+Shift+F Opens the filter menu in the current view",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Filter Menu",
+          "short": "Filter",
+          "note": "Open filter menu in current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "打开当前视图分组菜单",
+      "note": "官方文档 General：Ctrl+Shift+D Opens the grouped records menu in the current view",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group Menu",
+          "short": "Group",
+          "note": "Open grouped records menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "打开当前视图排序菜单",
+      "note": "官方文档 General：Ctrl+Shift+S Opens the sort menu in the current view",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort Menu",
+          "short": "Sort",
+          "note": "Open sort menu in current view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑选中单元格",
+      "note": "官方文档 Grid view：Enter Edit the selected cell",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑单元格"
+        },
+        "en": {
+          "action": "Edit Cell",
+          "short": "Edit Cell",
+          "note": "Edit the selected cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑选中单元格",
+      "note": "官方文档 Grid view：F2 Edit the selected cell",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑单元格"
+        },
+        "en": {
+          "action": "Edit Cell",
+          "short": "Edit Cell",
+          "note": "Edit the selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "显示官方快捷键帮助总表",
+      "note": "官方文档说明：Ctrl+/ 打开完整快捷键列表；Accessibility in Airtable 亦载明",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Shortcuts Guide",
+          "short": "Shortcuts",
+          "note": "Open keyboard shortcuts list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "展开当前记录详情",
+      "note": "官方文档 Grid view：Space Expand the active record（Esc 返回表格）",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "展开记录"
+        },
+        "en": {
+          "action": "Expand Record",
+          "short": "Expand Rec",
+          "note": "Expand the active record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "展开当前单元格编辑器",
+      "note": "官方文档 Grid view：Shift+Space Expand the active cell",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "展开单元格"
+        },
+        "en": {
+          "action": "Expand Cell",
+          "short": "Expand Cell",
+          "note": "Expand the active cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭展开记录或查找栏",
+      "note": "官方文档：Esc Close an expanded record / close find bar",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close expanded record or find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "PageUp",
+      "action": "向左滚动一屏",
+      "note": "官方文档 Grid view：Alt+PgUp Scrolls one screen left",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "左翻一屏"
+        },
+        "en": {
+          "action": "Scroll Left",
+          "short": "Scroll Left",
+          "note": "Scroll one screen left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "PageDown",
+      "action": "向右滚动一屏",
+      "note": "官方文档 Grid view：Alt+PgDn Scrolls one screen right",
+      "category": "视图与帮助",
+      "i18n": {
+        "zh": {
+          "short": "右翻一屏"
+        },
+        "en": {
+          "action": "Scroll Right",
+          "short": "Scroll Right",
+          "note": "Scroll one screen right"
         }
       }
     }
@@ -59,16 +654,37 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyP",
+      "Ctrl::KeyJ",
+      "Ctrl::KeyK",
+      "Ctrl+Shift::KeyK",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl::Semicolon",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::ArrowLeft",
+      "Ctrl::ArrowRight",
+      "Ctrl+Shift::Enter",
+      "Ctrl+Shift::KeyF",
+      "Ctrl+Shift::KeyD",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::Slash"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Airtable Auto 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Airtable Auto docs.",
+    "sourceNote": "Airtable 自动化为 Airtable 内建功能，无独立快捷键表；剔除模板误标「Ctrl+K 命令面板」，改按官方帮助中心 https://support.airtable.com/docs/airtable-keyboard-shortcuts 与 https://support.airtable.com/docs/accessibility-in-airtable 核实的 Windows 默认键位补全。",
+    "sourceNoteEn": "Airtable Automations is built into Airtable with no separate shortcut list; removed the template 'Ctrl+K Command' entry and compiled verified Windows defaults from https://support.airtable.com/docs/airtable-keyboard-shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

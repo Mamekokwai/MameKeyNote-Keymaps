@@ -15,20 +15,77 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Alt"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "code": "KeyE",
+      "action": "打开插入模板面板",
+      "note": "打开插入模板选择面板（非 macOS）",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "插入模板"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Insert Template",
+          "short": "Insert",
+          "note": "Open insert template modal (non-macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "替换当前文件模板",
+      "note": "替换活动文件中的模板命令（非 macOS）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换模板"
+        },
+        "en": {
+          "action": "Replace Templates",
+          "short": "Replace",
+          "note": "Replace templates in active file (non-macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Tab",
+      "action": "跳转到下一光标位置",
+      "note": "跳转到 tp.file.cursor 指定的下一光标位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跳转光标"
+        },
+        "en": {
+          "action": "Jump Cursor",
+          "short": "Jump",
+          "note": "Jump to next cursor location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "从模板新建笔记",
+      "note": "选择模板并创建新笔记（非 macOS）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建笔记"
+        },
+        "en": {
+          "action": "Create Note",
+          "short": "Create",
+          "note": "Create new note from template (non-macOS)"
         }
       }
     }
@@ -58,17 +115,14 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Templater 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Templater docs.",
+    "sourceNote": "核验官方源码 https://raw.githubusercontent.com/SilentVoid13/Templater/2.2.4/src/handlers/CommandHandler.ts 及本机已装 Templater main.js，确认 4 条默认键位 Alt+E/R/Tab/N；原 Ctrl+Z 撤销属通用凑数条目已剔除。官方 settings.html 说明模板快捷键由用户自行绑定，master 已移除硬编码默认键位。",
+    "sourceNoteEn": "Verified against official Templater 2.2.4 CommandHandler.ts (github.com/SilentVoid13/Templater) and installed main.js: 4 default hotkeys Alt+E/R/Tab/N. Removed placeholder Ctrl+Z; current master makes template hotkeys user-configured.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

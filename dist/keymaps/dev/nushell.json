@@ -19,7 +19,7 @@
       ],
       "code": "KeyL",
       "action": "清屏",
-      "note": "清空终端",
+      "note": "清空屏幕并保留当前输入",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -28,7 +28,796 @@
         "en": {
           "action": "Clear",
           "short": "Clear",
-          "note": "Clear"
+          "note": "Clear screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "补全菜单",
+      "note": "打开补全菜单、选择下一项或补全",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Completion",
+          "short": "Complete",
+          "note": "Open completion menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一补全项",
+      "note": "在补全菜单中选择上一项",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上项"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev Item",
+          "note": "Select previous menu item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "IDE 补全菜单",
+      "note": "打开 IDE 风格补全菜单或选择下一项",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "IDE补全"
+        },
+        "en": {
+          "action": "IDE completion",
+          "short": "IDE Menu",
+          "note": "Open IDE-style completion menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "历史菜单",
+      "note": "打开历史菜单（Nushell 覆盖 Reedline 默认搜索）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "历史"
+        },
+        "en": {
+          "action": "History menu",
+          "short": "History",
+          "note": "Open history menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "搜索历史",
+      "note": "开始增量反向历史搜索",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "搜历史"
+        },
+        "en": {
+          "action": "Search history",
+          "short": "Search",
+          "note": "Incremental reverse history search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "菜单下一页",
+      "note": "显示打开菜单的下一页",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Next menu page",
+          "short": "Next Page",
+          "note": "Show next page of menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "菜单上一页，否则撤销",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Previous menu page or undo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助菜单",
+      "note": "打开帮助菜单",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help menu",
+          "short": "Help",
+          "note": "Open help menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭菜单",
+      "note": "关闭打开的菜单并清除选区；Vi/Helix 插入模式下切到普通模式",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Escape",
+          "short": "Escape",
+          "note": "Close menu and clear selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "取消输入",
+      "note": "取消当前输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel input",
+          "short": "Cancel",
+          "note": "Cancel current input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除或退出",
+      "note": "删除光标下字符；空行时退出 Nushell",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删/退"
+        },
+        "en": {
+          "action": "Delete or exit",
+          "short": "Del/Exit",
+          "note": "Delete char or exit on empty line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "外部编辑",
+      "note": "在 buffer_editor 中打开当前输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Open in editor",
+          "short": "Edit",
+          "note": "Open input in buffer editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "执行命令",
+      "note": "运行输入，不完整时插入换行",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "执行"
+        },
+        "en": {
+          "action": "Run input",
+          "short": "Run",
+          "note": "Run input or insert newline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入换行",
+      "note": "插入换行而不执行输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Insert newline",
+          "short": "Newline",
+          "note": "Insert newline without running"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除左侧字符",
+      "note": "删除光标左侧字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Delete left",
+          "short": "Bksp",
+          "note": "Delete character to the left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除右侧字符",
+      "note": "删除光标下字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete right",
+          "short": "Delete",
+          "note": "Delete character under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除左侧单词",
+      "note": "删除光标左侧单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删词"
+        },
+        "en": {
+          "action": "Delete word left",
+          "short": "Del Word",
+          "note": "Delete word to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "剪切左侧单词",
+      "note": "剪切光标左侧单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "剪词"
+        },
+        "en": {
+          "action": "Cut word left",
+          "short": "Cut Word",
+          "note": "Cut word to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "剪切至行首",
+      "note": "剪切行首到光标的内容",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "剪行首"
+        },
+        "en": {
+          "action": "Cut to line start",
+          "short": "Cut Start",
+          "note": "Cut from line start to cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "剪切至行尾",
+      "note": "剪切光标到行尾的内容",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "剪行尾"
+        },
+        "en": {
+          "action": "Cut to line end",
+          "short": "Cut End",
+          "note": "Cut to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "粘贴剪切板",
+      "note": "在光标前粘贴剪切缓冲区",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste cut buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "取消菜单或重做",
+      "note": "取消打开的菜单，否则重做",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Cancel menu or redo",
+          "short": "Redo",
+          "note": "Cancel menu or redo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "行首",
+      "note": "移动到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line start",
+          "short": "Line Start",
+          "note": "Move to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行尾",
+      "note": "接受历史提示，否则移动到行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line end",
+          "short": "Line End",
+          "note": "Accept hint or move to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上条历史",
+      "note": "菜单上移，否则上移一行并回溯历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上历史"
+        },
+        "en": {
+          "action": "Previous history",
+          "short": "Hist Up",
+          "note": "Move up or previous history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下条历史",
+      "note": "菜单下移，否则下移一行并前进历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下历史"
+        },
+        "en": {
+          "action": "Next history",
+          "short": "Hist Down",
+          "note": "Move down or next history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "左移字符",
+      "note": "菜单左移，否则左移一个字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move left",
+          "short": "Left",
+          "note": "Move one character left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "右移字符",
+      "note": "接受历史提示，否则右移一个字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move right",
+          "short": "Right",
+          "note": "Accept hint or move right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "左移单词",
+      "note": "左移一个单词（Emacs 模式）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左词"
+        },
+        "en": {
+          "action": "Word left",
+          "short": "Word Left",
+          "note": "Move one word left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "右移单词",
+      "note": "接受一词历史提示，否则右移一个单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右词"
+        },
+        "en": {
+          "action": "Word right",
+          "short": "Word Right",
+          "note": "Move one word right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "剪切右侧单词",
+      "note": "剪切光标右侧单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "剪右词"
+        },
+        "en": {
+          "action": "Cut word right",
+          "short": "Cut Right",
+          "note": "Cut word to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "单词大写",
+      "note": "将光标下单词转为大写",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "大写"
+        },
+        "en": {
+          "action": "Uppercase word",
+          "short": "Uppercase",
+          "note": "Uppercase word under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "单词小写",
+      "note": "将光标下单词转为小写",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "小写"
+        },
+        "en": {
+          "action": "Lowercase word",
+          "short": "Lowercase",
+          "note": "Lowercase word under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "菜单上移，否则上移或回溯历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上"
+        },
+        "en": {
+          "action": "Up",
+          "short": "Up",
+          "note": "Move up or previous history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "菜单下移，否则下移或前进历史",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下"
+        },
+        "en": {
+          "action": "Down",
+          "short": "Down",
+          "note": "Move down or next history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移",
+      "note": "菜单左移，否则左移一个字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左"
+        },
+        "en": {
+          "action": "Left",
+          "short": "Left",
+          "note": "Move left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移",
+      "note": "接受历史提示，否则右移一个字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右"
+        },
+        "en": {
+          "action": "Right",
+          "short": "Right",
+          "note": "Accept hint or move right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "移动到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line start",
+          "short": "Home",
+          "note": "Move to start of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "接受历史提示，否则移动到行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line end",
+          "short": "End",
+          "note": "Accept hint or move to line end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "最早历史",
+      "note": "跳到最早的历史记录",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "最早"
+        },
+        "en": {
+          "action": "Oldest history",
+          "short": "Oldest",
+          "note": "Jump to oldest history entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "离开历史",
+      "note": "退出历史记录返回当前输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出历史"
+        },
+        "en": {
+          "action": "Leave history",
+          "short": "Leave Hist",
+          "note": "Leave history for typed line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移单词",
+      "note": "左移一个单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左词"
+        },
+        "en": {
+          "action": "Word left",
+          "short": "Word Left",
+          "note": "Move one word left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "右移单词",
+      "note": "接受一词历史提示，否则右移一个单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右词"
+        },
+        "en": {
+          "action": "Word right",
+          "short": "Word Right",
+          "note": "Accept hint word or move right"
         }
       }
     }
@@ -61,11 +850,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Nushell 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Nushell docs.",
+    "sourceNote": "依据官方文档 https://www.nushell.sh/book/line_editor.html 的 Reedline/Emacs 默认键位表逐条核对；原有 Ctrl+L 清屏属真实默认，保留并按默认模式补齐核心键位。",
+    "sourceNoteEn": "Verified against official Nushell line editor docs (https://www.nushell.sh/book/line_editor.html); Ctrl+L clear-screen confirmed and core Emacs-mode defaults added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

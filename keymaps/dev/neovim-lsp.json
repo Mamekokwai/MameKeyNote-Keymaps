@@ -15,18 +15,287 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "操作",
-      "note": "代码动作",
+      "code": "KeyA",
+      "action": "代码动作 (gra)",
+      "note": "普通/可视模式依次按 g r a，调用 vim.lsp.buf.code_action()",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "操作"
+          "short": "代码动作"
         },
         "en": {
-          "action": "Code Action",
+          "action": "Code Action (gra)",
           "short": "Action",
-          "note": "Action"
+          "note": "Normal/Visual: g r a -> vim.lsp.buf.code_action()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "实现跳转 (gri)",
+      "note": "普通模式依次按 g r i，调用 vim.lsp.buf.implementation()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "实现跳转"
+        },
+        "en": {
+          "action": "Go to Implementation (gri)",
+          "short": "Impl",
+          "note": "Normal: g r i -> vim.lsp.buf.implementation()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "重命名 (grn)",
+      "note": "普通模式依次按 g r n，调用 vim.lsp.buf.rename()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Symbol (grn)",
+          "short": "Rename",
+          "note": "Normal: g r n -> vim.lsp.buf.rename()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "引用列表 (grr)",
+      "note": "普通模式依次按 g r r，调用 vim.lsp.buf.references()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "引用列表"
+        },
+        "en": {
+          "action": "Find References (grr)",
+          "short": "Refs",
+          "note": "Normal: g r r -> vim.lsp.buf.references()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "类型定义 (grt)",
+      "note": "普通模式依次按 g r t，调用 vim.lsp.buf.type_definition()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "类型定义"
+        },
+        "en": {
+          "action": "Go to Type Definition (grt)",
+          "short": "TypeDef",
+          "note": "Normal: g r t -> vim.lsp.buf.type_definition()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "运行代码透镜 (grx)",
+      "note": "普通模式依次按 g r x，调用 vim.lsp.codelens.run()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "运行透镜"
+        },
+        "en": {
+          "action": "Run Code Lens (grx)",
+          "short": "CodeLens",
+          "note": "Normal: g r x -> vim.lsp.codelens.run()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "文档符号 (gO)",
+      "note": "普通模式按 g O，调用 vim.lsp.buf.document_symbol()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "文档符号"
+        },
+        "en": {
+          "action": "Document Symbols (gO)",
+          "short": "Symbols",
+          "note": "Normal: g O -> vim.lsp.buf.document_symbol()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "签名帮助 (Ctrl-S)",
+      "note": "插入模式按 Ctrl-S，调用 vim.lsp.buf.signature_help()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "签名帮助"
+        },
+        "en": {
+          "action": "Signature Help (Ctrl-S)",
+          "short": "Signature",
+          "note": "Insert: Ctrl-S -> vim.lsp.buf.signature_help()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "悬停文档 (K)",
+      "note": "LSP 附加后缓冲区局部映射 K 到 vim.lsp.buf.hover()，未自定义 keywordprg 或 K 映射时生效",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "悬停文档"
+        },
+        "en": {
+          "action": "Hover Documentation (K)",
+          "short": "Hover",
+          "note": "Buffer-local K -> vim.lsp.buf.hover() on LSP attach"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "格式化 (gq)",
+      "note": "formatexpr 设为 vim.lsp.formatexpr() 后，普通模式 gq 格式化行或选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Format Lines (gq)",
+          "short": "Format",
+          "note": "gq uses vim.lsp.formatexpr() when LSP attaches"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "跳转到定义 (Ctrl-])",
+      "note": "tagfunc 设为 vim.lsp.tagfunc() 后，普通模式 Ctrl-] 跳到符号定义",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跳定义"
+        },
+        "en": {
+          "action": "Go to Definition (Ctrl-])",
+          "short": "Definition",
+          "note": "Ctrl-] uses vim.lsp.tagfunc() via 'tagfunc'"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "分屏跳定义 (Ctrl-W ])",
+      "note": "tagfunc 生效时，先按 Ctrl-W 再按 ] 在新窗口跳转定义",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分屏跳定义"
+        },
+        "en": {
+          "action": "Split Definition (Ctrl-W ])",
+          "short": "Split Def",
+          "note": "Ctrl-W then ] opens definition in a new window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "新标签跳定义 (Ctrl-W })",
+      "note": "tagfunc 生效时，先按 Ctrl-W 再按 } 在新标签页跳转定义",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标签跳定义"
+        },
+        "en": {
+          "action": "Tab Definition (Ctrl-W })",
+          "short": "Tab Def",
+          "note": "Ctrl-W then } opens definition in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "LSP 补全 (Ctrl-X Ctrl-O)",
+      "note": "插入模式先按 Ctrl-X 再按 Ctrl-O，经 omnifunc=vim.lsp.omnifunc() 触发补全，Ctrl-Y 确认",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "LSP 补全"
+        },
+        "en": {
+          "action": "Omni Completion (Ctrl-X Ctrl-O)",
+          "short": "Complete",
+          "note": "Insert: Ctrl-X Ctrl-O via vim.lsp.omnifunc()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "下一处诊断 (]d)",
+      "note": "普通模式按 ] d，跳到当前缓冲区下一处 LSP 诊断",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下个诊断"
+        },
+        "en": {
+          "action": "Next Diagnostic (]d)",
+          "short": "Next Diag",
+          "note": "Normal: ] d jumps to next diagnostic in buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "末处诊断 (]D)",
+      "note": "普通模式按 ] Shift-D，跳到当前缓冲区最后一处 LSP 诊断",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "末个诊断"
+        },
+        "en": {
+          "action": "Last Diagnostic (]D)",
+          "short": "Last Diag",
+          "note": "Normal: ] D jumps to last diagnostic in buffer"
         }
       }
     }
@@ -59,11 +328,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Neovim LSP 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Neovim LSP docs.",
+    "sourceNote": "据官方 runtime/doc/lsp.txt(v0.11.0/master) 与 diagnostic.txt(master) 核验，剔除 Space 模板项；gr*/gO/Ctrl-S/K 等为官方默认，多键序列按末键记录并注明全称。https://raw.githubusercontent.com/neovim/neovim/master/runtime/doc/lsp.txt ; https://raw.githubusercontent.com/neovim/neovim/master/runtime/doc/diagnostic.txt",
+    "sourceNoteEn": "Verified against official Neovim runtime/doc/lsp.txt (v0.11.0/master) and diagnostic.txt (master); removed Space template entry. Key chords are recorded by their final key with full sequence noted.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

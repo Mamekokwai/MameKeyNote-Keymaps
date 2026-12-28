@@ -4,31 +4,484 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "Cascade": "#7c3aed",
+    "Command": "#059669",
+    "补全": "#d97706"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
-      "en": "导航"
+      "en": "Navigation"
+    },
+    "Cascade": {
+      "zh": "Cascade",
+      "en": "Cascade"
+    },
+    "Command": {
+      "zh": "Command",
+      "en": "Command"
+    },
+    "补全": {
+      "zh": "补全",
+      "en": "Autocomplete"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开命令面板，搜索并执行命令与设置（原 Ctrl+K 为误标）",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "命令"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Open command palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "快速打开文件",
+      "note": "快速打开文件；命令面板中可执行 Dev Containers 等命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Quick Open",
+          "short": "Quick Open",
+          "note": "Quick open file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 Windsurf / 首选项设置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open preferences settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "运行构建任务",
+      "note": "使用当前构建任务编译",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "构建"
+        },
+        "en": {
+          "action": "Run Build Task",
+          "short": "Build",
+          "note": "Compile using active build task"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "启动调试",
+      "note": "开始调试会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "调试"
+        },
+        "en": {
+          "action": "Start Debugging",
+          "short": "Debug",
+          "note": "Start debugging"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "打开 Cascade",
+      "note": "打开 Cascade 面板；编辑器或终端选中文本会自动包含；选中内容时按此键发送到 Cascade",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "Cascade"
+        },
+        "en": {
+          "action": "Open Cascade",
+          "short": "Cascade",
+          "note": "Open Cascade panel or send selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "切换 Cascade 模式",
+      "note": "在 Code / Plan / Ask 模式之间切换",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "模式"
+        },
+        "en": {
+          "action": "Switch Mode",
+          "short": "Mode",
+          "note": "Switch Cascade modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "切换对话面板",
+      "note": "打开 Chat 面板并在其与编辑器间切换焦点",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "对话"
+        },
+        "en": {
+          "action": "Toggle Chat",
+          "short": "Chat",
+          "note": "Open chat panel and toggle focus"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "编辑时打开对话",
+      "note": "在编辑器中输入时打开 Chat 面板",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "新对话"
+        },
+        "en": {
+          "action": "Open Chat",
+          "short": "Chat",
+          "note": "Open chat while typing in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "提交/接受生成",
+      "note": "提交 Command 指令或 Chat 问题（强制使用代码库上下文），接受生成的建议",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "提交"
+        },
+        "en": {
+          "action": "Submit / Accept",
+          "short": "Submit",
+          "note": "Submit prompt or accept generation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "拒绝生成",
+      "note": "拒绝 Command 生成的差异建议",
+      "category": "Cascade",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Reject Generation",
+          "short": "Reject",
+          "note": "Reject generated edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "行内 Command",
+      "note": "在编辑器或终端调用 Command，用自然语言生成或编辑代码/CLI 命令",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "指令"
+        },
+        "en": {
+          "action": "Inline Command",
+          "short": "Command",
+          "note": "Invoke inline AI edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "Command 备用入口",
+      "note": "与 Ctrl+I 等效，用于规避快捷键冲突",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "指令"
+        },
+        "en": {
+          "action": "Command Alt",
+          "short": "Command",
+          "note": "Alternate Command trigger"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "Command 备用入口",
+      "note": "与 Ctrl+I 等效，用于规避快捷键冲突",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "指令"
+        },
+        "en": {
+          "action": "Command Alt",
+          "short": "Command",
+          "note": "Alternate Command trigger"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "接受生成",
+      "note": "接受 Command 生成的代码差异",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "接受"
+        },
+        "en": {
+          "action": "Accept Generation",
+          "short": "Accept",
+          "note": "Accept generated diff"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "拒绝生成",
+      "note": "拒绝 Command 生成的代码差异",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Reject Generation",
+          "short": "Reject",
+          "note": "Reject generated diff"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "跟进生成",
+      "note": "在 Command 弹窗中继续追加指令重新生成",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "跟进"
+        },
+        "en": {
+          "action": "Follow Up",
+          "short": "Followup",
+          "note": "Follow up on generation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "智能粘贴",
+      "note": "跨语言转换剪贴板代码并贴合当前项目上下文",
+      "category": "Command",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Smart Paste",
+          "short": "Paste",
+          "note": "Translate clipboard code"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消",
+      "note": "取消补全建议，或关闭 Command 弹窗并撤销其打开期间的代码改动",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel suggestion or Command popup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "接受建议",
+      "note": "接受 Windsurf Tab 行内建议（含 Tab to Jump / Tab to Import）",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "接受"
+        },
+        "en": {
+          "action": "Accept Suggestion",
+          "short": "Accept",
+          "note": "Accept inline suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "按词接受建议",
+      "note": "逐词接受补全建议",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "下一词"
+        },
+        "en": {
+          "action": "Accept Next Word",
+          "short": "Next Word",
+          "note": "Accept suggestion word-by-word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "下一条建议",
+      "note": "切换至下一条自动补全建议",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "下一条"
+        },
+        "en": {
+          "action": "Next Suggestion",
+          "short": "Next",
+          "note": "Show next suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "上一条建议",
+      "note": "切换至上一条自动补全建议",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "上一条"
+        },
+        "en": {
+          "action": "Previous Suggestion",
+          "short": "Prev",
+          "note": "Show previous suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backslash",
+      "action": "触发建议",
+      "note": "手动触发自动补全建议",
+      "category": "补全",
+      "i18n": {
+        "zh": {
+          "short": "触发"
+        },
+        "en": {
+          "action": "Trigger Suggestion",
+          "short": "Trigger",
+          "note": "Trigger suggestion"
         }
       }
     }
@@ -59,16 +512,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::KeyL"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Windsurf AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Windsurf AI docs.",
+    "sourceNote": "核对官方文档 https://docs.windsurf.com/zh/windsurf/cascade/cascade 与 https://docs.windsurf.com/zh/command/plugins-overview 等页（Cascade/Command/Chat/Tab/自动补全/入门）：剔除原 Ctrl+K「命令面板」模板误标（实为 Ctrl+Shift+P），按 Windows(Ctrl) 补齐 24 条官方默认键位。",
+    "sourceNoteEn": "Verified against official docs https://docs.windsurf.com/zh/windsurf/cascade/cascade and https://docs.windsurf.com/zh/command/plugins-overview; removed mislabeled Ctrl+K Command Palette entry (actually Ctrl+Shift+P) and added 24 official Windows (Ctrl) defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

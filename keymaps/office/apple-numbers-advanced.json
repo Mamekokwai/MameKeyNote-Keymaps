@@ -16,17 +16,791 @@
     {
       "mods": [],
       "code": "Equal",
-      "action": "公式",
-      "note": "输入公式",
+      "action": "打开空的公式编辑器",
+      "note": "在选中单元格直接输入等号 (=) 打开空的公式编辑器",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "公式"
         },
         "en": {
-          "action": "Formula",
+          "action": "Open Empty Formula Editor",
           "short": "Formula",
-          "note": "Formula"
+          "note": "Type = to open an empty formula editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "打开含所选内容的公式编辑器",
+      "note": "Control+= 打开带有所选单元格内容的公式编辑器；在公式编辑器中可将公式转换为文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "公式内容"
+        },
+        "en": {
+          "action": "Open Formula Editor with Selection",
+          "short": "Formula Ctl",
+          "note": "Open formula editor with selection or convert formula to text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyE",
+      "action": "插入方程",
+      "note": "Option+Command+E 在表格中插入方程",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入方程"
+        },
+        "en": {
+          "action": "Insert Equation",
+          "short": "Equation",
+          "note": "Insert an equation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "在上方添加行",
+      "note": "Option+↑ 在选定单元格上方添加行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上方加行"
+        },
+        "en": {
+          "action": "Add Row Above",
+          "short": "Row Above",
+          "note": "Add a row above selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "在下方添加行",
+      "note": "Option+↓ 在选定单元格下方添加行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下方加行"
+        },
+        "en": {
+          "action": "Add Row Below",
+          "short": "Row Below",
+          "note": "Add a row below selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "在左侧添加列",
+      "note": "Option+← 在选定单元格左侧添加列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左侧加列"
+        },
+        "en": {
+          "action": "Add Column Before",
+          "short": "Col Left",
+          "note": "Add a column to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "在右侧添加列",
+      "note": "Option+→ 在选定单元格右侧添加列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右侧加列"
+        },
+        "en": {
+          "action": "Add Column After",
+          "short": "Col Right",
+          "note": "Add a column to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Backspace",
+      "action": "删除所选行",
+      "note": "Option+Command+Delete 删除所选行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Selected Rows",
+          "short": "Del Rows",
+          "note": "Delete selected rows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "Backspace",
+      "action": "删除所选列",
+      "note": "Control+Command+Delete 删除所选列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除列"
+        },
+        "en": {
+          "action": "Delete Selected Columns",
+          "short": "Del Cols",
+          "note": "Delete selected columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "选择与所选内容交叉的所有行",
+      "note": "Option+Command+Return 选择与当前所选内容交叉的所有行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选整行"
+        },
+        "en": {
+          "action": "Select Intersecting Rows",
+          "short": "Sel Rows",
+          "note": "Select all rows intersecting the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "选择与所选内容交叉的所有列",
+      "note": "Control+Command+Return 选择与当前所选内容交叉的所有列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选整列"
+        },
+        "en": {
+          "action": "Select Intersecting Columns",
+          "short": "Sel Cols",
+          "note": "Select all columns intersecting the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "选择表格或停止编辑单元格",
+      "note": "Command+Return 从单元格选择中选择表格，或停止编辑单元格并选择单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选表格"
+        },
+        "en": {
+          "action": "Select Table or Stop Editing",
+          "short": "Sel Table",
+          "note": "Select table from cell selection or stop cell editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "编辑单元格",
+      "note": "Option+Return 编辑所选单元格，或在所选表格中选择第一个单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑格"
+        },
+        "en": {
+          "action": "Edit Cell",
+          "short": "Edit Cell",
+          "note": "Edit selected cell or select first cell in table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝单元格样式",
+      "note": "Option+Command+C 拷贝所选单元格样式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拷贝样式"
+        },
+        "en": {
+          "action": "Copy Cell Style",
+          "short": "Copy Sty",
+          "note": "Copy style of selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴单元格样式",
+      "note": "Option+Command+V 粘贴已拷贝的单元格样式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴样式"
+        },
+        "en": {
+          "action": "Paste Cell Style",
+          "short": "Paste Sty",
+          "note": "Paste copied cell style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴并保留目标样式",
+      "note": "Option+Shift+Command+V 粘贴内容并保留目标单元格的样式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "匹配粘贴"
+        },
+        "en": {
+          "action": "Paste and Keep Destination Style",
+          "short": "Keep Sty",
+          "note": "Paste while keeping destination cell style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴公式结果",
+      "note": "Shift+Command+V 仅粘贴公式计算后的结果值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴结果"
+        },
+        "en": {
+          "action": "Paste Formula Results",
+          "short": "Paste Val",
+          "note": "Paste calculated results without formulas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyU",
+      "action": "自动对齐单元格内容",
+      "note": "Option+Command+U 自动对齐所选单元格内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动对齐"
+        },
+        "en": {
+          "action": "Auto-Align Cell Contents",
+          "short": "Auto Align",
+          "note": "Automatically align cell contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Tab",
+      "action": "编辑时插入制表符",
+      "note": "Option+Tab 在编辑文本或公式时插入制表符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入制表"
+        },
+        "en": {
+          "action": "Insert Tab While Editing",
+          "short": "Insert Tab",
+          "note": "Insert a tab while editing text or a formula"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "单元格内插入换行符",
+      "note": "Shift+Option+Return 在单元格内编辑文本时插入换行符（软回车）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格内换行"
+        },
+        "en": {
+          "action": "Insert Line Break in Cell",
+          "short": "Line Break",
+          "note": "Insert soft line break inside cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "启用或停用过滤",
+      "note": "Option+Command+F 启用或停用表格过滤",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "过滤开关"
+        },
+        "en": {
+          "action": "Toggle Filter",
+          "short": "Filter",
+          "note": "Turn table filtering on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "应用排序规则",
+      "note": "Shift+Command+R 对所选表格应用排序规则",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用排序"
+        },
+        "en": {
+          "action": "Apply Sort Rules",
+          "short": "Sort",
+          "note": "Apply sort rules to the table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit8",
+      "action": "折叠所选类别组",
+      "note": "Command+8 折叠所选类别组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "折叠组"
+        },
+        "en": {
+          "action": "Collapse Category Group",
+          "short": "Collapse",
+          "note": "Collapse selected category group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit9",
+      "action": "展开所选类别组",
+      "note": "Command+9 展开所选类别组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "展开组"
+        },
+        "en": {
+          "action": "Expand Category Group",
+          "short": "Expand",
+          "note": "Expand selected category group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "选择行首填充单元格",
+      "note": "Option+Command+← 选择当前行中的第一个填充单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首格"
+        },
+        "en": {
+          "action": "First Filled Cell in Row",
+          "short": "Row First",
+          "note": "Select first filled cell in current row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "选择行尾填充单元格",
+      "note": "Option+Command+→ 选择当前行中的最后一个填充单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾格"
+        },
+        "en": {
+          "action": "Last Filled Cell in Row",
+          "short": "Row Last",
+          "note": "Select last filled cell in current row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "选择列首填充单元格",
+      "note": "Option+Command+↑ 选择当前列中的第一个填充单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "列首格"
+        },
+        "en": {
+          "action": "First Filled Cell in Column",
+          "short": "Col First",
+          "note": "Select first filled cell in current column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "选择列尾填充单元格",
+      "note": "Option+Command+↓ 选择当前列中的最后一个填充单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "列尾格"
+        },
+        "en": {
+          "action": "Last Filled Cell in Column",
+          "short": "Col Last",
+          "note": "Select last filled cell in current column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "合并所选单元格",
+      "note": "Control+Command+M 合并所选单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并格"
+        },
+        "en": {
+          "action": "Merge Selected Cells",
+          "short": "Merge",
+          "note": "Merge selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "取消合并所选单元格",
+      "note": "Control+Shift+Command+M 取消合并所选单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消合并"
+        },
+        "en": {
+          "action": "Unmerge Selected Cells",
+          "short": "Unmerge",
+          "note": "Unmerge selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "添加或移除顶部边框",
+      "note": "Control+Option+Command+↑ 为所选单元格添加或移除顶部边框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上边框"
+        },
+        "en": {
+          "action": "Toggle Top Border",
+          "short": "Top Border",
+          "note": "Add or remove top border"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "添加或移除底部边框",
+      "note": "Control+Option+Command+↓ 为所选单元格添加或移除底部边框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下边框"
+        },
+        "en": {
+          "action": "Toggle Bottom Border",
+          "short": "Bot Border",
+          "note": "Add or remove bottom border"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "添加或移除左侧边框",
+      "note": "Control+Option+Command+← 为所选单元格添加或移除左侧边框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左边框"
+        },
+        "en": {
+          "action": "Toggle Left Border",
+          "short": "Left Border",
+          "note": "Add or remove left border"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "添加或移除右侧边框",
+      "note": "Control+Option+Command+→ 为所选单元格添加或移除右侧边框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右边框"
+        },
+        "en": {
+          "action": "Toggle Right Border",
+          "short": "Right Border",
+          "note": "Add or remove right border"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "打开自动填充模式",
+      "note": "Command+\\ 打开自动填充模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动填充"
+        },
+        "en": {
+          "action": "Open Auto-Fill Mode",
+          "short": "Auto Fill",
+          "note": "Open auto-fill mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "从前面列自动填充",
+      "note": "Control+Command+\\ 从前面列自动填充",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前列填充"
+        },
+        "en": {
+          "action": "Auto-Fill from Preceding Column",
+          "short": "Fill Left",
+          "note": "Auto-fill from preceding column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Backslash",
+      "action": "从上面行自动填充",
+      "note": "Option+Command+\\ 从上面行自动填充",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上行填充"
+        },
+        "en": {
+          "action": "Auto-Fill from Row Above",
+          "short": "Fill Up",
+          "note": "Auto-fill from row above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "编辑图表数据引用",
+      "note": "Shift+Command+D 编辑图表的数据引用范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "图表数据"
+        },
+        "en": {
+          "action": "Edit Chart Data References",
+          "short": "Chart Data",
+          "note": "Edit chart data references"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "单元格引用绝对/相对切换",
+      "note": "Command+K（或 Shift+Command+K）在公式中指定所选单元格引用的绝对与相对属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "引用属性"
+        },
+        "en": {
+          "action": "Set Cell Reference Type",
+          "short": "Ref Mode",
+          "note": "Toggle absolute/relative cell reference in formula"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "首尾引用绝对/相对切换",
+      "note": "Option+Command+K（或 Option+Shift+Command+K）指定所选单元格引用首尾单元格的绝对与相对属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "首尾引用"
+        },
+        "en": {
+          "action": "Set Range Reference Type",
+          "short": "Ref Range",
+          "note": "Toggle absolute/relative for first/last cells of a range"
         }
       }
     }
@@ -57,11 +831,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Numbers 进阶 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Numbers 进阶 docs.",
+    "sourceNote": "核验结论：无独立「Numbers 进阶」应用，进阶功能属 Apple Numbers；原 Equal（输入=打开公式编辑器）确为官方默认键位，已保留。依据 Apple 官方《Mac 上 Numbers 表格的键盘快捷键》https://support.apple.com/zh-cn/guide/numbers/tana45192591/15.4/mac/1.0 补全 40 条进阶默认键位。",
+    "sourceNoteEn": "No standalone 'Numbers Advanced' app; advanced features belong to Apple Numbers. Kept valid Equal (empty formula editor); completed 40 advanced defaults from https://support.apple.com/zh-cn/guide/numbers/tana45192591/15.4/mac/1.0",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

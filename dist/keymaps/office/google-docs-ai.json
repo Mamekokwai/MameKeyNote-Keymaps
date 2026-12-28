@@ -4,12 +4,42 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#db2777",
+    "格式": "#7c3aed",
+    "段落与标题": "#0284c7",
+    "插入与批注": "#0d9488",
+    "导航与查找": "#475569",
+    "文档与视图": "#64748b"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "格式": {
+      "zh": "格式",
+      "en": "Format"
+    },
+    "段落与标题": {
+      "zh": "段落与标题",
+      "en": "Paragraph"
+    },
+    "插入与批注": {
+      "zh": "插入与批注",
+      "en": "Insert"
+    },
+    "导航与查找": {
+      "zh": "导航与查找",
+      "en": "Find"
+    },
+    "文档与视图": {
+      "zh": "文档与视图",
+      "en": "View"
     }
   },
   "bindings": [
@@ -19,7 +49,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "所有更改都会自动保存在云端硬盘中",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +58,846 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Every change is automatically saved in Drive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print the document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的文本或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text or objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的文本或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text or objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴（不带格式）",
+      "note": "仅粘贴纯文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯文本粘贴"
+        },
+        "en": {
+          "action": "Paste without formatting",
+          "short": "Paste plain",
+          "note": "Paste without formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤消",
+      "note": "撤消上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤消"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤消的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重复上次操作",
+      "note": "重复执行的最后一个操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat last action",
+          "short": "Repeat",
+          "note": "Repeat the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中文档全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "Select all",
+          "note": "Select all content in the document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "切换到编辑模式",
+      "note": "从建议或查看模式切换到编辑模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑模式"
+        },
+        "en": {
+          "action": "Switch to editing",
+          "short": "Editing",
+          "note": "Switch to editing mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "切换到建议模式",
+      "note": "切换到建议模式以提出修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "建议模式"
+        },
+        "en": {
+          "action": "Switch to suggesting",
+          "short": "Suggesting",
+          "note": "Switch to suggesting mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "切换到查看模式",
+      "note": "切换到只读查看模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查看模式"
+        },
+        "en": {
+          "action": "Switch to viewing",
+          "short": "Viewing",
+          "note": "Switch to viewing mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "将所选文本设为粗体",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Bold selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将所选文本设为斜体",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Italicize selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为所选文本添加下划线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Underline selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "删除线",
+      "note": "为所选文本添加删除线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Strikethrough selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "上标",
+      "note": "将所选文本设为上标",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "上标"
+        },
+        "en": {
+          "action": "Superscript",
+          "short": "Superscript",
+          "note": "Apply superscript formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "下标",
+      "note": "将所选文本设为下标",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下标"
+        },
+        "en": {
+          "action": "Subscript",
+          "short": "Subscript",
+          "note": "Apply subscript formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "清除文本格式",
+      "note": "移除所选文本的所有格式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "清除格式"
+        },
+        "en": {
+          "action": "Clear text formatting",
+          "short": "Clear format",
+          "note": "Clear formatting from selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "增大字号",
+      "note": "增大所选文本的字号",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase font size",
+          "short": "Larger font",
+          "note": "Increase font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "减小字号",
+      "note": "减小所选文本的字号",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease font size",
+          "short": "Smaller font",
+          "note": "Decrease font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增大段落缩进",
+      "note": "增加当前段落缩进量",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Increase paragraph indentation",
+          "short": "Indent more",
+          "note": "Increase paragraph indentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减小段落缩进",
+      "note": "减少当前段落缩进量",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Decrease paragraph indentation",
+          "short": "Indent less",
+          "note": "Decrease paragraph indentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "应用正文样式",
+      "note": "将所选段落设为正文样式",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "正文样式"
+        },
+        "en": {
+          "action": "Apply normal text style",
+          "short": "Normal style",
+          "note": "Apply normal text style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "左对齐",
+      "note": "将段落左对齐",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Left align",
+          "short": "Align left",
+          "note": "Align paragraph left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "居中对齐",
+      "note": "将段落居中对齐",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Center align",
+          "short": "Center align",
+          "note": "Center align paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "右对齐",
+      "note": "将段落右对齐",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Right align",
+          "short": "Align right",
+          "note": "Align paragraph right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "两端对齐",
+      "note": "将段落两端对齐",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "两端对齐"
+        },
+        "en": {
+          "action": "Justify",
+          "short": "Justify",
+          "note": "Justify paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "编号列表",
+      "note": "插入或应用编号列表",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "编号列表"
+        },
+        "en": {
+          "action": "Numbered list",
+          "short": "Numbered",
+          "note": "Apply numbered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "项目符号列表",
+      "note": "插入或应用项目符号列表",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "项目符号"
+        },
+        "en": {
+          "action": "Bulleted list",
+          "short": "Bulleted",
+          "note": "Apply bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "待办清单",
+      "note": "插入或应用待办清单",
+      "category": "段落与标题",
+      "i18n": {
+        "zh": {
+          "short": "待办清单"
+        },
+        "en": {
+          "action": "Checklist",
+          "short": "Checklist",
+          "note": "Apply checklist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "插入或修改链接",
+      "note": "为所选文本插入或编辑超链接",
+      "category": "插入与批注",
+      "i18n": {
+        "zh": {
+          "short": "插入链接"
+        },
+        "en": {
+          "action": "Insert or edit link",
+          "short": "Link",
+          "note": "Insert or edit a link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "打开链接",
+      "note": "打开光标所在处的链接",
+      "category": "插入与批注",
+      "i18n": {
+        "zh": {
+          "short": "打开链接"
+        },
+        "en": {
+          "action": "Open link",
+          "short": "Open link",
+          "note": "Open the link at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "插入分页符",
+      "note": "在光标处插入分页符",
+      "category": "插入与批注",
+      "i18n": {
+        "zh": {
+          "short": "分页符"
+        },
+        "en": {
+          "action": "Insert page break",
+          "short": "Page break",
+          "note": "Insert a page break"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "插入批注",
+      "note": "在所选内容处添加批注",
+      "category": "插入与批注",
+      "i18n": {
+        "zh": {
+          "short": "插入批注"
+        },
+        "en": {
+          "action": "Insert comment",
+          "short": "Comment",
+          "note": "Insert a comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "打开查找栏",
+      "category": "导航与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open the find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找和替换",
+      "note": "打开查找和替换对话框",
+      "category": "导航与查找",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find and replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "再次查找",
+      "note": "跳转到下一处匹配",
+      "category": "导航与查找",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find again",
+          "short": "Find next",
+          "note": "Find the next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一项",
+      "note": "跳转到上一处匹配",
+      "category": "导航与查找",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find previous",
+          "short": "Find prev",
+          "note": "Find the previous match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "显示常用键盘快捷键",
+      "note": "打开键盘快捷键列表",
+      "category": "文档与视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Show keyboard shortcuts",
+          "short": "Shortcuts",
+          "note": "Show common keyboard shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Slash",
+      "action": "工具查找器",
+      "note": "打开工具查找器（原搜索菜单）",
+      "category": "文档与视图",
+      "i18n": {
+        "zh": {
+          "short": "工具查找"
+        },
+        "en": {
+          "action": "Tool finder",
+          "short": "Tool finder",
+          "note": "Open tool finder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "隐藏菜单（精简模式）",
+      "note": "切换精简模式以隐藏菜单栏",
+      "category": "文档与视图",
+      "i18n": {
+        "zh": {
+          "short": "精简模式"
+        },
+        "en": {
+          "action": "Hide the menus",
+          "short": "Compact mode",
+          "note": "Hide the menus (compact mode)"
         }
       }
     }
@@ -64,11 +933,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Docs AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Docs AI docs.",
+    "sourceNote": "核验 Google 官方帮助中心 https://support.google.com/docs/answer/179738 与 https://support.google.com/accessibility/answer/179738：Docs AI（Google Docs 内 Gemini）无独立默认键位表，共用 Google Docs PC 默认快捷键；原 Ctrl+S 保存属实，剔除模板注释并补齐 44 条核心默认键位。",
+    "sourceNoteEn": "Verified against Google Docs official keyboard shortcuts (https://support.google.com/docs/answer/179738 and https://support.google.com/accessibility/answer/179738): Docs AI (Gemini in Docs) shares Google Docs PC defaults; original Ctrl+S Save confirmed, 44 core defaults compiled.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

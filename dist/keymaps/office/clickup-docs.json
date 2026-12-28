@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "文档编辑": "#7c3aed",
+    "文本格式": "#0d9488"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "文档编辑": {
+      "zh": "文档编辑",
+      "en": "Doc Editing"
+    },
+    "文本格式": {
+      "zh": "文本格式",
+      "en": "Formatting"
     }
   },
   "bindings": [
@@ -18,17 +28,487 @@
         "Ctrl"
       ],
       "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "action": "打开搜索/命令中心",
+      "note": "打开 AI 命令栏搜索任务、文档或执行快捷命令",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "命令"
         },
         "en": {
-          "action": "Command",
+          "action": "Open Command Center",
           "short": "Cmd",
-          "note": "Cmd"
+          "note": "Open AI Command Bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "斜杠命令",
+      "note": "在文本编辑器中输入 / 唤起斜杠命令菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "斜杠命令"
+        },
+        "en": {
+          "action": "Slash Commands",
+          "short": "Slash Cmd",
+          "note": "Open slash command menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "显示/隐藏侧栏",
+      "note": "切换工作区左侧导航栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换侧栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "滚动至侧栏当前位置",
+      "note": "在左侧栏中定位当前所在项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定位侧栏"
+        },
+        "en": {
+          "action": "Scroll to Current",
+          "short": "Scroll Here",
+          "note": "Scroll to current position in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开 ClickUp Brain",
+      "note": "唤出 ClickUp Brain AI 助手",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "AI 助手"
+        },
+        "en": {
+          "action": "Open ClickUp Brain",
+          "short": "Brain",
+          "note": "Open ClickUp Brain"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "搜索已保存提示词",
+      "note": "需先打开 ClickUp Brain",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "提示词"
+        },
+        "en": {
+          "action": "Search Saved Prompts",
+          "short": "Prompts",
+          "note": "Requires ClickUp Brain open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "从选中文字创建评论",
+      "note": "针对所选文档内容发起评论",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "创建评论"
+        },
+        "en": {
+          "action": "Create Comment",
+          "short": "Comment",
+          "note": "Comment on selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "从选中文字创建任务",
+      "note": "将所选文档内容转为任务",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "创建任务"
+        },
+        "en": {
+          "action": "Create Task",
+          "short": "Task",
+          "note": "Create task from selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移选中文本块",
+      "note": "将当前文本块向上移动",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move selected text block up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移选中文本块",
+      "note": "将当前文本块向下移动",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Down",
+          "note": "Move selected text block down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "应用最近使用的文字颜色或高亮",
+      "note": "重复上次应用的颜色或高亮样式",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "最近高亮"
+        },
+        "en": {
+          "action": "Apply Last Highlight",
+          "short": "Highlight",
+          "note": "Apply most recent color or highlight"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制文本块",
+      "note": "在 Docs 中复制当前文本块或所选文字",
+      "category": "文档编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制块"
+        },
+        "en": {
+          "action": "Duplicate Block",
+          "short": "Duplicate",
+          "note": "Duplicate selected text block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "文本左对齐",
+      "note": "将所选文本或文本块左对齐",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align Left",
+          "short": "Align Left",
+          "note": "Align text to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "文本右对齐",
+      "note": "将所选文本或文本块右对齐",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align Right",
+          "short": "Align Right",
+          "note": "Align text to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "文本居中对齐",
+      "note": "将所选文本或文本块居中对齐",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "居中对齐"
+        },
+        "en": {
+          "action": "Align Center",
+          "short": "Center",
+          "note": "Align text to the center"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "行内代码",
+      "note": "将所选文本格式化为行内代码",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Inline Code",
+          "short": "Inline Code",
+          "note": "Format as inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "创建项目符号列表",
+      "note": "将当前行转为无序列表",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Bulleted List",
+          "short": "Bullets",
+          "note": "Create a bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "创建待办清单",
+      "note": "将当前行转为可勾选清单",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "待办清单"
+        },
+        "en": {
+          "action": "Checklist",
+          "short": "Checklist",
+          "note": "Create a checklist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "创建编号列表",
+      "note": "将当前行转为有序列表",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "编号列表"
+        },
+        "en": {
+          "action": "Numbered List",
+          "short": "Numbers",
+          "note": "Create a numbered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "折叠/展开当前项",
+      "note": "切换当前折叠列表项的展开状态",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "切换当前"
+        },
+        "en": {
+          "action": "Toggle Current Item",
+          "short": "Toggle Item",
+          "note": "Expand or collapse current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "折叠/展开全部项",
+      "note": "切换文档中所有折叠列表项",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "切换全部"
+        },
+        "en": {
+          "action": "Toggle All Items",
+          "short": "Toggle All",
+          "note": "Expand or collapse all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "一级标题",
+      "note": "将选中文本设为 Heading 1",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "一级标题"
+        },
+        "en": {
+          "action": "Heading 1",
+          "short": "Heading 1",
+          "note": "Apply Heading 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "二级标题",
+      "note": "将选中文本设为 Heading 2",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "二级标题"
+        },
+        "en": {
+          "action": "Heading 2",
+          "short": "Heading 2",
+          "note": "Apply Heading 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "三级标题",
+      "note": "将选中文本设为 Heading 3",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "三级标题"
+        },
+        "en": {
+          "action": "Heading 3",
+          "short": "Heading 3",
+          "note": "Apply Heading 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "四级标题",
+      "note": "将选中文本设为 Heading 4",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "四级标题"
+        },
+        "en": {
+          "action": "Heading 4",
+          "short": "Heading 4",
+          "note": "Apply Heading 4"
         }
       }
     }
@@ -64,11 +544,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 ClickUp Docs 官方文档整理。",
-    "sourceNoteEn": "Compiled from official ClickUp Docs docs.",
+    "sourceNote": "核验 ClickUp 官方帮助中心《Keyboard shortcuts in Docs》(https://help.clickup.com/hc/en-us/articles/31672708905495-Keyboard-shortcuts-in-Docs) 与《Use keyboard shortcuts》(https://help.clickup.com/hc/en-us/articles/6309030550167-Use-keyboard-shortcuts)；原 Ctrl+K 命令中心属实保留，按 Windows 列补全 25 条官方默认键位。",
+    "sourceNoteEn": "Verified from official ClickUp Help Center 'Keyboard shortcuts in Docs' (https://help.clickup.com/hc/en-us/articles/31672708905495-Keyboard-shortcuts-in-Docs) and 'Use keyboard shortcuts'; original Ctrl+K kept, 25 Windows defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,32 +4,221 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图与工具": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图与工具": {
+      "zh": "视图与工具",
+      "en": "Views & Tools"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "action": "打开快速 Base 切换器",
+      "note": "在主页或 Base 内打开快速切换器，检索并直达任意 Base",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "命令"
-        },
-        "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
-        }
+        "zh": { "short": "切换 Base" },
+        "en": { "action": "Quick Base Switcher", "short": "Base Jump", "note": "Open quick base switcher" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "打开当前 Base 内的数据表切换器",
+      "note": "检索并跳转到当前 Base 中的指定数据表",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换表" },
+        "en": { "action": "Table Switcher", "short": "Table Jump", "note": "Open table switcher in current base" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyK",
+      "action": "打开视图切换器",
+      "note": "检索并切换当前 Base 中的数据表视图",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换视图" },
+        "en": { "action": "View Switcher", "short": "View Swap", "note": "Open view switcher in current base" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "打开查找栏",
+      "note": "打开视图内查找栏，按 Esc 关闭",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "查找" },
+        "en": { "action": "Open Find Bar", "short": "Find", "note": "Open find-in-view bar" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "打开查找栏（备用键）",
+      "note": "与 Ctrl+F 等效，打开视图内查找栏",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "查找" },
+        "en": { "action": "Open Find Bar", "short": "Find Alt", "note": "Alternative to Ctrl+F" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Slash",
+      "action": "显示键盘快捷键总表",
+      "note": "打开 Airtable 官方快捷键速查列表",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "快捷键表" },
+        "en": { "action": "Keyboard Shortcuts Guide", "short": "Shortcuts", "note": "Open shortcuts list" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Slash",
+      "action": "聚焦 Interfaces 页面查询搜索",
+      "note": "展开或聚焦当前 Interface 页面数据容器的搜索控件",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "页面搜索" },
+        "en": { "action": "Interface Query Search", "short": "Query Find", "note": "Focus interface query container search" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "焦点移到下一个元素",
+      "note": "在相似界面元素间向前移动键盘焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一项" },
+        "en": { "action": "Move Focus Forward", "short": "Tab Next", "note": "Move forward between similar elements" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "焦点移回上一个元素",
+      "note": "在相似界面元素间向后移动键盘焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": { "action": "Move Focus Back", "short": "Tab Prev", "note": "Move back between similar elements" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last undone action" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做（备用键）",
+      "note": "与 Ctrl+Y 等效，重做上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo Alt", "note": "Alternative to Ctrl+Y" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Semicolon",
+      "action": "填入当前日期与时间",
+      "note": "将选中日期/日期时间字段设为当前时间",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "当前时间" },
+        "en": { "action": "Set Date to Now", "short": "Now Date", "note": "Set selected date field to now" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyF",
+      "action": "打开筛选菜单",
+      "note": "在当前视图打开筛选菜单，按 Enter 新建筛选条件",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": { "short": "筛选" },
+        "en": { "action": "Open Filter Menu", "short": "Filter", "note": "Open filter menu in current view" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyD",
+      "action": "打开分组记录菜单",
+      "note": "在当前视图打开分组菜单，按 Enter 折叠或展开所有分组",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": { "short": "分组" },
+        "en": { "action": "Open Group Menu", "short": "Group", "note": "Open grouped records menu" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "打开排序菜单",
+      "note": "在当前视图打开排序菜单，按 Enter 重新应用最近一次排序",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": { "short": "排序" },
+        "en": { "action": "Open Sort Menu", "short": "Sort", "note": "Open sort menu in current view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打印当前视图或记录",
+      "note": "打印当前视图或展开的记录（含 Interfaces 页面打印）",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print", "short": "Print", "note": "Print current view, record, or interface" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭面板或查找栏",
+      "note": "关闭展开记录、查找栏、筛选浮层或对话框",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Dismiss", "short": "Close", "note": "Close expanded record, find bar, or dialog" }
       }
     }
   ],
@@ -59,16 +248,29 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::KeyK",
+      "Ctrl::KeyJ",
+      "Ctrl+Shift::KeyK",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl::Slash",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Semicolon",
+      "Ctrl+Shift::KeyF",
+      "Ctrl+Shift::KeyD",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyP"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Airtable UI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Airtable UI docs.",
+    "sourceNote": "核对官方《Airtable keyboard shortcuts》(https://support.airtable.com/docs/quick-base-switcher)及《Accessibility in Airtable》(https://support.airtable.com/docs/accessibility-in-airtable)：原 Ctrl+K「命令面板」为模板误标，实为快速 Base 切换器，已更正；按官方 Windows 通用键位及 Interfaces 专属 Alt+/ 补全，未采纳网格视图专属键位。",
+    "sourceNoteEn": "Verified against official 'Airtable keyboard shortcuts' (https://support.airtable.com/docs/quick-base-switcher) and 'Accessibility in Airtable'; corrected templated Ctrl+K entry to Quick Base Switcher and added documented general plus Interfaces shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

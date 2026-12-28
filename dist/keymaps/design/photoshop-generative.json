@@ -4,12 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb"
+    "编辑": "#2563eb",
+    "选区": "#7c3aed",
+    "工具": "#0d9488",
+    "图层": "#059669",
+    "视图": "#0284c7",
+    "文件": "#4f46e5"
   },
   "categoryLabels": {
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Select"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "图层": {
+      "zh": "图层",
+      "en": "Layers"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
@@ -29,6 +54,821 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做上一步被撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "自由变换",
+      "note": "对图层或选区执行自由变换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自由变换"
+        },
+        "en": {
+          "action": "Free Transform",
+          "short": "Free Transform",
+          "note": "Free transform the layer or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "填充前景色",
+      "note": "用前景色填充选区，常用于生成式填色前的快速蒙版",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "填充前景"
+        },
+        "en": {
+          "action": "Fill with Foreground Color",
+          "short": "Fill Foreground",
+          "note": "Fill selection with foreground color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "填充背景色",
+      "note": "用背景色填充选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "填充背景"
+        },
+        "en": {
+          "action": "Fill with Background Color",
+          "short": "Fill Background",
+          "note": "Fill selection with background color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "拷贝",
+      "note": "拷贝选区或图层内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection or layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏额外内容",
+      "note": "显示/隐藏参考线、网格等额外内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏辅助"
+        },
+        "en": {
+          "action": "Hide Extras",
+          "short": "Toggle Extras",
+          "note": "Show or hide guides and other extras"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "显示/隐藏标尺",
+      "note": "切换画布标尺显示",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标尺"
+        },
+        "en": {
+          "action": "Toggle Rulers",
+          "short": "Toggle Rulers",
+          "note": "Show or hide rulers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "首选项",
+      "note": "打开 Photoshop 设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Show settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "矩形选框工具",
+      "note": "创建矩形或椭圆选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选框"
+        },
+        "en": {
+          "action": "Rectangular Marquee Tool",
+          "short": "Marquee",
+          "note": "Create rectangular or elliptical selections"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换选框工具",
+      "note": "在矩形与椭圆选框工具间切换",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "切换选框"
+        },
+        "en": {
+          "action": "Switch Between Marquee Tools",
+          "short": "Switch Marquee",
+          "note": "Cycle marquee tools"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "套索工具",
+      "note": "套索/多边形套索/磁性套索选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "套索"
+        },
+        "en": {
+          "action": "Lasso Tool",
+          "short": "Lasso",
+          "note": "Freehand, polygonal, or magnetic lasso"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "对象选择/魔棒",
+      "note": "快速选择对象或按颜色建立选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "快速选择"
+        },
+        "en": {
+          "action": "Object Selection / Magic Wand",
+          "short": "Quick Select",
+          "note": "Select objects or color regions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "快速蒙版模式",
+      "note": "切换快速蒙版，可配合生成式填色控制强度",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "快速蒙版"
+        },
+        "en": {
+          "action": "Quick Mask Mode",
+          "short": "Quick Mask",
+          "note": "Toggle quick mask mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选画布",
+      "note": "选择整个画布",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select the entire canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "取消选择",
+      "note": "取消当前选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "取消选区"
+        },
+        "en": {
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Deselect the current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "重新选择",
+      "note": "恢复上次取消的选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "重新选区"
+        },
+        "en": {
+          "action": "Reselect",
+          "short": "Reselect",
+          "note": "Restore the last selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选选区",
+      "note": "反转当前选区",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Inverse Selection",
+          "short": "Select Inverse",
+          "note": "Invert the selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "移动工具",
+      "note": "移动图层或选区",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move Tool",
+          "note": "Move layers or selections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "裁剪工具",
+      "note": "裁剪画布，可配合生成式扩展",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop Tool",
+          "short": "Crop Tool",
+          "note": "Crop the canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "吸管工具",
+      "note": "从画布取样颜色",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "吸管"
+        },
+        "en": {
+          "action": "Eyedropper Tool",
+          "short": "Eyedropper",
+          "note": "Sample colors from the canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "污点修复画笔",
+      "note": "修复图像瑕疵",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "污点修复"
+        },
+        "en": {
+          "action": "Spot Healing Brush Tool",
+          "short": "Spot Healing",
+          "note": "Remove blemishes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "画笔工具",
+      "note": "在图层上绘制",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "画笔"
+        },
+        "en": {
+          "action": "Brush Tool",
+          "short": "Brush Tool",
+          "note": "Paint on the active layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "仿制图章",
+      "note": "取样并复制像素",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "仿制图章"
+        },
+        "en": {
+          "action": "Clone Stamp Tool",
+          "short": "Clone Stamp",
+          "note": "Clone sampled pixels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦工具",
+      "note": "擦除图层像素",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Eraser Tool",
+          "short": "Eraser Tool",
+          "note": "Erase pixels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "渐变/油漆桶",
+      "note": "渐变工具与油漆桶工具共用快捷键",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "渐变填充"
+        },
+        "en": {
+          "action": "Gradient / Paint Bucket Tool",
+          "short": "Gradient",
+          "note": "Gradient and paint bucket tools"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "切换填充工具",
+      "note": "在油漆桶与渐变工具间切换",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "切换填充"
+        },
+        "en": {
+          "action": "Switch Bucket and Gradient",
+          "short": "Switch Fill",
+          "note": "Cycle paint bucket and gradient"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换前景/背景色",
+      "note": "交换前景色与背景色",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "交换颜色"
+        },
+        "en": {
+          "action": "Switch Foreground and Background Colors",
+          "short": "Swap Colors",
+          "note": "Swap foreground and background colors"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建图层",
+      "note": "在当前文档新建空白图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "新建图层"
+        },
+        "en": {
+          "action": "New Layer",
+          "short": "New Layer",
+          "note": "Add a new layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "拷贝新建图层",
+      "note": "通过拷贝创建图层副本",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "复制图层"
+        },
+        "en": {
+          "action": "New Layer via Copy",
+          "short": "Duplicate Layer",
+          "note": "Duplicate selection to a new layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "图层编组",
+      "note": "将选中图层编为一组",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "图层编组"
+        },
+        "en": {
+          "action": "Group Layers",
+          "short": "Group Layers",
+          "note": "Group selected layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消图层编组",
+      "note": "解散选中的图层组",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Layers",
+          "short": "Ungroup Layers",
+          "note": "Ungroup selected layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "创建/释放剪贴蒙版",
+      "note": "建立或解除剪贴蒙版",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "剪贴蒙版"
+        },
+        "en": {
+          "action": "Create/Release Clipping Mask",
+          "short": "Clipping Mask",
+          "note": "Toggle clipping mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "合并可见图层",
+      "note": "合并所有可见图层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "合并可见"
+        },
+        "en": {
+          "action": "Merge Visible",
+          "short": "Merge Visible",
+          "note": "Merge all visible layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "图层下移一层",
+      "note": "将当前图层向后移动一层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "后移一层"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Send Backward",
+          "note": "Move layer one step back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "图层上移一层",
+      "note": "将当前图层向前移动一层",
+      "category": "图层",
+      "i18n": {
+        "zh": {
+          "short": "前移一层"
+        },
+        "en": {
+          "action": "Bring Forward",
+          "short": "Bring Forward",
+          "note": "Move layer one step forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "按屏幕缩放",
+      "note": "缩放画布以适合屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适合屏幕"
+        },
+        "en": {
+          "action": "Fit on Screen",
+          "short": "Fit Screen",
+          "note": "Fit canvas on screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "100% 实际像素",
+      "note": "以 100% 比例显示画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "实际像素"
+        },
+        "en": {
+          "action": "100% View",
+          "short": "100% View",
+          "note": "View at actual pixels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大画布显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小画布显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "平移画布视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand Tool",
+          "short": "Hand Tool",
+          "note": "Pan the canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新 Photoshop 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建文档"
+        },
+        "en": {
+          "action": "New Document",
+          "short": "New Document",
+          "note": "Create a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开已有图像文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open File",
+          "note": "Open an existing image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save the current document"
         }
       }
     }
@@ -63,11 +903,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 PS Generative 官方文档整理。",
-    "sourceNoteEn": "Compiled from official PS Generative docs.",
+    "sourceNote": "核验 Adobe 官方 https://helpx.adobe.com/au/photoshop/using/keyboard-shortcuts-web.html 与 https://helpx.adobe.com/cn/photoshop/using/default-keyboard-shortcuts.html：生成式填色/扩展为 Photoshop 功能，无独立键位表，沿用其官方默认键位（含 Q 快速蒙版与 Alt+Backspace 填充前景色）；原 Ctrl+Z 撤销属实保留，共 45 条。",
+    "sourceNoteEn": "Verified against Adobe official Photoshop shortcuts (helpx.adobe.com/au/photoshop/using/keyboard-shortcuts-web.html): Generative Fill/Expand are Photoshop features with no standalone keymap, sharing official defaults; original Ctrl+Z Undo confirmed, 45 entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

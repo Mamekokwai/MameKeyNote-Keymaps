@@ -4,31 +4,449 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "笔记与任务": "#7c3aed",
+    "空间与标签": "#0d9488",
+    "编辑与关闭": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "笔记与任务": {
+      "zh": "笔记与任务",
+      "en": "Notes & Tasks"
+    },
+    "空间与标签": {
+      "zh": "空间与标签",
+      "en": "Spaces & Tabs"
+    },
+    "编辑与关闭": {
+      "zh": "编辑与关闭",
+      "en": "Edit & Close"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Alt",
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令栏",
+      "code": "KeyN",
+      "action": "快速捕获：新建笔记",
+      "note": "全局打开 Quick Capture 的 Note 标签，无需打开主窗口",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "捕获笔记"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Quick Capture: New Note",
+          "short": "New Note",
+          "note": "Open quick capture note tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "快速捕获：搜索",
+      "note": "全局打开 Quick Capture 的 Search 标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "捕获搜索"
+        },
+        "en": {
+          "action": "Quick Capture: Search",
+          "short": "Quick Search",
+          "note": "Open quick capture search tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "快速捕获：打开今日每日笔记",
+      "note": "从任意应用直接打开今天的每日笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日笔记"
+        },
+        "en": {
+          "action": "Quick Capture: Today's Daily Note",
+          "short": "Today Note",
+          "note": "Open today's daily note globally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "快速捕获：新建任务 (Pro)",
+      "note": "Windows/Linux 全局打开 Task 标签，需 Capacities Pro",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "捕获任务"
+        },
+        "en": {
+          "action": "Quick Capture: New Task",
+          "short": "New Task",
+          "note": "Open quick capture task tab (Pro)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "快速捕获：语音听写",
+      "note": "全局打开 Quick Capture 听写输入",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "语音听写"
+        },
+        "en": {
+          "action": "Quick Capture: Dictate",
+          "short": "Dictate",
+          "note": "Open dictation in quick capture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制笔记并关闭快速捕获",
+      "note": "复制当前笔记内容并关闭捕获框",
+      "category": "编辑与关闭",
+      "i18n": {
+        "zh": {
+          "short": "复制关闭"
+        },
+        "en": {
+          "action": "Copy Note and Close",
+          "short": "Copy Close",
+          "note": "Copy the note and close quick capture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换到下一个标签",
+      "note": "在 Note、Task、Search 标签间循环切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next quick capture tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换到上一个标签",
+      "note": "反向切换快速捕获标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous quick capture tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "保存笔记 / 新标签打开搜索结果",
+      "note": "Note 标签保存笔记；Search 标签在新标签打开选中结果",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "保存笔记"
+        },
+        "en": {
+          "action": "Save Note / Open Result",
+          "short": "Save Note",
+          "note": "Save note or open result in new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "保存笔记并打开",
+      "note": "保存笔记并立即在主应用中打开",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "保存并打开"
+        },
+        "en": {
+          "action": "Save Note and Open",
+          "short": "Save Open",
+          "note": "Save note and open it"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "保存任务",
+      "note": "Task 标签下保存当前任务",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "保存任务"
+        },
+        "en": {
+          "action": "Save Task",
+          "short": "Save Task",
+          "note": "Save task in quick capture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "保存任务并打开 / 侧栏打开结果",
+      "note": "Task 标签保存并打开任务；Search 标签在侧栏打开结果",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "保存并查看"
+        },
+        "en": {
+          "action": "Save Task Open / Side Panel",
+          "short": "Open Task",
+          "note": "Save and open task or search result in side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "打开空间菜单",
+      "note": "在捕获框中选择目标空间",
+      "category": "空间与标签",
+      "i18n": {
+        "zh": {
+          "short": "空间菜单"
+        },
+        "en": {
+          "action": "Open Space Menu",
+          "short": "Space Menu",
+          "note": "Open the space menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "按编号选择空间 1",
+      "note": "Ctrl+1 至 Ctrl+9 选择对应编号空间",
+      "category": "空间与标签",
+      "i18n": {
+        "zh": {
+          "short": "选择空间 1"
+        },
+        "en": {
+          "action": "Pick Space 1",
+          "short": "Space 1",
+          "note": "Pick space by number 1 to 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "搜索所有空间",
+      "note": "Search 标签下跨全部空间检索",
+      "category": "空间与标签",
+      "i18n": {
+        "zh": {
+          "short": "全部空间"
+        },
+        "en": {
+          "action": "Search All Spaces",
+          "short": "All Spaces",
+          "note": "Search across all spaces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "打开 Add to / 日期菜单",
+      "note": "Note 标签打开 Add to 菜单，Task 标签打开日期菜单",
+      "category": "空间与标签",
+      "i18n": {
+        "zh": {
+          "short": "添加目标"
+        },
+        "en": {
+          "action": "Open Add to / Date Menu",
+          "short": "Add To",
+          "note": "Open Add to or date menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "发送到今日笔记 / 任务设为今天",
+      "note": "Note 标签发往今日每日笔记；Task 标签设为今天",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Send to Today",
+          "short": "Today",
+          "note": "Today's daily note or date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "发送到明日笔记 / 任务设为明天",
+      "note": "Note 标签发往明日每日笔记；Task 标签设为明天",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "明天"
+        },
+        "en": {
+          "action": "Send to Tomorrow",
+          "short": "Tomorrow",
+          "note": "Tomorrow's daily note or date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "任务设为无日期",
+      "note": "Task 标签下设为无日期任务",
+      "category": "笔记与任务",
+      "i18n": {
+        "zh": {
+          "short": "无日期"
+        },
+        "en": {
+          "action": "Task with No Date",
+          "short": "No Date",
+          "note": "Give a task no date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "在 Add to 中新建对象",
+      "note": "从 Add to 菜单快速创建新对象",
+      "category": "空间与标签",
+      "i18n": {
+        "zh": {
+          "short": "新建对象"
+        },
+        "en": {
+          "action": "Create New Object",
+          "short": "New Object",
+          "note": "Create a new object in Add to"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销上次捕获",
+      "note": "空捕获框内 10 秒内撤销刚保存的内容",
+      "category": "编辑与关闭",
+      "i18n": {
+        "zh": {
+          "short": "撤销捕获"
+        },
+        "en": {
+          "action": "Undo Last Capture",
+          "short": "Undo",
+          "note": "Undo last capture within 10s"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭菜单或快速捕获",
+      "note": "用 Esc 关闭捕获框会丢弃正在编辑的笔记或任务",
+      "category": "编辑与关闭",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Menu / Quick Capture",
+          "short": "Close",
+          "note": "Close menu or discard quick capture"
         }
       }
     }
@@ -58,16 +476,22 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::Enter",
+      "Ctrl::ArrowDown",
+      "Ctrl::Digit1",
+      "Ctrl::Digit0",
+      "Ctrl::KeyN",
+      "Ctrl::KeyZ",
+      "Ctrl::Tab"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Capacities Capture 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Capacities Capture docs.",
+    "sourceNote": "依据 Capacities 官方文档 Quick Capture（https://docs.capacities.io/reference/quick-capture）及 Shortcuts（https://docs.capacities.io/reference/shortcuts）Windows/Linux 默认键位表核对。原 Ctrl+K『命令栏』非 Quick Capture 默认键位已剔除，按官方表补全 22 条。",
+    "sourceNoteEn": "Verified against official Capacities docs Quick Capture (https://docs.capacities.io/reference/quick-capture) and Shortcuts Windows/Linux default tables. Removed non-default Ctrl+K 'Command' entry, added 22 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

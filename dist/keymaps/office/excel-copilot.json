@@ -4,31 +4,165 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "对话": "#7c3aed",
+    "窗格": "#0284c7"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "对话": {
+      "zh": "对话",
+      "en": "Chat"
+    },
+    "窗格": {
+      "zh": "窗格",
+      "en": "Pane"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送提示",
+      "note": "在 Excel 中的 Copilot 任务窗格中发送提示",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send Prompt",
+          "short": "Send",
+          "note": "Send prompt in Copilot task pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "停止或取消请求",
+      "note": "停止或取消 Excel 中的 Copilot 请求",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Stop or Cancel",
+          "short": "Cancel",
+          "note": "Stop or cancel Copilot request"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "Enter",
+      "action": "接受 Copilot 更改",
+      "note": "接受 Copilot 在 Excel 中所做的更改",
+      "category": "对话",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "接受"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Accept Changes",
+          "short": "Accept",
+          "note": "Accept changes made by Copilot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换编辑/聊天/计划模式",
+      "note": "在 Excel 中的 Copilot 任务窗格中切换编辑、聊天和计划模式",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "切模式"
+        },
+        "en": {
+          "action": "Switch Mode",
+          "short": "Mode",
+          "note": "Switch edit/chat/plan mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "打开或聚焦 Copilot 窗格",
+      "note": "打开 Copilot 任务窗格或聚焦动态操作按钮；官方文档亦列为在聊天响应间导航",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "Copilot"
+        },
+        "en": {
+          "action": "Open Copilot Pane",
+          "short": "Copilot",
+          "note": "Focus Copilot button or pane; also listed for chat navigation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "确认所选文件",
+      "note": "确认在 Excel 中的 Copilot 任务窗格中使用所选文件",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "确认文件"
+        },
+        "en": {
+          "action": "Confirm Files",
+          "short": "Files",
+          "note": "Confirm use of selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "启动 Copilot 听写",
+      "note": "在 Excel 中启动 Copilot 语音听写",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "听写"
+        },
+        "en": {
+          "action": "Start Dictation",
+          "short": "Dictate",
+          "note": "Start dictation for Copilot"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换网格与窗格焦点",
+      "note": "在 Excel 网格与 Excel 中的 Copilot 任务窗格之间移动焦点",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "切焦点"
+        },
+        "en": {
+          "action": "Move Focus",
+          "short": "Focus",
+          "note": "Move focus between grid and Copilot pane"
         }
       }
     }
@@ -58,16 +192,18 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl+Shift::KeyM",
+      "Ctrl::Enter",
+      "Ctrl::KeyJ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Excel Copilot 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Excel Copilot docs.",
+    "sourceNote": "核验 Microsoft 官方《Excel 中的键盘快捷方式》Copilot 表（https://support.microsoft.com/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f）及动态操作按钮文档；原 Ctrl+S 模板条目已剔除，官方仅公开 8 个唯一键位，按实际收录。",
+    "sourceNoteEn": "Verified against Microsoft official 'Keyboard shortcuts in Excel' Copilot section (support.microsoft.com/office/keyboard-shortcuts-in-excel-1798d9d5-842a-42b8-9c99-9b7213f0040f) and Copilot Dynamic Action Button docs; removed template Ctrl+S, kept 8 unique documented shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

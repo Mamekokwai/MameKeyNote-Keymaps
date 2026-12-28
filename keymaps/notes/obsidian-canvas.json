@@ -14,22 +14,267 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步画布更改",
       "category": "编辑",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last canvas change" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的画布更改（Ctrl+Shift+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo undone canvas change" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的画布更改（Ctrl+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo undone canvas change" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选卡片",
+      "note": "选中画布上的全部卡片与连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all items on canvas" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "缩放至适应画布",
+      "note": "缩放使画布中所有项目可见",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "适应画布" },
+        "en": { "action": "Zoom to Fit", "short": "Zoom Fit", "note": "Zoom to show every item" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit2",
+      "action": "缩放至所选",
+      "note": "缩放使所有已选项目可见",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "缩放所选" },
+        "en": { "action": "Zoom to Selection", "short": "Zoom Sel", "note": "Zoom to show selected items" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右微移所选",
+      "note": "按网格间距向右移动所选卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "右移" },
+        "en": { "action": "Nudge Right", "short": "Nudge Right", "note": "Move selection right by grid spacing" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowRight",
+      "action": "向右大幅微移所选",
+      "note": "向右移动所选卡片 5 倍网格间距",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "右移大步" },
+        "en": { "action": "Nudge Right Far", "short": "Nudge Far", "note": "Move selection right by 5x spacing" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左微移所选",
+      "note": "按网格间距向左移动所选卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "左移" },
+        "en": { "action": "Nudge Left", "short": "Nudge Left", "note": "Move selection left by grid spacing" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowLeft",
+      "action": "向左大幅微移所选",
+      "note": "向左移动所选卡片 5 倍网格间距",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "左移大步" },
+        "en": { "action": "Nudge Left Far", "short": "Nudge Far", "note": "Move selection left by 5x spacing" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上微移所选",
+      "note": "按网格间距向上移动所选卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Nudge Up", "short": "Nudge Up", "note": "Move selection up by grid spacing" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowUp",
+      "action": "向上大幅微移所选",
+      "note": "向上移动所选卡片 5 倍网格间距",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上移大步" },
+        "en": { "action": "Nudge Up Far", "short": "Nudge Far", "note": "Move selection up by 5x spacing" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下微移所选",
+      "note": "按网格间距向下移动所选卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下移" },
+        "en": { "action": "Nudge Down", "short": "Nudge Down", "note": "Move selection down by grid spacing" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowDown",
+      "action": "向下大幅微移所选",
+      "note": "向下移动所选卡片 5 倍网格间距",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下移大步" },
+        "en": { "action": "Nudge Down Far", "short": "Nudge Far", "note": "Move selection down by 5x spacing" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除所选",
+      "note": "删除所选卡片或连线（Windows/Linux）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Remove", "short": "Delete", "note": "Delete selected cards or connections" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选",
+      "note": "删除所选卡片或连线（macOS 主删除键，桌面端亦支持）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Remove", "short": "Delete", "note": "Delete selected cards or connections" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择或结束编辑",
+      "note": "取消卡片选择，或结束卡片/连线标签编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Deselect", "short": "Deselect", "note": "Deselect all or stop editing" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制所选",
+      "note": "复制画布中选定的卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy selected canvas cards" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切所选",
+      "note": "剪切画布中选定的卡片",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut selected canvas cards" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的卡片或内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste cards or content into canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打开命令面板",
+      "note": "打开 Obsidian 全局命令面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "命令面板" },
+        "en": { "action": "Command Palette", "short": "Commands", "note": "Open the command palette" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "快速切换器",
+      "note": "快速打开库中的文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "快速切换" },
+        "en": { "action": "Quick Switcher", "short": "Switcher", "note": "Open the quick switcher" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "打开跨文件全局搜索",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全局搜索" },
+        "en": { "action": "Global Search", "short": "Search", "note": "Open global search" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 Obsidian 设置窗口",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "设置" },
+        "en": { "action": "Settings", "short": "Settings", "note": "Open Obsidian settings" }
       }
     }
   ],
@@ -64,11 +309,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Obsidian Canvas 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Obsidian Canvas docs.",
+    "sourceNote": "核对结论：原 Ctrl+Z 撤销属实，保留。据官方文档 https://help.obsidian.md/plugins/canvas 与实机 Obsidian 1.x 默认热键（Canvas 视图 scope/帮助面板及编辑快捷键）核实补全，含撤销重做、全选、缩放、微移、删除、剪贴板等。",
+    "sourceNoteEn": "Verified: original Ctrl+Z Undo is genuine. Completed from official docs https://help.obsidian.md/plugins/canvas and installed Obsidian 1.x default canvas hotkeys (view scope/help table and editing shortcuts).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "app": "ocenaudio",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与录制": "#2563eb",
+    "波形与视图": "#7c3aed",
+    "剪辑与标记": "#0d9488",
+    "文件操作": "#059669"
+  },
+  "categoryLabels": {
+    "播放与录制": { "zh": "播放与录制", "en": "Playback & Rec" },
+    "波形与视图": { "zh": "波形与视图", "en": "Waveform & View" },
+    "剪辑与标记": { "zh": "剪辑与标记", "en": "Edit & Regions" },
+    "文件操作": { "zh": "文件操作", "en": "File Actions" }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "启停当前音频文件或选区的播放",
+      "category": "播放与录制",
+      "i18n": { "zh": { "short": "播放停止" }, "en": { "action": "Play / Stop", "short": "Play/Stop", "note": "Start or stop audio playback" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Space",
+      "action": "暂停/继续播放",
+      "note": "在当前播放头位置暂停而不回到选区起点",
+      "category": "播放与录制",
+      "i18n": { "zh": { "short": "暂停继续" }, "en": { "action": "Pause / Resume", "short": "Pause", "note": "Pause or resume playback at playhead" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "开始/停止录音",
+      "note": "从当前音频输入设备直接开始录制新波形",
+      "category": "播放与录制",
+      "i18n": { "zh": { "short": "开始录音" }, "en": { "action": "Start / Stop Recording", "short": "Record", "note": "Start or stop live audio recording" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "开启/关闭循环播放",
+      "note": "循环回放当前选中的音频片段",
+      "category": "播放与录制",
+      "i18n": { "zh": { "short": "循环播放" }, "en": { "action": "Toggle Loop Playback", "short": "Loop", "note": "Toggle looped playback of selection" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "切换到波形视图 (Waveform)",
+      "note": "仅显示经典振幅波形图",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "波形视图" }, "en": { "action": "Waveform View", "short": "Waveform", "note": "Display standard waveform view" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "切换到频谱视图 (Spectral)",
+      "note": "显示全屏实时频谱图以便定位杂音频率",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "频谱视图" }, "en": { "action": "Spectral View", "short": "Spectral", "note": "Display full spectrogram view" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "切换到波形+频谱混合视图",
+      "note": "上下同屏展示波形与频谱图",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "混合视图" }, "en": { "action": "Waveform + Spectral View", "short": "Both View", "note": "Display waveform and spectrogram together" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "水平放大波形 (+)",
+      "note": "放大波形时间刻度（Ctrl+- 为缩小）",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "放大波形" }, "en": { "action": "Zoom In Horizontally", "short": "Zoom In", "note": "Zoom in on audio waveform" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "水平缩小波形 (-)",
+      "note": "缩小时间刻度查看更长音频范围",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "缩小波形" }, "en": { "action": "Zoom Out Horizontally", "short": "Zoom Out", "note": "Zoom out on audio waveform" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "完整显示整条音频 (Zoom Out Full)",
+      "note": "重置缩放使整首音频适配窗口宽度",
+      "category": "波形与视图",
+      "i18n": { "zh": { "short": "全览波形" }, "en": { "action": "Zoom Out Full", "short": "Zoom Full", "note": "Fit entire audio file in viewport" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "裁剪保留选中区间 (Trim)",
+      "note": "删除选区之外的全部前后音频内容",
+      "category": "剪辑与标记",
+      "i18n": { "zh": { "short": "裁剪选区" }, "en": { "action": "Trim to Selection", "short": "Trim", "note": "Keep only selected audio range" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyK",
+      "action": "添加区域/时间标记 (Add Marker)",
+      "note": "在当前播放头位置添加命名标记或区间",
+      "category": "剪辑与标记",
+      "i18n": { "zh": { "short": "添加标记" }, "en": { "action": "Add Region / Marker", "short": "Marker", "note": "Insert marker at playhead or selection" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步音频裁剪或效果处理",
+      "category": "剪辑与标记",
+      "i18n": { "zh": { "short": "撤销" }, "en": { "action": "Undo", "short": "Undo", "note": "Undo last audio edit" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开音频文件",
+      "note": "打开本地 WAV / MP3 / FLAC / OGG 音频",
+      "category": "文件操作",
+      "i18n": { "zh": { "short": "打开文件" }, "en": { "action": "Open Audio File", "short": "Open", "note": "Open local audio file" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存当前音频",
+      "note": "保存修改后的音频文件",
+      "category": "文件操作",
+      "i18n": { "zh": { "short": "保存" }, "en": { "action": "Save Audio File", "short": "Save", "note": "Save active audio file" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyE",
+      "action": "导出音频文件",
+      "note": "按指定编码格式与采样率导出成品音频",
+      "category": "文件操作",
+      "i18n": { "zh": { "short": "导出音频" }, "en": { "action": "Export Audio", "short": "Export", "note": "Export audio with format settings" } }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "ocenaudio",
+    "appId": "ocenaudio",
+    "appVersion": "3.14+",
+    "name": "ocenaudio 音频编辑默认键位",
+    "nameEn": "ocenaudio Default",
+    "category": "audio",
+    "categoryTags": ["audio"],
+    "homepage": "https://www.ocenaudio.com/",
+    "aliases": [],
+    "tags": ["音频编辑", "波形", "频谱", "轻量免费"],
+    "tagsEn": ["Audio Editor", "Waveform", "Spectrogram", "Lightweight"],
+    "platforms": ["win", "mac", "linux"],
+    "basePlatform": "win",
+    "macEquivalents": ["Ctrl::KeyR", "Ctrl::KeyL", "Ctrl::Digit1", "Ctrl::Digit2", "Ctrl::Digit3", "Ctrl::Equal", "Ctrl::Minus", "Ctrl::Digit0", "Ctrl::KeyT", "Ctrl::KeyZ", "Ctrl::KeyO", "Ctrl::KeyS", "Ctrl+Shift::KeyE"],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 ocenaudio 官方客户端菜单与 Preferences → Key Bindings 默认配置整理；官方网站 https://www.ocenaudio.com/。",
+    "sourceNoteEn": "Compiled from official ocenaudio desktop menu and Preferences > Key Bindings defaults; official site https://www.ocenaudio.com/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T08:45:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

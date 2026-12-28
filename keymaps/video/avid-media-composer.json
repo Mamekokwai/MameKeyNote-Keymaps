@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "app": "Avid Media Composer",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与穿梭": "#2563eb",
+    "三点剪辑": "#7c3aed",
+    "修剪与时间线": "#0d9488",
+    "文件与撤销": "#059669"
+  },
+  "categoryLabels": {
+    "播放与穿梭": { "zh": "播放与穿梭", "en": "Playback & Shuttle" },
+    "三点剪辑": { "zh": "三点剪辑", "en": "3-Point Edit" },
+    "修剪与时间线": { "zh": "修剪与时间线", "en": "Trim & Timeline" },
+    "文件与撤销": { "zh": "文件与撤销", "en": "File & Undo" }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "启停源监视器或序列录制监视器播放",
+      "category": "播放与穿梭",
+      "i18n": { "zh": { "short": "播放停止" }, "en": { "action": "Play / Stop", "short": "Play/Stop", "note": "Toggle playback in active monitor" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放/加速倒放 (J-K-L)",
+      "note": "Avid 经典三键穿梭：连按 J 逐级加速倒放",
+      "category": "播放与穿梭",
+      "i18n": { "zh": { "short": "倒放" }, "en": { "action": "Reverse Shuttle", "short": "Rewind", "note": "Play backward; tap repeatedly to speed up" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停穿梭",
+      "note": "停止 J/L 倍速穿梭（按住 K+J 或 K+L 慢速步进）",
+      "category": "播放与穿梭",
+      "i18n": { "zh": { "short": "停止穿梭" }, "en": { "action": "Pause Shuttle", "short": "Pause", "note": "Stop J/L shuttle playback" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正放/加速快放",
+      "note": "正向播放，连按逐步提高 2x / 3x / 5x 预览速度",
+      "category": "播放与穿梭",
+      "i18n": { "zh": { "short": "快放" }, "en": { "action": "Forward Shuttle", "short": "Forward", "note": "Play forward; tap repeatedly to speed up" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记入点 (Mark In)",
+      "note": "在当前播放头设置入点（E 键亦默认映射为 Mark In）",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "设入点" }, "en": { "action": "Mark In", "short": "Mark In", "note": "Set In point at current playhead" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标记出点 (Mark Out)",
+      "note": "在当前播放头设置出点（R 键亦默认映射为 Mark Out）",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "设出点" }, "en": { "action": "Mark Out", "short": "Mark Out", "note": "Set Out point at current playhead" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "标记整个片段入出点 (Mark Clip)",
+      "note": "一键以当前播放头所在完整片段首尾设为入出点",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "标记整段" }, "en": { "action": "Mark Clip", "short": "Mark Clip", "note": "Set In and Out around active clip" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "清除入出点标记 (Clear Both Marks)",
+      "note": "一键清除当前监视器的 In 和 Out 标记",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "清入出点" }, "en": { "action": "Clear Both Marks", "short": "Clear IO", "note": "Remove both In and Out marks" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "插入剪辑 (Splice-In)",
+      "note": "将源素材选区插入时间线并顺移后续片段",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "插入剪辑" }, "en": { "action": "Splice-In Edit", "short": "Splice-In", "note": "Insert source clip pushing timeline forward" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "覆盖剪辑 (Overwrite)",
+      "note": "将源素材选区直接覆盖写入时间线对应区间",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "覆盖剪辑" }, "en": { "action": "Overwrite Edit", "short": "Overwrite", "note": "Overwrite timeline range with source clip" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "留白移除 (Lift)",
+      "note": "移除入出点区间并在时间线留下等长空白间隙",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "留白移除" }, "en": { "action": "Lift Selection", "short": "Lift", "note": "Remove marked range leaving filler gap" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "波纹提取 (Extract)",
+      "note": "删除入出点区间并自动闭合时间线间隙",
+      "category": "三点剪辑",
+      "i18n": { "zh": { "short": "波纹提取" }, "en": { "action": "Extract Selection", "short": "Extract", "note": "Remove marked range and close timeline gap" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "进入/退出修剪模式 (Trim Mode)",
+      "note": "切换到双滚轮/单侧修剪模式精调剪辑切点",
+      "category": "修剪与时间线",
+      "i18n": { "zh": { "short": "修剪模式" }, "en": { "action": "Toggle Trim Mode", "short": "Trim Mode", "note": "Enter or exit Trim editing mode" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "跳转至上一个切点",
+      "note": "将播放头快速移动到前一剪辑接点（S 为下一切点）",
+      "category": "修剪与时间线",
+      "i18n": { "zh": { "short": "上一切点" }, "en": { "action": "Go to Previous Event", "short": "Prev Edit", "note": "Jump playhead to previous edit cut" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "跳转至下一个切点",
+      "note": "将播放头快速移动到下一剪辑接点",
+      "category": "修剪与时间线",
+      "i18n": { "zh": { "short": "下一切点" }, "en": { "action": "Go to Next Event", "short": "Next Edit", "note": "Jump playhead to next edit cut" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Slash",
+      "action": "时间线适配全览 (Show Entire Sequence)",
+      "note": "自动缩放时间线完整显示整条剪辑序列",
+      "category": "修剪与时间线",
+      "i18n": { "zh": { "short": "全览序列" }, "en": { "action": "Show Entire Sequence", "short": "Fit Seq", "note": "Zoom timeline to fit full sequence" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存当前素材箱 (Save Bin)",
+      "note": "保存当前活动的 Bin 与序列状态",
+      "category": "文件与撤销",
+      "i18n": { "zh": { "short": "保存箱" }, "en": { "action": "Save Active Bin", "short": "Save Bin", "note": "Save active bin and sequence changes" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步剪辑操作（Ctrl+R 重做）",
+      "category": "文件与撤销",
+      "i18n": { "zh": { "short": "撤销" }, "en": { "action": "Undo", "short": "Undo", "note": "Undo last edit action" } }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "avid-media-composer",
+    "appId": "avid-media-composer",
+    "appVersion": "2024.x",
+    "name": "Avid Media Composer 默认键位",
+    "nameEn": "Avid Media Composer Default",
+    "category": "video",
+    "categoryTags": ["video"],
+    "homepage": "https://www.avid.com/media-composer",
+    "aliases": ["Media Composer", "Avid MC"],
+    "tags": ["影视剪辑", "非编", "电影后期", "Avid"],
+    "tagsEn": ["Film Editing", "NLE", "Post Production", "Avid"],
+    "platforms": ["win", "mac"],
+    "basePlatform": "win",
+    "macEquivalents": ["Ctrl::Slash", "Ctrl::KeyS", "Ctrl::KeyZ"],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Avid Media Composer 官方文档《Default Keyboard Shortcuts》整理；官方网站 https://www.avid.com/media-composer。",
+    "sourceNoteEn": "Compiled from official Avid Media Composer documentation 'Default Keyboard Shortcuts'; official site https://www.avid.com/media-composer.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T08:45:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

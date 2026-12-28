@@ -24,7 +24,7 @@ const I18N_LOCS = new Set(["zh", "en"]);
 const I18N_FIELDS = new Set(["action", "short", "note"]);
 const META_KEYS = new Set([
   "schemaVersion", "id", "appId", "appVersion", "name", "nameEn",
-  "category", "categoryTags", "homepage", "aliases", "tags", "tagsEn",
+  "category", "categoryTags", "homepage", "matchProcesses", "aliases", "tags", "tagsEn",
   "platforms", "basePlatform", "macEquivalents", "presetType", "sourceType",
   "maintainerType", "sourceNote", "sourceNoteEn", "author", "revision",
   "updatedAt", "keyboardLayoutNote", "license",
@@ -222,6 +222,16 @@ export function validateSingleFile(filePath) {
         issues.push(`Invalid meta.homepage: ${String(m.homepage)}`);
       }
       checkMaxLen(m.homepage, 200, "meta.homepage");
+    }
+    if (m.matchProcesses !== undefined) {
+      if (!Array.isArray(m.matchProcesses)) issues.push("meta.matchProcesses must be array");
+      else {
+        checkUnique(m.matchProcesses, "meta.matchProcesses", { caseInsensitive: true });
+        m.matchProcesses.forEach((p, i) => {
+          if (typeof p !== "string" || !p.trim()) issues.push(`meta.matchProcesses[${i}] must be non-empty string`);
+          checkMaxLen(p, 64, `meta.matchProcesses[${i}]`);
+        });
+      }
     }
     if (!Array.isArray(m.aliases)) issues.push("meta.aliases must be array");
     else {

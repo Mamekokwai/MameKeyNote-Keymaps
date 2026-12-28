@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "app": "cloudflared",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "进程控制": "#2563eb"
+  },
+  "categoryLabels": {
+    "进程控制": {
+      "zh": "进程控制",
+      "en": "Process Control"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "停止前台 cloudflared 隧道进程",
+      "note": "前台运行 cloudflared tunnel --url / tunnel run / access tcp 时按 Ctrl+C 发送终端中断信号，结束进程并使 trycloudflare.com 公网 URL 失效；官方旧版 --ui TUI 页脚亦写明 Use Ctrl+C to exit（该 TUI 已于 2022 年移除）",
+      "category": "进程控制",
+      "i18n": {
+        "zh": {
+          "short": "停止隧道"
+        },
+        "en": {
+          "action": "Stop Foreground cloudflared Tunnel",
+          "short": "Stop Tunnel",
+          "note": "Press Ctrl+C in the foreground terminal to interrupt cloudflared (Quick Tunnel, tunnel run, or access tcp); the public URL stops working. Legacy official --ui TUI also showed 'Use Ctrl+C to exit'."
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "cloudflared",
+    "appId": "cloudflared",
+    "appVersion": "2026.12.0",
+    "name": "cloudflared 社区推荐键位",
+    "nameEn": "cloudflared Community Recommended",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+    "aliases": [],
+    "tags": [
+      "内网穿透",
+      "命令行",
+      "Cloudflare Tunnel"
+    ],
+    "tagsEn": [
+      "Tunnel",
+      "CLI",
+      "Cloudflare"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "community_recommended",
+    "sourceType": "community_tested",
+    "maintainerType": "maintainer",
+    "sourceNote": "非官方默认，属可自定义/社区推荐配置，需在客户端设置中手动绑定或启用（cloudflared 无 GUI 设置项，须前台终端运行并以 Ctrl+C 中断）。来源：官方旧版 TUI launch_ui.go (github.com/cloudflare/cloudflared/commit/ebc003d) 与社区 Windows 实测 cnblogs.com/honglicheng/p/22620344、github.com/henry5720/dotfiles。",
+    "sourceNoteEn": "Not an official default; customizable/community-recommended, must be bound or enabled manually in the client (cloudflared has no GUI settings; run in a foreground terminal and interrupt with Ctrl+C). Sources: legacy official TUI launch_ui.go and community Windows tests.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -7,12 +7,14 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **256 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
+目前已收录 **301 款**软件快捷键配置，覆盖 **8 个分类**（由 `node scripts/build-index.mjs` 自动同步，请勿手改）：
 
 | 分类 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- | --- |
 | 视频剪辑与后期 (`video`) | Adobe Animate 默认键位 | 24.x | `keymaps/video/adobe-animate.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | After Effects 2024 | 2024 | `keymaps/video/after-effects.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Apple Motion 默认键位 | 5.8+ | `keymaps/video/apple-motion.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Avid Media Composer 默认键位 | 2024.x | `keymaps/video/avid-media-composer.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | Camtasia 默认键位 | 2024 | `keymaps/video/camtasia.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | 剪映专业版 / CapCut Desktop | 6.x | `keymaps/video/capcut.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | DaVinci Resolve 19 | 19 | `keymaps/video/davinci-resolve.json` | 官方默认 |
@@ -20,12 +22,18 @@
 | 视频剪辑与后期 (`video`) | Final Cut Pro | 11.x | `keymaps/video/final-cut-pro.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | IINA 播放器默认键位 | 1.3.x | `keymaps/video/iina.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | Kdenlive 默认键位 | 24.x | `keymaps/video/kdenlive.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Kodi 家庭影院默认键位 | 21.x (Omega) | `keymaps/video/kodi.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | LosslessCut 无损快剪默认键位 | 3.64+ | `keymaps/video/losslesscut.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | mpv 播放器默认键位 | 0.38 / 0.39 | `keymaps/video/mpv.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | Foundry Nuke 默认键位 | 14 / 15 | `keymaps/video/nuke.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | OBS Studio | 31.x | `keymaps/video/obs-studio.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | OpenToonz 开源动画默认键位 | 1.7+ | `keymaps/video/opentoonz.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | PotPlayer | 24.x | `keymaps/video/potplayer.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | Premiere Pro 2022 默认键位 | 2022 | `keymaps/video/premiere-pro-2022.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | ScreenFlow 默认键位 | 10.x | `keymaps/video/screenflow.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | Shotcut 默认键位 | 24.x | `keymaps/video/shotcut.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | Toon Boom Harmony 默认键位 | 24.x | `keymaps/video/toon-boom-harmony.json` | 官方默认 |
+| 视频剪辑与后期 (`video`) | VEGAS Pro 默认键位 | 22.x | `keymaps/video/vegas-pro.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | VLC Media Player | 3.x | `keymaps/video/vlc.json` | 官方默认 |
 | 视频剪辑与后期 (`video`) | YouTube 网页版默认键位 | Web | `keymaps/video/youtube.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Adobe XD 默认键位 | 57.x | `keymaps/design/adobe-xd.json` | 官方默认 |
@@ -40,6 +48,7 @@
 | 平面设计、UI 与绘画 (`design`) | CorelDRAW 默认键位 | 2024 / 2025 | `keymaps/design/coreldraw.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | darktable 默认键位 | 5.x | `keymaps/design/darktable.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | draw.io 默认键位 | 30.2.4 | `keymaps/design/draw-io.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | DxO PhotoLab 默认键位 | 8.x | `keymaps/design/dxo-photolab.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Eagle 默认键位 | 4.x | `keymaps/design/eagle.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Excalidraw 手绘白板默认键位 | Web | `keymaps/design/excalidraw.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | FigJam 在线白板默认键位 | Web / Desktop | `keymaps/design/figjam.json` | 官方默认 |
@@ -52,6 +61,7 @@
 | 平面设计、UI 与绘画 (`design`) | 即时设计 默认键位 | Desktop / Web | `keymaps/design/jsdesign.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Krita | 5.2 | `keymaps/design/krita.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Adobe Lightroom Classic | 14.x | `keymaps/design/lightroom-classic.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Live2D Cubism 默认键位 | 5.x | `keymaps/design/live2d-cubism.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | MasterGo 莫高设计 默认键位 | Desktop / Web | `keymaps/design/mastergo.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Miro 在线白板默认键位 | Web / Desktop | `keymaps/design/miro.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | PaintTool SAI Ver.2 默认键位 | Ver.2 | `keymaps/design/painttool-sai-2.json` | 官方默认 |
@@ -61,18 +71,22 @@
 | 平面设计、UI 与绘画 (`design`) | Photoshop 2024 默认键位 | 2024 | `keymaps/design/photoshop.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Pixelmator Pro 默认键位 | 3.6+ | `keymaps/design/pixelmator-pro.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | PureRef 参考图板默认键位 | 2.x | `keymaps/design/pureref.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | RawTherapee RAW 修图默认键位 | 5.11+ | `keymaps/design/rawtherapee.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Rive 交互动画默认键位 | 2.x | `keymaps/design/rive.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Sketch | 101 | `keymaps/design/sketch.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Sketchbook Pro 默认键位 | 9.x | `keymaps/design/sketchbook.json` | 官方默认 |
 | 平面设计、UI 与绘画 (`design`) | Spline 3D 设计默认键位 | Web / Desktop | `keymaps/design/spline.json` | 官方默认 |
+| 平面设计、UI 与绘画 (`design`) | Webflow 网页设计默认键位 | Web | `keymaps/design/webflow.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Autodesk 3ds Max 默认键位 | 2024 / 2025 | `keymaps/3d-cad/3ds-max.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Altium Designer 24 默认键位 | 24 | `keymaps/3d-cad/altium-designer.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Archicad BIM 默认键位 | 27 / 28 | `keymaps/3d-cad/archicad.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | AutoCAD 默认键位 | 2024 / 2025 | `keymaps/3d-cad/autocad.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Bambu Studio 默认键位 | 1.x | `keymaps/3d-cad/bambu-studio.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Blender 4.x 默认键位 | 4.x | `keymaps/3d-cad/blender-4.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | CATIA V5 默认键位 | V5 | `keymaps/3d-cad/catia.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Cinema 4D 默认键位 | 2024 / 2025 | `keymaps/3d-cad/cinema-4d.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Autodesk Civil 3D 2026 默认键位 | 2026 | `keymaps/3d-cad/civil-3d.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | PTC Creo Parametric 默认键位 | 10 / 11 | `keymaps/3d-cad/creo.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | UltiMaker Cura 默认键位 | 5.x | `keymaps/3d-cad/cura.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | F3D 默认键位 | 4.0 | `keymaps/3d-cad/f3d.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | FreeCAD 默认键位 | 1.0 | `keymaps/3d-cad/freecad.json` | 官方默认 |
@@ -80,6 +94,7 @@
 | 三维建模与工业 CAD (`3d-cad`) | Godot Engine 4 默认键位 | 4.x | `keymaps/3d-cad/godot.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | SideFX Houdini 默认键位 | 20.x | `keymaps/3d-cad/houdini.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Autodesk Inventor 默认键位 | 2025 | `keymaps/3d-cad/inventor.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | KeyShot 产品渲染默认键位 | 2024.x | `keymaps/3d-cad/keyshot.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | KiCad 默认键位 | 8.x | `keymaps/3d-cad/kicad.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | 嘉立创EDA 专业版 默认键位 | 专业版 | `keymaps/3d-cad/lceda-pro.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Marvelous Designer 默认键位 | 2024 / 2025 | `keymaps/3d-cad/marvelous-designer.json` | 官方默认 |
@@ -91,8 +106,10 @@
 | 三维建模与工业 CAD (`3d-cad`) | PrusaSlicer 默认键位 | 2.8+ | `keymaps/3d-cad/prusaslicer.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Autodesk Revit 默认键位 | 2025 | `keymaps/3d-cad/revit.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Rhino 8 / 犀牛 8 默认键位 | 8 | `keymaps/3d-cad/rhino-8.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Siemens NX (UG) 默认键位 | 2406+ | `keymaps/3d-cad/siemens-nx.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | SketchUp 默认键位 | 2024 | `keymaps/3d-cad/sketchup.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | SOLIDWORKS 默认键位 | 2024 / 2025 | `keymaps/3d-cad/solidworks.json` | 官方默认 |
+| 三维建模与工业 CAD (`3d-cad`) | Substance 3D Designer 默认键位 | 14.x | `keymaps/3d-cad/substance-3d-designer.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Substance 3D Painter 默认键位 | 9.x / 10.x | `keymaps/3d-cad/substance-3d-painter.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Unity Editor 默认键位 | 2022 / Unity 6 | `keymaps/3d-cad/unity.json` | 官方默认 |
 | 三维建模与工业 CAD (`3d-cad`) | Unreal Engine 5 默认键位 | 5.x | `keymaps/3d-cad/unreal-engine-5.json` | 官方默认 |
@@ -149,29 +166,43 @@
 | 代码编辑器与终端开发工具 (`dev`) | Xcode 默认键位 | 15 / 16 | `keymaps/dev/xcode.json` | 官方默认 |
 | 代码编辑器与终端开发工具 (`dev`) | Zed 编辑器默认键位 | 0.17x | `keymaps/dev/zed.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Anki | 24.x | `keymaps/notes/anki.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Anytype 本地优先笔记默认键位 | 0.43+ | `keymaps/notes/anytype.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Apple 备忘录默认键位 | macOS 15+ | `keymaps/notes/apple-notes.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Bear 熊掌记默认键位 | 2.x | `keymaps/notes/bear.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Craft 笔记默认键位 | 3.x | `keymaps/notes/craft.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Evernote 印象笔记默认键位 | 10.x | `keymaps/notes/evernote.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | 飞书文档 | Desktop / Web | `keymaps/notes/feishu-docs.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | flomo 浮墨笔记 默认键位 | Desktop / Web | `keymaps/notes/flomo.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Heptabase 默认键位 | 1.x | `keymaps/notes/heptabase.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | iA Writer 极简写作默认键位 | 7.x | `keymaps/notes/ia-writer.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Joplin 开源笔记默认键位 | 3.x | `keymaps/notes/joplin.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Logseq | 0.10 | `keymaps/notes/logseq.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | MarginNote 4 默认键位 | 4.x | `keymaps/notes/marginnote.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Notion | Desktop | `keymaps/notes/notion.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Obsidian 默认键位 | 1.7+ | `keymaps/notes/obsidian.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Microsoft OneNote | Microsoft 365 | `keymaps/notes/onenote.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | RemNote 闪卡笔记默认键位 | 1.17+ | `keymaps/notes/remnote.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Roam Research | Web / Desktop | `keymaps/notes/roam-research.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | Scrivener 长文写作默认键位 | 3.x | `keymaps/notes/scrivener.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | 思源笔记 / SiYuan 默认键位 | 3.x | `keymaps/notes/siyuan.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Typora | 1.9 | `keymaps/notes/typora.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | wolai 我来 默认键位 | Desktop / Web | `keymaps/notes/wolai.json` | 官方默认 |
+| 笔记与知识管理 (`notes`) | WorkFlowy 大纲笔记默认键位 | Web / Desktop | `keymaps/notes/workflowy.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Xmind 默认键位 | 2024 / 2025 | `keymaps/notes/xmind.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | 语雀 | Desktop / Web | `keymaps/notes/yuque.json` | 官方默认 |
 | 笔记与知识管理 (`notes`) | Zotero | 7.x | `keymaps/notes/zotero.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Adobe Acrobat 默认键位 | 2025 | `keymaps/office/adobe-acrobat.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Airtable 多维表格默认键位 | Web / Desktop | `keymaps/office/airtable.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Apple 日历默认键位 | macOS 15+ | `keymaps/office/apple-calendar.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Apple 邮件默认键位 | macOS 15+ | `keymaps/office/apple-mail.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Apple Pages 文稿默认键位 | 14.x | `keymaps/office/apple-pages.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Asana 项目管理默认键位 | Web / Desktop | `keymaps/office/asana.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Calibre 电子书管理默认键位 | 7.x / 8.x | `keymaps/office/calibre.json` | 官方默认 |
+| 办公套件与表格 (`office`) | ClickUp 项目协作默认键位 | 3.x | `keymaps/office/clickup.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Microsoft Excel | 365 | `keymaps/office/excel.json` | 官方默认 |
 | 办公套件与表格 (`office`) | 福昕 PDF 阅读器默认键位 | 2024 / 2025 | `keymaps/office/foxit-pdf-reader.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Gmail 网页版默认键位 | Web | `keymaps/office/gmail.json` | 官方默认 |
+| 办公套件与表格 (`office`) | Google Calendar 默认键位 | Web | `keymaps/office/google-calendar.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Google Docs | Web | `keymaps/office/google-docs.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Google Sheets 默认键位 | Web | `keymaps/office/google-sheets.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Google Slides 默认键位 | Web | `keymaps/office/google-slides.json` | 官方默认 |
@@ -181,6 +212,7 @@
 | 办公套件与表格 (`office`) | LibreOffice Impress 默认键位 | 24.x | `keymaps/office/libreoffice-impress.json` | 官方默认 |
 | 办公套件与表格 (`office`) | LibreOffice Writer 默认键位 | 24.x | `keymaps/office/libreoffice-writer.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Apple Numbers | 14.x | `keymaps/office/numbers.json` | 官方默认 |
+| 办公套件与表格 (`office`) | ONLYOFFICE 办公套件默认键位 | 8.x | `keymaps/office/onlyoffice.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Microsoft Outlook 默认键位 | Microsoft 365 / 2024 | `keymaps/office/outlook.json` | 官方默认 |
 | 办公套件与表格 (`office`) | Microsoft PowerPoint 默认键位 | Microsoft 365 / 2024 | `keymaps/office/powerpoint.json` | 官方默认 |
 | 办公套件与表格 (`office`) | 石墨文档 默认键位 | Desktop / Web | `keymaps/office/shimo-docs.json` | 官方默认 |
@@ -195,17 +227,25 @@
 | 音频编曲与宿主 (`audio`) | Ableton Live 12 | 12 | `keymaps/audio/ableton-live.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Adobe Audition | 2024 | `keymaps/audio/adobe-audition.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Apple Music 默认键位 | macOS Music 1.x | `keymaps/audio/apple-music.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Ardour 开源 DAW 默认键位 | 8.x | `keymaps/audio/ardour.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Audacity | 3.x | `keymaps/audio/audacity.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Bitwig Studio 默认键位 | 5.x | `keymaps/audio/bitwig-studio.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Buzz 默认键位 | 1.4.5 | `keymaps/audio/buzz.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Steinberg Cubase | 14 | `keymaps/audio/cubase.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Steinberg Dorico 默认键位 | 5.x | `keymaps/audio/dorico.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | FL Studio | 2024 | `keymaps/audio/fl-studio.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | foobar2000 默认键位 | 2.x | `keymaps/audio/foobar2000.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | GarageBand 库乐队默认键位 | 10.4+ | `keymaps/audio/garageband.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Guitar Pro 8 默认键位 | 8.x | `keymaps/audio/guitar-pro.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | iZotope RX 音频修复默认键位 | 11.x | `keymaps/audio/izotope-rx.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Logic Pro | 11.x | `keymaps/audio/logic-pro.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | MuseScore Studio | 4.x | `keymaps/audio/musescore.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | MusicBee 音乐管理默认键位 | 3.5+ | `keymaps/audio/musicbee.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | ocenaudio 音频编辑默认键位 | 3.14+ | `keymaps/audio/ocenaudio.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Avid Pro Tools | 2024 | `keymaps/audio/pro-tools.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | REAPER | 7.x | `keymaps/audio/reaper.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Reason Studios 默认键位 | 13.x | `keymaps/audio/reason.json` | 官方默认 |
+| 音频编曲与宿主 (`audio`) | Avid Sibelius 默认键位 | 2024.x | `keymaps/audio/sibelius.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Spotify 桌面端默认键位 | Desktop 1.2x | `keymaps/audio/spotify.json` | 官方默认 |
 | 音频编曲与宿主 (`audio`) | Studio One | 7 | `keymaps/audio/studio-one.json` | 官方默认 |
 | 其他效率软件 (`other`) | 1Password 8 默认键位 | 8.x | `keymaps/other/1password.json` | 官方默认 |
@@ -219,6 +259,8 @@
 | 其他效率软件 (`other`) | Brave 浏览器默认键位 | 1.7x | `keymaps/other/brave.json` | 官方默认 |
 | 其他效率软件 (`other`) | Caesium Image Compressor 2.8.5 默认键位 | 2.8.5 | `keymaps/other/caesium-image-compressor.json` | 官方默认 |
 | 其他效率软件 (`other`) | Google Chrome | 13x | `keymaps/other/chrome.json` | 官方默认 |
+| 其他效率软件 (`other`) | Clash Verge Rev 社区推荐键位 | 2.6.0 | `keymaps/other/clash-verge.json` | 社区推荐 |
+| 其他效率软件 (`other`) | cloudflared 社区推荐键位 | 2026.12.0 | `keymaps/other/cloudflared.json` | 社区推荐 |
 | 其他效率软件 (`other`) | 钉钉桌面端 默认键位 | 7.x | `keymaps/other/dingtalk.json` | 官方默认 |
 | 其他效率软件 (`other`) | Directory Opus 默认键位 | 13.x | `keymaps/other/directory-opus.json` | 官方默认 |
 | 其他效率软件 (`other`) | Discord | Desktop | `keymaps/other/discord.json` | 官方默认 |
@@ -237,6 +279,7 @@
 | 其他效率软件 (`other`) | Microsoft Edge 默认键位 | Windows 当前版本 | `keymaps/other/microsoft-edge.json` | 官方默认 |
 | 其他效率软件 (`other`) | Microsoft Teams 默认键位 | Desktop 2.x | `keymaps/other/microsoft-teams.json` | 官方默认 |
 | 其他效率软件 (`other`) | 网易云音乐默认键位 | PC 3.x | `keymaps/other/netease-cloud-music.json` | 官方默认 |
+| 其他效率软件 (`other`) | 坚果云 搜索快捷键社区示例 | 7.2.12 | `keymaps/other/nutstore.json` | 社区推荐 |
 | 其他效率软件 (`other`) | Opera 浏览器默认键位 | 11x | `keymaps/other/opera.json` | 官方默认 |
 | 其他效率软件 (`other`) | PixPin 默认键位 | 1.x | `keymaps/other/pixpin.json` | 官方默认 |
 | 其他效率软件 (`other`) | PowerToys (Preview) x64 默认键位 | Preview x64 | `keymaps/other/powertoys.json` | 官方默认 |
@@ -264,8 +307,10 @@
 | 其他效率软件 (`other`) | WinRAR 7.23 默认键位 | 7.23 | `keymaps/other/winrar.json` | 官方默认 |
 | 其他效率软件 (`other`) | WireGuard 默认键位 | 1.1.1 (Windows) | `keymaps/other/wireguard.json` | 官方默认 |
 | 其他效率软件 (`other`) | WizTree v4.33 默认键位 | 4.33 | `keymaps/other/wiztree.json` | 官方默认 |
+| 其他效率软件 (`other`) | 星布终端 社区推荐键位 | 0.3.78 | `keymaps/other/xingbu-terminal.json` | 社区推荐 |
 | 其他效率软件 (`other`) | 迅雷 默认键位 | Windows 客户端（迅雷X / 5.9 官方键位） | `keymaps/other/xunlei.json` | 官方默认 |
 | 其他效率软件 (`other`) | Zen Browser 默认键位 | 1.x | `keymaps/other/zen-browser.json` | 官方默认 |
+| 其他效率软件 (`other`) | ZeroTier 社区推荐快捷键 | 1.16.x | `keymaps/other/zerotier.json` | 社区推荐 |
 | 其他效率软件 (`other`) | Zoom | 6.x | `keymaps/other/zoom.json` | 官方默认 |
 <!-- KEYMAPS_TABLE_END -->
 

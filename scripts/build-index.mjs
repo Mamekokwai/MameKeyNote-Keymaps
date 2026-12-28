@@ -136,6 +136,7 @@ for (const { data } of results) {
     category: meta.category,
     ...(Array.isArray(meta.categoryTags) && meta.categoryTags.length > 0 ? { categoryTags: meta.categoryTags } : {}),
     ...(typeof meta.homepage === "string" && meta.homepage.trim() ? { homepage: meta.homepage.trim() } : {}),
+    ...(Array.isArray(meta.matchProcesses) && meta.matchProcesses.length > 0 ? { matchProcesses: meta.matchProcesses.map((p) => p.trim()).filter(Boolean) } : {}),
     aliases: meta.aliases || [],
     tags: meta.tags || [],
     ...(Array.isArray(meta.tagsEn) && meta.tagsEn.length > 0 ? { tagsEn: meta.tagsEn } : {}),

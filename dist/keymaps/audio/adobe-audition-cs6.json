@@ -32,28 +32,9 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图或内容",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存当前工程或文档",
+      "note": "保存当前音频文件或多轨会话",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +43,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save current project"
+          "note": "Save current audio or session"
         }
       }
     },
@@ -107,18 +88,423 @@
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或工具",
+      "code": "Digit8",
+      "action": "切换波形与多轨编辑器",
+      "note": "在波形编辑器与多轨编辑器之间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换编辑器"
+        },
+        "en": {
+          "action": "Toggle Waveform / Multitrack Editor",
+          "short": "Switch Editor",
+          "note": "Toggle between Waveform and Multitrack Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "启动和停止音频播放",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Start / Stop Playback",
+          "short": "Play/Stop",
+          "note": "Start and stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "移到时间轴起点",
+      "note": "将当前时间指示器移到时间轴起始点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "时间轴起点"
+        },
+        "en": {
+          "action": "Move CTI to Beginning of Timeline",
+          "short": "Timeline Home",
+          "note": "Move current-time indicator to timeline start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "移到时间轴终点",
+      "note": "将当前时间指示器移到时间轴终止点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "时间轴终点"
+        },
+        "en": {
+          "action": "Move CTI to End of Timeline",
+          "short": "Timeline End",
+          "note": "Move current-time indicator to timeline end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "移到上一边缘",
+      "note": "将当前时间指示器移到前一个标记、剪辑或选区边缘",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一边缘"
+        },
+        "en": {
+          "action": "Move CTI to Previous Edge",
+          "short": "Prev Edge",
+          "note": "Move to previous marker, clip, or selection edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "移到下一边缘",
+      "note": "将当前时间指示器移到下一个标记、剪辑或选区边缘",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一边缘"
+        },
+        "en": {
+          "action": "Move CTI to Next Edge",
+          "short": "Next Edge",
+          "note": "Move to next marker, clip, or selection edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "停止时返回起点",
+      "note": "切换「停止时将当前时间指示器返回起始位置」首选项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "停后返回"
+        },
+        "en": {
+          "action": "Toggle Return CTI To Start Position On Stop",
+          "short": "CTI Return",
+          "note": "Toggle return-to-start preference on stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "水平放大",
+      "note": "水平放大波形或时间轴显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "水平放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Esc",
-          "note": "Exit panel or tool"
+          "action": "Zoom In Horizontally",
+          "short": "Zoom In",
+          "note": "Zoom in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "垂直放大",
+      "note": "垂直放大波形显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "垂直放大"
+        },
+        "en": {
+          "action": "Zoom In Vertically",
+          "short": "V-Zoom In",
+          "note": "Zoom in vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "水平缩小",
+      "note": "水平缩小波形或时间轴显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "水平缩小"
+        },
+        "en": {
+          "action": "Zoom Out Horizontally",
+          "short": "Zoom Out",
+          "note": "Zoom out horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "垂直缩小",
+      "note": "垂直缩小波形显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "垂直缩小"
+        },
+        "en": {
+          "action": "Zoom Out Vertically",
+          "short": "V-Zoom Out",
+          "note": "Zoom out vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加标记",
+      "note": "在当前时间指示器处添加标记（也可按 *）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "添加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Add Marker",
+          "note": "Add marker at current-time indicator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重复上一命令（含对话框）",
+      "note": "重复前一个命令，打开其对话框并单击确定",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复命令"
+        },
+        "en": {
+          "action": "Repeat Previous Command (With Dialog)",
+          "short": "Repeat Dialog",
+          "note": "Repeat command, open dialog and click OK"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重复上一命令（无对话框）",
+      "note": "重复前一个命令，打开其对话框但不单击确定",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复命令直执"
+        },
+        "en": {
+          "action": "Repeat Previous Command (No Dialog)",
+          "short": "Repeat Last",
+          "note": "Repeat last command without dialog confirmation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "转换采样类型",
+      "note": "打开「转换采样类型」对话框（仅波形编辑器）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "采样类型"
+        },
+        "en": {
+          "action": "Open Convert Sample Type Dialog",
+          "short": "Sample Type",
+          "note": "Open Convert Sample Type dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "捕捉降噪配置文件",
+      "note": "为降噪效果捕捉噪声配置文件（仅波形编辑器）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "噪声配置"
+        },
+        "en": {
+          "action": "Capture Noise Reduction Profile",
+          "short": "Noise Profile",
+          "note": "Capture noise profile for Noise Reduction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "激活左声道",
+      "note": "在波形编辑器中激活立体声文件左声道进行编辑",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左声道"
+        },
+        "en": {
+          "action": "Activate Left Channel",
+          "short": "Left Channel",
+          "note": "Activate left channel of stereo file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "激活右声道",
+      "note": "在波形编辑器中激活立体声文件右声道进行编辑",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右声道"
+        },
+        "en": {
+          "action": "Activate Right Channel",
+          "short": "Right Channel",
+          "note": "Activate right channel of stereo file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "频谱对数/线性切换",
+      "note": "使频谱显示更偏对数或线性（向上或向下箭头，仅波形编辑器）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "频谱模式"
+        },
+        "en": {
+          "action": "Spectral Display More Logarithmic or Linear",
+          "short": "Spectral Log",
+          "note": "Make spectral display more logarithmic or linear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "PageUp",
+      "action": "频谱全对数/线性切换",
+      "note": "将频谱显示完全设为对数或线性（Page Up 或 Page Down，仅波形编辑器）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "频谱全切"
+        },
+        "en": {
+          "action": "Spectral Display Fully Logarithmic or Linear",
+          "short": "Spectral Full",
+          "note": "Make spectral display fully logarithmic or linear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "调整频谱分辨率",
+      "note": "增加或降低频谱分辨率（向上或向下箭头，仅波形编辑器）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "频谱分辨率"
+        },
+        "en": {
+          "action": "Increase or Decrease Spectral Resolution",
+          "short": "Spectral Res",
+          "note": "Increase or decrease spectral resolution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "剪辑向左微移",
+      "note": "在多轨编辑器中将所选剪辑向左微移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Left",
+          "short": "Nudge Left",
+          "note": "Nudge selected clip to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "剪辑向右微移",
+      "note": "在多轨编辑器中将所选剪辑向右微移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Right",
+          "short": "Nudge Right",
+          "note": "Nudge selected clip to the right"
         }
       }
     }
@@ -158,11 +544,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Adobe Audition CS6 官方快捷键文档整理。",
-    "sourceNoteEn": "Compiled from official Adobe Audition CS6 shortcut docs.",
+    "sourceNote": "核对结论：剔除无官方来源的 Ctrl+F 查找、Esc 取消模板项；保留实机快捷键面板证实的 Ctrl+S/Z/Shift+Z。其余依据 Adobe 官方《Audition CS6 Help》PDF pp.166-167「Default keyboard shortcuts」补全：https://help.adobe.com/archive/en/audition/cs6/audition_reference.pdf；社区佐证：https://www.onlinedown.net/article/10021973.htm",
+    "sourceNoteEn": "Verified against official Adobe Audition CS6 Help PDF (pp.166-167, Default keyboard shortcuts) and a CS6 shortcuts-dialog capture; removed unsourced Ctrl+F/Esc template entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -43,7 +43,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo design action"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的设计操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
         }
       }
     },
@@ -51,18 +71,75 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存画布或工程",
-      "category": "文件",
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选图层或文本",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "复制"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save canvas or project"
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选图层或文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复用",
+      "note": "创建所选图层的副本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复用"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected layer"
         }
       }
     },
@@ -72,8 +149,8 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索图层或组件",
-      "category": "导航",
+      "note": "在工作区中查找内容",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "查找"
@@ -81,7 +158,26 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Search layers or components"
+          "note": "Find in workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找替换",
+      "note": "打开查找与替换面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and replace",
+          "short": "Find replace",
+          "note": "Open find and replace"
         }
       }
     },
@@ -89,8 +185,8 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前工具或选区",
-      "category": "视图",
+      "note": "取消当前操作或退出编辑状态",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
@@ -98,7 +194,655 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit tool or selection"
+          "note": "Cancel current action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选图层（Linux/Windows 亦作 Supr）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组",
+      "note": "将所选图层编为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散所选编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "蒙版",
+      "note": "使用所选上层形状创建蒙版",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "蒙版"
+        },
+        "en": {
+          "action": "Mask",
+          "short": "Mask",
+          "note": "Create mask from selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "取消蒙版",
+      "note": "移除所选对象的蒙版",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "去蒙版"
+        },
+        "en": {
+          "action": "Unmask",
+          "short": "Unmask",
+          "note": "Remove mask from selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "重命名图层",
+      "note": "重命名当前所选图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename selected layer",
+          "short": "Rename",
+          "note": "Rename the selected layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出形状",
+      "note": "打开导出所选形状面板",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export shapes",
+          "short": "Export",
+          "note": "Export selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "移动工具",
+      "note": "切换到移动工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move tool",
+          "short": "Move",
+          "note": "Activate the move tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形工具",
+      "note": "切换到矩形工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Rectangle tool",
+          "short": "Rectangle",
+          "note": "Activate the rectangle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "椭圆工具",
+      "note": "切换到椭圆工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "椭圆"
+        },
+        "en": {
+          "action": "Ellipse tool",
+          "short": "Ellipse",
+          "note": "Activate the ellipse tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "画板工具",
+      "note": "切换到画板（Board）工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "画板"
+        },
+        "en": {
+          "action": "Board tool",
+          "short": "Board",
+          "note": "Activate the board tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "直线工具",
+      "note": "切换到直线工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "直线"
+        },
+        "en": {
+          "action": "Line tool",
+          "short": "Line",
+          "note": "Activate the line tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "路径工具",
+      "note": "切换到路径（Path）工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "路径"
+        },
+        "en": {
+          "action": "Path tool",
+          "short": "Path",
+          "note": "Activate the path tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "文本工具",
+      "note": "切换到文本工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "文本"
+        },
+        "en": {
+          "action": "Text tool",
+          "short": "Text",
+          "note": "Activate the text tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "取色器",
+      "note": "切换到颜色拾取工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "取色"
+        },
+        "en": {
+          "action": "Color picker",
+          "short": "Picker",
+          "note": "Activate the color picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "评论工具",
+      "note": "切换到评论工具",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "评论"
+        },
+        "en": {
+          "action": "Comments tool",
+          "short": "Comments",
+          "note": "Activate the comments tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "Flex 布局",
+      "note": "为所选画板或组创建 Flex 布局",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "弹性布局"
+        },
+        "en": {
+          "action": "Flex layout",
+          "short": "Flex layout",
+          "note": "Create a flex layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "Grid 布局",
+      "note": "为所选画板或组创建 Grid 布局",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "网格布局"
+        },
+        "en": {
+          "action": "Grid layout",
+          "short": "Grid layout",
+          "note": "Create a grid layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "图层面板",
+      "note": "打开或切换图层侧栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "图层"
+        },
+        "en": {
+          "action": "Layers panel",
+          "short": "Layers",
+          "note": "Toggle the layers panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "资源面板",
+      "note": "打开或切换资源侧栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "资源"
+        },
+        "en": {
+          "action": "Assets panel",
+          "short": "Assets",
+          "note": "Toggle the assets panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "左对齐",
+      "note": "将所选对象左对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align left",
+          "short": "Align left",
+          "note": "Align selected items left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "右对齐",
+      "note": "将所选对象右对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align right",
+          "short": "Align right",
+          "note": "Align selected items right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "顶对齐",
+      "note": "将所选对象顶对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶对齐"
+        },
+        "en": {
+          "action": "Align top",
+          "short": "Align top",
+          "note": "Align selected items top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "底对齐",
+      "note": "将所选对象底对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底对齐"
+        },
+        "en": {
+          "action": "Align bottom",
+          "short": "Align bottom",
+          "note": "Align selected items bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "水平居中",
+      "note": "将所选对象水平居中对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "水平居中"
+        },
+        "en": {
+          "action": "Align center horizontally",
+          "short": "Horiz center",
+          "note": "Align selected items horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "垂直居中",
+      "note": "将所选对象垂直居中对齐",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "垂直居中"
+        },
+        "en": {
+          "action": "Align center vertically",
+          "short": "Vert center",
+          "note": "Align selected items vertically"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "显示隐藏标尺",
+      "note": "切换画布标尺显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标尺"
+        },
+        "en": {
+          "action": "Show/hide rulers",
+          "short": "Rulers",
+          "note": "Toggle rulers visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "显示隐藏评论",
+      "note": "切换评论显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "评论显示"
+        },
+        "en": {
+          "action": "Show/hide comments",
+          "short": "Show comments",
+          "note": "Toggle comments visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Quote",
+      "action": "显示隐藏参考线",
+      "note": "切换参考线显示（US ANSI 的 ' 键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "参考线"
+        },
+        "en": {
+          "action": "Show/hide guides",
+          "short": "Guides",
+          "note": "Toggle guides visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "将画布缩放重置为 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Reset zoom to 100%",
+          "short": "Reset zoom",
+          "note": "Reset zoom level to 100%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "全部适配缩放",
+      "note": "缩放画布以显示全部内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部适配"
+        },
+        "en": {
+          "action": "Zoom to fit all",
+          "short": "Fit all",
+          "note": "Zoom canvas to fit all content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "所选适配缩放",
+      "note": "缩放画布至所选对象",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "所选适配"
+        },
+        "en": {
+          "action": "Zoom to selected",
+          "short": "Fit selection",
+          "note": "Zoom canvas to selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "显示隐藏界面",
+      "note": "切换整个工作区界面显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "界面"
+        },
+        "en": {
+          "action": "Show/hide UI",
+          "short": "Toggle UI",
+          "note": "Toggle workspace UI visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "切换配色主题",
+      "note": "在明暗配色主题间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "主题"
+        },
+        "en": {
+          "action": "Switch color theme",
+          "short": "Theme",
+          "note": "Switch the color theme"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示快捷键",
+      "note": "打开快捷键面板（US ANSI 的 ? 键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Show/hide shortcuts",
+          "short": "Shortcuts",
+          "note": "Open the shortcuts panel"
         }
       }
     }
@@ -131,16 +875,20 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyF",
+      "Ctrl+Shift::KeyE"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Penpot 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Penpot open-source docs.",
+    "sourceNote": "依据 Penpot 官方帮助中心 https://help.penpot.app/user-guide/first-steps/shortcuts/ 核验 Linux/Windows 默认键位；剔除无官方依据的 Ctrl+S 保存条目，补齐 44 条核心默认键位。",
+    "sourceNoteEn": "Verified against Penpot official docs https://help.penpot.app/user-guide/first-steps/shortcuts/ (Linux/Windows defaults); removed unsupported Ctrl+S save entry and added 44 core default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,27 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "通用": "#2563eb",
+    "会话": "#7c3aed",
+    "通话": "#0d9488",
+    "Markdown": "#059669",
+    "设置": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "通用": {
+      "zh": "通用",
+      "en": "General"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "会话": {
+      "zh": "会话",
+      "en": "Conversation"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "通话": {
+      "zh": "通话",
+      "en": "Call"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "Markdown": {
+      "zh": "Markdown",
+      "en": "Markdown"
+    },
+    "设置": {
+      "zh": "设置",
+      "en": "Settings"
     }
   },
   "bindings": [
@@ -32,18 +37,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索会话、文件或条目",
-      "category": "检索",
+      "code": "KeyJ",
+      "action": "打开账户列表",
+      "note": "显示或切换 Jami 账户列表",
+      "category": "通用",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "账户列表"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search chats, files, or items"
+          "action": "Open account list",
+          "short": "Accounts",
+          "note": "Open account list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "聚焦会话列表",
+      "note": "将焦点移至会话列表",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "会话列表"
+        },
+        "en": {
+          "action": "Focus conversations list",
+          "short": "Chats",
+          "note": "Focus the conversations list"
         }
       }
     },
@@ -52,17 +76,17 @@
         "Ctrl"
       ],
       "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "action": "请求列表",
+      "note": "聚焦联系人请求列表；原模板「刷新/重新同步状态」不成立",
+      "category": "通用",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "请求列表"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Requests list",
+          "short": "Requests",
+          "note": "Focus the contact requests list"
         }
       }
     },
@@ -70,35 +94,728 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
+      "code": "ArrowUp",
+      "action": "上一个会话",
+      "note": "在会话列表中选中上一条会话",
+      "category": "通用",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "上一会话"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Previous conversation",
+          "short": "Prev chat",
+          "note": "Select previous conversation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下一个会话",
+      "note": "在会话列表中选中下一条会话",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "下一会话"
+        },
+        "en": {
+          "action": "Next conversation",
+          "short": "Next chat",
+          "note": "Select next conversation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索栏",
+      "note": "聚焦搜索栏输入关键词；原模板描述「检索会话、文件或条目」已更正",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "搜索栏"
+        },
+        "en": {
+          "action": "Search bar",
+          "short": "Search",
+          "note": "Focus the search bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增大字号",
+      "note": "增大聊天文字大小，官方标注 Ctrl++，实现亦绑定 Ctrl+=",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase font size",
+          "short": "Zoom in",
+          "note": "Increase chat font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "减小字号",
+      "note": "减小聊天文字大小",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease font size",
+          "short": "Zoom out",
+          "note": "Decrease chat font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置字号",
+      "note": "将聊天字号恢复为默认值",
+      "category": "通用",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset font size",
+          "short": "Reset zoom",
+          "note": "Reset chat font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "接受联系人请求",
+      "note": "接受当前待处理的联系人请求",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "接受请求"
+        },
+        "en": {
+          "action": "Accept contact request",
+          "short": "Accept",
+          "note": "Accept contact request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索消息/文件",
+      "note": "在当前会话中检索消息或文件",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "查消息"
+        },
+        "en": {
+          "action": "Search messages/files",
+          "short": "Find",
+          "note": "Search messages or files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "编辑上一条消息",
+      "note": "在消息输入框中调出自己发送的最后一条消息进行修改",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "编辑上条"
+        },
+        "en": {
+          "action": "Edit last message",
+          "short": "Edit last",
+          "note": "Edit last sent message"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口或预览",
-      "category": "视图",
+      "action": "取消消息编辑",
+      "note": "退出消息编辑状态；原模板「关闭窗口或预览」不成立",
+      "category": "会话",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "取消编辑"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window or preview"
+          "action": "Cancel message edition",
+          "short": "Cancel edit",
+          "note": "Cancel editing a message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "清空历史",
+      "note": "清空当前会话的聊天记录",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "清空历史"
+        },
+        "en": {
+          "action": "Clear history",
+          "short": "Clear",
+          "note": "Clear conversation history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "屏蔽联系人",
+      "note": "拉黑当前会话的联系人",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "屏蔽"
+        },
+        "en": {
+          "action": "Block contact",
+          "short": "Block",
+          "note": "Block the contact"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "离开会话",
+      "note": "离开或移除当前会话",
+      "category": "会话",
+      "i18n": {
+        "zh": {
+          "short": "离开会话"
+        },
+        "en": {
+          "action": "Leave conversation",
+          "short": "Leave",
+          "note": "Leave the conversation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "发起语音通话",
+      "note": "向当前联系人发起音频通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "语音通话"
+        },
+        "en": {
+          "action": "Start audio call",
+          "short": "Audio call",
+          "note": "Start an audio call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "发起视频通话",
+      "note": "向当前联系人发起视频通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "视频通话"
+        },
+        "en": {
+          "action": "Start video call",
+          "short": "Video call",
+          "note": "Start a video call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "接听来电",
+      "note": "接听当前呼入的通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "接听"
+        },
+        "en": {
+          "action": "Accept call",
+          "short": "Answer",
+          "note": "Accept an incoming call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "结束通话",
+      "note": "挂断当前通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "挂断"
+        },
+        "en": {
+          "action": "End call",
+          "short": "Hang up",
+          "note": "End the current call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "拒绝通话请求",
+      "note": "拒绝当前来电或通话请求",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "拒绝来电"
+        },
+        "en": {
+          "action": "Decline call",
+          "short": "Decline",
+          "note": "Decline the call request"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏",
+      "note": "通话中将画面切换为全屏",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full screen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen during a call"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音麦克风",
+      "note": "通话中静音或恢复麦克风",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute microphone",
+          "short": "Mute",
+          "note": "Mute microphone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "停止摄像头",
+      "note": "通话中关闭或恢复摄像头画面",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "关摄像头"
+        },
+        "en": {
+          "action": "Stop camera",
+          "short": "Camera off",
+          "note": "Stop camera"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "将选中文字设为粗体",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将选中文字设为斜体",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "删除线",
+      "note": "为选中文字添加删除线",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Strikethrough formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "标题",
+      "note": "将当前行设为 Markdown 标题",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "标题"
+        },
+        "en": {
+          "action": "Heading",
+          "short": "Heading",
+          "note": "Markdown heading"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "链接",
+      "note": "插入 Markdown 链接",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "链接"
+        },
+        "en": {
+          "action": "Link",
+          "short": "Link",
+          "note": "Insert Markdown link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "代码",
+      "note": "将选中文字设为行内代码；非模板「复制」",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "代码"
+        },
+        "en": {
+          "action": "Code",
+          "short": "Code",
+          "note": "Inline code formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "引用",
+      "note": "插入 Markdown 引用块",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "引用"
+        },
+        "en": {
+          "action": "Quote",
+          "short": "Quote",
+          "note": "Markdown quote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "无序列表",
+      "note": "插入无序列表",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Unordered list",
+          "short": "Bullets",
+          "note": "Unordered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "有序列表",
+      "note": "插入有序列表",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "有序列表"
+        },
+        "en": {
+          "action": "Ordered list",
+          "short": "Numbers",
+          "note": "Ordered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "显示/隐藏格式标记",
+      "note": "切换 Markdown 格式标记的显示",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "格式标记"
+        },
+        "en": {
+          "action": "Show/hide formatting",
+          "short": "Format",
+          "note": "Toggle formatting marks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "显示预览/继续编辑",
+      "note": "切换消息 Markdown 预览与继续编辑",
+      "category": "Markdown",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Show preview/Continue editing",
+          "short": "Preview",
+          "note": "Toggle preview and editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "打开账户设置",
+      "note": "进入账户设置页面",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "账户设置"
+        },
+        "en": {
+          "action": "Open account settings",
+          "short": "Account",
+          "note": "Open account settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打开通用设置",
+      "note": "进入通用设置页面",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "通用设置"
+        },
+        "en": {
+          "action": "Open general settings",
+          "short": "General",
+          "note": "Open general settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "打开媒体设置",
+      "note": "进入音视频媒体设置页面",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "媒体设置"
+        },
+        "en": {
+          "action": "Open media settings",
+          "short": "Media",
+          "note": "Open media settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "打开扩展设置",
+      "note": "进入扩展（插件）设置页面",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "扩展设置"
+        },
+        "en": {
+          "action": "Open extensions settings",
+          "short": "Extensions",
+          "note": "Open extensions settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建账户向导",
+      "note": "打开账户创建向导",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "新建账户"
+        },
+        "en": {
+          "action": "Open account creation wizard",
+          "short": "New account",
+          "note": "Open account creation wizard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "查看快捷键表",
+      "note": "打开 Jami 内置键盘快捷键窗口",
+      "category": "设置",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "View keyboard shortcuts",
+          "short": "Shortcuts",
+          "note": "Open keyboard shortcuts table"
         }
       }
     }
@@ -135,11 +852,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Jami 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Jami open-source docs.",
+    "sourceNote": "依据 Jami 官方客户端源码 KeyboardShortcutTable.qml（https://git.jami.net/savoirfairelinux/jami-client-qt/-/blob/c642c1ddfac6cebb5597c680d1b2fc11abda2940/src/app/mainview/components/KeyboardShortcutTable.qml）及 https://jami.net/dev-update-14 核对，剔除模板「刷新/复制/关闭」误标，补齐 41 条官方默认键位。",
+    "sourceNoteEn": "Verified against KeyboardShortcutTable.qml in the official jami-client-qt repository and https://jami.net/dev-update-14; removed template entries and added 41 official default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

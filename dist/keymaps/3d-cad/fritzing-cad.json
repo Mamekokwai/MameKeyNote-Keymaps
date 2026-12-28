@@ -6,7 +6,8 @@
   "categoryColors": {
     "编辑": "#2563eb",
     "文件": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "PCB": "#059669"
   },
   "categoryLabels": {
     "编辑": {
@@ -20,6 +21,10 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "PCB": {
+      "zh": "PCB",
+      "en": "PCB"
     }
   },
   "bindings": [
@@ -27,18 +32,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模或布线操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建 sketches",
+      "note": "新建空白 Fritzing 工程窗口",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling or routing step"
+          "action": "New",
+          "short": "New",
+          "note": "Create a new sketch in a new window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有 Fritzing 草图文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a sketch in a new window"
         }
       }
     },
@@ -48,7 +72,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或板卡文件",
+      "note": "将当前草图保存到原文件",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +81,736 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or board file"
+          "note": "Save the opened sketch in its current state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前草图另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save the current sketch as a new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前视图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print the current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "页面设置",
+      "note": "设置打印页面参数",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "页面设置"
+        },
+        "en": {
+          "action": "Page Setup",
+          "short": "Page Setup",
+          "note": "Configure print page setup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭当前草图窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close the current sketch window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑或布线操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last command or action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复被撤销的操作（Windows 标准键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选元件到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选元件到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "原地粘贴",
+      "note": "在原坐标位置粘贴剪贴板元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "原地粘贴"
+        },
+        "en": {
+          "action": "Paste in Place",
+          "short": "Paste Here",
+          "note": "Paste clipboard contents in place"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "创建副本",
+      "note": "复制并就地生成所选元件副本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected elements"
         }
       }
     },
     {
       "mods": [],
+      "code": "Delete",
+      "action": "删除所选",
+      "note": "删除当前选中的元件或导线（Windows 标准 Delete）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前视图中的所有元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "查找元件",
+      "note": "按文本搜索草图中的元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Part in Sketch",
+          "short": "Find",
+          "note": "Search for parts in a sketch by matching text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "顺时针旋转 90°",
+      "note": "将所选元件顺时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右转90°"
+        },
+        "en": {
+          "action": "Rotate 90° Clockwise",
+          "short": "Rotate CW",
+          "note": "Rotate selected parts 90 degrees clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "逆时针旋转 90°",
+      "note": "将所选元件逆时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左转90°"
+        },
+        "en": {
+          "action": "Rotate 90° Counter Clockwise",
+          "short": "Rotate CCW",
+          "note": "Rotate selected parts 90 degrees counter clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "水平翻转",
+      "note": "水平镜像翻转所选元件（US ANSI 的 | 键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Horizontal",
+          "short": "Flip Horiz",
+          "note": "Flip current selection horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "顺时针旋转 45°",
+      "note": "将所选元件顺时针增量旋转 45 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转45°"
+        },
+        "en": {
+          "action": "Rotate 45° Clockwise",
+          "short": "Rot45 CW",
+          "note": "Rotate selection 45 degrees clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "逆时针旋转 45°",
+      "note": "将所选元件逆时针增量旋转 45 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反转45°"
+        },
+        "en": {
+          "action": "Rotate 45° Counterclockwise",
+          "short": "Rot45 CCW",
+          "note": "Rotate selection 45 degrees counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "置于顶层",
+      "note": "将所选对象移到所在图层最前方",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置顶"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "Bring Front",
+          "note": "Bring selected objects to front of their layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "上移一层",
+      "note": "将所选对象在所在图层中前移一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Bring Forward",
+          "short": "Bring Fwd",
+          "note": "Bring selected objects forward in their layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "下移一层",
+      "note": "将所选对象在所在图层中后移一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Send Back",
+          "note": "Send selected objects back in their layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "置于底层",
+      "note": "将所选对象移到所在图层最后方",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置底"
+        },
+        "en": {
+          "action": "Send to Back",
+          "short": "Send Bottom",
+          "note": "Send selected objects to the back of their layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大当前草图视图（Ctrl+= 等效键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in the current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小当前草图视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out the current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适配窗口",
+      "note": "将草图内容缩放适配到当前窗口",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "适配"
         },
         "en": {
-          "action": "Fit View",
+          "action": "Fit in Window",
           "short": "Fit",
-          "note": "Fit view to bounds"
+          "note": "Fit sketch contents in the current window"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "100% 大小",
+      "note": "以 100% 像素比例显示当前视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "100%"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel current command"
+          "action": "100% Size",
+          "short": "100% Size",
+          "note": "Display view at 100% pixel size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "欢迎视图",
+      "note": "切换到欢迎页视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "欢迎页"
+        },
+        "en": {
+          "action": "Show Welcome",
+          "short": "Welcome",
+          "note": "Show the welcome view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "面包板视图",
+      "note": "切换到面包板（Breadboard）视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "面包板"
+        },
+        "en": {
+          "action": "Show Breadboard",
+          "short": "Breadboard",
+          "note": "Show the breadboard view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "原理图视图",
+      "note": "切换到原理图（Schematic）视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原理图"
+        },
+        "en": {
+          "action": "Show Schematic",
+          "short": "Schematic",
+          "note": "Show the schematic view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "PCB 视图",
+      "note": "切换到 PCB 视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "PCB视图"
+        },
+        "en": {
+          "action": "Show PCB",
+          "short": "PCB",
+          "note": "Show the PCB view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "代码视图",
+      "note": "切换到编程代码（Code）视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "代码"
+        },
+        "en": {
+          "action": "Show Code",
+          "short": "Code",
+          "note": "Show the code (programming) view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "自动布线",
+      "note": "对 PCB 连线执行自动布线",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "自动布线"
+        },
+        "en": {
+          "action": "Autoroute",
+          "short": "Autoroute",
+          "note": "Autoroute connections in PCB view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "设计规则检查",
+      "note": "高亮显示间距过近、不利于制板的元件",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "设计检查"
+        },
+        "en": {
+          "action": "Design Rules Check",
+          "short": "DRC",
+          "note": "Highlight parts too close together for board production"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "切换活动层",
+      "note": "切换 PCB 视图中的活动铜层",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "切换层"
+        },
+        "en": {
+          "action": "Toggle Active Layer",
+          "short": "Toggle Layer",
+          "note": "Toggle the active copper layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "仅底层铜可点",
+      "note": "设置仅底层铜箔可点击",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "底层铜"
+        },
+        "en": {
+          "action": "Copper Bottom Clickable",
+          "short": "Bottom Layer",
+          "note": "Set copper bottom layer clickable"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "仅顶层铜可点",
+      "note": "设置仅顶层铜箔可点击",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "顶层铜"
+        },
+        "en": {
+          "action": "Copper Top Clickable",
+          "short": "Top Layer",
+          "note": "Set copper top layer clickable"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "双层铜可点",
+      "note": "设置顶层和底层铜箔均可点击",
+      "category": "PCB",
+      "i18n": {
+        "zh": {
+          "short": "双层铜"
+        },
+        "en": {
+          "action": "Both Copper Layers Clickable",
+          "short": "Both Layers",
+          "note": "Set both copper layers clickable"
         }
       }
     }
@@ -129,11 +848,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Fritzing 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Fritzing open-source docs.",
+    "sourceNote": "核对结论：原 F、Escape 为模板误录已剔除，Ctrl+Z/Ctrl+S 属实。键位核验自 Fritzing 官方源码 1.0.7 分支（https://github.com/fritzing/fritzing-app，src/mainwindow/）、官方键鼠说明（https://fritzing.org/learning/full_reference/keyboard-mouse/）及 0.9.9 发布说明（https://fritzing.org/releases/0-9-9）；标准键按 Qt Windows 默认。",
+    "sourceNoteEn": "Verified against official Fritzing source (github.com/fritzing/fritzing-app, 1.0.7 branch, src/mainwindow/), official keyboard/mouse reference and 0.9.9 release notes. Bogus F/Escape entries removed; Qt Windows standard keys used.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

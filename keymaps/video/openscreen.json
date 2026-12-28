@@ -32,16 +32,172 @@
       "mods": [],
       "code": "Space",
       "action": "播放/暂停",
-      "note": "切换录制或时间线回放",
+      "note": "切换时间线播放或暂停（默认可配置快捷键 playPause）",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play/Pause",
+          "action": "Play / Pause",
           "short": "Play",
-          "note": "Toggle recording or timeline playback"
+          "note": "Toggle timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "固定快捷键：播放头后退一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Frame Back",
+          "short": "Prev Frame",
+          "note": "Step playhead back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "固定快捷键：播放头前进一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Frame Forward",
+          "short": "Next Frame",
+          "note": "Step playhead forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "打开应用",
+      "note": "全局快捷键：唤起 OpenScreen（macOS 为 ⌘+⇧+O）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open App",
+          "short": "Open",
+          "note": "Global shortcut to bring OpenScreen to front"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "添加缩放",
+      "note": "在播放头位置添加缩放片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Add Zoom",
+          "short": "Zoom",
+          "note": "Add zoom at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加剪辑",
+      "note": "在播放头位置添加剪辑片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪辑"
+        },
+        "en": {
+          "action": "Add Trim",
+          "short": "Trim",
+          "note": "Add trim at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "添加速度",
+      "note": "在播放头位置添加变速片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "速度"
+        },
+        "en": {
+          "action": "Add Speed",
+          "short": "Speed",
+          "note": "Add speed segment at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加标注",
+      "note": "在播放头位置添加文字/箭头/图片标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标注"
+        },
+        "en": {
+          "action": "Add Annotation",
+          "short": "Annotation",
+          "note": "Add annotation at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "添加模糊",
+      "note": "在播放头位置添加模糊区域（需启用模糊功能）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "模糊"
+        },
+        "en": {
+          "action": "Add Blur",
+          "short": "Blur",
+          "note": "Add blur region at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "添加关键帧",
+      "note": "在播放头位置添加关键帧",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "关键帧"
+        },
+        "en": {
+          "action": "Add Keyframe",
+          "short": "Keyframe",
+          "note": "Add keyframe at playhead"
         }
       }
     },
@@ -49,18 +205,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或预设",
-      "category": "文件",
+      "code": "KeyD",
+      "action": "删除所选",
+      "note": "删除当前选中的关键帧、缩放、剪辑、标注或模糊（macOS 为 ⌘+D）",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "删除"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or preset"
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected timeline item"
         }
       }
     },
@@ -70,7 +226,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销剪辑或动效操作",
+      "note": "固定快捷键：撤销上一步编辑（macOS 为 ⌘+Z）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +235,116 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit or motion step"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "固定快捷键：重做（macOS 为 ⌘+⇧+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做（替代）",
+      "note": "固定快捷键：重做的另一绑定（macOS 为 ⌘+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo (Alt)",
+          "short": "Redo Alt",
+          "note": "Alternate redo binding"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或全屏",
-      "category": "视图",
+      "code": "Tab",
+      "action": "向前切换标注",
+      "note": "固定快捷键：在重叠的标注之间向前循环选择",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "下个标注"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit panel or fullscreen"
+          "action": "Cycle Annotations Forward",
+          "short": "Next",
+          "note": "Cycle through overlapping annotations forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "向后切换标注",
+      "note": "固定快捷键：在重叠的标注之间向后循环选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上个标注"
+        },
+        "en": {
+          "action": "Cycle Annotations Backward",
+          "short": "Prev",
+          "note": "Cycle through overlapping annotations backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选（Delete）",
+      "note": "固定快捷键：删除当前所选时间线项目（同 Ctrl+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected (Alt)",
+          "short": "Delete",
+          "note": "Delete selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除所选（退格）",
+      "note": "固定快捷键：删除当前所选时间线项目（同 Ctrl+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退格删除"
+        },
+        "en": {
+          "action": "Delete Selected (Backspace)",
+          "short": "Erase",
+          "note": "Delete selected item with Backspace"
         }
       }
     }
@@ -129,16 +377,17 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyD",
+      "Ctrl::KeyY"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 OpenScreen 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from OpenScreen open-source docs.",
+    "sourceNote": "核验官方源码 src/lib/shortcuts.ts（DEFAULT_SHORTCUTS/FIXED_SHORTCUTS）与 electron/globalShortcut.ts：https://github.com/siddharthvaddem/openscreen/blob/main/src/lib/shortcuts.ts 。剔除模板条 Ctrl+S、Esc，保留 Space/Ctrl+Z，补齐 16 条官方默认键位，共 18 条；滚轮平移/缩放非键盘不收录。",
+    "sourceNoteEn": "Verified against official src/lib/shortcuts.ts (DEFAULT_SHORTCUTS/FIXED_SHORTCUTS) and electron/globalShortcut.ts; removed template Ctrl+S/Esc, kept Space/Ctrl+Z, added official defaults. Mouse-wheel bindings excluded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

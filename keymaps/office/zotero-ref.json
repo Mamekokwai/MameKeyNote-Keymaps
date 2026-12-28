@@ -30,20 +30,176 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档或文库",
+      "action": "保存到 Zotero",
+      "note": "通过浏览器 Zotero Connector 保存网页条目",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "保存网页"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save document or library"
+          "action": "Save to Zotero",
+          "short": "Save Item",
+          "note": "Save webpage to Zotero library"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建条目",
+      "note": "在当前分类中手动新建空白条目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建条目"
+        },
+        "en": {
+          "action": "Create New Item",
+          "short": "New Item",
+          "note": "Create a new blank item by hand"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "新建笔记",
+      "note": "在当前分类中新建独立笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建笔记"
+        },
+        "en": {
+          "action": "Create New Note",
+          "short": "New Note",
+          "note": "Create a new standalone note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "打开文件导入向导",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Import items into Zotero"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至回收站",
+      "note": "在「我的文库」中将选中条目或分类移至回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "移至回收站"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Trash",
+          "note": "Move selected item or collection to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "直接移至回收站",
+      "note": "不显示确认对话框，直接移至回收站；或删除分类及其条目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "直接删除"
+        },
+        "en": {
+          "action": "Move to Trash without Confirmation",
+          "short": "Trash Now",
+          "note": "Move to trash without confirmation dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "复制引文",
+      "note": "将选中条文的行内引文复制到剪贴板（Quick Copy）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制引文"
+        },
+        "en": {
+          "action": "Copy Selected Item Citations",
+          "short": "Citation",
+          "note": "Copy in-text citation of selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制条目",
+      "note": "将选中条目的完整参考文献复制到剪贴板（Quick Copy）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制条目"
+        },
+        "en": {
+          "action": "Copy Selected Items",
+          "short": "Copy Items",
+          "note": "Copy full bibliographic references of selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印文档",
+      "note": "在阅读器中打印当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print Document",
+          "short": "Print",
+          "note": "Print the document in reader"
         }
       }
     },
@@ -53,7 +209,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销笔记编辑器修改或阅读器批注变更",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +218,252 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo note edits or annotation changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做阅读器批注变更或笔记编辑器修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo annotation changes or note edits"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "保存字段并新增作者",
+      "note": "编辑 Info 标签时保存摘要/Extra 字段，或新增一位作者",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存字段"
+        },
+        "en": {
+          "action": "Save Field / Add Creator",
+          "short": "Save Field",
+          "note": "Save Abstract/Extra field or add another creator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "高亮工具",
+      "note": "阅读器中切换高亮批注工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Toggle Highlight Tool",
+          "short": "Highlight",
+          "note": "Toggle highlight annotation tool in reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "下划线工具",
+      "note": "阅读器中切换下划线批注工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Toggle Underline Tool",
+          "short": "Underline",
+          "note": "Toggle underline annotation tool in reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "便签工具",
+      "note": "阅读器中切换便签批注工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "便签"
+        },
+        "en": {
+          "action": "Toggle Note Tool",
+          "short": "Note Tool",
+          "note": "Toggle note annotation tool in reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "文本批注工具",
+      "note": "PDF 阅读器中切换文本批注工具（EPUB/快照中切换颜色）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "文本工具"
+        },
+        "en": {
+          "action": "Toggle Text Tool",
+          "short": "Text Tool",
+          "note": "Toggle PDF text annotation tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "区域批注工具",
+      "note": "PDF 阅读器中切换区域（图像）选择工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "区域工具"
+        },
+        "en": {
+          "action": "Toggle Area Tool",
+          "short": "Area Tool",
+          "note": "Toggle PDF area (image) selection tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "手绘工具",
+      "note": "PDF 阅读器中切换手绘（墨迹）工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "手绘"
+        },
+        "en": {
+          "action": "Toggle Draw Tool",
+          "short": "Draw Tool",
+          "note": "Toggle PDF ink drawing tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "橡皮擦工具",
+      "note": "PDF 阅读器中切换橡皮擦工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "橡皮擦"
+        },
+        "en": {
+          "action": "Toggle Eraser Tool",
+          "short": "Eraser",
+          "note": "Toggle PDF eraser tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "切换批注颜色",
+      "note": "PDF 阅读器中循环切换到下一种批注颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一颜色"
+        },
+        "en": {
+          "action": "Cycle Annotation Color",
+          "short": "Next Color",
+          "note": "Cycle to next annotation color in PDF reader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择工具",
+      "note": "PDF 阅读器中切换到指针选择工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Switch to pointer select tool in PDF reader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "PDF 阅读器中切换到抓手平移工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand Tool",
+          "short": "Hand",
+          "note": "Switch to hand pan tool in PDF reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "快速搜索",
+      "note": "将焦点移至快速搜索框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "快速搜索"
+        },
+        "en": {
+          "action": "Quick Search",
+          "short": "Quick Search",
+          "note": "Focus the Quick Search box"
         }
       }
     },
@@ -72,7 +473,7 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索正文或条目",
+      "note": "聚焦快速搜索框；在阅读器中查找文本",
       "category": "导航",
       "i18n": {
         "zh": {
@@ -81,24 +482,364 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find text or entries"
+          "note": "Focus Quick Search or find text in reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "阅读器中跳转到下一处匹配文本",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next match in document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "阅读器中跳转到上一处匹配文本",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find previous match in document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "聚焦文库窗格",
+      "note": "将焦点移至左侧文库/分类窗格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦文库"
+        },
+        "en": {
+          "action": "Focus Libraries Pane",
+          "short": "Libraries",
+          "note": "Focus the left libraries pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "跳转页码",
+      "note": "阅读器中将焦点移至「转到页码」输入框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转页码"
+        },
+        "en": {
+          "action": "Go to Page Box",
+          "short": "Jump Page",
+          "note": "Focus the go-to-page box in reader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "阅读器后退",
+      "note": "跟随链接后返回上一位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Go Back",
+          "note": "Go back after following a link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "阅读器前进",
+      "note": "后退后前进到下一位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Go forward in reader history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "阅读器下一页",
+      "note": "向下滚动或翻到下一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Page",
+          "note": "Scroll down or go to next page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "阅读器上一页",
+      "note": "向上滚动或翻到上一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Page",
+          "short": "Prev Page",
+          "note": "Scroll up or go to previous page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名分类",
+      "note": "编辑左侧窗格中选中分类的名称",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Edit Collection Name",
+          "short": "Rename",
+          "note": "Edit name of selected collection in left pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换标签选择器",
+      "note": "显示或隐藏标签选择器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标签选择器"
+        },
+        "en": {
+          "action": "Toggle Tag Selector",
+          "short": "Tag Selector",
+          "note": "Show or hide the tag selector"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "标记订阅全部已读",
+      "note": "切换选中订阅源下所有条目的已读/未读状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部已读"
+        },
+        "en": {
+          "action": "Mark All Feed Items Read",
+          "short": "Mark Read",
+          "note": "Mark all items in selected feed read/unread"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backquote",
+      "action": "标记订阅已读",
+      "note": "切换选中订阅源的已读/未读状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "订阅已读"
+        },
+        "en": {
+          "action": "Mark Feed Read",
+          "short": "Feed Read",
+          "note": "Mark selected feed as read/unread"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "统计条目数",
+      "note": "统计命中条目数，结果显示在右侧窗格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "统计条目"
+        },
+        "en": {
+          "action": "Count Items",
+          "short": "Count Items",
+          "note": "Count items with result in right-hand pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至文档开头",
+      "note": "阅读器中跳到文档起始处",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文档开头"
+        },
+        "en": {
+          "action": "Go to Document Start",
+          "short": "Doc Start",
+          "note": "Go to beginning of document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至文档末尾",
+      "note": "阅读器中跳到文档结尾处",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文档末尾"
+        },
+        "en": {
+          "action": "Go to Document End",
+          "short": "Doc End",
+          "note": "Go to end of document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "阅读器中放大页面或增大字号（Ctrl++ / Ctrl+=）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in or increase font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "阅读器中缩小页面或减小字号",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out or decrease font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "阅读器中恢复默认缩放比例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zoom",
+          "note": "Reset zoom to default level"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
+      "action": "取消选择",
+      "note": "阅读器中取消选择批注/工具、关闭弹窗",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Deselect annotation or tool, close popup"
         }
       }
     }
@@ -131,16 +872,17 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyF",
+      "Ctrl::KeyP"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zotero 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Zotero open-source docs.",
+    "sourceNote": "核验来源：Zotero 官方快捷键文档 https://www.zotero.org/support/kb/keyboard_shortcuts 及首选项默认值 https://www.zotero.org/support/preferences/advanced#shortcuts（Windows/Linux 列）。剔除模板条目 Ctrl+S（Zotero 自动保存，无此默认键位）；Ctrl+Z、Ctrl+F、Escape 确为官方默认。共 43 条。",
+    "sourceNoteEn": "Verified against official Zotero Keyboard Shortcuts (https://www.zotero.org/support/kb/keyboard_shortcuts) and Advanced Preferences shortcuts (Windows/Linux defaults). Removed template Ctrl+S (no save shortcut); confirmed Ctrl+Z, Ctrl+F, Escape. 43 entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

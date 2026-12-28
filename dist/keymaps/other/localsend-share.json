@@ -32,37 +32,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索会话、文件或条目",
-      "category": "检索",
-      "i18n": {
-        "zh": {
-          "short": "搜索"
-        },
-        "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search chats, files, or items"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
+      "code": "KeyV",
+      "action": "粘贴文件",
+      "note": "将剪贴板文件粘贴到发送列表并切至发送页（桌面端）",
       "category": "同步",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "粘贴"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard files into send list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴文件",
+      "note": "macOS 粘贴剪贴板文件到发送列表",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard files into send list (macOS)"
         }
       }
     },
@@ -70,18 +70,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "Linux 退出应用",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "退出"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit app (Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "设置",
+      "note": "macOS 打开设置页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Open settings (macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "macOS 关闭窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关窗"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close window (macOS)"
         }
       }
     },
@@ -89,7 +127,7 @@
       "mods": [],
       "code": "Escape",
       "action": "关闭",
-      "note": "关闭当前窗口或预览",
+      "note": "返回上层页面；CLI 中清除筛选或关闭弹层",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +136,434 @@
         "en": {
           "action": "Close",
           "short": "Close",
-          "note": "Close window or preview"
+          "note": "Pop page or close overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "取消",
+      "note": "CLI 取消弹层、待接收请求或传输，空闲时退出",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel overlay or active transfer (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "接受",
+      "note": "CLI 接受当前待接收传输",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "接受"
+        },
+        "en": {
+          "action": "Accept",
+          "short": "Accept",
+          "note": "Accept incoming transfer (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "拒绝",
+      "note": "CLI 拒绝当前待接收传输",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Decline",
+          "short": "Decline",
+          "note": "Decline incoming transfer (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "配对",
+      "note": "CLI 接受并配对；设备列表中切换配对状态",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "配对"
+        },
+        "en": {
+          "action": "Pair",
+          "short": "Pair",
+          "note": "Accept and pair or toggle pairing (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "设备列表",
+      "note": "CLI 打开设备列表弹层",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "设备"
+        },
+        "en": {
+          "action": "Device List",
+          "short": "Devices",
+          "note": "Open device list overlay (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "设备 1",
+      "note": "CLI 向 1 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备1"
+        },
+        "en": {
+          "action": "Device 1",
+          "short": "Device 1",
+          "note": "Send to device slot 1 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "设备 2",
+      "note": "CLI 向 2 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备2"
+        },
+        "en": {
+          "action": "Device 2",
+          "short": "Device 2",
+          "note": "Send to device slot 2 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "设备 3",
+      "note": "CLI 向 3 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备3"
+        },
+        "en": {
+          "action": "Device 3",
+          "short": "Device 3",
+          "note": "Send to device slot 3 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "设备 4",
+      "note": "CLI 向 4 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备4"
+        },
+        "en": {
+          "action": "Device 4",
+          "short": "Device 4",
+          "note": "Send to device slot 4 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "设备 5",
+      "note": "CLI 向 5 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备5"
+        },
+        "en": {
+          "action": "Device 5",
+          "short": "Device 5",
+          "note": "Send to device slot 5 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "设备 6",
+      "note": "CLI 向 6 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备6"
+        },
+        "en": {
+          "action": "Device 6",
+          "short": "Device 6",
+          "note": "Send to device slot 6 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "设备 7",
+      "note": "CLI 向 7 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备7"
+        },
+        "en": {
+          "action": "Device 7",
+          "short": "Device 7",
+          "note": "Send to device slot 7 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "设备 8",
+      "note": "CLI 向 8 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备8"
+        },
+        "en": {
+          "action": "Device 8",
+          "short": "Device 8",
+          "note": "Send to device slot 8 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "设备 9",
+      "note": "CLI 向 9 号热键槽位设备发送文件",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "设备9"
+        },
+        "en": {
+          "action": "Device 9",
+          "short": "Device 9",
+          "note": "Send to device slot 9 (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "CLI 设备列表与文件选择器向上移动光标",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move cursor up (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "CLI 设备列表与文件选择器向下移动光标",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move cursor down (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认",
+      "note": "CLI 设备列表发送文件；文件选择器确认选择或进入目录",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Confirm",
+          "short": "Confirm",
+          "note": "Send or confirm selection (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "CLI 文件选择器向上翻页",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Scroll up in file picker (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "CLI 文件选择器向下翻页",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Scroll down in file picker (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首项",
+      "note": "CLI 文件选择器跳至首项",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "首项"
+        },
+        "en": {
+          "action": "First Item",
+          "short": "First",
+          "note": "Jump to first item (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末项",
+      "note": "CLI 文件选择器跳至末项",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "末项"
+        },
+        "en": {
+          "action": "Last Item",
+          "short": "Last",
+          "note": "Jump to last item (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上级目录",
+      "note": "CLI 文件选择器返回上级目录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent Folder",
+          "short": "Parent",
+          "note": "Go to parent folder (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "进入目录",
+      "note": "CLI 文件选择器进入选中目录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "进入"
+        },
+        "en": {
+          "action": "Open Folder",
+          "short": "Open",
+          "note": "Open highlighted folder (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "清除筛选",
+      "note": "CLI 文件选择器回退一个筛选字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Erase Filter",
+          "short": "Backspace",
+          "note": "Erase one filter character (CLI)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "选择文件",
+      "note": "CLI 文件选择器切换文件选中状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中"
+        },
+        "en": {
+          "action": "Select File",
+          "short": "Select",
+          "note": "Toggle file selection (CLI)"
         }
       }
     }
@@ -130,16 +595,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyF"
+      "Ctrl::KeyV"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 LocalSend 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from LocalSend open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/localsend/localsend/blob/main/app/lib/widget/watcher/shortcut_watcher.dart 与 cli/src/app/keys.rs、cli/src/device_list.rs、cli/src/picker.rs 及 https://localsend.org/changelog 。原4条仅 Escape 属实，余为模板条目已剔除；按桌面端与官方CLI默认键位补全。",
+    "sourceNoteEn": "Verified from official source https://github.com/localsend/localsend/blob/main/app/lib/widget/watcher/shortcut_watcher.dart and cli/src/app/keys.rs, device_list.rs, picker.rs plus https://localsend.org/changelog. Only Escape of the original 4 was real; rest are official desktop/CLI defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

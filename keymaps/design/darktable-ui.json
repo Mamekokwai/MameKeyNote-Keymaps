@@ -29,21 +29,36 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前设计操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "Tab",
+      "action": "切换侧栏",
+      "note": "临时展开中心视图或切换所有侧栏",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "侧栏"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo design action"
+          "action": "Toggle sidebars",
+          "short": "Sidebars",
+          "note": "Temporarily expand centre view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
         }
       }
     },
@@ -51,18 +66,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存画布或工程",
+      "code": "Comma",
+      "action": "打开首选项",
+      "note": "打开首选项与设置对话框",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "首选项"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save canvas or project"
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "切换顶栏",
+      "note": "显示或隐藏顶部横幅",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶栏"
+        },
+        "en": {
+          "action": "Toggle top banner",
+          "short": "Header",
+          "note": "Show or hide top banner"
         }
       }
     },
@@ -71,34 +105,704 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或组件",
-      "category": "导航",
+      "action": "切换胶片条",
+      "note": "显示或隐藏胶片条/时间线面板",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "胶片条"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search layers or components"
+          "action": "Toggle filmstrip",
+          "short": "Filmstrip",
+          "note": "Show or hide filmstrip/timeline"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具或选区",
+      "code": "KeyH",
+      "action": "显示快捷键表",
+      "note": "按住 H 显示当前视图可用快捷键列表",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "快捷键"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool or selection"
+          "action": "Show shortcuts",
+          "short": "Shortcuts",
+          "note": "Show keyboard shortcuts window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "切换面板边框",
+      "note": "显示或隐藏边框与面板折叠控件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "边框"
+        },
+        "en": {
+          "action": "Toggle borders",
+          "short": "Borders",
+          "note": "Toggle panel-collapse controls"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换左面板",
+      "note": "显示或隐藏左侧面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左面板"
+        },
+        "en": {
+          "action": "Toggle left panel",
+          "short": "Left Panel",
+          "note": "Show or hide left panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "切换右面板",
+      "note": "显示或隐藏右侧面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右面板"
+        },
+        "en": {
+          "action": "Toggle right panel",
+          "short": "Right Panel",
+          "note": "Show or hide right panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换上面板",
+      "note": "显示或隐藏顶部面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上面板"
+        },
+        "en": {
+          "action": "Toggle top panel",
+          "short": "Top Panel",
+          "note": "Show or hide top panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "切换下面板",
+      "note": "显示或隐藏底部面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下面板"
+        },
+        "en": {
+          "action": "Toggle bottom panel",
+          "short": "Bottom Panel",
+          "note": "Show or hide bottom panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 darktable",
+      "note": "退出程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit darktable",
+          "short": "Quit",
+          "note": "Quit darktable"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换到灯箱视图",
+      "note": "切换到 lighttable 视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "灯箱"
+        },
+        "en": {
+          "action": "Switch to lighttable",
+          "short": "Lighttable",
+          "note": "Switch to lighttable view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "切换到暗房视图",
+      "note": "切换到 darkroom 视图（打开选中图像进行显影）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "暗房"
+        },
+        "en": {
+          "action": "Switch to darkroom",
+          "short": "Darkroom",
+          "note": "Open image in darkroom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换到地图视图",
+      "note": "切换到 map 视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "地图"
+        },
+        "en": {
+          "action": "Switch to map",
+          "short": "Map",
+          "note": "Switch to map view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切换到幻灯片视图",
+      "note": "切换到 slideshow 视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "幻灯片"
+        },
+        "en": {
+          "action": "Switch to slideshow",
+          "short": "Slideshow",
+          "note": "Switch to slideshow view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换到联机拍摄",
+      "note": "切换到 tethering 视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "联机拍摄"
+        },
+        "en": {
+          "action": "Switch to tethering",
+          "short": "Tethering",
+          "note": "Switch to tethering view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换到打印视图",
+      "note": "切换到 print 视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Switch to print",
+          "short": "Print",
+          "note": "Switch to print view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "全幅预览",
+      "note": "按住 W 时完全放大当前鼠标下的图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全幅"
+        },
+        "en": {
+          "action": "Full zoom",
+          "short": "Full Zoom",
+          "note": "Fully zoom into hovered image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "对焦峰值预览",
+      "note": "完全放大图像并显示对焦区域",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "对焦峰值"
+        },
+        "en": {
+          "action": "Focus peaking zoom",
+          "short": "Focus Peaking",
+          "note": "Full zoom with focus peaking"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一次修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last modification"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一次撤销的修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone modification"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制历史堆栈",
+      "note": "复制所选图像的完整历史堆栈",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制历史"
+        },
+        "en": {
+          "action": "Copy history stack",
+          "short": "Copy History",
+          "note": "Copy full history stack"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴历史堆栈",
+      "note": "将复制的历史堆栈粘贴到所选图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴历史"
+        },
+        "en": {
+          "action": "Paste history stack",
+          "short": "Paste History",
+          "note": "Paste copied history stack"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "选择性复制",
+      "note": "选择性地复制历史堆栈中的部分模块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择复制"
+        },
+        "en": {
+          "action": "Selective copy",
+          "short": "Selective Copy",
+          "note": "Selectively copy history items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "选择性粘贴",
+      "note": "选择性地粘贴已复制的历史堆栈项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择粘贴"
+        },
+        "en": {
+          "action": "Selective paste",
+          "short": "Selective Paste",
+          "note": "Selectively paste copied items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制图像",
+      "note": "为所选图像创建副本（虚拟拷贝）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制图像"
+        },
+        "en": {
+          "action": "Duplicate image",
+          "short": "Duplicate",
+          "note": "Duplicate selected image(s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "拒绝图像",
+      "note": "标记或取消标记所选图像为拒绝",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Reject image",
+          "short": "Reject",
+          "note": "Reject selected image(s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "红色标签",
+      "note": "添加或移除红色色标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "红标"
+        },
+        "en": {
+          "action": "Red color label",
+          "short": "Red Label",
+          "note": "Toggle red color label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "黄色标签",
+      "note": "添加或移除黄色色标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "黄标"
+        },
+        "en": {
+          "action": "Yellow color label",
+          "short": "Yellow Label",
+          "note": "Toggle yellow color label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "绿色标签",
+      "note": "添加或移除绿色色标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "绿标"
+        },
+        "en": {
+          "action": "Green color label",
+          "short": "Green Label",
+          "note": "Toggle green color label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "蓝色标签",
+      "note": "添加或移除蓝色色标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "蓝标"
+        },
+        "en": {
+          "action": "Blue color label",
+          "short": "Blue Label",
+          "note": "Toggle blue color label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "紫色标签",
+      "note": "添加或移除紫色色标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "紫标"
+        },
+        "en": {
+          "action": "Purple color label",
+          "short": "Purple Label",
+          "note": "Toggle purple color label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "取消星级",
+      "note": "将所选图像星级设为 0",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "无星"
+        },
+        "en": {
+          "action": "Set rating 0",
+          "short": "Unrate",
+          "note": "Set zero-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "一星评级",
+      "note": "将所选图像星级设为 1",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "一星"
+        },
+        "en": {
+          "action": "Set rating 1",
+          "short": "1 Star",
+          "note": "Set one-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "二星评级",
+      "note": "将所选图像星级设为 2",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "二星"
+        },
+        "en": {
+          "action": "Set rating 2",
+          "short": "2 Stars",
+          "note": "Set two-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "三星评级",
+      "note": "将所选图像星级设为 3",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "三星"
+        },
+        "en": {
+          "action": "Set rating 3",
+          "short": "3 Stars",
+          "note": "Set three-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "四星评级",
+      "note": "将所选图像星级设为 4",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "四星"
+        },
+        "en": {
+          "action": "Set rating 4",
+          "short": "4 Stars",
+          "note": "Set four-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "五星评级",
+      "note": "将所选图像星级设为 5",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "五星"
+        },
+        "en": {
+          "action": "Set rating 5",
+          "short": "5 Stars",
+          "note": "Set five-star rating"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "同步模块设置",
+      "note": "暗房中将最后修改的模块同步到所有选中图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "同步模块"
+        },
+        "en": {
+          "action": "Sync last change",
+          "short": "Sync Module",
+          "note": "Sync last-changed module to selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选图像",
+      "note": "选中胶片条中的所有图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "Select All",
+          "note": "Select all images in filmstrip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消胶片条中的所有选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Deselect all",
+          "short": "Deselect All",
+          "note": "Deselect all images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反选图像",
+      "note": "反转当前选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert selection",
+          "short": "Invert Selection",
+          "note": "Invert current selection"
         }
       }
     }
@@ -130,17 +834,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyZ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 darktable 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from darktable open-source docs.",
+    "sourceNote": "核验结论：原4条仅Ctrl+Z属真实默认，剔除Ctrl+S/Ctrl+F/Escape模板项。据官方手册 docs.darktable.org/usermanual/5.6/en/darktable_user_manual.pdf 与 development/en/lighttable/overview/、undo-redo、copy-paste、filmstrip、views 页补全；Ctrl+,/Ctrl+Q 参照 darktable.info 默认表。",
+    "sourceNoteEn": "Verified: only Ctrl+Z was genuine; removed template entries. Completed from official darktable 5.6 user manual PDF & docs.darktable.org overview/undo-redo/copy-paste/filmstrip/views pages; Ctrl+,/Ctrl+Q cross-checked with darktable.info defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

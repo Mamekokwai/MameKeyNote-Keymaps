@@ -29,7 +29,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销建模或布线操作",
+      "note": "撤销上一步编辑操作（src/imp/keys_default.json: UNDO）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,7 +38,428 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo modeling or routing step"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作（REDO）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做的备用序列（REDO）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Alternate redo sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象（COPY）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板对象（PASTE）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制图元",
+      "note": "就地复制选中图元（DUPLICATE）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制图元"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前画布全部对象（SELECT_ALL）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "选择过滤器",
+      "note": "打开选择过滤器设置（SELECTION_FILTER）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "过滤器"
+        },
+        "en": {
+          "action": "Selection Filter",
+          "short": "Filter",
+          "note": "Open selection filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在编辑器中查找对象（SEARCH）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Find",
+          "note": "Search in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到下一个查找结果（SEARCH_NEXT）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Next search result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "跳转到上一个查找结果（SEARCH_PREVIOUS）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Previous search result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中的对象或图元（DELETE 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消",
+      "note": "取消当前工具或清除选择与按键序列（src/imp/imp_key.cpp）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel tool or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动选中对象（MOVE 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "精确移动",
+      "note": "按输入数值精确移动（MOVE_EXACTLY 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "精确移动"
+        },
+        "en": {
+          "action": "Move Exactly",
+          "short": "Move Exact",
+          "note": "Move by exact offset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转",
+      "note": "将选中对象旋转 90°（ROTATE 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Rotate 90 degrees"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "任意角度旋转",
+      "note": "按任意角度旋转（ROTATE_ARBITRARY 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自由旋转"
+        },
+        "en": {
+          "action": "Rotate Arbitrary",
+          "short": "Arbitrary",
+          "note": "Rotate by arbitrary angle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "镜像",
+      "note": "水平镜像/翻转对象（MIRROR 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像"
+        },
+        "en": {
+          "action": "Mirror",
+          "short": "Mirror",
+          "note": "Mirror objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "纵向镜像",
+      "note": "沿纵轴镜像（MIRROR_Y 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纵向镜像"
+        },
+        "en": {
+          "action": "Mirror Y",
+          "short": "Mirror Y",
+          "note": "Mirror along Y axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "绘制网络线",
+      "note": "原理图编辑器中绘制网络线（DRAW_NET 工具）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网络线"
+        },
+        "en": {
+          "action": "Draw Net",
+          "short": "Net Line",
+          "note": "Draw net line in schematic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "交互式布线",
+      "note": "PCB 编辑器中交互式布线（ROUTE_TRACK_INTERACTIVE）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "布线"
+        },
+        "en": {
+          "action": "Route Track",
+          "short": "Route",
+          "note": "Interactive track routing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "差分对布线",
+      "note": "PCB 编辑器中差分对交互式布线（ROUTE_DIFFPAIR_INTERACTIVE）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "差分布线"
+        },
+        "en": {
+          "action": "Route Diff Pair",
+          "short": "Diff Route",
+          "note": "Interactive diffpair routing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "放置网络标签",
+      "note": "原理图编辑器中放置网络标签（PLACE_NET_LABEL）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网络标签"
+        },
+        "en": {
+          "action": "Place Net Label",
+          "short": "Net Label",
+          "note": "Place net label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "高亮网络",
+      "note": "高亮所选网络（HIGHLIGHT_NET）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "高亮网络"
+        },
+        "en": {
+          "action": "Highlight Net",
+          "short": "Highlight",
+          "note": "Highlight a net"
         }
       }
     },
@@ -48,7 +469,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或板卡文件",
+      "note": "保存当前工程或文件（SAVE）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +478,318 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or board file"
+          "note": "Save project or file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存并重载网表",
+      "note": "原理图编辑器保存并重载网表（SAVE_RELOAD_NETLIST）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存盘重载"
+        },
+        "en": {
+          "action": "Save and Reload Netlist",
+          "short": "Save Reload",
+          "note": "Save and reload netlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "导出 PDF",
+      "note": "打开 PDF 导出窗口（PDF_EXPORT_WINDOW）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "PDF 导出"
+        },
+        "en": {
+          "action": "Export PDF",
+          "short": "PDF Export",
+          "note": "Open PDF export window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "导出 BOM",
+      "note": "原理图编辑器打开 BOM 导出窗口（BOM_EXPORT_WINDOW）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "BOM 导出"
+        },
+        "en": {
+          "action": "Export BOM",
+          "short": "BOM Export",
+          "note": "Open BOM export window"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "F5",
+      "action": "重载元件库",
+      "note": "重新加载元件池（RELOAD_POOL）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载库"
+        },
+        "en": {
+          "action": "Reload Pool",
+          "short": "Reload Pool",
+          "note": "Reload part pool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "重载网表",
+      "note": "PCB 编辑器中重载网表（RELOAD_NETLIST）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载网表"
+        },
+        "en": {
+          "action": "Reload Netlist",
+          "short": "Reload Net",
+          "note": "Reload netlist in board"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开首选项/偏好设置（PREFERENCES）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "空格菜单",
+      "note": "打开空格菜单（工具列表，POPOVER）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "空格菜单"
+        },
+        "en": {
+          "action": "Spacebar Menu",
+          "short": "Popover",
+          "note": "Open spacebar menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "打开按键序列帮助窗口（HELP，?）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "按键帮助"
+        },
+        "en": {
+          "action": "Key Help",
+          "short": "Help",
+          "note": "Show key sequence dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "适配视图",
+      "note": "缩放至全部内容（VIEW_ALL）",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "适配"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "View All",
+          "short": "Fit All",
+          "note": "Fit all content in view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "3D 视图",
+      "note": "切换 3D 预览窗口（VIEW_3D）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D 视图"
+        },
+        "en": {
+          "action": "3D View",
+          "short": "3D View",
+          "note": "Open 3D view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大视图（ZOOM_IN）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小视图（ZOOM_OUT）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "Digit1",
+      "action": "顶层",
+      "note": "切换到顶层（LAYER_TOP）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "顶层"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel current command"
+          "action": "Top Layer",
+          "short": "Top Layer",
+          "note": "Switch to top layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "底层",
+      "note": "切换到底层（LAYER_BOTTOM）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底层"
+        },
+        "en": {
+          "action": "Bottom Layer",
+          "short": "Bottom Layer",
+          "note": "Switch to bottom layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上一层",
+      "note": "切换到上一层（LAYER_UP）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一层"
+        },
+        "en": {
+          "action": "Layer Up",
+          "short": "Layer Up",
+          "note": "Switch one layer up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下一层",
+      "note": "切换到下一层（LAYER_DOWN）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一层"
+        },
+        "en": {
+          "action": "Layer Down",
+          "short": "Layer Down",
+          "note": "Switch one layer down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "切换层显示模式",
+      "note": "切换层显示模式（CYCLE_LAYER_DISPLAY_MODE）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "层显示"
+        },
+        "en": {
+          "action": "Layer Display Mode",
+          "short": "Layer Mode",
+          "note": "Cycle layer display mode"
         }
       }
     }
@@ -129,11 +827,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Horizon EDA 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Horizon EDA open-source docs.",
+    "sourceNote": "核对结论：原4条中Ctrl+Z撤销、Ctrl+S保存、Esc取消属实，F适配无依据已剔除。现依据官方仓库 src/imp/keys_default.json（https://github.com/horizon-eda/horizon/blob/master/src/imp/keys_default.json）、src/imp/imp_key.cpp（Esc取消）及官方文档 https://horizon-eda.readthedocs.io/en/latest/draw-schematic.html 补全默认键位。",
+    "sourceNoteEn": "Verified: original Ctrl+Z Undo, Ctrl+S Save and Escape Cancel are genuine; F Fit View lacked a source and was removed. Compiled from official repo src/imp/keys_default.json, src/imp/imp_key.cpp and docs at horizon-eda.readthedocs.io.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

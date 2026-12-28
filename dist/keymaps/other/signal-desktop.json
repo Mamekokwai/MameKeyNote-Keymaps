@@ -4,27 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "显示": "#059669",
+    "导航": "#2563eb",
+    "消息": "#0d9488",
+    "输入": "#7c3aed",
+    "通话": "#dc2626"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "显示": {
+      "zh": "显示",
+      "en": "Display"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "消息": {
+      "zh": "消息",
+      "en": "Messages"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "输入": {
+      "zh": "输入",
+      "en": "Composer"
+    },
+    "通话": {
+      "zh": "通话",
+      "en": "Calling"
     }
   },
   "bindings": [
@@ -32,10 +37,242 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大界面显示比例",
+      "category": "显示",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom",
+          "note": "Zoom in on the interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小界面显示比例",
+      "category": "显示",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out of the interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "显示全部快捷键",
+      "note": "打开快捷键总览列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "View All Shortcuts",
+          "short": "Shortcuts",
+          "note": "Show all keyboard shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "按区域切换焦点",
+      "note": "在界面各区域间循环切换焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切区域"
+        },
+        "en": {
+          "action": "Navigate by Section",
+          "short": "Section",
+          "note": "Navigate between sections"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个聊天",
+      "note": "切换到上一个会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上聊天"
+        },
+        "en": {
+          "action": "Previous Chat",
+          "short": "Prev Chat",
+          "note": "Switch to previous chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一个聊天",
+      "note": "切换到下一个会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下聊天"
+        },
+        "en": {
+          "action": "Next Chat",
+          "short": "Next Chat",
+          "note": "Switch to next chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上一条未读聊天",
+      "note": "跳转到上一条未读会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上未读"
+        },
+        "en": {
+          "action": "Previous Unread Chat",
+          "short": "Prev Unread",
+          "note": "Jump to previous unread chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下一条未读聊天",
+      "note": "跳转到下一条未读会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下未读"
+        },
+        "en": {
+          "action": "Next Unread Chat",
+          "short": "Next Unread",
+          "note": "Jump to next unread chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "定位未读消息",
+      "note": "聚焦最早未读消息或最新消息",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "未读消息"
+        },
+        "en": {
+          "action": "Focus Oldest Unread or Last Message",
+          "short": "Unread Msg",
+          "note": "Focus oldest unread or last message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "偏好设置",
+      "note": "打开 Signal 设置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Settings",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "打开聊天菜单",
+      "note": "打开当前会话菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "聊天菜单"
+        },
+        "en": {
+          "action": "Open Chat Menu",
+          "short": "Chat Menu",
+          "note": "Open chat menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建聊天",
+      "note": "开始新的对话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新聊天"
+        },
+        "en": {
+          "action": "Start New Chat",
+          "short": "New Chat",
+          "note": "Start a new chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
       "action": "搜索",
-      "note": "检索会话、文件或条目",
-      "category": "检索",
+      "note": "搜索会话、联系人或消息",
+      "category": "导航",
       "i18n": {
         "zh": {
           "short": "搜索"
@@ -43,7 +280,67 @@
         "en": {
           "action": "Search",
           "short": "Search",
-          "note": "Search chats, files, or items"
+          "note": "Search chats, people, or messages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "在聊天中搜索",
+      "note": "在当前会话内搜索消息",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "聊内搜索"
+        },
+        "en": {
+          "action": "Search in Chat",
+          "short": "Chat Search",
+          "note": "Search within the current chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "聚焦输入框",
+      "note": "将焦点移至消息输入区",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "输入框"
+        },
+        "en": {
+          "action": "Focus Composer",
+          "short": "Composer",
+          "note": "Focus the message composer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "打开所有媒体",
+      "note": "查看当前会话全部媒体",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "所有媒体"
+        },
+        "en": {
+          "action": "Open All Media View",
+          "short": "All Media",
+          "note": "Open All Media view for this chat"
         }
       }
     },
@@ -51,54 +348,564 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "code": "KeyS",
+      "action": "保存附件或媒体",
+      "note": "保存所选消息附件或媒体查看器中的媒体",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "保存"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Save Attachment or Media",
+          "short": "Save",
+          "note": "Save selected attachment or media in viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "表情选择器",
+      "note": "打开表情符号选择框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "表情"
+        },
+        "en": {
+          "action": "Open Emoji Chooser",
+          "short": "Emoji",
+          "note": "Open emoji chooser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "贴纸选择器",
+      "note": "打开贴纸选择框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "贴纸"
+        },
+        "en": {
+          "action": "Open Sticker Chooser",
+          "short": "Stickers",
+          "note": "Open sticker chooser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "GIF 选择器",
+      "note": "打开 GIF 选择框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "GIF"
+        },
+        "en": {
+          "action": "Open GIF Chooser",
+          "short": "GIFs",
+          "note": "Open GIF chooser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "录制语音消息",
+      "note": "开始录制语音消息",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "语音录制"
+        },
+        "en": {
+          "action": "Begin Recording Voice Message",
+          "short": "Voice Note",
+          "note": "Begin recording a voice message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "归档聊天",
+      "note": "归档当前会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Archive Chat",
+          "short": "Archive",
+          "note": "Archive current chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "取消归档",
+      "note": "取消归档当前会话",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "取消归档"
+        },
+        "en": {
+          "action": "Unarchive Chat",
+          "short": "Unarchive",
+          "note": "Unarchive current chat"
         }
       }
     },
     {
       "mods": [
         "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "滚动到顶部",
+      "note": "滚动至聊天列表顶部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到顶部"
+        },
+        "en": {
+          "action": "Scroll to Top of Chat",
+          "short": "Scroll Top",
+          "note": "Scroll to top of chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "滚动到底部",
+      "note": "滚动至聊天列表底部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到底部"
+        },
+        "en": {
+          "action": "Scroll to Bottom of Chat",
+          "short": "Scroll Bottom",
+          "note": "Scroll to bottom of chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
+      "action": "关闭当前聊天",
+      "note": "关闭当前会话",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "关聊天"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Close Current Chat",
+          "short": "Close Chat",
+          "note": "Close current chat"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口或预览",
-      "category": "视图",
+      "code": "Enter",
+      "action": "消息默认操作",
+      "note": "对所选消息执行默认操作",
+      "category": "消息",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "默认操作"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window or preview"
+          "action": "Default Action for Selected Message",
+          "short": "Default",
+          "note": "Default action for selected message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "消息详情",
+      "note": "查看所选消息详情",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "View Message Details",
+          "short": "Details",
+          "note": "View details of selected message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "回复消息",
+      "note": "切换回复所选消息",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "回复"
+        },
+        "en": {
+          "action": "Toggle Reply",
+          "short": "Reply",
+          "note": "Toggle reply to selected message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "表情回应",
+      "note": "切换所选消息的表情回应选择器",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "表情回应"
+        },
+        "en": {
+          "action": "Toggle Emoji Reaction Picker",
+          "short": "React",
+          "note": "Toggle emoji reaction picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "转发消息",
+      "note": "转发所选消息",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "转发"
+        },
+        "en": {
+          "action": "Forward Messages",
+          "short": "Forward",
+          "note": "Forward selected messages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "消息上下文菜单",
+      "note": "打开所选消息的上下文菜单",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "上下文菜单"
+        },
+        "en": {
+          "action": "Open Context Menu",
+          "short": "Context Menu",
+          "note": "Open context menu for selected message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "删除消息",
+      "note": "删除所选消息",
+      "category": "消息",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Message",
+          "short": "Delete",
+          "note": "Delete selected message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "消息换行",
+      "note": "在消息中插入换行",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Add Newline",
+          "short": "Newline",
+          "note": "Add newline to message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "展开输入框",
+      "note": "展开消息编辑区",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand Composer",
+          "short": "Expand",
+          "note": "Expand message composer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "发送消息",
+      "note": "在展开的输入框中发送消息",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send Message",
+          "short": "Send",
+          "note": "Send in expanded composer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "添加附件",
+      "note": "附加文件到消息",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "附件"
+        },
+        "en": {
+          "action": "Attach File",
+          "short": "Attach",
+          "note": "Attach a file to the message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "移除链接预览",
+      "note": "移除草稿中的链接预览",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "链接预览"
+        },
+        "en": {
+          "action": "Remove Link Preview",
+          "short": "Clear Link",
+          "note": "Remove draft link preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "移除所有附件",
+      "note": "移除草稿中的全部附件",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "清附件"
+        },
+        "en": {
+          "action": "Remove All Attachments",
+          "short": "Clear Files",
+          "note": "Remove all draft attachments"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "将所选文字设为粗体",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Mark selected text as bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将所选文字设为斜体",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Mark selected text as italic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "剧透",
+      "note": "将所选文字设为剧透隐藏",
+      "category": "输入",
+      "i18n": {
+        "zh": {
+          "short": "剧透"
+        },
+        "en": {
+          "action": "Spoiler",
+          "short": "Spoiler",
+          "note": "Mark selected text as spoiler"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "通话中开关麦克风静音",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Toggle Mute",
+          "short": "Mute",
+          "note": "Toggle mute during a call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "语音通话",
+      "note": "向当前聊天发起语音通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "语音通话"
+        },
+        "en": {
+          "action": "Start Voice Call",
+          "short": "Voice Call",
+          "note": "Start a voice call"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "结束通话",
+      "note": "结束当前通话",
+      "category": "通话",
+      "i18n": {
+        "zh": {
+          "short": "挂断"
+        },
+        "en": {
+          "action": "End Call",
+          "short": "End Call",
+          "note": "End current call"
         }
       }
     }
@@ -135,11 +942,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Signal Desktop 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Signal Desktop open-source docs.",
+    "sourceNote": "依据 Signal 官方支持文档《Signal Desktop Keyboard Shortcuts》（https://support.signal.org/hc/en-us/articles/360036517511-Signal-Desktop-Keyboard-Shortcuts）Windows/Linux 默认键位逐条核验；剔除模板条目 Ctrl+R、Ctrl+C、Esc，补齐官方默认键位，US ANSI 布局。",
+    "sourceNoteEn": "Verified against Signal's official 'Signal Desktop Keyboard Shortcuts' (https://support.signal.org/hc/en-us/articles/360036517511-Signal-Desktop-Keyboard-Shortcuts) Windows/Linux defaults; removed template-only Ctrl+R/Ctrl+C/Esc and completed official bindings (US ANSI).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

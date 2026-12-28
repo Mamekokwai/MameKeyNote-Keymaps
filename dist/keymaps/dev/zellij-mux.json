@@ -27,18 +27,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索终端输出或符号",
+      "code": "KeyG",
+      "action": "锁定模式",
+      "note": "在正常模式切换锁定模式；锁定后再按 Ctrl+G 解锁",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Toggle Lock Mode",
+          "short": "Lock",
+          "note": "Switch between normal and locked mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Zellij 会话",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Zellij session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "窗格模式",
+      "note": "进入窗格管理模式",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "窗格"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search terminal or symbols"
+          "action": "Pane Mode",
+          "short": "Pane",
+          "note": "Enter pane mode"
         }
       }
     },
@@ -46,18 +84,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空缓冲输出",
-      "category": "终端",
+      "code": "KeyT",
+      "action": "标签模式",
+      "note": "进入标签管理模式",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "标签"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear buffer output"
+          "action": "Tab Mode",
+          "short": "Tabs",
+          "note": "Enter tab mode"
         }
       }
     },
@@ -65,35 +103,378 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "code": "KeyS",
+      "action": "滚动模式",
+      "note": "进入滚动与搜索模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滚动"
+        },
+        "en": {
+          "action": "Scroll Mode",
+          "short": "Scroll",
+          "note": "Enter scroll mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "会话模式",
+      "note": "进入会话管理模式",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "会话"
+        },
+        "en": {
+          "action": "Session Mode",
+          "short": "Session",
+          "note": "Enter session mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "调整模式",
+      "note": "进入窗格大小调整模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调整"
+        },
+        "en": {
+          "action": "Resize Mode",
+          "short": "Resize",
+          "note": "Enter resize mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "移动模式",
+      "note": "进入窗格移动模式",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Mode",
+          "short": "Move",
+          "note": "Enter pane move mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "Tmux 模式",
+      "note": "进入 Tmux 兼容快捷键模式",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "Tmux"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Tmux Mode",
+          "short": "Tmux",
+          "note": "Enter tmux compatibility mode"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出浮层或模态",
+      "action": "退出模式",
+      "note": "从当前模式返回正常模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "返回"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit overlay or modal"
+          "action": "Exit Mode",
+          "short": "Exit Mode",
+          "note": "Return to normal mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建窗格",
+      "note": "在当前标签中新建窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新窗格"
+        },
+        "en": {
+          "action": "New Pane",
+          "short": "New Pane",
+          "note": "Open a new pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "浮动窗格",
+      "note": "切换浮动窗格显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "浮动"
+        },
+        "en": {
+          "action": "Toggle Floating Panes",
+          "short": "Floating",
+          "note": "Toggle floating panes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "向左切换",
+      "note": "向左移动焦点或切换标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向左"
+        },
+        "en": {
+          "action": "Move Focus Or Tab Left",
+          "short": "Left",
+          "note": "Move focus or tab left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "向右切换",
+      "note": "向右移动焦点或切换标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向右"
+        },
+        "en": {
+          "action": "Move Focus Or Tab Right",
+          "short": "Right",
+          "note": "Move focus or tab right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "向下切换",
+      "note": "向下移动焦点至窗格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向下"
+        },
+        "en": {
+          "action": "Move Focus Down",
+          "short": "Down",
+          "note": "Move focus down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "向上切换",
+      "note": "向上移动焦点至窗格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向上"
+        },
+        "en": {
+          "action": "Move Focus Up",
+          "short": "Up",
+          "note": "Move focus up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "标签左移",
+      "note": "将当前标签向左移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Tab Left",
+          "short": "Tab Left",
+          "note": "Move current tab left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "标签右移",
+      "note": "将当前标签向右移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Tab Right",
+          "short": "Tab Right",
+          "note": "Move current tab right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "放大窗格",
+      "note": "增大当前窗格尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Resize Increase",
+          "short": "Grow",
+          "note": "Increase pane size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "缩小窗格",
+      "note": "减小当前窗格尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Resize Decrease",
+          "short": "Shrink",
+          "note": "Decrease pane size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "上一布局",
+      "note": "切换到上一个交换布局",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前布局"
+        },
+        "en": {
+          "action": "Previous Swap Layout",
+          "short": "Prev Layout",
+          "note": "Switch to previous swap layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "下一布局",
+      "note": "切换到下一个交换布局",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后布局"
+        },
+        "en": {
+          "action": "Next Swap Layout",
+          "short": "Next Layout",
+          "note": "Switch to next swap layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "窗格分组",
+      "note": "切换当前窗格所属分组",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Toggle Pane In Group",
+          "short": "Group",
+          "note": "Toggle pane in group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "开发工具",
+      "note": "打开或聚焦 Devtools 插件浮层",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "工具"
+        },
+        "en": {
+          "action": "Devtools",
+          "short": "Devtools",
+          "note": "Launch or focus devtools plugin"
         }
       }
     }
@@ -124,17 +505,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zellij 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Zellij open-source docs.",
+    "sourceNote": "核验官方默认预设 https://github.com/zellij-org/zellij/blob/main/zellij-utils/assets/keybinds/default.kdl 与 https://zellij.dev/documentation/keybindings（primary=Ctrl, secondary=Alt）；剔除 Ctrl+F/Ctrl+L/Ctrl+C 模板条目，保留可证实默认键位。",
+    "sourceNoteEn": "Verified against official default preset https://github.com/zellij-org/zellij/blob/main/zellij-utils/assets/keybinds/default.kdl and https://zellij.dev/documentation/keybindings; removed unverified template entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

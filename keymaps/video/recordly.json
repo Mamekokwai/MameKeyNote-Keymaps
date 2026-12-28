@@ -32,7 +32,7 @@
       "mods": [],
       "code": "Space",
       "action": "播放/暂停",
-      "note": "切换录制或时间线回放",
+      "note": "切换时间线播放与暂停",
       "category": "播放",
       "i18n": {
         "zh": {
@@ -41,7 +41,24 @@
         "en": {
           "action": "Play/Pause",
           "short": "Play",
-          "note": "Toggle recording or timeline playback"
+          "note": "Toggle timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "添加缩放",
+      "note": "在播放头处添加缩放片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Add Zoom",
+          "short": "Zoom",
+          "note": "Add a zoom at playhead"
         }
       }
     },
@@ -49,18 +66,272 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或预设",
+      "code": "KeyB",
+      "action": "分割片段",
+      "note": "在播放头处分割当前片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split Clip",
+          "short": "Split",
+          "note": "Split clip at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "起点裁剪",
+      "note": "将片段起点裁剪至播放头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁起点"
+        },
+        "en": {
+          "action": "Trim Start",
+          "short": "Trim Start",
+          "note": "Trim clip start to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "终点裁剪",
+      "note": "将片段终点裁剪至播放头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁终点"
+        },
+        "en": {
+          "action": "Trim End",
+          "short": "Trim End",
+          "note": "Trim clip end to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加标注",
+      "note": "在当前位置添加标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标注"
+        },
+        "en": {
+          "action": "Add Annotation",
+          "short": "Annotate",
+          "note": "Add an annotation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "添加关键帧",
+      "note": "在播放头处添加关键帧",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "关键帧"
+        },
+        "en": {
+          "action": "Add Keyframe",
+          "short": "Keyframe",
+          "note": "Add a keyframe at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除选中",
+      "note": "删除选中的时间线元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制选中",
+      "note": "复制选中的时间线元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制项"
+        },
+        "en": {
+          "action": "Duplicate Selected",
+          "short": "Duplicate",
+          "note": "Duplicate selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一个标注",
+      "note": "循环切换到下一个标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下标注"
+        },
+        "en": {
+          "action": "Next Annotation",
+          "short": "Next",
+          "note": "Cycle annotations forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个标注",
+      "note": "循环切换到上一个标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上标注"
+        },
+        "en": {
+          "action": "Prev Annotation",
+          "short": "Prev",
+          "note": "Cycle annotations backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中(备用)",
+      "note": "Delete 键删除选中项的备用绑定",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected Alt",
+          "short": "Del",
+          "note": "Alternate delete selected key"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "退格删除",
+      "note": "Backspace 键删除选中项的备用绑定",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退格删"
+        },
+        "en": {
+          "action": "Backspace Delete",
+          "short": "Erase",
+          "note": "Alternate delete selected key"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的时间线元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy Selected",
+          "short": "Copy",
+          "note": "Copy selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的时间线元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "清除全部缩放",
+      "note": "清除时间线上所有缩放片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清缩放"
+        },
+        "en": {
+          "action": "Clear All Zooms",
+          "short": "Clear Zooms",
+          "note": "Remove all zooms"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出菜单",
+      "note": "打开导出菜单",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "导出"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or preset"
+          "action": "Export Menu",
+          "short": "Export",
+          "note": "Open export menu"
         }
       }
     },
@@ -70,7 +341,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销剪辑或动效操作",
+      "note": "撤销上一步编辑操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +350,66 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit or motion step"
+          "note": "Undo last edit"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或全屏",
-      "category": "视图",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的编辑操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "重做"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit panel or fullscreen"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做(备用)",
+      "note": "Windows/Linux 下的重做快捷键",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo Alt",
+          "short": "Redo",
+          "note": "Windows/Linux redo shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "录制标记缩放",
+      "note": "录制时在光标位置标记缩放点（Win/Linux）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标缩放"
+        },
+        "en": {
+          "action": "Mark Zoom",
+          "short": "Mark Zoom",
+          "note": "Mark a zoom while recording"
         }
       }
     }
@@ -129,16 +442,16 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyD"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Recordly 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Recordly open-source docs.",
+    "sourceNote": "按 Recordly v2.0 官方源码 src/lib/shortcuts.ts（https://raw.githubusercontent.com/webadderallorg/Recordly/main/src/lib/shortcuts.ts）及官方 README（https://github.com/webadderallorg/Recordly）核验 Win/Linux 默认键位；Space 与 Ctrl+Z 属实保留，剔除无依据的 Ctrl+S、Esc 模板项。",
+    "sourceNoteEn": "Verified against official Recordly v2.0 src/lib/shortcuts.ts and README (Win/Linux defaults); removed unverified template entries Ctrl+S and Escape.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

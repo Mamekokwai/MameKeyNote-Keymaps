@@ -25,20 +25,20 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索终端输出或符号",
+      "code": "Slash",
+      "action": "帮助",
+      "note": "显示当前可用的快捷键与帮助",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "帮助"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search terminal or symbols"
+          "action": "Help",
+          "short": "Help",
+          "note": "Show active keyboard mnemonics and help"
         }
       }
     },
@@ -46,18 +46,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空缓冲输出",
-      "category": "终端",
+      "code": "KeyA",
+      "action": "资源别名",
+      "note": "显示全部可用的资源别名",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "别名"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear buffer output"
+          "action": "Aliases",
+          "short": "Aliases",
+          "note": "Show all available resource aliases"
         }
       }
     },
@@ -66,34 +66,752 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "退出",
+      "note": "退出 k9s",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Bail out of k9s"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "命令后退",
+      "note": "返回上一条命令历史",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Go back through command history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "命令前进",
+      "note": "前进到下一条命令历史",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Go forward through command history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "最近视图",
+      "note": "切换回上一条活动命令或视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "最近"
+        },
+        "en": {
+          "action": "Last View",
+          "short": "Last View",
+          "note": "Switch back to last active command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除资源",
+      "note": "删除资源（按 Tab 与 Enter 确认）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete a resource with confirmation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "强制删除",
+      "note": "终止资源，无确认对话框，等同 kubectl delete --now",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "强删"
+        },
+        "en": {
+          "action": "Kill",
+          "short": "Kill",
+          "note": "Kill a resource without confirmation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "回滚资源",
+      "note": "回滚 ReplicaSet",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "回滚"
+        },
+        "en": {
+          "action": "Rollback",
+          "short": "Rollback",
+          "note": "Rollback a ReplicaSet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "按选中列排序",
+      "note": "以当前选中列排序",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "排序列"
+        },
+        "en": {
+          "action": "Sort Column",
+          "short": "Sort Col",
+          "note": "Sort by selected column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "按名称排序",
+      "note": "按名称排序资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "名称序"
+        },
+        "en": {
+          "action": "Sort Name",
+          "short": "Sort Name",
+          "note": "Sort by name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "按年龄排序",
+      "note": "按年龄排序资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "年龄序"
+        },
+        "en": {
+          "action": "Sort Age",
+          "short": "Sort Age",
+          "note": "Sort by age"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "按状态排序",
+      "note": "按状态排序资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "状态序"
+        },
+        "en": {
+          "action": "Sort Status",
+          "short": "Sort Status",
+          "note": "Sort by status"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "跳转命名空间",
+      "note": "跳转到命名空间列（命名空间列可用时）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳命名空间"
+        },
+        "en": {
+          "action": "Warp Namespace",
+          "short": "Warp NS",
+          "note": "Warp to namespace column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "跳转所有者",
+      "note": "跳转到资源的所有者（资源有所有者时）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "所有者"
+        },
+        "en": {
+          "action": "Jump Owner",
+          "short": "Owner",
+          "note": "Jump to owner of resource"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "切换命名空间",
+      "note": "在命名空间视图使用/切换命名空间",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "用命名空间"
+        },
+        "en": {
+          "action": "Use Namespace",
+          "short": "Use NS",
+          "note": "Use or switch namespace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "查看日志",
+      "note": "查看资源日志（资源相关视图）",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "日志"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Logs",
+          "short": "Logs",
+          "note": "View resource logs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上次日志",
+      "note": "查看上一次容器日志（资源相关视图）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上次日志"
+        },
+        "en": {
+          "action": "Previous Logs",
+          "short": "Prev Logs",
+          "note": "View previous container logs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "容器 Shell",
+      "note": "进入容器 Shell（仅 Pod）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "Shell"
+        },
+        "en": {
+          "action": "Shell",
+          "short": "Shell",
+          "note": "Shell into container"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "附着容器",
+      "note": "附着到容器（仅 Pod）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "附着"
+        },
+        "en": {
+          "action": "Attach",
+          "short": "Attach",
+          "note": "Attach to container"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "端口转发列表",
+      "note": "显示端口转发（日志/YAML/详情视图切换全屏）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "转发列表"
+        },
+        "en": {
+          "action": "Port Forwards",
+          "short": "Forwards",
+          "note": "Show port-forwards or toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "端口转发",
+      "note": "为 Pod/Service/容器创建端口转发",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "转发"
+        },
+        "en": {
+          "action": "Port Forward",
+          "short": "Forward",
+          "note": "Port forward a resource"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "基准测试",
+      "note": "运行/停止基准测试（Service/端口转发）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "基准"
+        },
+        "en": {
+          "action": "Benchmark",
+          "short": "Benchmark",
+          "note": "Run or stop benchmark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重启资源",
+      "note": "重启 Deployment/DaemonSet/StatefulSet（Node 视图为驱逐节点）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重启"
+        },
+        "en": {
+          "action": "Restart",
+          "short": "Restart",
+          "note": "Restart resource or drain node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制名称",
+      "note": "复制资源名称",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制名"
+        },
+        "en": {
+          "action": "Copy Name",
+          "short": "Copy",
+          "note": "Copy resource name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "复制命名空间",
+      "note": "复制命名空间",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制空间"
+        },
+        "en": {
+          "action": "Copy Namespace",
+          "short": "Copy NS",
+          "note": "Copy namespace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "时间戳",
+      "note": "切换日志时间戳（CronJob 视图为触发任务）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "时间戳"
+        },
+        "en": {
+          "action": "Timestamp",
+          "short": "Timestamp",
+          "note": "Toggle log timestamp or trigger CronJob"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出浮层或模态",
+      "action": "返回",
+      "note": "退出视图/命令/过滤模式，或返回上一视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "返回"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit overlay or modal"
+          "action": "Back",
+          "short": "Back",
+          "note": "Bail out of view/command/filter mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "过滤模式",
+      "note": "进入过滤模式，支持正则2过滤资源视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter Mode",
+          "short": "Filter",
+          "note": "Enter filter mode for resource view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新视图",
+      "note": "刷新/重新加载当前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh or reload view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存资源或视图内容至文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save resources to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "标记资源",
+      "note": "标记选中的资源",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Mark",
+          "short": "Mark",
+          "note": "Mark a resource"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "范围标记",
+      "note": "标记连续范围的资源",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "范围标记"
+        },
+        "en": {
+          "action": "Mark Range",
+          "short": "Mark Range",
+          "note": "Mark a range of resources"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "清除标记",
+      "note": "清除所有已标记的资源",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清标记"
+        },
+        "en": {
+          "action": "Clear Marks",
+          "short": "Clear Marks",
+          "note": "Clear all marks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "故障显示",
+      "note": "切换故障/错误显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "故障"
+        },
+        "en": {
+          "action": "Toggle Faults",
+          "short": "Faults",
+          "note": "Toggle faults or error display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "宽列显示",
+      "note": "切换宽列显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "宽列"
+        },
+        "en": {
+          "action": "Toggle Wide",
+          "short": "Wide",
+          "note": "Toggle wide columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "切换页头",
+      "note": "显示/隐藏页头",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "页头"
+        },
+        "en": {
+          "action": "Toggle Header",
+          "short": "Header",
+          "note": "Toggle header display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "切换面包屑",
+      "note": "显示/隐藏面包屑导航",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "面包屑"
+        },
+        "en": {
+          "action": "Toggle Crumbs",
+          "short": "Crumbs",
+          "note": "Toggle breadcrumbs display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移选中列",
+      "note": "将选中的列向左移动",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左移列"
+        },
+        "en": {
+          "action": "Move Column Left",
+          "short": "Col Left",
+          "note": "Move selected column left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "右移选中列",
+      "note": "将选中的列向右移动",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右移列"
+        },
+        "en": {
+          "action": "Move Column Right",
+          "short": "Col Right",
+          "note": "Move selected column right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "查看 YAML",
+      "note": "查看资源 YAML 定义",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "YAML"
+        },
+        "en": {
+          "action": "View YAML",
+          "short": "YAML",
+          "note": "View resource YAML"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "描述资源",
+      "note": "描述选中的资源",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "描述"
+        },
+        "en": {
+          "action": "Describe",
+          "short": "Describe",
+          "note": "Describe resource"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑资源",
+      "note": "编辑资源（只读模式不可用）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit",
+          "short": "Edit",
+          "note": "Edit resource"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "查看 ReplicaSets",
+      "note": "在 Deployment 视图查看对应 ReplicaSets",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "ReplicaSets"
+        },
+        "en": {
+          "action": "View ReplicaSets",
+          "short": "ReplicaSets",
+          "note": "View ReplicaSets for deployment"
         }
       }
     }
@@ -125,16 +843,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyF"
+      "Ctrl::KeyC"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 k9s 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from k9s open-source docs.",
+    "sourceNote": "核验来源：https://github.com/derailed/k9s 官方 README 键位表、https://k9scli.io/topics/commands/ 及源码 internal/view/app.go、table.go 等。结论：剔除模板条目 Ctrl+F（无此默认键）与 Ctrl+L「清屏」（实为回滚），修正 Ctrl+C 为退出、Esc 为返回，补齐核心官方默认键位；本机未安装 k9s。",
+    "sourceNoteEn": "Verified against official k9s README (https://github.com/derailed/k9s), https://k9scli.io/topics/commands/ and source internal/view/{app,table}.go. Removed template entries Ctrl+F and mislabeled Ctrl+L, corrected Ctrl+C/Esc and completed core official default keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

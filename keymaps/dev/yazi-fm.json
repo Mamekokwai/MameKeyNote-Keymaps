@@ -24,21 +24,19 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索终端输出或符号",
-      "category": "导航",
+      "mods": [],
+      "code": "Escape",
+      "action": "取消",
+      "note": "退出可视模式、清除选择或退出视图",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "取消"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search terminal or symbols"
+          "action": "Escape",
+          "short": "Cancel",
+          "note": "Exit visual mode, clear selection, or exit view"
         }
       }
     },
@@ -46,18 +44,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空缓冲输出",
-      "category": "终端",
+      "code": "KeyF",
+      "action": "向下翻页",
+      "note": "光标向下移动一页",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "下翻页"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear buffer output"
+          "action": "Page down",
+          "short": "Page down",
+          "note": "Move cursor down one page"
         }
       }
     },
@@ -66,34 +64,740 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "关闭标签",
+      "note": "关闭当前标签，若为最后一个则退出",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "关闭"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Close tab",
+          "short": "Close",
+          "note": "Close current tab, or quit if it's last"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出浮层或模态",
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Yazi 进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit the process"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "挂起",
+      "note": "挂起当前进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend",
+          "short": "Suspend",
+          "note": "Suspend the process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一文件",
+      "note": "选中上一个文件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Previous file",
+          "short": "Prev",
+          "note": "Previous file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一文件",
+      "note": "选中下一个文件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Next file",
+          "short": "Next",
+          "note": "Next file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳到顶部",
+      "note": "光标移到列表顶部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到顶"
+        },
+        "en": {
+          "action": "Go to top",
+          "short": "Top",
+          "note": "Go to top"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到底部",
+      "note": "光标移到列表底部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到底"
+        },
+        "en": {
+          "action": "Go to bottom",
+          "short": "Bottom",
+          "note": "Go to bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "上移半页",
+      "note": "光标向上移动半页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上半页"
+        },
+        "en": {
+          "action": "Up half page",
+          "short": "Up half",
+          "note": "Move cursor up half page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "下移半页",
+      "note": "光标向下移动半页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下半页"
+        },
+        "en": {
+          "action": "Down half page",
+          "short": "Down half",
+          "note": "Move cursor down half page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "上翻一页",
+      "note": "光标向上移动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "Page up",
+          "note": "Move cursor up one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻一页",
+      "note": "光标向上移动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "Page up",
+          "note": "Move cursor up one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻一页",
+      "note": "光标向下移动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page down",
+          "short": "Page down",
+          "note": "Move cursor down one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "上级目录",
+      "note": "返回上级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent dir",
+          "short": "Parent",
+          "note": "Back to the parent directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "进入目录",
+      "note": "进入当前选中的子目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "进入"
+        },
+        "en": {
+          "action": "Child dir",
+          "short": "Enter",
+          "note": "Enter the child directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "后退目录",
+      "note": "返回上一个浏览过的目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go back",
+          "short": "Back",
+          "note": "Back to previous directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "前进目录",
+      "note": "前进到下一个浏览过的目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go forward",
+          "short": "Forward",
+          "note": "Forward to next directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换选中",
+      "note": "切换当前文件的选中状态并下移",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "选中"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit overlay or modal"
+          "action": "Toggle select",
+          "short": "Select",
+          "note": "Toggle the current selection state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选文件",
+      "note": "选中全部文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "Select all",
+          "note": "Select all files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反选文件",
+      "note": "反转全部文件的选中状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert select",
+          "short": "Invert",
+          "note": "Invert selection of all files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "可视模式",
+      "note": "进入可视（选择）模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "可视"
+        },
+        "en": {
+          "action": "Visual mode",
+          "short": "Visual",
+          "note": "Enter visual mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "速览文件",
+      "note": "速览当前悬停文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "速览"
+        },
+        "en": {
+          "action": "Spot file",
+          "short": "Spot",
+          "note": "Spot hovered file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "预览上滚",
+      "note": "预览向上滚动 5 单位",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上滚"
+        },
+        "en": {
+          "action": "Seek up",
+          "short": "Seek up",
+          "note": "Seek up 5 units in the preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "预览下滚",
+      "note": "预览向下滚动 5 单位",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下滚"
+        },
+        "en": {
+          "action": "Seek down",
+          "short": "Seek down",
+          "note": "Seek down 5 units in the preview"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开文件",
+      "note": "打开选中文件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open selected files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制文件",
+      "note": "复制（yank）选中文件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Yank copy",
+          "short": "Copy",
+          "note": "Yank selected files (copy)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "剪切文件",
+      "note": "剪切（yank --cut）选中文件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Yank cut",
+          "short": "Cut",
+          "note": "Yank selected files (cut)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "粘贴文件",
+      "note": "粘贴已复制或剪切的文件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste yanked files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "移入回收站",
+      "note": "将选中文件移入回收站",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Trash",
+          "short": "Trash",
+          "note": "Trash selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "永久删除",
+      "note": "永久删除选中文件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "彻底删"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Permanently delete selected files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "新建文件",
+      "note": "新建文件，以 / 结尾则新建目录",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "Create",
+          "short": "Create",
+          "note": "Create a file (ends with / for directories)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重命名",
+      "note": "重命名选中文件，光标置于扩展名前",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected file(s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "运行命令",
+      "note": "交互式运行 shell 命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "命令"
+        },
+        "en": {
+          "action": "Shell",
+          "short": "Shell",
+          "note": "Run a shell command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "显示隐藏文件",
+      "note": "切换隐藏文件的可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏项"
+        },
+        "en": {
+          "action": "Hidden",
+          "short": "Hidden",
+          "note": "Toggle visibility of hidden files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "按名搜索",
+      "note": "通过 fd 按文件名搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "找文件"
+        },
+        "en": {
+          "action": "Find name",
+          "short": "Find",
+          "note": "Search files by name via fd"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "按内容搜索",
+      "note": "通过 ripgrep 按文件内容搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "找内容"
+        },
+        "en": {
+          "action": "Find text",
+          "short": "Search",
+          "note": "Search files by content via ripgrep"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "取消搜索",
+      "note": "取消正在进行的搜索",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "停搜"
+        },
+        "en": {
+          "action": "Stop search",
+          "short": "Stop",
+          "note": "Cancel the ongoing search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "过滤文件",
+      "note": "过滤当前目录中的文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Filter files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "查找文件",
+      "note": "查找下一个匹配文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Find",
+          "note": "Find next file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "任务管理器",
+      "note": "显示后台任务管理器",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "任务"
+        },
+        "en": {
+          "action": "Task manager",
+          "short": "Tasks",
+          "note": "Show task manager"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开帮助",
+      "note": "打开默认键位帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "上一标签",
+      "note": "切换到上一个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前标签"
+        },
+        "en": {
+          "action": "Prev tab",
+          "short": "Prev tab",
+          "note": "Switch to previous tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "下一标签",
+      "note": "切换到下一个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后标签"
+        },
+        "en": {
+          "action": "Next tab",
+          "short": "Next tab",
+          "note": "Switch to next tab"
         }
       }
     }
@@ -130,11 +834,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Yazi 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Yazi open-source docs.",
+    "sourceNote": "依据 sxyazi/yazi 官方默认键位源码 https://raw.githubusercontent.com/sxyazi/yazi/main/yazi-config/preset/keymap-default.toml 核对：剔除无据模板项 Ctrl+L，纠正 Ctrl+F/Ctrl+C 语义，按 [mgr]/[tasks] 补全 44 条默认键位；另见 https://docs.yazi.xyz/ 。",
+    "sourceNoteEn": "Verified against official sxyazi/yazi default keymap https://raw.githubusercontent.com/sxyazi/yazi/main/yazi-config/preset/keymap-default.toml : dropped unfounded Ctrl+L template binding and corrected Ctrl+F/Ctrl+C meanings; 44 defaults from [mgr]/[tasks].",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

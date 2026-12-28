@@ -34,7 +34,7 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索当前视图或内容",
+      "note": "打开“查找”对话框（Edit > Find）",
       "category": "导航",
       "i18n": {
         "zh": {
@@ -43,26 +43,7 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Search current view"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存当前工程或文档",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save current project"
+          "note": "Open Find dialog"
         }
       }
     },
@@ -72,7 +53,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步操作",
+      "note": "撤销上一步可撤销操作（Edit > Undo）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -87,38 +68,601 @@
     },
     {
       "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "转到下一个视图",
+      "note": "切换到下一个视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个视图"
+        },
+        "en": {
+          "action": "Go to Next View",
+          "short": "Next View",
+          "note": "Go to next view"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl",
         "Shift"
       ],
-      "code": "KeyZ",
-      "action": "重做",
-      "note": "重做已撤销操作",
-      "category": "编辑",
+      "code": "Backslash",
+      "action": "转到上一个视图",
+      "note": "切换到上一个视图",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "重做"
+          "short": "上个视图"
         },
         "en": {
-          "action": "Redo",
-          "short": "Redo",
-          "note": "Redo undone action"
+          "action": "Go to Previous View",
+          "short": "Prev View",
+          "note": "Go to previous view"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或工具",
+      "code": "Tab",
+      "action": "显示/隐藏面板",
+      "note": "切换所有面板的显示状态",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "面板"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Esc",
-          "note": "Exit panel or tool"
+          "action": "Show/Hide Panels",
+          "short": "Panels",
+          "note": "Show or hide panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Quote",
+      "action": "切换 0/1 星评级",
+      "note": "在 0 星和 1 星评级之间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "0/1 星"
+        },
+        "en": {
+          "action": "Toggle 0/1 Star Rating",
+          "short": "1 Star",
+          "note": "Switch between 0 and 1-star rating"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "减小缩览图大小",
+      "note": "减小内容面板中的缩览图尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小缩览图"
+        },
+        "en": {
+          "action": "Decrease Thumbnail Size",
+          "short": "Zoom Out",
+          "note": "Decrease thumbnail size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "逐步增大缩览图大小",
+      "note": "按步长增大缩览图尺寸（Ctrl+Shift++）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增大一档"
+        },
+        "en": {
+          "action": "Step Thumbnail Size Up",
+          "short": "Step Up",
+          "note": "Step thumbnail size up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "逐步减小缩览图大小",
+      "note": "按步长减小缩览图尺寸（Ctrl+Shift+-）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "减小一档"
+        },
+        "en": {
+          "action": "Step Thumbnail Size Down",
+          "short": "Step Down",
+          "note": "Step thumbnail size down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移一个文件夹",
+      "note": "在文件夹面板或一行中上移一个文件夹",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移文件夹"
+        },
+        "en": {
+          "action": "Move Up a Folder",
+          "short": "Folder Up",
+          "note": "Move up a folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移一个文件夹",
+      "note": "在文件夹面板或一行中下移一个文件夹",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移文件夹"
+        },
+        "en": {
+          "action": "Move Down a Folder",
+          "short": "Folder Down",
+          "note": "Move down a folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上移一级文件夹",
+      "note": "在文件夹面板中上移一级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移一级"
+        },
+        "en": {
+          "action": "Move Up a Level",
+          "short": "Up Level",
+          "note": "Move up a level in Folders panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移一个项目",
+      "note": "选择左侧相邻项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移项目"
+        },
+        "en": {
+          "action": "Move Left One Item",
+          "short": "Prev Item",
+          "note": "Move left one item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移一个项目",
+      "note": "选择右侧相邻项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移项目"
+        },
+        "en": {
+          "action": "Move Right One Item",
+          "short": "Next Item",
+          "note": "Move right one item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "移至第一个项目",
+      "note": "移动到内容面板中的第一个项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首个项目"
+        },
+        "en": {
+          "action": "Move to First Item",
+          "short": "First",
+          "note": "Move to the first item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "移至最后一个项目",
+      "note": "移动到内容面板中的最后一个项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末个项目"
+        },
+        "en": {
+          "action": "Move to Last Item",
+          "short": "Last",
+          "note": "Move to the last item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新内容面板",
+      "note": "刷新“内容”面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh Contents Panels",
+          "short": "Refresh",
+          "note": "Refresh Contents panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "显示帮助",
+      "note": "打开 Adobe Bridge 帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Display Help",
+          "short": "Help",
+          "note": "Display Help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "重命名上一个文件",
+      "note": "在内容面板中选中文件名时重命名上一个文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上个重命名"
+        },
+        "en": {
+          "action": "Rename Previous",
+          "short": "Rename Prev",
+          "note": "Rename previous file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "清除筛选器",
+      "note": "清除筛选器面板中的全部筛选",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清除筛选"
+        },
+        "en": {
+          "action": "Clear Filters",
+          "short": "Clear Filters",
+          "note": "Clear filters"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "展开关键字三角形",
+      "note": "打开关键字面板中的展示三角形",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展开关键字"
+        },
+        "en": {
+          "action": "Open Keyword Disclosure",
+          "short": "Expand",
+          "note": "Open disclosure triangle in Keywords panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "折叠关键字三角形",
+      "note": "关闭关键字面板中的展示三角形",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "折叠关键字"
+        },
+        "en": {
+          "action": "Close Keyword Disclosure",
+          "short": "Collapse",
+          "note": "Close disclosure triangle in Keywords panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "键盘快捷键面板",
+      "note": "打开“键盘快捷键”自定义面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Open Keyboard Shortcuts panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选项目（Edit > Cut）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选项目（Edit > Copy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容（Edit > Paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中内容面板中的所有项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消选中所有项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert",
+          "note": "Invert current selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "顺时针旋转 90°",
+      "note": "将所选图像顺时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "顺时针转"
+        },
+        "en": {
+          "action": "Rotate 90° Clockwise",
+          "short": "Rotate CW",
+          "note": "Rotate 90 degrees clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "逆时针旋转 90°",
+      "note": "将所选图像逆时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "逆时针转"
+        },
+        "en": {
+          "action": "Rotate 90° Counterclockwise",
+          "short": "Rotate CCW",
+          "note": "Rotate 90 degrees counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "颜色设置",
+      "note": "打开 Creative Suite 颜色设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "颜色设置"
+        },
+        "en": {
+          "action": "Color Settings",
+          "short": "Color Setup",
+          "note": "Open color settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "首选项",
+      "note": "打开“首选项”对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open Preferences dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "重置工作区布局",
+      "note": "将工作区重置为已保存的布局",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置布局"
+        },
+        "en": {
+          "action": "Reset to Saved Layout",
+          "short": "Reset Layout",
+          "note": "Reset workspace to saved layout"
         }
       }
     }
@@ -157,11 +701,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Adobe Bridge 官方快捷键文档整理。",
-    "sourceNoteEn": "Compiled from official Adobe Bridge shortcut docs.",
+    "sourceNote": "核验 Adobe 官方快捷键表 https://helpx.adobe.com/bridge/using/keyboard-shortcuts.html 及快捷键面板页 https://helpx.adobe.com/bridge/desktop/get-started/keyboard-shortcuts-panel.html；剔除无依据的 Ctrl+S/重做/Esc 模板项，保留并补齐 34 条官方默认键位。",
+    "sourceNoteEn": "Verified against Adobe official shortcut docs (keyboard-shortcuts.html, keyboard-shortcuts-panel.html); removed unsubstantiated template entries (Ctrl+S, Redo, Esc) and compiled 34 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

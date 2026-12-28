@@ -24,21 +24,36 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索终端输出或符号",
+      "mods": [],
+      "code": "Enter",
+      "action": "执行选中项",
+      "note": "直接运行高亮的历史命令",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "执行"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search terminal or symbols"
+          "action": "Execute",
+          "short": "Run",
+          "note": "Execute the selected command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "选中并编辑",
+      "note": "将选中命令送回 shell 编辑而不执行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit",
+          "short": "Edit",
+          "note": "Send selection to shell for editing"
         }
       }
     },
@@ -46,18 +61,200 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空缓冲输出",
-      "category": "终端",
+      "code": "KeyR",
+      "action": "切换过滤模式",
+      "note": "在 global/host/session/directory/workspace 间循环",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "过滤"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear buffer output"
+          "action": "Cycle filter",
+          "short": "Filter",
+          "note": "Cycle through filter modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "切换搜索模式",
+      "note": "在模糊/前缀/全文等搜索模式间循环",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索模式"
+        },
+        "en": {
+          "action": "Cycle search",
+          "short": "SearchMode",
+          "note": "Cycle through search modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "按编号选中",
+      "note": "Alt+1 至 Alt+9 按条目旁编号直接选中",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选号"
+        },
+        "en": {
+          "action": "Select by number",
+          "short": "ByNum",
+          "note": "Select item by displayed number (Alt+1..9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "选中下一项",
+      "note": "结果列表下移一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Select next",
+          "short": "Next",
+          "note": "Select the next item on the list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "选中下一项",
+      "note": "结果列表下移一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Select next",
+          "short": "Next",
+          "note": "Select the next item on the list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "选中下一项",
+      "note": "在首项时依设置返回原命令或查询",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Select next",
+          "short": "Next",
+          "note": "Select next; may return original from first entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "选中上一项",
+      "note": "结果列表上移一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Select previous",
+          "short": "Prev",
+          "note": "Select the previous item on the list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "选中上一项",
+      "note": "结果列表上移一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Select previous",
+          "short": "Prev",
+          "note": "Select the previous item on the list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "选中上一项",
+      "note": "shell 中上箭头默认亦绑定 Atuin 历史搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Select previous",
+          "short": "Prev",
+          "note": "Select previous; also shell up-arrow binding"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "结果下翻页",
+      "note": "搜索结果向下滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page down",
+          "short": "PgDn",
+          "note": "Scroll search results one page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "结果上翻页",
+      "note": "搜索结果向上滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "PgUp",
+          "note": "Scroll search results one page up"
         }
       }
     },
@@ -66,34 +263,463 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
+      "action": "返回原命令",
+      "note": "退出 Atuin 且不执行选中命令",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "返回"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Return original",
+          "short": "Return",
+          "note": "Return original command without executing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "返回原命令",
+      "note": "退出 Atuin；在检查器中删除所选运行记录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Return original",
+          "short": "Return",
+          "note": "Return original; delete run in inspector"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "返回原命令",
+      "note": "放弃搜索并返回原命令",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Return original",
+          "short": "Return",
+          "note": "Return original command"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出浮层或模态",
+      "action": "返回原命令",
+      "note": "退出当前搜索；在检查器中返回搜索",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "返回"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit overlay or modal"
+          "action": "Return original",
+          "short": "Return",
+          "note": "Exit search; back from inspector"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开检查器",
+      "note": "查看所选命令的运行、会话与统计",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "检查器"
+        },
+        "en": {
+          "action": "Open inspector",
+          "short": "Inspect",
+          "note": "Open inspector for the selected entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "复制选中项",
+      "note": "将选中命令复制到剪贴板",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy selection",
+          "short": "Copy",
+          "note": "Copy selected item to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "光标前移词",
+      "note": "光标移到上一个词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "前词"
+        },
+        "en": {
+          "action": "Previous word",
+          "short": "PrevWord",
+          "note": "Move cursor to the previous word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "光标前移词",
+      "note": "光标移到上一个词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "前词"
+        },
+        "en": {
+          "action": "Previous word",
+          "short": "PrevWord",
+          "note": "Move cursor to the previous word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "光标后移词",
+      "note": "光标移到下一个词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "后词"
+        },
+        "en": {
+          "action": "Next word",
+          "short": "NextWord",
+          "note": "Move cursor to the next word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "光标后移词",
+      "note": "光标移到下一个词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "后词"
+        },
+        "en": {
+          "action": "Next word",
+          "short": "NextWord",
+          "note": "Move cursor to the next word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "光标左移",
+      "note": "光标向左移动一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Cursor left",
+          "short": "Left",
+          "note": "Move cursor left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "光标左移",
+      "note": "光标向左移动一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Cursor left",
+          "short": "Left",
+          "note": "Move cursor left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "光标右移",
+      "note": "光标向右移动一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Cursor right",
+          "short": "Right",
+          "note": "Move cursor right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "光标右移",
+      "note": "光标向右移动一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Cursor right",
+          "short": "Right",
+          "note": "Move cursor right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "行首",
+      "note": "光标移到行首；亦为前缀键，可再按 d 等触发动作",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line start",
+          "short": "LineStart",
+          "note": "Move cursor to line start; also prefix key"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "光标移到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line start",
+          "short": "LineStart",
+          "note": "Move cursor to line start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行尾",
+      "note": "光标移到行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line end",
+          "short": "LineEnd",
+          "note": "Move cursor to line end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "光标移到行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line end",
+          "short": "LineEnd",
+          "note": "Move cursor to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除前词",
+      "note": "删除前一个单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete previous word",
+          "short": "DelPrev",
+          "note": "Remove the previous word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "删除前词",
+      "note": "删除光标前紧邻的单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete previous word",
+          "short": "DelPrev",
+          "note": "Remove the word just before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "删除后词",
+      "note": "删除下一个单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "Delete next word",
+          "short": "DelNext",
+          "note": "Remove the next word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "删除后词",
+      "note": "删除光标后紧邻的单词",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "Delete next word",
+          "short": "DelNext",
+          "note": "Remove the word just after cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除光标前词",
+      "note": "删除光标前单词，可跨词边界",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删词"
+        },
+        "en": {
+          "action": "Delete word",
+          "short": "DelWord",
+          "note": "Remove word before cursor across boundaries"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "清空输入行",
+      "note": "清除当前搜索输入行",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear line",
+          "short": "Clear",
+          "note": "Clear the current input line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "恢复会话线程",
+      "note": "threads.enabled 为真时绑定线程选择器（atuin resume）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "线程"
+        },
+        "en": {
+          "action": "Resume thread",
+          "short": "Thread",
+          "note": "Open thread picker when threads.enabled is true"
         }
       }
     }
@@ -130,11 +756,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Atuin 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from Atuin open-source docs.",
+    "sourceNote": "依据官方文档 https://docs.atuin.sh/configuration/key-binding/ 与源码 docs/docs/configuration/key-binding.md 核对：原 4 条模板项（Ctrl+F/Ctrl+L/Ctrl+C/Esc）语义不符已剔除，按 Atuin UI shortcuts 与 Thread resume key 补全 38 条。",
+    "sourceNoteEn": "Verified against official Atuin docs https://docs.atuin.sh/configuration/key-binding/ : removed 4 template bindings and added 38 official default keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

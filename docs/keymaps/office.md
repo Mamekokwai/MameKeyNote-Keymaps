@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **155** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **156** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | [abiword 键位](../../keymaps/office/abiword.json) | OSS | [`keymaps/office/abiword.json`](../../keymaps/office/abiword.json) | 官方默认 |
 | [Adobe Acrobat 默认键位](../../keymaps/office/adobe-acrobat.json) | 2025 | [`keymaps/office/adobe-acrobat.json`](../../keymaps/office/adobe-acrobat.json) | 官方默认 |
+| [Adobe InCopy 键位](../../keymaps/office/adobe-incopy.json) | CC 2027 (22.0) | [`keymaps/office/adobe-incopy.json`](../../keymaps/office/adobe-incopy.json) | 官方默认 |
 | [Acrobat Sign 键位](../../keymaps/office/adobe-sign.json) | 2025 | [`keymaps/office/adobe-sign.json`](../../keymaps/office/adobe-sign.json) | 官方默认 |
 | [Airtable 多维表格默认键位](../../keymaps/office/airtable.json) | Web / Desktop | [`keymaps/office/airtable.json`](../../keymaps/office/airtable.json) | 官方默认 |
 | [Airtable Auto 键位](../../keymaps/office/airtable-automations.json) | Web | [`keymaps/office/airtable-automations.json`](../../keymaps/office/airtable-automations.json) | 官方默认 |

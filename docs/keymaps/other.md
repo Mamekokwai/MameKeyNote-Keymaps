@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **199** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **200** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -9,6 +9,7 @@
 | [1Password 8 默认键位](../../keymaps/other/1password.json) | 8.x | [`keymaps/other/1password.json`](../../keymaps/other/1password.json) | 官方默认 |
 | [7-Zip 25.01 默认键位](../../keymaps/other/7-zip.json) | 25.01 | [`keymaps/other/7-zip.json`](../../keymaps/other/7-zip.json) | 官方默认 |
 | [7zip-zs 键位](../../keymaps/other/7zip-zs.json) | OSS | [`keymaps/other/7zip-zs.json`](../../keymaps/other/7zip-zs.json) | 官方默认 |
+| [Adobe Bridge 键位](../../keymaps/other/adobe-bridge.json) | CC 2027 (17.0) | [`keymaps/other/adobe-bridge.json`](../../keymaps/other/adobe-bridge.json) | 官方默认 |
 | [Alfred 5 默认键位](../../keymaps/other/alfred.json) | 5.x | [`keymaps/other/alfred.json`](../../keymaps/other/alfred.json) | 官方默认 |
 | [Alfred AI 键位](../../keymaps/other/alfred-ai.json) | 5.x | [`keymaps/other/alfred-ai.json`](../../keymaps/other/alfred-ai.json) | 官方默认 |
 | [Alfred Workflows 键位](../../keymaps/other/alfred-workflows.json) | 5.x | [`keymaps/other/alfred-workflows.json`](../../keymaps/other/alfred-workflows.json) | 官方默认 |

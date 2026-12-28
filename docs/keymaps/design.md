@@ -1,14 +1,25 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **172** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **183** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
 | [aces-ocio 键位](../../keymaps/design/aces-ocio.json) | OSS | [`keymaps/design/aces-ocio.json`](../../keymaps/design/aces-ocio.json) | 官方默认 |
+| [Adobe Fresco 键位](../../keymaps/design/adobe-fresco.json) | 8.0 | [`keymaps/design/adobe-fresco.json`](../../keymaps/design/adobe-fresco.json) | 官方默认 |
 | [Adobe Illustrator 键位](../../keymaps/design/adobe-illustrator.json) | Current | [`keymaps/design/adobe-illustrator.json`](../../keymaps/design/adobe-illustrator.json) | 官方默认 |
+| [Adobe Illustrator 2024 键位](../../keymaps/design/adobe-illustrator-2024.json) | 28.x | [`keymaps/design/adobe-illustrator-2024.json`](../../keymaps/design/adobe-illustrator-2024.json) | 官方默认 |
+| [Adobe Illustrator CS6 键位](../../keymaps/design/adobe-illustrator-cs6.json) | CS6 (16.x) | [`keymaps/design/adobe-illustrator-cs6.json`](../../keymaps/design/adobe-illustrator-cs6.json) | 官方默认 |
+| [Adobe InDesign 键位](../../keymaps/design/adobe-indesign.json) | CC 2027 (22.0) | [`keymaps/design/adobe-indesign.json`](../../keymaps/design/adobe-indesign.json) | 官方默认 |
+| [Adobe InDesign CS6 键位](../../keymaps/design/adobe-indesign-cs6.json) | CS6 (8.x) | [`keymaps/design/adobe-indesign-cs6.json`](../../keymaps/design/adobe-indesign-cs6.json) | 官方默认 |
+| [Adobe Lightroom 键位](../../keymaps/design/adobe-lightroom.json) | CC 2027 (10.0) | [`keymaps/design/adobe-lightroom.json`](../../keymaps/design/adobe-lightroom.json) | 官方默认 |
+| [Adobe Lightroom Classic 键位](../../keymaps/design/adobe-lightroom-classic.json) | CC 2027 (16.0) | [`keymaps/design/adobe-lightroom-classic.json`](../../keymaps/design/adobe-lightroom-classic.json) | 官方默认 |
+| [Adobe Lightroom Classic 2024 键位](../../keymaps/design/adobe-lightroom-classic-2024.json) | 13.x | [`keymaps/design/adobe-lightroom-classic-2024.json`](../../keymaps/design/adobe-lightroom-classic-2024.json) | 官方默认 |
 | [Adobe Photoshop 键位](../../keymaps/design/adobe-photoshop.json) | Current | [`keymaps/design/adobe-photoshop.json`](../../keymaps/design/adobe-photoshop.json) | 官方默认 |
+| [Adobe Photoshop 2020 键位](../../keymaps/design/adobe-photoshop-2020.json) | 21.x | [`keymaps/design/adobe-photoshop-2020.json`](../../keymaps/design/adobe-photoshop-2020.json) | 官方默认 |
+| [Adobe Photoshop 2024 键位](../../keymaps/design/adobe-photoshop-2024.json) | 25.x | [`keymaps/design/adobe-photoshop-2024.json`](../../keymaps/design/adobe-photoshop-2024.json) | 官方默认 |
+| [Adobe Photoshop CS6 键位](../../keymaps/design/adobe-photoshop-cs6.json) | CS6 (13.x) | [`keymaps/design/adobe-photoshop-cs6.json`](../../keymaps/design/adobe-photoshop-cs6.json) | 官方默认 |
 | [Adobe XD 默认键位](../../keymaps/design/adobe-xd.json) | 57.x | [`keymaps/design/adobe-xd.json`](../../keymaps/design/adobe-xd.json) | 官方默认 |
 | [Affinity Designer 2](../../keymaps/design/affinity-designer.json) | 2.5 | [`keymaps/design/affinity-designer.json`](../../keymaps/design/affinity-designer.json) | 官方默认 |
 | [Affinity FX 键位](../../keymaps/design/affinity-designer-fx.json) | 2.x | [`keymaps/design/affinity-designer-fx.json`](../../keymaps/design/affinity-designer-fx.json) | 官方默认 |

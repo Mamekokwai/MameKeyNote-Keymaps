@@ -1,14 +1,22 @@
 # 视频剪辑与后期 (video)
 
-共收录 **160** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **168** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
+| [Adobe After Effects 键位](../../keymaps/video/adobe-after-effects.json) | CC 2027 (27.0) | [`keymaps/video/adobe-after-effects.json`](../../keymaps/video/adobe-after-effects.json) | 官方默认 |
+| [Adobe After Effects 2024 键位](../../keymaps/video/adobe-after-effects-2024.json) | 24.x | [`keymaps/video/adobe-after-effects-2024.json`](../../keymaps/video/adobe-after-effects-2024.json) | 官方默认 |
+| [Adobe After Effects CS6 键位](../../keymaps/video/adobe-after-effects-cs6.json) | CS6 (11.x) | [`keymaps/video/adobe-after-effects-cs6.json`](../../keymaps/video/adobe-after-effects-cs6.json) | 官方默认 |
 | [Adobe Animate 默认键位](../../keymaps/video/adobe-animate.json) | 24.x | [`keymaps/video/adobe-animate.json`](../../keymaps/video/adobe-animate.json) | 官方默认 |
+| [Adobe Animate 键位](../../keymaps/video/adobe-animate-cc.json) | CC 2027 (27.0) | [`keymaps/video/adobe-animate-cc.json`](../../keymaps/video/adobe-animate-cc.json) | 官方默认 |
 | [Adobe Character Animator 默认键位](../../keymaps/video/adobe-character-animator.json) | 24 / 25 | [`keymaps/video/adobe-character-animator.json`](../../keymaps/video/adobe-character-animator.json) | 官方默认 |
+| [Adobe Character Animator 键位](../../keymaps/video/adobe-character-animator-cc.json) | CC 2026 (26.0.0) | [`keymaps/video/adobe-character-animator-cc.json`](../../keymaps/video/adobe-character-animator-cc.json) | 官方默认 |
 | [Adobe Media Encoder 默认键位](../../keymaps/video/adobe-media-encoder.json) | 24 / 25 | [`keymaps/video/adobe-media-encoder.json`](../../keymaps/video/adobe-media-encoder.json) | 官方默认 |
+| [Adobe Premiere Pro 键位](../../keymaps/video/adobe-premiere-pro.json) | CC 2027 (27.0) | [`keymaps/video/adobe-premiere-pro.json`](../../keymaps/video/adobe-premiere-pro.json) | 官方默认 |
+| [Adobe Premiere Pro 2024 键位](../../keymaps/video/adobe-premiere-pro-2024.json) | 24.x | [`keymaps/video/adobe-premiere-pro-2024.json`](../../keymaps/video/adobe-premiere-pro-2024.json) | 官方默认 |
+| [Adobe Premiere Pro CS6 键位](../../keymaps/video/adobe-premiere-pro-cs6.json) | CS6 (6.x) | [`keymaps/video/adobe-premiere-pro-cs6.json`](../../keymaps/video/adobe-premiere-pro-cs6.json) | 官方默认 |
 | [Aegisub 字幕制作默认键位](../../keymaps/video/aegisub.json) | 3.x | [`keymaps/video/aegisub.json`](../../keymaps/video/aegisub.json) | 官方默认 |
 | [aegisub-cli 键位](../../keymaps/video/aegisub-cli.json) | OSS | [`keymaps/video/aegisub-cli.json`](../../keymaps/video/aegisub-cli.json) | 官方默认 |
 | [aegisub-deps 键位](../../keymaps/video/aegisub-deps.json) | OSS | [`keymaps/video/aegisub-deps.json`](../../keymaps/video/aegisub-deps.json) | 官方默认 |

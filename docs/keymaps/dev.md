@@ -1,11 +1,12 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **198** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **199** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
+| [Adobe Dreamweaver 键位](../../keymaps/dev/adobe-dreamweaver.json) | CC 2025 (21.8.1) | [`keymaps/dev/adobe-dreamweaver.json`](../../keymaps/dev/adobe-dreamweaver.json) | 官方默认 |
 | [Alacritty 终端默认键位](../../keymaps/dev/alacritty.json) | 0.13+ | [`keymaps/dev/alacritty.json`](../../keymaps/dev/alacritty.json) | 官方默认 |
 | [Android Studio 默认键位](../../keymaps/dev/android-studio.json) | 2024.x / 2025.x | [`keymaps/dev/android-studio.json`](../../keymaps/dev/android-studio.json) | 官方默认 |
 | [Antigravity 默认键位](../../keymaps/dev/antigravity.json) | 2.42.0 | [`keymaps/dev/antigravity.json`](../../keymaps/dev/antigravity.json) | 官方默认 |

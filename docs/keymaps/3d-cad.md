@@ -1,12 +1,15 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **168** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **171** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
 | [Autodesk 3ds Max 默认键位](../../keymaps/3d-cad/3ds-max.json) | 2024 / 2025 | [`keymaps/3d-cad/3ds-max.json`](../../keymaps/3d-cad/3ds-max.json) | 官方默认 |
+| [Adobe Aero 键位](../../keymaps/3d-cad/adobe-aero.json) | Beta (0.23.4) | [`keymaps/3d-cad/adobe-aero.json`](../../keymaps/3d-cad/adobe-aero.json) | 官方默认 |
+| [Adobe Dimension 键位](../../keymaps/3d-cad/adobe-dimension.json) | CC 2025 (4.1.7) | [`keymaps/3d-cad/adobe-dimension.json`](../../keymaps/3d-cad/adobe-dimension.json) | 官方默认 |
+| [Adobe Substance 3D 键位](../../keymaps/3d-cad/adobe-substance-3d.json) | Current | [`keymaps/3d-cad/adobe-substance-3d.json`](../../keymaps/3d-cad/adobe-substance-3d.json) | 官方默认 |
 | [Metashape 键位](../../keymaps/3d-cad/agisoft-metashape.json) | 2.1+ | [`keymaps/3d-cad/agisoft-metashape.json`](../../keymaps/3d-cad/agisoft-metashape.json) | 官方默认 |
 | [Alibre Design 键位](../../keymaps/3d-cad/alibre-design.json) | 28.x | [`keymaps/3d-cad/alibre-design.json`](../../keymaps/3d-cad/alibre-design.json) | 官方默认 |
 | [Altium Designer 24 默认键位](../../keymaps/3d-cad/altium-designer.json) | 24 | [`keymaps/3d-cad/altium-designer.json`](../../keymaps/3d-cad/altium-designer.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 音频编曲与宿主 (audio)
 
-共收录 **158** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -10,6 +10,7 @@
 | [Max for Live 键位](../../keymaps/audio/ableton-max.json) | 12.x | [`keymaps/audio/ableton-max.json`](../../keymaps/audio/ableton-max.json) | 官方默认 |
 | [Ableton Racks 键位](../../keymaps/audio/ableton-racks.json) | 12.x | [`keymaps/audio/ableton-racks.json`](../../keymaps/audio/ableton-racks.json) | 官方默认 |
 | [Adobe Audition](../../keymaps/audio/adobe-audition.json) | 2024 | [`keymaps/audio/adobe-audition.json`](../../keymaps/audio/adobe-audition.json) | 官方默认 |
+| [Adobe Audition CS6 键位](../../keymaps/audio/adobe-audition-cs6.json) | CS6 (5.x) | [`keymaps/audio/adobe-audition-cs6.json`](../../keymaps/audio/adobe-audition-cs6.json) | 官方默认 |
 | [AIMP 音频播放器默认键位](../../keymaps/audio/aimp.json) | 5.x | [`keymaps/audio/aimp.json`](../../keymaps/audio/aimp.json) | 官方默认 |
 | [MPC Software 键位](../../keymaps/audio/akai-mpc.json) | 3.x | [`keymaps/audio/akai-mpc.json`](../../keymaps/audio/akai-mpc.json) | 官方默认 |
 | [alsa-mixer 键位](../../keymaps/audio/alsa-mixer.json) | OSS | [`keymaps/audio/alsa-mixer.json`](../../keymaps/audio/alsa-mixer.json) | 官方默认 |

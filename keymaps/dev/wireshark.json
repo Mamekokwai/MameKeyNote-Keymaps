@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "app": "Wireshark",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "抓包控制": "#2563eb",
+    "分组导航与查找": "#7c3aed",
+    "标记与分析": "#0d9488",
+    "文件与视图": "#059669"
+  },
+  "categoryLabels": {
+    "抓包控制": { "zh": "抓包控制", "en": "Capture Control" },
+    "分组导航与查找": { "zh": "分组导航与查找", "en": "Packet Navigation" },
+    "标记与分析": { "zh": "标记与分析", "en": "Mark & Analyze" },
+    "文件与视图": { "zh": "文件与视图", "en": "File & View" }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "开始/停止抓包",
+      "note": "立即在选定网卡接口上启动或停止实时数据包捕获",
+      "category": "抓包控制",
+      "i18n": { "zh": { "short": "启停抓包" }, "en": { "action": "Start / Stop Capture", "short": "Capture", "note": "Start or stop live packet capture" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "重新开始当前抓包",
+      "note": "清空当前捕获并立即重新开始新一轮抓包",
+      "category": "抓包控制",
+      "i18n": { "zh": { "short": "重新抓包" }, "en": { "action": "Restart Capture", "short": "Restart", "note": "Restart current packet capture session" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "打开捕获选项 (Capture Options)",
+      "note": "配置抓包网卡、混杂模式与 BPF 捕获过滤器",
+      "category": "抓包控制",
+      "i18n": { "zh": { "short": "抓包选项" }, "en": { "action": "Capture Options", "short": "Options", "note": "Open Capture Options and interfaces" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "查找数据包 (Find Packet)",
+      "note": "按显示过滤器、十六进制字节或明文字符串搜索分组",
+      "category": "分组导航与查找",
+      "i18n": { "zh": { "short": "查找分组" }, "en": { "action": "Find Packet", "short": "Find", "note": "Search packets by filter, hex, or string" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "查找下一个匹配分组",
+      "note": "跳转到下一个符合搜索条件的数据包（Ctrl+B 上一个）",
+      "category": "分组导航与查找",
+      "i18n": { "zh": { "short": "下个匹配" }, "en": { "action": "Find Next Packet", "short": "Find Next", "note": "Jump to next matching packet" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "跳转到指定分组号",
+      "note": "输入帧序号直接定位到目标数据包",
+      "category": "分组导航与查找",
+      "i18n": { "zh": { "short": "跳分组号" }, "en": { "action": "Go to Packet Number", "short": "Go Packet", "note": "Jump directly to a packet frame number" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowDown",
+      "action": "选中下一个数据包",
+      "note": "在 Packet List 列表中向下移动一个分组",
+      "category": "分组导航与查找",
+      "i18n": { "zh": { "short": "下个分组" }, "en": { "action": "Next Packet", "short": "Next Pkt", "note": "Select next packet in list" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowUp",
+      "action": "选中上一个数据包",
+      "note": "在 Packet List 列表中向上移动一个分组",
+      "category": "分组导航与查找",
+      "i18n": { "zh": { "short": "上个分组" }, "en": { "action": "Previous Packet", "short": "Prev Pkt", "note": "Select previous packet in list" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "标记/取消标记数据包",
+      "note": "高亮标记关键问题数据包以便后续过滤或导出",
+      "category": "标记与分析",
+      "i18n": { "zh": { "short": "标记分组" }, "en": { "action": "Mark / Unmark Packet", "short": "Mark", "note": "Toggle mark on selected packet" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "忽略/取消忽略数据包",
+      "note": "临时忽略指定分组不参与协议重组与统计分析",
+      "category": "标记与分析",
+      "i18n": { "zh": { "short": "忽略分组" }, "en": { "action": "Ignore / Unignore Packet", "short": "Ignore", "note": "Exclude or restore packet from analysis" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "设为时间参考点 (Time Ref)",
+      "note": "将选中分组的时间戳设为 0.000s 参考基准便于排查延迟",
+      "category": "标记与分析",
+      "i18n": { "zh": { "short": "时间参考" }, "en": { "action": "Set Time Reference", "short": "Time Ref", "note": "Set packet as zero time reference" } }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "KeyT",
+      "action": "追踪 TCP 流 (Follow TCP Stream)",
+      "note": "将当前分组所属的完整 TCP 会话重组为可读文本流",
+      "category": "标记与分析",
+      "i18n": { "zh": { "short": "追踪TCP" }, "en": { "action": "Follow TCP Stream", "short": "TCP Stream", "note": "Reassemble and view full TCP conversation" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开抓包文件 (.pcapng)",
+      "note": "加载本地 pcap / pcapng 抓包记录文件",
+      "category": "文件与视图",
+      "i18n": { "zh": { "short": "打开文件" }, "en": { "action": "Open Capture File", "short": "Open", "note": "Open a saved pcap/pcapng file" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存抓包文件",
+      "note": "将当前捕获的所有数据包保存为 .pcapng 文件",
+      "category": "文件与视图",
+      "i18n": { "zh": { "short": "保存文件" }, "en": { "action": "Save Capture File", "short": "Save", "note": "Save captured packets to disk" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "放大界面字体",
+      "note": "增大数据包列表与协议详情字号（Ctrl+- 缩小，Ctrl+0 重置）",
+      "category": "文件与视图",
+      "i18n": { "zh": { "short": "放大字体" }, "en": { "action": "Zoom In Text", "short": "Zoom In", "note": "Increase packet list font size" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyP",
+      "action": "打开偏好设置 (Preferences)",
+      "note": "配置协议解析器、外观布局与 TLS 解密密钥日志",
+      "category": "文件与视图",
+      "i18n": { "zh": { "short": "偏好设置" }, "en": { "action": "Open Preferences", "short": "Settings", "note": "Open Wireshark Preferences dialog" } }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "wireshark",
+    "appId": "wireshark",
+    "appVersion": "4.x",
+    "name": "Wireshark 默认键位",
+    "nameEn": "Wireshark Default",
+    "category": "dev",
+    "categoryTags": ["dev", "other"],
+    "homepage": "https://www.wireshark.org/",
+    "aliases": [],
+    "tags": ["抓包", "网络分析", "协议调试", "安全"],
+    "tagsEn": ["Packet Analyzer", "Network", "PCAP", "Security"],
+    "platforms": ["win", "mac", "linux"],
+    "basePlatform": "win",
+    "macEquivalents": ["Ctrl::KeyE", "Ctrl::KeyR", "Ctrl::KeyK", "Ctrl::KeyF", "Ctrl::KeyG", "Ctrl::KeyM", "Ctrl::KeyD", "Ctrl::KeyT", "Ctrl::KeyO", "Ctrl::KeyS", "Ctrl::Equal"],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Wireshark 4.x 官方用户手册《Wireshark User's Guide - Keyboard Shortcuts》（https://www.wireshark.org/docs/wsug_html_chunked/）整理。",
+    "sourceNoteEn": "Compiled from official Wireshark 4.x User's Guide keyboard shortcuts (https://www.wireshark.org/docs/wsug_html_chunked/).",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

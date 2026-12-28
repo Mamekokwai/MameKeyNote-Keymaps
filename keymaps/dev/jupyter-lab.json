@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "app": "JupyterLab",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "单元格运行": "#2563eb",
+    "命令模式编辑": "#7c3aed",
+    "单元格类型": "#0d9488",
+    "界面与文件": "#059669"
+  },
+  "categoryLabels": {
+    "单元格运行": { "zh": "单元格运行", "en": "Run Cells" },
+    "命令模式编辑": { "zh": "命令模式编辑", "en": "Command Mode" },
+    "单元格类型": { "zh": "单元格类型", "en": "Cell Types" },
+    "界面与文件": { "zh": "界面与文件", "en": "UI & Files" }
+  },
+  "bindings": [
+    {
+      "mods": ["Shift"],
+      "code": "Enter",
+      "action": "运行当前单元格并选中下一个",
+      "note": "执行当前代码/Markdown 单元格并将焦点移至下一格",
+      "category": "单元格运行",
+      "i18n": { "zh": { "short": "运行并下移" }, "en": { "action": "Run Cell & Select Next", "short": "Run Next", "note": "Execute active cell and move to next" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Enter",
+      "action": "运行当前单元格 (保持原地)",
+      "note": "执行当前单元格但焦点停留在同一单元格内",
+      "category": "单元格运行",
+      "i18n": { "zh": { "short": "原地运行" }, "en": { "action": "Run Selected Cell", "short": "Run Cell", "note": "Execute active cell without advancing" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "运行当前单元格并在下方插入新格",
+      "note": "执行当前代码并立刻在下方创建一个空白单元格",
+      "category": "单元格运行",
+      "i18n": { "zh": { "short": "运行并插格" }, "en": { "action": "Run & Insert Below", "short": "Run/Insert", "note": "Run cell and insert new cell below" } }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "进入命令模式 (Command Mode)",
+      "note": "退出单元格文本编辑态，允许使用单键快捷键操作单元格",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "命令模式" }, "en": { "action": "Enter Command Mode", "short": "Cmd Mode", "note": "Switch from edit mode to command mode" } }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "进入编辑模式 (Edit Mode)",
+      "note": "在命令模式下进入当前选中单元格的代码编辑态",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "编辑模式" }, "en": { "action": "Enter Edit Mode", "short": "Edit Mode", "note": "Start editing code inside active cell" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "在上方插入单元格 (Above)",
+      "note": "命令模式下于当前单元格之前插入新单元",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "上方插格" }, "en": { "action": "Insert Cell Above", "short": "Insert Up", "note": "Insert a new cell above (Command mode)" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "在下方插入单元格 (Below)",
+      "note": "命令模式下于当前单元格之后插入新单元",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "下方插格" }, "en": { "action": "Insert Cell Below", "short": "Insert Dn", "note": "Insert a new cell below (Command mode)" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "剪切选中单元格",
+      "note": "命令模式下剪切当前或选中的多个单元格",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "剪切单元" }, "en": { "action": "Cut Selected Cells", "short": "Cut Cell", "note": "Cut selected cells in command mode" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制选中单元格",
+      "note": "命令模式下复制当前单元格",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "复制单元" }, "en": { "action": "Copy Selected Cells", "short": "Copy Cell", "note": "Copy selected cells in command mode" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "在下方粘贴单元格",
+      "note": "命令模式下在当前单元格下方粘贴已复制单元",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "粘贴单元" }, "en": { "action": "Paste Cells Below", "short": "Paste Cell", "note": "Paste copied cells below active cell" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "撤销单元格操作",
+      "note": "命令模式下撤销删除/移动单元格操作",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "撤销操作" }, "en": { "action": "Undo Cell Operation", "short": "Undo Cell", "note": "Undo last cell deletion or reorder" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyM",
+      "action": "合并选中单元格",
+      "note": "命令模式下将选中的多个单元格合并为一个",
+      "category": "命令模式编辑",
+      "i18n": { "zh": { "short": "合并单元" }, "en": { "action": "Merge Selected Cells", "short": "Merge", "note": "Merge selected cells into one" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换为 Markdown 单元格",
+      "note": "命令模式下将当前单元格类型设为 Markdown 文档",
+      "category": "单元格类型",
+      "i18n": { "zh": { "short": "转Markdown" }, "en": { "action": "Change to Markdown", "short": "Markdown", "note": "Convert active cell to Markdown" } }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "切换为代码单元格 (Code)",
+      "note": "命令模式下将当前单元格类型设为可执行代码",
+      "category": "单元格类型",
+      "i18n": { "zh": { "short": "转代码格" }, "en": { "action": "Change to Code Cell", "short": "Code Cell", "note": "Convert active cell to Code" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyL",
+      "action": "显示/隐藏行号",
+      "note": "命令模式下为所有代码单元格切换行号显示",
+      "category": "单元格类型",
+      "i18n": { "zh": { "short": "切换行号" }, "en": { "action": "Toggle Line Numbers", "short": "Line Num", "note": "Show or hide cell line numbers" } }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyC",
+      "action": "打开命令面板 (Command Palette)",
+      "note": "搜索并执行 JupyterLab 所有内核、导出与布局命令",
+      "category": "界面与文件",
+      "i18n": { "zh": { "short": "命令面板" }, "en": { "action": "Open Command Palette", "short": "Cmd Pal", "note": "Search and run any JupyterLab command" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "展开/收起左侧文件边栏",
+      "note": "隐藏左侧文件浏览器以扩大 Notebook 视野",
+      "category": "界面与文件",
+      "i18n": { "zh": { "short": "切换边栏" }, "en": { "action": "Toggle Left Sidebar", "short": "Sidebar", "note": "Show or hide left file browser sidebar" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存当前 Notebook",
+      "note": "将 .ipynb 笔记本更改写入磁盘检查点",
+      "category": "界面与文件",
+      "i18n": { "zh": { "short": "保存" }, "en": { "action": "Save Notebook", "short": "Save", "note": "Save current .ipynb notebook" } }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "jupyter-lab",
+    "appId": "jupyter-lab",
+    "appVersion": "4.x",
+    "name": "JupyterLab 默认键位",
+    "nameEn": "JupyterLab Default",
+    "category": "dev",
+    "categoryTags": ["dev", "notes"],
+    "homepage": "https://jupyterlab.readthedocs.io/",
+    "aliases": ["Jupyter", "Jupyter Notebook"],
+    "tags": ["数据科学", "Python", "机器学习", "Notebook"],
+    "tagsEn": ["Data Science", "Python", "ML", "Notebook"],
+    "platforms": ["win", "mac", "linux"],
+    "basePlatform": "win",
+    "macEquivalents": ["Ctrl+Shift::KeyC", "Ctrl::KeyB", "Ctrl::KeyS"],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 JupyterLab 4.x 官方文档与内置 Keyboard Shortcuts 设置整理；官方网站 https://jupyterlab.readthedocs.io/。",
+    "sourceNoteEn": "Compiled from official JupyterLab 4.x documentation and built-in Keyboard Shortcuts settings; official site https://jupyterlab.readthedocs.io/.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-28T00:00:00Z",
+    "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
+    "license": "CC-BY-4.0"
+  }
+}

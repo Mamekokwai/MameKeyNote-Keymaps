@@ -1,0 +1,91 @@
+# 代码编辑器与终端开发工具 (dev)
+
+共收录 **83** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+
+[← 返回 README](../../README.md)
+
+| 软件 | 版本 | 文件路径 | 定位 |
+| --- | --- | --- | --- |
+| [Alacritty 终端默认键位](../../keymaps/dev/alacritty.json) | 0.13+ | [`keymaps/dev/alacritty.json`](../../keymaps/dev/alacritty.json) | 官方默认 |
+| [Android Studio 默认键位](../../keymaps/dev/android-studio.json) | 2024.x / 2025.x | [`keymaps/dev/android-studio.json`](../../keymaps/dev/android-studio.json) | 官方默认 |
+| [Antigravity 默认键位](../../keymaps/dev/antigravity.json) | 2.42.0 | [`keymaps/dev/antigravity.json`](../../keymaps/dev/antigravity.json) | 官方默认 |
+| [Arduino IDE 2.3.8 默认键位](../../keymaps/dev/arduino-ide.json) | 2.3.8 | [`keymaps/dev/arduino-ide.json`](../../keymaps/dev/arduino-ide.json) | 官方默认 |
+| [Linux Bash / Readline 默认键位](../../keymaps/dev/bash-readline.json) | Bash 5.x / Zsh | [`keymaps/dev/bash-readline.json`](../../keymaps/dev/bash-readline.json) | 官方默认 |
+| [Bruno API 客户端默认键位](../../keymaps/dev/bruno.json) | 1.x | [`keymaps/dev/bruno.json`](../../keymaps/dev/bruno.json) | 官方默认 |
+| [Cargo Clippy 键位](../../keymaps/dev/cargo-clippy.json) | 1.83+ | [`keymaps/dev/cargo-clippy.json`](../../keymaps/dev/cargo-clippy.json) | 官方默认 |
+| [Claude Code 键位](../../keymaps/dev/claude-code.json) | 1.x | [`keymaps/dev/claude-code.json`](../../keymaps/dev/claude-code.json) | 官方默认 |
+| [CLion 默认键位](../../keymaps/dev/clion.json) | 2024.x / 2025.x | [`keymaps/dev/clion.json`](../../keymaps/dev/clion.json) | 官方默认 |
+| [CMake 默认键位](../../keymaps/dev/cmake.json) | 3.x | [`keymaps/dev/cmake.json`](../../keymaps/dev/cmake.json) | 官方默认 |
+| [Cursor AI 编辑器默认键位](../../keymaps/dev/cursor.json) | 0.4x / 1.x | [`keymaps/dev/cursor.json`](../../keymaps/dev/cursor.json) | 官方默认 |
+| [Cursor Agent 键位](../../keymaps/dev/cursor-composer.json) | 0.45+ | [`keymaps/dev/cursor-composer.json`](../../keymaps/dev/cursor-composer.json) | 官方默认 |
+| [DataGrip 默认键位](../../keymaps/dev/datagrip.json) | 2024.x / 2025.x | [`keymaps/dev/datagrip.json`](../../keymaps/dev/datagrip.json) | 官方默认 |
+| [DBeaver 默认键位](../../keymaps/dev/dbeaver.json) | 24.x / 25.x | [`keymaps/dev/dbeaver.json`](../../keymaps/dev/dbeaver.json) | 官方默认 |
+| [Compose CLI 键位](../../keymaps/dev/docker-compose.json) | 2.x | [`keymaps/dev/docker-compose.json`](../../keymaps/dev/docker-compose.json) | 官方默认 |
+| [Docker Desktop 默认键位](../../keymaps/dev/docker-desktop.json) | Desktop | [`keymaps/dev/docker-desktop.json`](../../keymaps/dev/docker-desktop.json) | 官方默认 |
+| [GNU Emacs](../../keymaps/dev/emacs.json) | 29.x | [`keymaps/dev/emacs.json`](../../keymaps/dev/emacs.json) | 官方默认 |
+| [fish shell 键位](../../keymaps/dev/fish-shell.json) | 3.7+ | [`keymaps/dev/fish-shell.json`](../../keymaps/dev/fish-shell.json) | 官方默认 |
+| [JetBrains Fleet 键位](../../keymaps/dev/fleet.json) | 1.40+ | [`keymaps/dev/fleet.json`](../../keymaps/dev/fleet.json) | 官方默认 |
+| [Fork Git 客户端默认键位](../../keymaps/dev/fork-git.json) | 2.x | [`keymaps/dev/fork-git.json`](../../keymaps/dev/fork-git.json) | 官方默认 |
+| [Ghostty 终端默认键位](../../keymaps/dev/ghostty.json) | 1.x | [`keymaps/dev/ghostty.json`](../../keymaps/dev/ghostty.json) | 官方默认 |
+| [Git 默认键位](../../keymaps/dev/git.json) | 2.x | [`keymaps/dev/git.json`](../../keymaps/dev/git.json) | 官方默认 |
+| [Git Worktree 键位](../../keymaps/dev/git-worktree.json) | 2.x | [`keymaps/dev/git-worktree.json`](../../keymaps/dev/git-worktree.json) | 官方默认 |
+| [GitHub CLI 默认键位](../../keymaps/dev/github-cli.json) | gh | [`keymaps/dev/github-cli.json`](../../keymaps/dev/github-cli.json) | 官方默认 |
+| [Copilot CLI 键位](../../keymaps/dev/github-copilot-cli.json) | 1.x | [`keymaps/dev/github-copilot-cli.json`](../../keymaps/dev/github-copilot-cli.json) | 官方默认 |
+| [GitHub Desktop 默认键位](../../keymaps/dev/github-desktop.json) | 3.4+ | [`keymaps/dev/github-desktop.json`](../../keymaps/dev/github-desktop.json) | 官方默认 |
+| [GitKraken Git 客户端默认键位](../../keymaps/dev/gitkraken.json) | 10.x | [`keymaps/dev/gitkraken.json`](../../keymaps/dev/gitkraken.json) | 官方默认 |
+| [GoLand 默认键位](../../keymaps/dev/goland.json) | 2024.x / 2025.x | [`keymaps/dev/goland.json`](../../keymaps/dev/goland.json) | 官方默认 |
+| [Helix 编辑器默认键位](../../keymaps/dev/helix.json) | 25.x | [`keymaps/dev/helix.json`](../../keymaps/dev/helix.json) | 官方默认 |
+| [Helix 键位](../../keymaps/dev/helix-editor.json) | 24.07+ | [`keymaps/dev/helix-editor.json`](../../keymaps/dev/helix-editor.json) | 官方默认 |
+| [Insomnia API 客户端默认键位](../../keymaps/dev/insomnia.json) | 10.x | [`keymaps/dev/insomnia.json`](../../keymaps/dev/insomnia.json) | 官方默认 |
+| [IntelliJ IDEA 默认键位](../../keymaps/dev/intellij-idea.json) | 2024.x / 2025.x | [`keymaps/dev/intellij-idea.json`](../../keymaps/dev/intellij-idea.json) | 官方默认 |
+| [iTerm2](../../keymaps/dev/iterm2.json) | 3.5 | [`keymaps/dev/iterm2.json`](../../keymaps/dev/iterm2.json) | 官方默认 |
+| [Java JDK 25/26 默认键位](../../keymaps/dev/java-jdk.json) | 25 / 26 | [`keymaps/dev/java-jdk.json`](../../keymaps/dev/java-jdk.json) | 官方默认 |
+| [JupyterLab 默认键位](../../keymaps/dev/jupyter-lab.json) | 4.x | [`keymaps/dev/jupyter-lab.json`](../../keymaps/dev/jupyter-lab.json) | 官方默认 |
+| [k9s 键位](../../keymaps/dev/k9s.json) | 0.32+ | [`keymaps/dev/k9s.json`](../../keymaps/dev/k9s.json) | 官方默认 |
+| [k9s Plugins 键位](../../keymaps/dev/k9s-plugins.json) | 0.32+ | [`keymaps/dev/k9s-plugins.json`](../../keymaps/dev/k9s-plugins.json) | 官方默认 |
+| [Keil µVision5 / µVision4 默认键位](../../keymaps/dev/keil-uvision.json) | 5 / 4 | [`keymaps/dev/keil-uvision.json`](../../keymaps/dev/keil-uvision.json) | 官方默认 |
+| [Lapce 键位](../../keymaps/dev/lapce.json) | 0.4+ | [`keymaps/dev/lapce.json`](../../keymaps/dev/lapce.json) | 官方默认 |
+| [lazydocker 键位](../../keymaps/dev/lazydocker.json) | 0.24+ | [`keymaps/dev/lazydocker.json`](../../keymaps/dev/lazydocker.json) | 官方默认 |
+| [Lazygit 终端 Git 默认键位](../../keymaps/dev/lazygit.json) | 0.45+ | [`keymaps/dev/lazygit.json`](../../keymaps/dev/lazygit.json) | 官方默认 |
+| [lazygit Pro 键位](../../keymaps/dev/lazygit-custom.json) | 0.44+ | [`keymaps/dev/lazygit-custom.json`](../../keymaps/dev/lazygit-custom.json) | 官方默认 |
+| [MSYS2 默认键位](../../keymaps/dev/msys2.json) | Mintty / Bash 环境 | [`keymaps/dev/msys2.json`](../../keymaps/dev/msys2.json) | 官方默认 |
+| [GNU nano 终端编辑器默认键位](../../keymaps/dev/nano.json) | 8.x | [`keymaps/dev/nano.json`](../../keymaps/dev/nano.json) | 官方默认 |
+| [Navicat Premium 默认键位](../../keymaps/dev/navicat.json) | 17.x | [`keymaps/dev/navicat.json`](../../keymaps/dev/navicat.json) | 官方默认 |
+| [Neovim LSP 键位](../../keymaps/dev/neovim-lsp.json) | 0.10+ | [`keymaps/dev/neovim-lsp.json`](../../keymaps/dev/neovim-lsp.json) | 官方默认 |
+| [Node.js 默认键位](../../keymaps/dev/nodejs.json) | 运行时 / REPL | [`keymaps/dev/nodejs.json`](../../keymaps/dev/nodejs.json) | 官方默认 |
+| [Notepad++](../../keymaps/dev/notepad-plus-plus.json) | 8.x | [`keymaps/dev/notepad-plus-plus.json`](../../keymaps/dev/notepad-plus-plus.json) | 官方默认 |
+| [Nushell 键位](../../keymaps/dev/nushell.json) | 0.99+ | [`keymaps/dev/nushell.json`](../../keymaps/dev/nushell.json) | 官方默认 |
+| [PhpStorm 默认键位](../../keymaps/dev/phpstorm.json) | 2024.x / 2025.x | [`keymaps/dev/phpstorm.json`](../../keymaps/dev/phpstorm.json) | 官方默认 |
+| [Playwright 键位](../../keymaps/dev/playwright-codegen.json) | 1.49+ | [`keymaps/dev/playwright-codegen.json`](../../keymaps/dev/playwright-codegen.json) | 官方默认 |
+| [Postman 默认键位](../../keymaps/dev/postman.json) | 11.x | [`keymaps/dev/postman.json`](../../keymaps/dev/postman.json) | 官方默认 |
+| [PyCharm 默认键位](../../keymaps/dev/pycharm.json) | 2024.x / 2025.x | [`keymaps/dev/pycharm.json`](../../keymaps/dev/pycharm.json) | 官方默认 |
+| [Python IDLE 默认键位](../../keymaps/dev/python-idle.json) | 3.12+ | [`keymaps/dev/python-idle.json`](../../keymaps/dev/python-idle.json) | 官方默认 |
+| [QMK MSYS 默认键位](../../keymaps/dev/qmk-msys.json) | 1.12.0 | [`keymaps/dev/qmk-msys.json`](../../keymaps/dev/qmk-msys.json) | 官方默认 |
+| [QMK Toolbox 默认键位](../../keymaps/dev/qmk-toolbox.json) | 0.3.3 | [`keymaps/dev/qmk-toolbox.json`](../../keymaps/dev/qmk-toolbox.json) | 官方默认 |
+| [Qoder CN 默认键位](../../keymaps/dev/qoder-cn.json) | 0.6.12 | [`keymaps/dev/qoder-cn.json`](../../keymaps/dev/qoder-cn.json) | 官方默认 |
+| [Qt Creator 默认键位](../../keymaps/dev/qt-creator.json) | Qt 配套 IDE | [`keymaps/dev/qt-creator.json`](../../keymaps/dev/qt-creator.json) | 官方默认 |
+| [Rider 默认键位](../../keymaps/dev/rider.json) | 2024.x / 2025.x | [`keymaps/dev/rider.json`](../../keymaps/dev/rider.json) | 官方默认 |
+| [Ruff Linter 键位](../../keymaps/dev/ruff-linter.json) | 0.8+ | [`keymaps/dev/ruff-linter.json`](../../keymaps/dev/ruff-linter.json) | 官方默认 |
+| [RustRover 默认键位](../../keymaps/dev/rustrover.json) | 2024.x / 2025.x | [`keymaps/dev/rustrover.json`](../../keymaps/dev/rustrover.json) | 官方默认 |
+| [Sourcetree 默认键位](../../keymaps/dev/sourcetree.json) | 3.4.x | [`keymaps/dev/sourcetree.json`](../../keymaps/dev/sourcetree.json) | 官方默认 |
+| [Starship 键位](../../keymaps/dev/starship.json) | 1.22+ | [`keymaps/dev/starship.json`](../../keymaps/dev/starship.json) | 官方默认 |
+| [Sublime Text 4 默认键位](../../keymaps/dev/sublime-text.json) | 4 | [`keymaps/dev/sublime-text.json`](../../keymaps/dev/sublime-text.json) | 官方默认 |
+| [TablePlus 键位](../../keymaps/dev/tableplus.json) | 6.x | [`keymaps/dev/tableplus.json`](../../keymaps/dev/tableplus.json) | 官方默认 |
+| [Eclipse Temurin JDK 21 默认键位](../../keymaps/dev/temurin-jdk.json) | 21.0.10+7 | [`keymaps/dev/temurin-jdk.json`](../../keymaps/dev/temurin-jdk.json) | 官方默认 |
+| [Termius 默认键位](../../keymaps/dev/termius.json) | 9.x | [`keymaps/dev/termius.json`](../../keymaps/dev/termius.json) | 官方默认 |
+| [tmux](../../keymaps/dev/tmux.json) | 3.x | [`keymaps/dev/tmux.json`](../../keymaps/dev/tmux.json) | 官方默认 |
+| [Vim / Neovim 默认键位](../../keymaps/dev/vim-neovim.json) | Vim 9 / Neovim 0.10+ | [`keymaps/dev/vim-neovim.json`](../../keymaps/dev/vim-neovim.json) | 官方默认 |
+| [Visual Studio 默认键位](../../keymaps/dev/visual-studio.json) | 2022 | [`keymaps/dev/visual-studio.json`](../../keymaps/dev/visual-studio.json) | 官方默认 |
+| [VS Code 默认键位](../../keymaps/dev/vscode.json) | 1.9x | [`keymaps/dev/vscode.json`](../../keymaps/dev/vscode.json) | 官方默认 |
+| [VS Code Tasks 键位](../../keymaps/dev/vscode-tasks.json) | 1.x | [`keymaps/dev/vscode-tasks.json`](../../keymaps/dev/vscode-tasks.json) | 官方默认 |
+| [Warp 终端默认键位](../../keymaps/dev/warp.json) | 0.2025+ | [`keymaps/dev/warp.json`](../../keymaps/dev/warp.json) | 官方默认 |
+| [WebStorm 默认键位](../../keymaps/dev/webstorm.json) | 2024.x / 2025.x | [`keymaps/dev/webstorm.json`](../../keymaps/dev/webstorm.json) | 官方默认 |
+| [WezTerm 终端默认键位](../../keymaps/dev/wezterm.json) | 2024+ | [`keymaps/dev/wezterm.json`](../../keymaps/dev/wezterm.json) | 官方默认 |
+| [Windows Terminal 默认键位](../../keymaps/dev/windows-terminal.json) | 1.21+ | [`keymaps/dev/windows-terminal.json`](../../keymaps/dev/windows-terminal.json) | 官方默认 |
+| [Windsurf AI 编辑器默认键位](../../keymaps/dev/windsurf.json) | 1.x | [`keymaps/dev/windsurf.json`](../../keymaps/dev/windsurf.json) | 官方默认 |
+| [Windsurf AI 键位](../../keymaps/dev/windsurf-cascade.json) | 1.x | [`keymaps/dev/windsurf-cascade.json`](../../keymaps/dev/windsurf-cascade.json) | 官方默认 |
+| [Wireshark 默认键位](../../keymaps/dev/wireshark.json) | 4.x | [`keymaps/dev/wireshark.json`](../../keymaps/dev/wireshark.json) | 官方默认 |
+| [Xcode 默认键位](../../keymaps/dev/xcode.json) | 15 / 16 | [`keymaps/dev/xcode.json`](../../keymaps/dev/xcode.json) | 官方默认 |
+| [Zed 编辑器默认键位](../../keymaps/dev/zed.json) | 0.17x | [`keymaps/dev/zed.json`](../../keymaps/dev/zed.json) | 官方默认 |
+| [Zed 键位](../../keymaps/dev/zed-editor.json) | 0.165+ | [`keymaps/dev/zed-editor.json`](../../keymaps/dev/zed-editor.json) | 官方默认 |
+| [Zellij 键位](../../keymaps/dev/zellij.json) | 0.41+ | [`keymaps/dev/zellij.json`](../../keymaps/dev/zellij.json) | 官方默认 |

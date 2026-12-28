@@ -7,6 +7,7 @@ import { STANDARD_MODIFIERS, validateAllKeymaps } from "./validate.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST_DIR = path.join(ROOT, "dist");
+const DOCS_KEYMAPS_DIR = path.join(ROOT, "docs", "keymaps");
 const README_PATH = path.join(ROOT, "README.md");
 const README_TABLE_START = "<!-- KEYMAPS_TABLE_START -->";
 const README_TABLE_END = "<!-- KEYMAPS_TABLE_END -->";
@@ -41,33 +42,52 @@ const PRESET_TYPE_LABELS = {
   personal: "个人配置",
 };
 
+function syncCategoryDocs(items) {
+  fs.mkdirSync(DOCS_KEYMAPS_DIR, { recursive: true });
+  const grouped = new Map();
+  for (const item of items) {
+    if (!grouped.has(item.category)) grouped.set(item.category, []);
+    grouped.get(item.category).push(item);
+  }
+  for (const cat of CATEGORY_ORDER) {
+    const list = (grouped.get(cat) || []).sort((a, b) => a.id.localeCompare(b.id));
+    const label = CATEGORY_LABELS[cat] ?? cat;
+    const lines = [
+      `# ${label} (${cat})`,
+      "",
+      `共收录 **${list.length}** 款软件快捷键配置（由 \`node scripts/build-index.mjs\` 自动同步，请勿手改）。`,
+      "",
+      "[← 返回 README](../../README.md)",
+      "",
+      "| 软件 | 版本 | 文件路径 | 定位 |",
+      "| --- | --- | --- | --- |",
+    ];
+    for (const item of list) {
+      const name = item.name.replace(/\|/g, "\\|");
+      const ver = (item.appVersion || "-").replace(/\|/g, "\\|");
+      const preset = PRESET_TYPE_LABELS[item.presetType] ?? item.presetType;
+      const rel = `../../${item.path}`;
+      lines.push(`| [${name}](${rel}) | ${ver} | [\`${item.path}\`](${rel}) | ${preset} |`);
+    }
+    lines.push("");
+    fs.writeFileSync(path.join(DOCS_KEYMAPS_DIR, `${cat}.md`), lines.join("\n"), "utf8");
+  }
+}
+
 function renderReadmeTable(items) {
   const catCount = new Set(items.map((item) => item.category)).size;
-  const ordered = [...items].sort((a, b) => {
-    const ai = CATEGORY_ORDER.indexOf(a.category);
-    const bi = CATEGORY_ORDER.indexOf(b.category);
-    if (ai !== bi) return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
-    return a.id.localeCompare(b.id);
-  });
-
   const lines = [
     README_TABLE_START,
-    `目前已收录 **${items.length} 款**软件快捷键配置，覆盖 **${catCount} 个分类**（由 \`node scripts/build-index.mjs\` 自动同步，请勿手改）：`,
+    `目前已收录 **${items.length} 款**软件快捷键配置，覆盖 **${catCount} 个分类**（点击分类链接查看对应清单，由 \`node scripts/build-index.mjs\` 自动同步）：`,
     "",
-    "| 分类 | 软件 | 版本 | 文件路径 | 定位 |",
-    "| --- | --- | --- | --- | --- |",
+    "| 分类 | 标识 | 数量 | 详情清单 |",
+    "| --- | --- | ---: | --- |",
   ];
-
-  for (const item of ordered) {
-    const catLabel = CATEGORY_LABELS[item.category] ?? item.category;
-    const presetLabel = PRESET_TYPE_LABELS[item.presetType] ?? item.presetType;
-    const version = (item.appVersion || "-").replace(/\|/g, "\\|");
-    const name = item.name.replace(/\|/g, "\\|");
-    lines.push(
-      `| ${catLabel} (\`${item.category}\`) | ${name} | ${version} | \`${item.path}\` | ${presetLabel} |`,
-    );
+  for (const cat of CATEGORY_ORDER) {
+    const count = items.filter((item) => item.category === cat).length;
+    const label = CATEGORY_LABELS[cat] ?? cat;
+    lines.push(`| ${label} | \`${cat}\` | ${count} 款 | [查看清单](docs/keymaps/${cat}.md) |`);
   }
-
   lines.push(README_TABLE_END);
   return lines.join("\n");
 }
@@ -186,6 +206,7 @@ for (const { distRelPath, serialized } of distFiles) {
   fs.writeFileSync(outPath, serialized, "utf8");
 }
 fs.writeFileSync(path.join(DIST_DIR, "index.json"), `${JSON.stringify(indexPayload, null, 2)}\n`, "utf8");
+syncCategoryDocs(entries);
 const readmeUpdated = syncReadmeTable(entries);
 console.log(
   `[build-index] Built dist/index.json with ${entries.length} keymap(s).${readmeUpdated ? " Synced README.md table." : ""}`,

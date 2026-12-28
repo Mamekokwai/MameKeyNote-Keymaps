@@ -1,0 +1,89 @@
+# 笔记与知识管理 (notes)
+
+共收录 **81** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+
+[← 返回 README](../../README.md)
+
+| 软件 | 版本 | 文件路径 | 定位 |
+| --- | --- | --- | --- |
+| [AFFiNE 知识白板默认键位](../../keymaps/notes/affine.json) | 0.20+ | [`keymaps/notes/affine.json`](../../keymaps/notes/affine.json) | 官方默认 |
+| [Agenda 键位](../../keymaps/notes/agenda.json) | 20.x | [`keymaps/notes/agenda.json`](../../keymaps/notes/agenda.json) | 官方默认 |
+| [Anki](../../keymaps/notes/anki.json) | 24.x | [`keymaps/notes/anki.json`](../../keymaps/notes/anki.json) | 官方默认 |
+| [Anytype 本地优先笔记默认键位](../../keymaps/notes/anytype.json) | 0.43+ | [`keymaps/notes/anytype.json`](../../keymaps/notes/anytype.json) | 官方默认 |
+| [Anytype Sets 键位](../../keymaps/notes/anytype-sets.json) | 0.44+ | [`keymaps/notes/anytype-sets.json`](../../keymaps/notes/anytype-sets.json) | 官方默认 |
+| [Apple Freeform 键位](../../keymaps/notes/apple-freeform.json) | 2.x | [`keymaps/notes/apple-freeform.json`](../../keymaps/notes/apple-freeform.json) | 官方默认 |
+| [Apple 备忘录默认键位](../../keymaps/notes/apple-notes.json) | macOS 15+ | [`keymaps/notes/apple-notes.json`](../../keymaps/notes/apple-notes.json) | 官方默认 |
+| [Bear 熊掌记默认键位](../../keymaps/notes/bear.json) | 2.x | [`keymaps/notes/bear.json`](../../keymaps/notes/bear.json) | 官方默认 |
+| [Bear Tags 键位](../../keymaps/notes/bear-tags.json) | 2.x | [`keymaps/notes/bear-tags.json`](../../keymaps/notes/bear-tags.json) | 官方默认 |
+| [Bookends 键位](../../keymaps/notes/bookends.json) | 14.x | [`keymaps/notes/bookends.json`](../../keymaps/notes/bookends.json) | 官方默认 |
+| [Capacities 对象笔记默认键位](../../keymaps/notes/capacities.json) | 1.x | [`keymaps/notes/capacities.json`](../../keymaps/notes/capacities.json) | 官方默认 |
+| [Capacities AI 键位](../../keymaps/notes/capacities-ai.json) | 1.x | [`keymaps/notes/capacities-ai.json`](../../keymaps/notes/capacities-ai.json) | 官方默认 |
+| [Capacities DB 键位](../../keymaps/notes/capacities-db.json) | 1.x | [`keymaps/notes/capacities-db.json`](../../keymaps/notes/capacities-db.json) | 官方默认 |
+| [Capacities Capture 键位](../../keymaps/notes/capacities-extensions.json) | 1.x | [`keymaps/notes/capacities-extensions.json`](../../keymaps/notes/capacities-extensions.json) | 官方默认 |
+| [Coda 协作文档默认键位](../../keymaps/notes/coda.json) | Web | [`keymaps/notes/coda.json`](../../keymaps/notes/coda.json) | 官方默认 |
+| [Craft 笔记默认键位](../../keymaps/notes/craft.json) | 3.x | [`keymaps/notes/craft.json`](../../keymaps/notes/craft.json) | 官方默认 |
+| [Craft AI 键位](../../keymaps/notes/craft-docs-ai.json) | 3.x | [`keymaps/notes/craft-docs-ai.json`](../../keymaps/notes/craft-docs-ai.json) | 官方默认 |
+| [Craft Tasks 键位](../../keymaps/notes/craft-tasks.json) | 3.x | [`keymaps/notes/craft-tasks.json`](../../keymaps/notes/craft-tasks.json) | 官方默认 |
+| [Day One 日记默认键位](../../keymaps/notes/day-one.json) | 2024+ | [`keymaps/notes/day-one.json`](../../keymaps/notes/day-one.json) | 官方默认 |
+| [Dendron 键位](../../keymaps/notes/dendron.json) | 0.x | [`keymaps/notes/dendron.json`](../../keymaps/notes/dendron.json) | 官方默认 |
+| [DEVONthink 键位](../../keymaps/notes/devonthink.json) | 3/4 | [`keymaps/notes/devonthink.json`](../../keymaps/notes/devonthink.json) | 官方默认 |
+| [Dynalist 大纲笔记默认键位](../../keymaps/notes/dynalist.json) | Web / Desktop | [`keymaps/notes/dynalist.json`](../../keymaps/notes/dynalist.json) | 官方默认 |
+| [Evernote 印象笔记默认键位](../../keymaps/notes/evernote.json) | 10.x | [`keymaps/notes/evernote.json`](../../keymaps/notes/evernote.json) | 官方默认 |
+| [Evernote Tasks 键位](../../keymaps/notes/evernote-tasks.json) | 10.x | [`keymaps/notes/evernote-tasks.json`](../../keymaps/notes/evernote-tasks.json) | 官方默认 |
+| [飞书文档](../../keymaps/notes/feishu-docs.json) | Desktop / Web | [`keymaps/notes/feishu-docs.json`](../../keymaps/notes/feishu-docs.json) | 官方默认 |
+| [flomo 浮墨笔记 默认键位](../../keymaps/notes/flomo.json) | Desktop / Web | [`keymaps/notes/flomo.json`](../../keymaps/notes/flomo.json) | 官方默认 |
+| [Foam 键位](../../keymaps/notes/foam.json) | 0.x | [`keymaps/notes/foam.json`](../../keymaps/notes/foam.json) | 官方默认 |
+| [Freeplane 思维导图默认键位](../../keymaps/notes/freeplane.json) | 1.11+ | [`keymaps/notes/freeplane.json`](../../keymaps/notes/freeplane.json) | 官方默认 |
+| [Heptabase 默认键位](../../keymaps/notes/heptabase.json) | 1.x | [`keymaps/notes/heptabase.json`](../../keymaps/notes/heptabase.json) | 官方默认 |
+| [iA Writer 极简写作默认键位](../../keymaps/notes/ia-writer.json) | 7.x | [`keymaps/notes/ia-writer.json`](../../keymaps/notes/ia-writer.json) | 官方默认 |
+| [Joplin 开源笔记默认键位](../../keymaps/notes/joplin.json) | 3.x | [`keymaps/notes/joplin.json`](../../keymaps/notes/joplin.json) | 官方默认 |
+| [LiquidText 键位](../../keymaps/notes/liquidtext.json) | 2025 | [`keymaps/notes/liquidtext.json`](../../keymaps/notes/liquidtext.json) | 官方默认 |
+| [Logseq](../../keymaps/notes/logseq.json) | 0.10 | [`keymaps/notes/logseq.json`](../../keymaps/notes/logseq.json) | 官方默认 |
+| [Logseq DB 键位](../../keymaps/notes/logseq-db.json) | 0.10+ | [`keymaps/notes/logseq-db.json`](../../keymaps/notes/logseq-db.json) | 官方默认 |
+| [MarginNote 4 默认键位](../../keymaps/notes/marginnote.json) | 4.x | [`keymaps/notes/marginnote.json`](../../keymaps/notes/marginnote.json) | 官方默认 |
+| [MarginNote 4 键位](../../keymaps/notes/marginnote-4.json) | 4.x | [`keymaps/notes/marginnote-4.json`](../../keymaps/notes/marginnote-4.json) | 官方默认 |
+| [Mem AI 键位](../../keymaps/notes/mem-ai.json) | 2025 | [`keymaps/notes/mem-ai.json`](../../keymaps/notes/mem-ai.json) | 官方默认 |
+| [MindNode 思维导图默认键位](../../keymaps/notes/mindnode.json) | 2024+ | [`keymaps/notes/mindnode.json`](../../keymaps/notes/mindnode.json) | 官方默认 |
+| [Mynd 键位](../../keymaps/notes/mynd.json) | 1.x | [`keymaps/notes/mynd.json`](../../keymaps/notes/mynd.json) | 官方默认 |
+| [NotePlan 键位](../../keymaps/notes/noteplan.json) | 3.x | [`keymaps/notes/noteplan.json`](../../keymaps/notes/noteplan.json) | 官方默认 |
+| [Notion](../../keymaps/notes/notion.json) | Desktop | [`keymaps/notes/notion.json`](../../keymaps/notes/notion.json) | 官方默认 |
+| [Notion AI 键位](../../keymaps/notes/notion-ai.json) | 2.x | [`keymaps/notes/notion-ai.json`](../../keymaps/notes/notion-ai.json) | 官方默认 |
+| [Notion Cal Pro 键位](../../keymaps/notes/notion-calendar-pro.json) | 1.x | [`keymaps/notes/notion-calendar-pro.json`](../../keymaps/notes/notion-calendar-pro.json) | 官方默认 |
+| [Notion Formulas 键位](../../keymaps/notes/notion-formulas.json) | 2.x | [`keymaps/notes/notion-formulas.json`](../../keymaps/notes/notion-formulas.json) | 官方默认 |
+| [Obsidian 默认键位](../../keymaps/notes/obsidian.json) | 1.7+ | [`keymaps/notes/obsidian.json`](../../keymaps/notes/obsidian.json) | 官方默认 |
+| [Obsidian Bases 键位](../../keymaps/notes/obsidian-bases.json) | 1.9+ | [`keymaps/notes/obsidian-bases.json`](../../keymaps/notes/obsidian-bases.json) | 官方默认 |
+| [Obsidian Canvas 键位](../../keymaps/notes/obsidian-canvas.json) | 1.x | [`keymaps/notes/obsidian-canvas.json`](../../keymaps/notes/obsidian-canvas.json) | 官方默认 |
+| [Dataview 键位](../../keymaps/notes/obsidian-dataview.json) | 0.5+ | [`keymaps/notes/obsidian-dataview.json`](../../keymaps/notes/obsidian-dataview.json) | 官方默认 |
+| [Templater 键位](../../keymaps/notes/obsidian-templater.json) | 2.x | [`keymaps/notes/obsidian-templater.json`](../../keymaps/notes/obsidian-templater.json) | 官方默认 |
+| [Microsoft OneNote](../../keymaps/notes/onenote.json) | Microsoft 365 | [`keymaps/notes/onenote.json`](../../keymaps/notes/onenote.json) | 官方默认 |
+| [OneNote Class 键位](../../keymaps/notes/onenote-class.json) | 365 | [`keymaps/notes/onenote-class.json`](../../keymaps/notes/onenote-class.json) | 官方默认 |
+| [Org-mode 键位](../../keymaps/notes/org-mode.json) | 9.7+ | [`keymaps/notes/org-mode.json`](../../keymaps/notes/org-mode.json) | 官方默认 |
+| [Outline 键位](../../keymaps/notes/outline-wiki.json) | 0.x | [`keymaps/notes/outline-wiki.json`](../../keymaps/notes/outline-wiki.json) | 官方默认 |
+| [QOwnNotes 键位](../../keymaps/notes/qownnotes.json) | 24.x | [`keymaps/notes/qownnotes.json`](../../keymaps/notes/qownnotes.json) | 官方默认 |
+| [Readwise Reader 默认键位](../../keymaps/notes/readwise-reader.json) | Web / Desktop | [`keymaps/notes/readwise-reader.json`](../../keymaps/notes/readwise-reader.json) | 官方默认 |
+| [Reflect AI 键位](../../keymaps/notes/reflect-ai.json) | 2025 | [`keymaps/notes/reflect-ai.json`](../../keymaps/notes/reflect-ai.json) | 官方默认 |
+| [Reflect 双链笔记默认键位](../../keymaps/notes/reflect-notes.json) | Web / Desktop | [`keymaps/notes/reflect-notes.json`](../../keymaps/notes/reflect-notes.json) | 官方默认 |
+| [RemNote 闪卡笔记默认键位](../../keymaps/notes/remnote.json) | 1.17+ | [`keymaps/notes/remnote.json`](../../keymaps/notes/remnote.json) | 官方默认 |
+| [Roam Research](../../keymaps/notes/roam-research.json) | Web / Desktop | [`keymaps/notes/roam-research.json`](../../keymaps/notes/roam-research.json) | 官方默认 |
+| [Scrivener 长文写作默认键位](../../keymaps/notes/scrivener.json) | 3.x | [`keymaps/notes/scrivener.json`](../../keymaps/notes/scrivener.json) | 官方默认 |
+| [Scrivener Compile 键位](../../keymaps/notes/scrivener-compile.json) | 3.x | [`keymaps/notes/scrivener-compile.json`](../../keymaps/notes/scrivener-compile.json) | 官方默认 |
+| [Scrivener Outline 键位](../../keymaps/notes/scrivener-outline.json) | 3.x | [`keymaps/notes/scrivener-outline.json`](../../keymaps/notes/scrivener-outline.json) | 官方默认 |
+| [Simplenote 极简笔记默认键位](../../keymaps/notes/simplenote.json) | 2.x | [`keymaps/notes/simplenote.json`](../../keymaps/notes/simplenote.json) | 官方默认 |
+| [思源笔记 / SiYuan 默认键位](../../keymaps/notes/siyuan.json) | 3.x | [`keymaps/notes/siyuan.json`](../../keymaps/notes/siyuan.json) | 官方默认 |
+| [SiYuan Flashcards 键位](../../keymaps/notes/siyuan-flashcards.json) | 3.x | [`keymaps/notes/siyuan-flashcards.json`](../../keymaps/notes/siyuan-flashcards.json) | 官方默认 |
+| [Standard Notes 默认键位](../../keymaps/notes/standard-notes.json) | 3.x | [`keymaps/notes/standard-notes.json`](../../keymaps/notes/standard-notes.json) | 官方默认 |
+| [Tana 大纲知识库默认键位](../../keymaps/notes/tana.json) | Web / Desktop | [`keymaps/notes/tana.json`](../../keymaps/notes/tana.json) | 官方默认 |
+| [TiddlyWiki 键位](../../keymaps/notes/tiddlywiki.json) | 5.3+ | [`keymaps/notes/tiddlywiki.json`](../../keymaps/notes/tiddlywiki.json) | 官方默认 |
+| [TriliumNext 知识库默认键位](../../keymaps/notes/trilium.json) | 0.90+ | [`keymaps/notes/trilium.json`](../../keymaps/notes/trilium.json) | 官方默认 |
+| [Typora](../../keymaps/notes/typora.json) | 1.9 | [`keymaps/notes/typora.json`](../../keymaps/notes/typora.json) | 官方默认 |
+| [Ulysses 写作默认键位](../../keymaps/notes/ulysses.json) | 35+ | [`keymaps/notes/ulysses.json`](../../keymaps/notes/ulysses.json) | 官方默认 |
+| [Ulysses Sheet 键位](../../keymaps/notes/ulysses-sheet.json) | 36+ | [`keymaps/notes/ulysses-sheet.json`](../../keymaps/notes/ulysses-sheet.json) | 官方默认 |
+| [UpNote 笔记默认键位](../../keymaps/notes/upnote.json) | 9.x | [`keymaps/notes/upnote.json`](../../keymaps/notes/upnote.json) | 官方默认 |
+| [wolai 我来 默认键位](../../keymaps/notes/wolai.json) | Desktop / Web | [`keymaps/notes/wolai.json`](../../keymaps/notes/wolai.json) | 官方默认 |
+| [WorkFlowy 大纲笔记默认键位](../../keymaps/notes/workflowy.json) | Web / Desktop | [`keymaps/notes/workflowy.json`](../../keymaps/notes/workflowy.json) | 官方默认 |
+| [Xmind 默认键位](../../keymaps/notes/xmind.json) | 2024 / 2025 | [`keymaps/notes/xmind.json`](../../keymaps/notes/xmind.json) | 官方默认 |
+| [语雀](../../keymaps/notes/yuque.json) | Desktop / Web | [`keymaps/notes/yuque.json`](../../keymaps/notes/yuque.json) | 官方默认 |
+| [Zettelkasten Nvim 键位](../../keymaps/notes/zettelkasten-nvim.json) | 0.x | [`keymaps/notes/zettelkasten-nvim.json`](../../keymaps/notes/zettelkasten-nvim.json) | 官方默认 |
+| [Zettlr 学术写作默认键位](../../keymaps/notes/zettlr.json) | 3.x | [`keymaps/notes/zettlr.json`](../../keymaps/notes/zettlr.json) | 官方默认 |
+| [Zim Wiki 键位](../../keymaps/notes/zim-wiki.json) | 0.75+ | [`keymaps/notes/zim-wiki.json`](../../keymaps/notes/zim-wiki.json) | 官方默认 |
+| [Zotero](../../keymaps/notes/zotero.json) | 7.x | [`keymaps/notes/zotero.json`](../../keymaps/notes/zotero.json) | 官方默认 |

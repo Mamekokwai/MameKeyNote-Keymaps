@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **88** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **89** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -45,6 +45,7 @@
 | [Jira 默认键位](../../keymaps/office/jira.json) | Cloud / Data Center | [`keymaps/office/jira.json`](../../keymaps/office/jira.json) | 官方默认 |
 | [Jira Boards 键位](../../keymaps/office/jira-boards.json) | Web | [`keymaps/office/jira-boards.json`](../../keymaps/office/jira-boards.json) | 官方默认 |
 | [Apple Keynote](../../keymaps/office/keynote.json) | 14.x | [`keymaps/office/keynote.json`](../../keymaps/office/keynote.json) | 官方默认 |
+| [LibreOffice 键位](../../keymaps/office/libreoffice.json) | 24.x | [`keymaps/office/libreoffice.json`](../../keymaps/office/libreoffice.json) | 官方默认 |
 | [Base 键位](../../keymaps/office/libreoffice-base.json) | 24.x | [`keymaps/office/libreoffice-base.json`](../../keymaps/office/libreoffice-base.json) | 官方默认 |
 | [LibreOffice Calc](../../keymaps/office/libreoffice-calc.json) | 24.x | [`keymaps/office/libreoffice-calc.json`](../../keymaps/office/libreoffice-calc.json) | 官方默认 |
 | [LibreOffice Impress 默认键位](../../keymaps/office/libreoffice-impress.json) | 24.x | [`keymaps/office/libreoffice-impress.json`](../../keymaps/office/libreoffice-impress.json) | 官方默认 |

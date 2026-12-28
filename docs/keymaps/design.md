@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **94** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **98** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -16,6 +16,7 @@
 | [Affinity Styles 键位](../../keymaps/design/affinity-styles.json) | 2.x | [`keymaps/design/affinity-styles.json`](../../keymaps/design/affinity-styles.json) | 官方默认 |
 | [Aseprite](../../keymaps/design/aseprite.json) | 1.3 | [`keymaps/design/aseprite.json`](../../keymaps/design/aseprite.json) | 官方默认 |
 | [Avocode 键位](../../keymaps/design/avocode.json) | 4.x | [`keymaps/design/avocode.json`](../../keymaps/design/avocode.json) | 官方默认 |
+| [Blender Sculpt 键位](../../keymaps/design/blender-sculpt.json) | 4.x | [`keymaps/design/blender-sculpt.json`](../../keymaps/design/blender-sculpt.json) | 官方默认 |
 | [Boxy SVG 键位](../../keymaps/design/boxy-svg.json) | 4.x | [`keymaps/design/boxy-svg.json`](../../keymaps/design/boxy-svg.json) | 官方默认 |
 | [Canva 可画默认键位](../../keymaps/design/canva.json) | Web / Desktop 2025 | [`keymaps/design/canva.json`](../../keymaps/design/canva.json) | 官方默认 |
 | [Canva Docs 键位](../../keymaps/design/canva-docs.json) | Web | [`keymaps/design/canva-docs.json`](../../keymaps/design/canva-docs.json) | 官方默认 |
@@ -44,6 +45,7 @@
 | [Framer 默认键位](../../keymaps/design/framer.json) | 2025.x | [`keymaps/design/framer.json`](../../keymaps/design/framer.json) | 官方默认 |
 | [GIMP](../../keymaps/design/gimp.json) | 3.0 | [`keymaps/design/gimp.json`](../../keymaps/design/gimp.json) | 官方默认 |
 | [Glyphs 字体设计默认键位](../../keymaps/design/glyphs.json) | 3.x | [`keymaps/design/glyphs.json`](../../keymaps/design/glyphs.json) | 官方默认 |
+| [Graphite 键位](../../keymaps/design/graphite.json) | 0.1+ | [`keymaps/design/graphite.json`](../../keymaps/design/graphite.json) | 官方默认 |
 | [Gravit Designer 键位](../../keymaps/design/gravit-designer.json) | 2024 | [`keymaps/design/gravit-designer.json`](../../keymaps/design/gravit-designer.json) | 官方默认 |
 | [Illustrator 2024](../../keymaps/design/illustrator.json) | 2024 | [`keymaps/design/illustrator.json`](../../keymaps/design/illustrator.json) | 官方默认 |
 | [Illustrator 3D 键位](../../keymaps/design/illustrator-3d.json) | 29.x | [`keymaps/design/illustrator-3d.json`](../../keymaps/design/illustrator-3d.json) | 官方默认 |
@@ -68,6 +70,7 @@
 | [MasterGo 莫高设计 默认键位](../../keymaps/design/mastergo.json) | Desktop / Web | [`keymaps/design/mastergo.json`](../../keymaps/design/mastergo.json) | 官方默认 |
 | [MediBang Paint Pro 默认键位](../../keymaps/design/medibang-paint.json) | 29.x | [`keymaps/design/medibang-paint.json`](../../keymaps/design/medibang-paint.json) | 官方默认 |
 | [Miro 在线白板默认键位](../../keymaps/design/miro.json) | Web / Desktop | [`keymaps/design/miro.json`](../../keymaps/design/miro.json) | 官方默认 |
+| [MyPaint 键位](../../keymaps/design/mypaint.json) | 2.0+ | [`keymaps/design/mypaint.json`](../../keymaps/design/mypaint.json) | 官方默认 |
 | [ON1 Photo RAW 默认键位](../../keymaps/design/on1-photo-raw.json) | 2025 | [`keymaps/design/on1-photo-raw.json`](../../keymaps/design/on1-photo-raw.json) | 官方默认 |
 | [PaintTool SAI Ver.2 默认键位](../../keymaps/design/painttool-sai-2.json) | Ver.2 | [`keymaps/design/painttool-sai-2.json`](../../keymaps/design/painttool-sai-2.json) | 官方默认 |
 | [Penpot 开源 UI 设计默认键位](../../keymaps/design/penpot.json) | 2.x | [`keymaps/design/penpot.json`](../../keymaps/design/penpot.json) | 官方默认 |
@@ -90,6 +93,7 @@
 | [Rive 交互动画默认键位](../../keymaps/design/rive.json) | 2.x | [`keymaps/design/rive.json`](../../keymaps/design/rive.json) | 官方默认 |
 | [Rive 进阶 键位](../../keymaps/design/rive-advanced.json) | 2.x | [`keymaps/design/rive-advanced.json`](../../keymaps/design/rive-advanced.json) | 官方默认 |
 | [Scribus 桌面排版默认键位](../../keymaps/design/scribus.json) | 1.6+ | [`keymaps/design/scribus.json`](../../keymaps/design/scribus.json) | 官方默认 |
+| [Shotwell 键位](../../keymaps/design/shotwell.json) | 0.32+ | [`keymaps/design/shotwell.json`](../../keymaps/design/shotwell.json) | 官方默认 |
 | [Sketch](../../keymaps/design/sketch.json) | 101 | [`keymaps/design/sketch.json`](../../keymaps/design/sketch.json) | 官方默认 |
 | [Sketch Libs 键位](../../keymaps/design/sketch-libraries.json) | 2025 | [`keymaps/design/sketch-libraries.json`](../../keymaps/design/sketch-libraries.json) | 官方默认 |
 | [Sketchbook Pro 默认键位](../../keymaps/design/sketchbook.json) | 9.x | [`keymaps/design/sketchbook.json`](../../keymaps/design/sketchbook.json) | 官方默认 |

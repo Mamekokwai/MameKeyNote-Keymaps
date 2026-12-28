@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **88** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **89** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -92,5 +92,6 @@
 | [语雀](../../keymaps/notes/yuque.json) | Desktop / Web | [`keymaps/notes/yuque.json`](../../keymaps/notes/yuque.json) | 官方默认 |
 | [Zettelkasten Nvim 键位](../../keymaps/notes/zettelkasten-nvim.json) | 0.x | [`keymaps/notes/zettelkasten-nvim.json`](../../keymaps/notes/zettelkasten-nvim.json) | 官方默认 |
 | [Zettlr 学术写作默认键位](../../keymaps/notes/zettlr.json) | 3.x | [`keymaps/notes/zettlr.json`](../../keymaps/notes/zettlr.json) | 官方默认 |
+| [Zim 键位](../../keymaps/notes/zim.json) | 0.75+ | [`keymaps/notes/zim.json`](../../keymaps/notes/zim.json) | 官方默认 |
 | [Zim Wiki 键位](../../keymaps/notes/zim-wiki.json) | 0.75+ | [`keymaps/notes/zim-wiki.json`](../../keymaps/notes/zim-wiki.json) | 官方默认 |
 | [Zotero](../../keymaps/notes/zotero.json) | 7.x | [`keymaps/notes/zotero.json`](../../keymaps/notes/zotero.json) | 官方默认 |

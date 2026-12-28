@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **95** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **96** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -73,6 +73,7 @@
 | [OrcaSlicer 切片软件默认键位](../../keymaps/3d-cad/orca-slicer.json) | 2.x | [`keymaps/3d-cad/orca-slicer.json`](../../keymaps/3d-cad/orca-slicer.json) | 官方默认 |
 | [OrcaSlicer 键位](../../keymaps/3d-cad/orcaslicer.json) | 2.2+ | [`keymaps/3d-cad/orcaslicer.json`](../../keymaps/3d-cad/orcaslicer.json) | 官方默认 |
 | [Plasticity 默认键位](../../keymaps/3d-cad/plasticity.json) | 2025.x | [`keymaps/3d-cad/plasticity.json`](../../keymaps/3d-cad/plasticity.json) | 官方默认 |
+| [PrusaSlicer 键位](../../keymaps/3d-cad/prusa-slicer.json) | 2.9+ | [`keymaps/3d-cad/prusa-slicer.json`](../../keymaps/3d-cad/prusa-slicer.json) | 官方默认 |
 | [PrusaSlicer 默认键位](../../keymaps/3d-cad/prusaslicer.json) | 2.8+ | [`keymaps/3d-cad/prusaslicer.json`](../../keymaps/3d-cad/prusaslicer.json) | 官方默认 |
 | [QCAD 2D 制图默认键位](../../keymaps/3d-cad/qcad.json) | 3.30+ | [`keymaps/3d-cad/qcad.json`](../../keymaps/3d-cad/qcad.json) | 官方默认 |
 | [QGIS 地理信息默认键位](../../keymaps/3d-cad/qgis.json) | 3.34 / 3.40 | [`keymaps/3d-cad/qgis.json`](../../keymaps/3d-cad/qgis.json) | 官方默认 |

@@ -1,11 +1,12 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **135** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **165** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
 | 软件 | 版本 | 文件路径 | 定位 |
 | --- | --- | --- | --- |
+| [aces-ocio 键位](../../keymaps/design/aces-ocio.json) | OSS | [`keymaps/design/aces-ocio.json`](../../keymaps/design/aces-ocio.json) | 官方默认 |
 | [Adobe XD 默认键位](../../keymaps/design/adobe-xd.json) | 57.x | [`keymaps/design/adobe-xd.json`](../../keymaps/design/adobe-xd.json) | 官方默认 |
 | [Affinity Designer 2](../../keymaps/design/affinity-designer.json) | 2.5 | [`keymaps/design/affinity-designer.json`](../../keymaps/design/affinity-designer.json) | 官方默认 |
 | [Affinity FX 键位](../../keymaps/design/affinity-designer-fx.json) | 2.x | [`keymaps/design/affinity-designer-fx.json`](../../keymaps/design/affinity-designer-fx.json) | 官方默认 |
@@ -14,13 +15,17 @@
 | [Affinity Photo Macros 键位](../../keymaps/design/affinity-photo-macros.json) | 2.x | [`keymaps/design/affinity-photo-macros.json`](../../keymaps/design/affinity-photo-macros.json) | 官方默认 |
 | [Affinity Publisher 默认键位](../../keymaps/design/affinity-publisher.json) | 2.x | [`keymaps/design/affinity-publisher.json`](../../keymaps/design/affinity-publisher.json) | 官方默认 |
 | [Affinity Styles 键位](../../keymaps/design/affinity-styles.json) | 2.x | [`keymaps/design/affinity-styles.json`](../../keymaps/design/affinity-styles.json) | 官方默认 |
+| [alembic-cli 键位](../../keymaps/design/alembic-cli.json) | OSS | [`keymaps/design/alembic-cli.json`](../../keymaps/design/alembic-cli.json) | 官方默认 |
+| [appleseed-cli 键位](../../keymaps/design/appleseed-cli.json) | OSS | [`keymaps/design/appleseed-cli.json`](../../keymaps/design/appleseed-cli.json) | 官方默认 |
 | [art-raw 键位](../../keymaps/design/art-raw.json) | OSS | [`keymaps/design/art-raw.json`](../../keymaps/design/art-raw.json) | 官方默认 |
 | [Aseprite](../../keymaps/design/aseprite.json) | 1.3 | [`keymaps/design/aseprite.json`](../../keymaps/design/aseprite.json) | 官方默认 |
 | [avifenc 键位](../../keymaps/design/avifenc.json) | OSS | [`keymaps/design/avifenc.json`](../../keymaps/design/avifenc.json) | 官方默认 |
 | [Avocode 键位](../../keymaps/design/avocode.json) | 4.x | [`keymaps/design/avocode.json`](../../keymaps/design/avocode.json) | 官方默认 |
+| [babl 键位](../../keymaps/design/babl.json) | OSS | [`keymaps/design/babl.json`](../../keymaps/design/babl.json) | 官方默认 |
 | [birdfont 键位](../../keymaps/design/birdfont.json) | OSS | [`keymaps/design/birdfont.json`](../../keymaps/design/birdfont.json) | 官方默认 |
 | [Blender Sculpt 键位](../../keymaps/design/blender-sculpt.json) | 4.x | [`keymaps/design/blender-sculpt.json`](../../keymaps/design/blender-sculpt.json) | 官方默认 |
 | [Boxy SVG 键位](../../keymaps/design/boxy-svg.json) | 4.x | [`keymaps/design/boxy-svg.json`](../../keymaps/design/boxy-svg.json) | 官方默认 |
+| [cairosvg 键位](../../keymaps/design/cairosvg.json) | OSS | [`keymaps/design/cairosvg.json`](../../keymaps/design/cairosvg.json) | 官方默认 |
 | [Canva 可画默认键位](../../keymaps/design/canva.json) | Web / Desktop 2025 | [`keymaps/design/canva.json`](../../keymaps/design/canva.json) | 官方默认 |
 | [Canva Docs 键位](../../keymaps/design/canva-docs.json) | Web | [`keymaps/design/canva-docs.json`](../../keymaps/design/canva-docs.json) | 官方默认 |
 | [Capture One](../../keymaps/design/capture-one.json) | 16.x | [`keymaps/design/capture-one.json`](../../keymaps/design/capture-one.json) | 官方默认 |
@@ -29,6 +34,7 @@
 | [Clip Studio Paint（优动漫 PAINT）](../../keymaps/design/clip-studio-paint.json) | 3.x | [`keymaps/design/clip-studio-paint.json`](../../keymaps/design/clip-studio-paint.json) | 官方默认 |
 | [ComfyUI 默认键位](../../keymaps/design/comfyui.json) | 0.8.28 | [`keymaps/design/comfyui.json`](../../keymaps/design/comfyui.json) | 官方默认 |
 | [CorelDRAW 默认键位](../../keymaps/design/coreldraw.json) | 2024 / 2025 | [`keymaps/design/coreldraw.json`](../../keymaps/design/coreldraw.json) | 官方默认 |
+| [cycles-cli 键位](../../keymaps/design/cycles-cli.json) | OSS | [`keymaps/design/cycles-cli.json`](../../keymaps/design/cycles-cli.json) | 官方默认 |
 | [d2 键位](../../keymaps/design/d2.json) | OSS | [`keymaps/design/d2.json`](../../keymaps/design/d2.json) | 官方默认 |
 | [darktable 默认键位](../../keymaps/design/darktable.json) | 5.x | [`keymaps/design/darktable.json`](../../keymaps/design/darktable.json) | 官方默认 |
 | [darktable-lua 键位](../../keymaps/design/darktable-lua.json) | OSS | [`keymaps/design/darktable-lua.json`](../../keymaps/design/darktable-lua.json) | 官方默认 |
@@ -38,10 +44,13 @@
 | [drawio-desktop 键位](../../keymaps/design/drawio-desktop.json) | OSS | [`keymaps/design/drawio-desktop.json`](../../keymaps/design/drawio-desktop.json) | 官方默认 |
 | [DxO PhotoLab 默认键位](../../keymaps/design/dxo-photolab.json) | 8.x | [`keymaps/design/dxo-photolab.json`](../../keymaps/design/dxo-photolab.json) | 官方默认 |
 | [Eagle 默认键位](../../keymaps/design/eagle.json) | 4.x | [`keymaps/design/eagle.json`](../../keymaps/design/eagle.json) | 官方默认 |
+| [embree 键位](../../keymaps/design/embree.json) | OSS | [`keymaps/design/embree.json`](../../keymaps/design/embree.json) | 官方默认 |
 | [enfuse 键位](../../keymaps/design/enfuse.json) | OSS | [`keymaps/design/enfuse.json`](../../keymaps/design/enfuse.json) | 官方默认 |
 | [entangle 键位](../../keymaps/design/entangle.json) | OSS | [`keymaps/design/entangle.json`](../../keymaps/design/entangle.json) | 官方默认 |
 | [Excalidraw 手绘白板默认键位](../../keymaps/design/excalidraw.json) | Web | [`keymaps/design/excalidraw.json`](../../keymaps/design/excalidraw.json) | 官方默认 |
 | [excalidraw-cli 键位](../../keymaps/design/excalidraw-cli.json) | OSS | [`keymaps/design/excalidraw-cli.json`](../../keymaps/design/excalidraw-cli.json) | 官方默认 |
+| [exiftool-oss 键位](../../keymaps/design/exiftool-oss.json) | OSS | [`keymaps/design/exiftool-oss.json`](../../keymaps/design/exiftool-oss.json) | 官方默认 |
+| [exiv2 键位](../../keymaps/design/exiv2.json) | OSS | [`keymaps/design/exiv2.json`](../../keymaps/design/exiv2.json) | 官方默认 |
 | [FigJam 在线白板默认键位](../../keymaps/design/figjam.json) | Web / Desktop | [`keymaps/design/figjam.json`](../../keymaps/design/figjam.json) | 官方默认 |
 | [Figma](../../keymaps/design/figma.json) | 2024 | [`keymaps/design/figma.json`](../../keymaps/design/figma.json) | 官方默认 |
 | [Figma AI 键位](../../keymaps/design/figma-ai.json) | Web | [`keymaps/design/figma-ai.json`](../../keymaps/design/figma-ai.json) | 官方默认 |
@@ -54,11 +63,15 @@
 | [FontForge 造字默认键位](../../keymaps/design/fontforge.json) | 2023+ | [`keymaps/design/fontforge.json`](../../keymaps/design/fontforge.json) | 官方默认 |
 | [fonttools 键位](../../keymaps/design/fonttools.json) | OSS | [`keymaps/design/fonttools.json`](../../keymaps/design/fonttools.json) | 官方默认 |
 | [Framer 默认键位](../../keymaps/design/framer.json) | 2025.x | [`keymaps/design/framer.json`](../../keymaps/design/framer.json) | 官方默认 |
+| [gegl 键位](../../keymaps/design/gegl.json) | OSS | [`keymaps/design/gegl.json`](../../keymaps/design/gegl.json) | 官方默认 |
 | [gifski 键位](../../keymaps/design/gifski.json) | OSS | [`keymaps/design/gifski.json`](../../keymaps/design/gifski.json) | 官方默认 |
 | [GIMP](../../keymaps/design/gimp.json) | 3.0 | [`keymaps/design/gimp.json`](../../keymaps/design/gimp.json) | 官方默认 |
 | [gimp-plugins 键位](../../keymaps/design/gimp-plugins.json) | OSS | [`keymaps/design/gimp-plugins.json`](../../keymaps/design/gimp-plugins.json) | 官方默认 |
+| [gimp-resynthesizer 键位](../../keymaps/design/gimp-resynthesizer.json) | OSS | [`keymaps/design/gimp-resynthesizer.json`](../../keymaps/design/gimp-resynthesizer.json) | 官方默认 |
+| [gltf-transform 键位](../../keymaps/design/gltf-transform.json) | OSS | [`keymaps/design/gltf-transform.json`](../../keymaps/design/gltf-transform.json) | 官方默认 |
 | [Glyphs 字体设计默认键位](../../keymaps/design/glyphs.json) | 3.x | [`keymaps/design/glyphs.json`](../../keymaps/design/glyphs.json) | 官方默认 |
 | [glyphs-oss 键位](../../keymaps/design/glyphs-oss.json) | OSS | [`keymaps/design/glyphs-oss.json`](../../keymaps/design/glyphs-oss.json) | 官方默认 |
+| [gmic 键位](../../keymaps/design/gmic.json) | OSS | [`keymaps/design/gmic.json`](../../keymaps/design/gmic.json) | 官方默认 |
 | [graphicsmagick 键位](../../keymaps/design/graphicsmagick.json) | OSS | [`keymaps/design/graphicsmagick.json`](../../keymaps/design/graphicsmagick.json) | 官方默认 |
 | [Graphite 键位](../../keymaps/design/graphite.json) | 0.1+ | [`keymaps/design/graphite.json`](../../keymaps/design/graphite.json) | 官方默认 |
 | [graphviz 键位](../../keymaps/design/graphviz.json) | OSS | [`keymaps/design/graphviz.json`](../../keymaps/design/graphviz.json) | 官方默认 |
@@ -81,7 +94,9 @@
 | [Krita 动画 键位](../../keymaps/design/krita-animation.json) | 5.2+ | [`keymaps/design/krita-animation.json`](../../keymaps/design/krita-animation.json) | 官方默认 |
 | [Krita Brushes 键位](../../keymaps/design/krita-brushes.json) | 5.2+ | [`keymaps/design/krita-brushes.json`](../../keymaps/design/krita-brushes.json) | 官方默认 |
 | [Krita Storyboards 键位](../../keymaps/design/krita-storyboards.json) | 5.2+ | [`keymaps/design/krita-storyboards.json`](../../keymaps/design/krita-storyboards.json) | 官方默认 |
+| [lensfun 键位](../../keymaps/design/lensfun.json) | OSS | [`keymaps/design/lensfun.json`](../../keymaps/design/lensfun.json) | 官方默认 |
 | [librsvg 键位](../../keymaps/design/librsvg.json) | OSS | [`keymaps/design/librsvg.json`](../../keymaps/design/librsvg.json) | 官方默认 |
+| [libvips-cli 键位](../../keymaps/design/libvips-cli.json) | OSS | [`keymaps/design/libvips-cli.json`](../../keymaps/design/libvips-cli.json) | 官方默认 |
 | [Adobe Lightroom Classic](../../keymaps/design/lightroom-classic.json) | 14.x | [`keymaps/design/lightroom-classic.json`](../../keymaps/design/lightroom-classic.json) | 官方默认 |
 | [Lightroom Tethering 键位](../../keymaps/design/lightroom-tethering.json) | 14.x | [`keymaps/design/lightroom-tethering.json`](../../keymaps/design/lightroom-tethering.json) | 官方默认 |
 | [Live2D Cubism 默认键位](../../keymaps/design/live2d-cubism.json) | 5.x | [`keymaps/design/live2d-cubism.json`](../../keymaps/design/live2d-cubism.json) | 官方默认 |
@@ -90,14 +105,21 @@
 | [Luminar Neo 修图默认键位](../../keymaps/design/luminar-neo.json) | 1.x | [`keymaps/design/luminar-neo.json`](../../keymaps/design/luminar-neo.json) | 官方默认 |
 | [Icons8 Lunacy UI 默认键位](../../keymaps/design/lunacy.json) | 10.x | [`keymaps/design/lunacy.json`](../../keymaps/design/lunacy.json) | 官方默认 |
 | [MasterGo 莫高设计 默认键位](../../keymaps/design/mastergo.json) | Desktop / Web | [`keymaps/design/mastergo.json`](../../keymaps/design/mastergo.json) | 官方默认 |
+| [materialx 键位](../../keymaps/design/materialx.json) | OSS | [`keymaps/design/materialx.json`](../../keymaps/design/materialx.json) | 官方默认 |
 | [MediBang Paint Pro 默认键位](../../keymaps/design/medibang-paint.json) | 29.x | [`keymaps/design/medibang-paint.json`](../../keymaps/design/medibang-paint.json) | 官方默认 |
 | [mermaid-cli 键位](../../keymaps/design/mermaid-cli.json) | OSS | [`keymaps/design/mermaid-cli.json`](../../keymaps/design/mermaid-cli.json) | 官方默认 |
 | [Miro 在线白板默认键位](../../keymaps/design/miro.json) | Web / Desktop | [`keymaps/design/miro.json`](../../keymaps/design/miro.json) | 官方默认 |
 | [MyPaint 键位](../../keymaps/design/mypaint.json) | 2.0+ | [`keymaps/design/mypaint.json`](../../keymaps/design/mypaint.json) | 官方默认 |
+| [nanovdb 键位](../../keymaps/design/nanovdb.json) | OSS | [`keymaps/design/nanovdb.json`](../../keymaps/design/nanovdb.json) | 官方默认 |
+| [oidn 键位](../../keymaps/design/oidn.json) | OSS | [`keymaps/design/oidn.json`](../../keymaps/design/oidn.json) | 官方默认 |
 | [ON1 Photo RAW 默认键位](../../keymaps/design/on1-photo-raw.json) | 2025 | [`keymaps/design/on1-photo-raw.json`](../../keymaps/design/on1-photo-raw.json) | 官方默认 |
+| [opencolorio 键位](../../keymaps/design/opencolorio.json) | OSS | [`keymaps/design/opencolorio.json`](../../keymaps/design/opencolorio.json) | 官方默认 |
+| [openpvd 键位](../../keymaps/design/openpvd.json) | OSS | [`keymaps/design/openpvd.json`](../../keymaps/design/openpvd.json) | 官方默认 |
+| [opentoonz-oss 键位](../../keymaps/design/opentoonz-oss.json) | OSS | [`keymaps/design/opentoonz-oss.json`](../../keymaps/design/opentoonz-oss.json) | 官方默认 |
 | [oxipng 键位](../../keymaps/design/oxipng.json) | OSS | [`keymaps/design/oxipng.json`](../../keymaps/design/oxipng.json) | 官方默认 |
 | [PaintTool SAI Ver.2 默认键位](../../keymaps/design/painttool-sai-2.json) | Ver.2 | [`keymaps/design/painttool-sai-2.json`](../../keymaps/design/painttool-sai-2.json) | 官方默认 |
 | [pencil 键位](../../keymaps/design/pencil.json) | OSS | [`keymaps/design/pencil.json`](../../keymaps/design/pencil.json) | 官方默认 |
+| [pencil2d-oss 键位](../../keymaps/design/pencil2d-oss.json) | OSS | [`keymaps/design/pencil2d-oss.json`](../../keymaps/design/pencil2d-oss.json) | 官方默认 |
 | [Penpot 开源 UI 设计默认键位](../../keymaps/design/penpot.json) | 2.x | [`keymaps/design/penpot.json`](../../keymaps/design/penpot.json) | 官方默认 |
 | [Penpot 进阶 键位](../../keymaps/design/penpot-advanced.json) | 2.x | [`keymaps/design/penpot-advanced.json`](../../keymaps/design/penpot-advanced.json) | 官方默认 |
 | [penpot-cli 键位](../../keymaps/design/penpot-cli.json) | OSS | [`keymaps/design/penpot-cli.json`](../../keymaps/design/penpot-cli.json) | 官方默认 |
@@ -120,21 +142,29 @@
 | [rawtherapee-cli 键位](../../keymaps/design/rawtherapee-cli.json) | OSS | [`keymaps/design/rawtherapee-cli.json`](../../keymaps/design/rawtherapee-cli.json) | 官方默认 |
 | [Rebelle 拟真绘画默认键位](../../keymaps/design/rebelle.json) | 7.x | [`keymaps/design/rebelle.json`](../../keymaps/design/rebelle.json) | 官方默认 |
 | [resvg 键位](../../keymaps/design/resvg.json) | OSS | [`keymaps/design/resvg.json`](../../keymaps/design/resvg.json) | 官方默认 |
+| [resvg-cli 键位](../../keymaps/design/resvg-cli.json) | OSS | [`keymaps/design/resvg-cli.json`](../../keymaps/design/resvg-cli.json) | 官方默认 |
 | [Rive 交互动画默认键位](../../keymaps/design/rive.json) | 2.x | [`keymaps/design/rive.json`](../../keymaps/design/rive.json) | 官方默认 |
 | [Rive 进阶 键位](../../keymaps/design/rive-advanced.json) | 2.x | [`keymaps/design/rive-advanced.json`](../../keymaps/design/rive-advanced.json) | 官方默认 |
 | [rive-cli 键位](../../keymaps/design/rive-cli.json) | OSS | [`keymaps/design/rive-cli.json`](../../keymaps/design/rive-cli.json) | 官方默认 |
+| [rv-oss 键位](../../keymaps/design/rv-oss.json) | OSS | [`keymaps/design/rv-oss.json`](../../keymaps/design/rv-oss.json) | 官方默认 |
 | [Scribus 桌面排版默认键位](../../keymaps/design/scribus.json) | 1.6+ | [`keymaps/design/scribus.json`](../../keymaps/design/scribus.json) | 官方默认 |
 | [sfd 键位](../../keymaps/design/sfd.json) | OSS | [`keymaps/design/sfd.json`](../../keymaps/design/sfd.json) | 官方默认 |
 | [Shotwell 键位](../../keymaps/design/shotwell.json) | 0.32+ | [`keymaps/design/shotwell.json`](../../keymaps/design/shotwell.json) | 官方默认 |
 | [Sketch](../../keymaps/design/sketch.json) | 101 | [`keymaps/design/sketch.json`](../../keymaps/design/sketch.json) | 官方默认 |
 | [Sketch Libs 键位](../../keymaps/design/sketch-libraries.json) | 2025 | [`keymaps/design/sketch-libraries.json`](../../keymaps/design/sketch-libraries.json) | 官方默认 |
 | [Sketchbook Pro 默认键位](../../keymaps/design/sketchbook.json) | 9.x | [`keymaps/design/sketchbook.json`](../../keymaps/design/sketchbook.json) | 官方默认 |
+| [skia-cli 键位](../../keymaps/design/skia-cli.json) | OSS | [`keymaps/design/skia-cli.json`](../../keymaps/design/skia-cli.json) | 官方默认 |
 | [Spine 2D 骨骼动画默认键位](../../keymaps/design/spine.json) | 4.2+ | [`keymaps/design/spine.json`](../../keymaps/design/spine.json) | 官方默认 |
 | [Spline 3D 设计默认键位](../../keymaps/design/spline.json) | Web / Desktop | [`keymaps/design/spline.json`](../../keymaps/design/spline.json) | 官方默认 |
 | [Spline 进阶 键位](../../keymaps/design/spline-advanced.json) | Web | [`keymaps/design/spline-advanced.json`](../../keymaps/design/spline-advanced.json) | 官方默认 |
 | [svgo 键位](../../keymaps/design/svgo.json) | OSS | [`keymaps/design/svgo.json`](../../keymaps/design/svgo.json) | 官方默认 |
+| [svgo-cli 键位](../../keymaps/design/svgo-cli.json) | OSS | [`keymaps/design/svgo-cli.json`](../../keymaps/design/svgo-cli.json) | 官方默认 |
+| [synfig-studio 键位](../../keymaps/design/synfig-studio.json) | OSS | [`keymaps/design/synfig-studio.json`](../../keymaps/design/synfig-studio.json) | 官方默认 |
 | [tldraw-oss 键位](../../keymaps/design/tldraw-oss.json) | OSS | [`keymaps/design/tldraw-oss.json`](../../keymaps/design/tldraw-oss.json) | 官方默认 |
 | [trufont 键位](../../keymaps/design/trufont.json) | OSS | [`keymaps/design/trufont.json`](../../keymaps/design/trufont.json) | 官方默认 |
+| [tupi-tube 键位](../../keymaps/design/tupi-tube.json) | OSS | [`keymaps/design/tupi-tube.json`](../../keymaps/design/tupi-tube.json) | 官方默认 |
+| [usdview 键位](../../keymaps/design/usdview.json) | OSS | [`keymaps/design/usdview.json`](../../keymaps/design/usdview.json) | 官方默认 |
+| [vdb-tool 键位](../../keymaps/design/vdb-tool.json) | OSS | [`keymaps/design/vdb-tool.json`](../../keymaps/design/vdb-tool.json) | 官方默认 |
 | [Vectr 键位](../../keymaps/design/vectr.json) | Web | [`keymaps/design/vectr.json`](../../keymaps/design/vectr.json) | 官方默认 |
 | [vips 键位](../../keymaps/design/vips.json) | OSS | [`keymaps/design/vips.json`](../../keymaps/design/vips.json) | 官方默认 |
 | [Webflow 网页设计默认键位](../../keymaps/design/webflow.json) | Web | [`keymaps/design/webflow.json`](../../keymaps/design/webflow.json) | 官方默认 |

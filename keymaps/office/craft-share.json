@@ -24,77 +24,487 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Meta"],
+      "code": "BracketLeft",
+      "action": "向后导航",
+      "note": "返回上一个位置（Cmd + [）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "后退" },
+        "en": { "action": "Navigate Back", "short": "Back", "note": "Go back" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "BracketRight",
+      "action": "进入",
+      "note": "进入文档或层级（Cmd + ]）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "进入" },
+        "en": { "action": "Navigate Into", "short": "Into", "note": "Navigate into" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyO",
+      "action": "快速打开",
+      "note": "按名称打开文档、空间或视图",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "快开" },
+        "en": { "action": "Quick Open", "short": "Open", "note": "Quick open" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyN",
+      "action": "转到每日笔记",
+      "note": "打开当日每日笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "每日" },
+        "en": { "action": "Go to Daily Note", "short": "Daily", "note": "Go to daily note" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "Digit1",
+      "action": "跳转所有文档",
+      "note": "打开所有文档视图",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "全部" },
+        "en": { "action": "All Documents", "short": "All Docs", "note": "All documents view" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "Digit2",
+      "action": "跳转收藏",
+      "note": "打开已加星标视图",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "收藏" },
+        "en": { "action": "Starred", "short": "Starred", "note": "Starred view" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "Digit4",
+      "action": "跳转任务",
+      "note": "打开任务视图",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "任务" },
+        "en": { "action": "Tasks", "short": "Tasks", "note": "Tasks view" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Period",
+      "action": "切换专注模式",
+      "note": "切换专注模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "专注" },
+        "en": { "action": "Toggle Focus Mode", "short": "Focus", "note": "Toggle focus mode" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Backslash",
+      "action": "切换左侧边栏",
+      "note": "显示或隐藏左侧边栏",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "边栏" },
+        "en": { "action": "Toggle Left Sidebar", "short": "Sidebar", "note": "Toggle left sidebar" }
+      }
+    },
+    {
+      "mods": ["Meta"],
       "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
-      "category": "导航",
+      "action": "创建链接",
+      "note": "为所选文本创建链接",
+      "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "命令"
-        },
-        "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
-        }
+        "zh": { "short": "链接" },
+        "en": { "action": "Create Link", "short": "Link", "note": "Create link" }
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
+      "mods": ["Meta"],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新文档",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "跳转"
-        },
-        "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "New Document", "short": "New Doc", "note": "New document" }
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Meta"],
+      "code": "KeyF",
+      "action": "空间内搜索",
+      "note": "在当前空间搜索内容",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Search in Space", "short": "Search", "note": "Search in space" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
       "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
-      "category": "终端",
+      "action": "复制当前页面深链",
+      "note": "复制当前视图或页面的深链",
+      "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
-        }
+        "zh": { "short": "深链" },
+        "en": { "action": "Copy Deeplink", "short": "Deeplink", "note": "Copy deeplink to page" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt", "Shift"],
+      "code": "KeyL",
+      "action": "复制所选内容深链",
+      "note": "复制所选文档或块的深链",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "复制链" },
+        "en": { "action": "Copy Selection Link", "short": "Copy Link", "note": "Copy deeplink to selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "打开快速输入",
+      "note": "系统级唤起 Quick Entry",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "速记" },
+        "en": { "action": "Open Quick Entry", "short": "Quick Entry", "note": "System-wide quick entry" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyJ",
+      "action": "新建任务",
+      "note": "从任意位置创建新任务",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新任务" },
+        "en": { "action": "New Task", "short": "New Task", "note": "New task from anywhere" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyT",
+      "action": "标记任务完成",
+      "note": "切换任务完成状态或展开块",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "完成" },
+        "en": { "action": "Mark Task Done", "short": "Done", "note": "Toggle task done" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyS",
+      "action": "安排任务日期",
+      "note": "打开任务排期选择器",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "排期" },
+        "en": { "action": "Schedule Task", "short": "Schedule", "note": "Schedule task" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyR",
+      "action": "设置提醒",
+      "note": "为任务设置提醒时间",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "提醒" },
+        "en": { "action": "Set Reminder", "short": "Reminder", "note": "Set reminder" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部内容",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印对话框",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print", "short": "Print", "note": "Print document" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "复制块",
+      "note": "复制当前所选块",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "复块" },
+        "en": { "action": "Duplicate Block", "short": "Duplicate", "note": "Duplicate block" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Enter",
+      "action": "打开助手",
+      "note": "唤起 Craft Assistant",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "助手" },
+        "en": { "action": "Open Assistant", "short": "Assistant", "note": "Open assistant" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyM",
+      "action": "添加或查看评论",
+      "note": "打开评论面板",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "评论" },
+        "en": { "action": "Comments", "short": "Comments", "note": "Add or view comments" }
       }
     },
     {
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "关闭浮层",
+      "note": "取消当前操作或结束编辑",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
-        }
+        "zh": { "short": "取消" },
+        "en": { "action": "Cancel", "short": "Cancel", "note": "Cancel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "命令菜单",
+      "note": "输入斜杠打开命令菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "命令" },
+        "en": { "action": "Command Menu", "short": "Command", "note": "Open slash menu" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "将所选文字设为粗体",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "加粗" },
+        "en": { "action": "Bold", "short": "Bold", "note": "Bold text" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将所选文字设为斜体",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "斜体" },
+        "en": { "action": "Italic", "short": "Italic", "note": "Italic text" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyC",
+      "action": "行内代码",
+      "note": "将所选文字设为代码样式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "代码" },
+        "en": { "action": "Code", "short": "Code", "note": "Inline code" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "Minus",
+      "action": "删除线",
+      "note": "为所选文字添加删除线",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "删除线" },
+        "en": { "action": "Strikethrough", "short": "Strike", "note": "Strikethrough" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyB",
+      "action": "高亮",
+      "note": "应用上次所选高亮颜色",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "高亮" },
+        "en": { "action": "Highlight", "short": "Highlight", "note": "Apply highlight" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyC",
+      "action": "复制格式",
+      "note": "复制所选文本格式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "复制式" },
+        "en": { "action": "Copy Format", "short": "Copy Style", "note": "Copy format" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyV",
+      "action": "粘贴格式",
+      "note": "将已复制格式应用到文本",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "粘贴式" },
+        "en": { "action": "Paste Format", "short": "Paste Style", "note": "Paste format" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyG",
+      "action": "分组为页面",
+      "note": "将所选块分组为页面",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "分组" },
+        "en": { "action": "Group", "short": "Group", "note": "Group blocks" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyG",
+      "action": "取消分组",
+      "note": "拆解已分组的页面",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "拆组" },
+        "en": { "action": "Ungroup", "short": "Ungroup", "note": "Ungroup blocks" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyV",
+      "action": "无格式粘贴",
+      "note": "粘贴为纯文本",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "纯贴" },
+        "en": { "action": "Paste Without Formatting", "short": "Paste Plain", "note": "Paste plain text" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "ArrowUp",
+      "action": "上移所选块",
+      "note": "将所选块向上移动",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Move Up", "short": "Move Up", "note": "Move blocks up" }
+      }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "ArrowDown",
+      "action": "下移所选块",
+      "note": "将所选块向下移动",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "下移" },
+        "en": { "action": "Move Down", "short": "Move Down", "note": "Move blocks down" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "打开新标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新标签" },
+        "en": { "action": "New Tab", "short": "New Tab", "note": "Open new tab" }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyW",
+      "action": "关闭标签或窗口",
+      "note": "关闭当前标签页或窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close Tab or Window", "short": "Close", "note": "Close tab or window" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyT",
+      "action": "重开上次关闭的标签",
+      "note": "恢复最近关闭的标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "重开" },
+        "en": { "action": "Reopen Last Tab", "short": "Reopen", "note": "Reopen last closed tab" }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyO",
+      "action": "移动到",
+      "note": "将所选块移动到其他位置",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移动" },
+        "en": { "action": "Move to", "short": "Move To", "note": "Move blocks to" }
       }
     }
   ],
@@ -124,11 +534,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Craft Share 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Craft Share docs.",
+    "sourceNote": "依据 Craft 官方快捷键文档 https://support.craft.do/en/introduction/shortcuts（macOS 栏）逐条核对；原 Meta+K/P/L 模板条目与官方不符已剔除，保留 Esc 取消并补齐 43 条，共 44 条官方默认键位。",
+    "sourceNoteEn": "Verified against official Craft shortcuts https://support.craft.do/en/introduction/shortcuts (macOS). Removed 3 bogus template entries (Meta+K/P/L), kept Esc, added 43 official defaults (44 total).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

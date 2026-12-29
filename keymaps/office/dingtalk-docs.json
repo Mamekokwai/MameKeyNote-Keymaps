@@ -4,22 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb",
-    "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "文本格式": "#7c3aed",
+    "段落格式": "#0d9488",
+    "编辑": "#2563eb",
+    "插入": "#059669",
+    "演示与打印": "#d97706"
   },
   "categoryLabels": {
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "文本格式": {
+      "zh": "文本格式",
+      "en": "Text Format"
     },
-    "终端": {
-      "zh": "终端",
-      "en": "终端"
+    "段落格式": {
+      "zh": "段落格式",
+      "en": "Paragraph"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "插入": {
+      "zh": "插入",
+      "en": "Insert"
+    },
+    "演示与打印": {
+      "zh": "演示与打印",
+      "en": "Present & Print"
     }
   },
   "bindings": [
@@ -27,18 +37,659 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
-      "category": "导航",
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "将选中文本设为粗体",
+      "category": "文本格式",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "加粗"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将选中文本设为斜体",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "删除线",
+      "note": "为选中文本添加或取消删除线",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Toggle strikethrough"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文本添加或取消下划线",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "上标",
+      "note": "将选中文本设为上标",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "上标"
+        },
+        "en": {
+          "action": "Superscript",
+          "short": "Super",
+          "note": "Apply superscript"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "下标",
+      "note": "将选中文本设为下标",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "下标"
+        },
+        "en": {
+          "action": "Subscript",
+          "short": "Sub",
+          "note": "Apply subscript"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "增大字号",
+      "note": "增大选中文本的字号（Ctrl+Shift+>）",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Bigger",
+          "note": "Increase font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "减小字号",
+      "note": "减小选中文本的字号（Ctrl+Shift+<）",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Smaller",
+          "note": "Decrease font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制文本格式",
+      "note": "复制选中文本的格式刷样式",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "复制格式"
+        },
+        "en": {
+          "action": "Copy Format",
+          "short": "Copy Fmt",
+          "note": "Copy text formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴文本格式",
+      "note": "将已复制的格式应用到选中文本",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "粘贴格式"
+        },
+        "en": {
+          "action": "Paste Format",
+          "short": "Paste Fmt",
+          "note": "Paste text formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "清除格式",
+      "note": "移除选中文本的所有格式",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "清除格式"
+        },
+        "en": {
+          "action": "Clear Format",
+          "short": "Clear",
+          "note": "Clear text formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "超链接",
+      "note": "为选中文本插入或编辑超链接",
+      "category": "插入",
+      "i18n": {
+        "zh": {
+          "short": "超链接"
+        },
+        "en": {
+          "action": "Hyperlink",
+          "short": "Link",
+          "note": "Insert hyperlink"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "标题1",
+      "note": "将当前段落设为一级标题",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "标题1"
+        },
+        "en": {
+          "action": "Heading 1",
+          "short": "H1",
+          "note": "Apply Heading 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "标题2",
+      "note": "将当前段落设为二级标题",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "标题2"
+        },
+        "en": {
+          "action": "Heading 2",
+          "short": "H2",
+          "note": "Apply Heading 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "标题3",
+      "note": "将当前段落设为三级标题",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "标题3"
+        },
+        "en": {
+          "action": "Heading 3",
+          "short": "H3",
+          "note": "Apply Heading 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "标题4",
+      "note": "将当前段落设为四级标题",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "标题4"
+        },
+        "en": {
+          "action": "Heading 4",
+          "short": "H4",
+          "note": "Apply Heading 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "正文",
+      "note": "将当前段落恢复为正文样式",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "正文"
+        },
+        "en": {
+          "action": "Normal Text",
+          "short": "Body",
+          "note": "Apply normal text style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "有序列表",
+      "note": "将当前段落设为有序列表",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "有序列表"
+        },
+        "en": {
+          "action": "Ordered List",
+          "short": "Number",
+          "note": "Start ordered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "无序列表",
+      "note": "将当前段落设为无序列表",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Bulleted List",
+          "short": "Bullet",
+          "note": "Start bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "任务列表",
+      "note": "将当前段落设为任务清单",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "任务列表"
+        },
+        "en": {
+          "action": "Task List",
+          "short": "Task",
+          "note": "Start task list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "增加缩进",
+      "note": "增加当前段落缩进层级",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Increase Indent",
+          "short": "Indent",
+          "note": "Increase indent level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "减少缩进",
+      "note": "减少当前段落缩进层级",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Decrease Indent",
+          "short": "Outdent",
+          "note": "Decrease indent level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "水平居左",
+      "note": "将当前段落设为左对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align Left",
+          "short": "Left",
+          "note": "Align paragraph left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "水平居中",
+      "note": "将当前段落设为居中对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Align Center",
+          "short": "Center",
+          "note": "Align paragraph center"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "水平居右",
+      "note": "将当前段落设为右对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align Right",
+          "short": "Right",
+          "note": "Align paragraph right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "两端对齐",
+      "note": "将当前段落设为两端对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "两端对齐"
+        },
+        "en": {
+          "action": "Justify",
+          "short": "Justify",
+          "note": "Justify paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在当前文档中查找内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find in document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找与替换",
+      "note": "打开查找与替换面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Find and replace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "进入演示模式/全屏",
+      "note": "以演示模式全屏展示当前文档",
+      "category": "演示与打印",
+      "i18n": {
+        "zh": {
+          "short": "演示模式"
+        },
+        "en": {
+          "action": "Presentation Mode",
+          "short": "Present",
+          "note": "Enter presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "演示模式放大",
+      "note": "在演示模式下放大视图",
+      "category": "演示与打印",
+      "i18n": {
+        "zh": {
+          "short": "演示放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in presentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "演示模式缩小",
+      "note": "在演示模式下缩小视图",
+      "category": "演示与打印",
+      "i18n": {
+        "zh": {
+          "short": "演示缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out presentation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出演示",
+      "note": "退出演示模式",
+      "category": "演示与打印",
+      "i18n": {
+        "zh": {
+          "short": "退出演示"
+        },
+        "en": {
+          "action": "Exit Presentation",
+          "short": "Exit",
+          "note": "Exit presentation mode"
         }
       }
     },
@@ -47,53 +698,17 @@
         "Ctrl"
       ],
       "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
-      "category": "导航",
+      "action": "打印",
+      "note": "打印当前文档",
+      "category": "演示与打印",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "打印"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Print",
+          "short": "Print",
+          "note": "Print document"
         }
       }
     }
@@ -129,11 +744,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 钉钉文档 官方文档整理。",
-    "sourceNoteEn": "Compiled from official 钉钉文档 docs.",
+    "sourceNote": "核验钉钉官方帮助中心 https://help.dingtalk.io/zh/docs/dingtalk-docs/shortcuts-input/shortcuts 及演示模式页；原4条模板凑数已剔除，按官方表补齐 Windows 默认键位。",
+    "sourceNoteEn": "Verified against official DingTalk Docs shortcut table https://help.dingtalk.io/zh/docs/dingtalk-docs/shortcuts-input/shortcuts; template filler removed, Windows defaults populated.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

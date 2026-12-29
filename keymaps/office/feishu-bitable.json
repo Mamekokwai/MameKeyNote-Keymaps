@@ -43,7 +43,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last action"
         }
       }
     },
@@ -51,18 +51,172 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
-      "category": "文件",
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or document"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做（备用快捷键）",
+      "note": "重做已撤销的操作（官方备用组合）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo (Alternate)",
+          "short": "Redo Alt",
+          "note": "Alternate redo shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中单元格或记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected cells or records"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中单元格或记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected cells or records"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制或剪切的内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied or cut content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下填充内容",
+      "note": "选中某单元格及其下方空白单元格后向下填充",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "向下填充"
+        },
+        "en": {
+          "action": "Fill Down",
+          "short": "Fill Down",
+          "note": "Fill selected cell into blank cells below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前数据表全部单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all cells in current table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "向上新增一条记录（新增一行）",
+      "note": "在当前行上方新增一条记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上方增行"
+        },
+        "en": {
+          "action": "Insert Row Above",
+          "short": "Row Above",
+          "note": "Insert a new record above current row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "向下新增一条记录（新增一行）",
+      "note": "在当前行下方新增一条记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下方增行"
+        },
+        "en": {
+          "action": "Insert Row Below",
+          "short": "Row Below",
+          "note": "Insert a new record below current row"
         }
       }
     },
@@ -71,34 +225,133 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
+      "action": "在数据表中查找",
+      "note": "查找当前数据表内的内容",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "表内查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find in Table",
           "short": "Find",
-          "note": "Search current view"
+          "note": "Find content in current table"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "在全部文件中查找",
+      "note": "跨全部文件全局查找",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全局查找"
+        },
+        "en": {
+          "action": "Find in All Files",
+          "short": "Global Find",
+          "note": "Search across all files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "选中一条记录（选中一行）",
+      "note": "选中当前光标所在整行记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选中行"
+        },
+        "en": {
+          "action": "Select Record Row",
+          "short": "Select Row",
+          "note": "Select the whole record row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "展开/折叠左侧的侧边栏",
+      "note": "显示或隐藏左侧边栏",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "侧边栏"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide the left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存视图配置",
+      "note": "保存当前视图的配置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存视图"
+        },
+        "en": {
+          "action": "Save View Config",
+          "short": "Save View",
+          "note": "Save current view configuration"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "展开记录详情",
+      "note": "打开当前记录的详情面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "记录详情"
+        },
+        "en": {
+          "action": "Expand Record",
+          "short": "Record Info",
+          "note": "Open detail panel for current record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "打开排序面板",
+      "note": "打开当前视图的排序设置面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "排序面板"
+        },
+        "en": {
+          "action": "Open Sort Panel",
+          "short": "Sort Panel",
+          "note": "Open sort settings for current view"
         }
       }
     }
@@ -135,11 +388,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 飞书多维表格 官方文档整理。",
-    "sourceNoteEn": "Compiled from official 飞书多维表格 docs.",
+    "sourceNote": "依据飞书帮助中心《使用多维表格快捷键》(https://www.feishu.cn/hc/zh-CN/articles/360049067880) 核对 Windows 默认键位：剔除无官方依据的 Escape 取消条目，修正 Ctrl+S 为「保存视图配置」，补齐 17 条官方默认键位；含 Fn/鼠标滚轮组合略去。",
+    "sourceNoteEn": "Verified Windows defaults against Feishu Help Center '使用多维表格快捷键' (https://www.feishu.cn/hc/zh-CN/articles/360049067880): removed unlisted Escape entry, corrected Ctrl+S to Save View Config, added official bindings. Fn/mouse-wheel combos excluded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,96 +4,260 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb",
-    "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#2563eb",
+    "统计": "#7c3aed",
+    "文件": "#0d9488"
   },
   "categoryLabels": {
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
-    },
-    "终端": {
-      "zh": "终端",
-      "en": "终端"
-    },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "统计": {
+      "zh": "统计",
+      "en": "Stats"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
-      "category": "导航",
+      "mods": [],
+      "code": "KeyH",
+      "action": "显示帮助界面",
+      "note": "显示 mtr 交互式按键命令摘要",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "帮助"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前进程",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current process"
+          "action": "Help screen",
+          "short": "Help",
+          "note": "Display interactive command summary"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
+      "code": "KeyD",
+      "action": "切换显示模式",
+      "note": "在统计列表、ASCII 折线图与抖动图间切换",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "切模式"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "action": "Cycle display mode",
+          "short": "Mode",
+          "note": "Switch between statistics and graph modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "切换 DNS 解析",
+      "note": "在主机名与纯 IP 地址显示间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切DNS"
+        },
+        "en": {
+          "action": "Toggle DNS lookup",
+          "short": "DNS",
+          "note": "Toggle numeric IP vs hostname display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停更新",
+      "note": "冻结当前网络探测画面以便查看",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause display",
+          "short": "Pause",
+          "note": "Pause screen updates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "恢复更新",
+      "note": "从暂停状态恢复实时探测刷新",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Resume display",
+          "short": "Resume",
+          "note": "Resume live updates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置统计数据",
+      "note": "清零丢包率、延迟均值与最值计数器",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset counters",
+          "short": "Reset",
+          "note": "Reset all packet and latency counters"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "切换抖动统计",
+      "note": "在默认延迟列与抖动（Jitter）统计列间切换",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "抖动"
+        },
+        "en": {
+          "action": "Toggle jitter stats",
+          "short": "Jitter",
+          "note": "Toggle latency vs jitter statistics"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "自定义显示字段",
+      "note": "选择显示的统计列及其排列顺序",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选字段"
+        },
+        "en": {
+          "action": "Order fields",
+          "short": "Fields",
+          "note": "Choose displayed fields and order"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "切换 IP 归属信息",
+      "note": "循环显示 ASN、路由与地理归属字段",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "IP信息"
+        },
+        "en": {
+          "action": "Cycle IP info",
+          "short": "IP Info",
+          "note": "Cycle IP info / ASN fields"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "切换 MPLS 信息",
+      "note": "显示或隐藏路由节点 MPLS 标签信息",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "MPLS"
+        },
+        "en": {
+          "action": "Toggle MPLS info",
+          "short": "MPLS",
+          "note": "Toggle MPLS label display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "调整发包间隔",
+      "note": "设置探测包的发送间隔时间（秒）",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "改间隔"
+        },
+        "en": {
+          "action": "Set interval",
+          "short": "Interval",
+          "note": "Set ping interval in seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "调整数据包大小",
+      "note": "修改 ICMP/UDP 探测包字节大小",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "包大小"
+        },
+        "en": {
+          "action": "Set packet size",
+          "short": "Pkt Size",
+          "note": "Change probe packet size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "切换 TCP/UDP 探测",
+      "note": "在 ICMP 与 UDP 探测模式间切换",
+      "category": "统计",
+      "i18n": {
+        "zh": {
+          "short": "切UDP"
+        },
+        "en": {
+          "action": "Toggle UDP mode",
+          "short": "UDP",
+          "note": "Switch between ICMP and UDP probes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出 mtr",
+      "note": "结束网络追踪并退出 TUI",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit mtr",
+          "short": "Quit",
+          "note": "Exit mtr interactive screen"
         }
       }
     }
@@ -124,17 +288,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mtr-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from mtr-cli open-source docs.",
+    "sourceNote": "依据 mtr 官方手册（man mtr）核验交互式 curses TUI 网络诊断快捷键。",
+    "sourceNoteEn": "Verified against official mtr manual (man mtr) for interactive curses TUI network diagnostics keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,27 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb",
-    "导航": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "排版": "#2563eb",
+    "文件": "#7c3aed",
+    "检索": "#0d9488",
+    "编辑": "#059669",
+    "视图": "#d97706"
   },
   "categoryLabels": {
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
+    },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
@@ -32,18 +37,56 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "套用 **粗体** 语法",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle Markdown bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "套用 *斜体* 语法",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle Markdown italic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "action": "保存/导出",
+      "note": "保存或下载当前 Markdown 笔记",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save / Export",
           "short": "Save",
-          "note": "Save note page"
+          "note": "Save or export note"
         }
       }
     },
@@ -53,8 +96,8 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "note": "在编辑器中搜索文本",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
@@ -62,7 +105,199 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Search notes"
+          "note": "Find text in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到下一处匹配",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "下个"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Next",
+          "note": "Jump to next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "跳转到上一处匹配",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "上个"
+        },
+        "en": {
+          "action": "Find previous",
+          "short": "Prev",
+          "note": "Jump to previous match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "查找并替换",
+      "note": "替换匹配的文档文本",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除整行",
+      "note": "删除当前光标所在行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete line",
+          "short": "Del Line",
+          "note": "Delete current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换注释",
+      "note": "注释或取消注释当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Toggle comment",
+          "short": "Comment",
+          "note": "Toggle line comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增加缩进",
+      "note": "增加当前行或列表缩进",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "增缩进"
+        },
+        "en": {
+          "action": "Indent more",
+          "short": "Indent",
+          "note": "Indent current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减少缩进",
+      "note": "减少当前行或列表缩进",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "减缩进"
+        },
+        "en": {
+          "action": "Indent less",
+          "short": "Outdent",
+          "note": "Outdent current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前行",
+      "note": "向上移动当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move line up",
+          "short": "Line Up",
+          "note": "Swap current line up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前行",
+      "note": "向下移动当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move line down",
+          "short": "Line Dn",
+          "note": "Swap current line down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "自动补全",
+      "note": "触发 Emoji 与语法补全列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Autocomplete",
+          "short": "Complete",
+          "note": "Trigger autocomplete menu"
         }
       }
     },
@@ -72,7 +307,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销文本编辑",
+      "note": "撤销上一步编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +316,43 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "action": "取消/关闭搜索",
+      "note": "关闭搜索框或退出多光标",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "取消"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Cancel / Close",
+          "short": "Esc",
+          "note": "Close search or cancel mode"
         }
       }
     }
@@ -130,17 +384,28 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyS",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyF",
+      "Ctrl::KeyD",
+      "Ctrl::Slash",
+      "Ctrl::BracketRight",
+      "Ctrl::BracketLeft",
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyY"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 codimd 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from codimd open-source docs.",
+    "sourceNote": "依据 CodiMD（HedgeDoc 前身）官方 CodeMirror 编辑器默认快捷键核验整理。",
+    "sourceNoteEn": "Verified against CodiMD (predecessor to HedgeDoc) default CodeMirror editor shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

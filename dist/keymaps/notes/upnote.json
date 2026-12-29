@@ -4,17 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "笔记与搜索": "#2563eb",
-    "文本排版": "#7c3aed"
+    "文件": "#2563eb",
+    "检索": "#7c3aed",
+    "视图": "#0d9488",
+    "排版": "#059669",
+    "编辑": "#d97706",
+    "命令": "#dc2626"
   },
   "categoryLabels": {
-    "笔记与搜索": {
-      "zh": "笔记与搜索",
-      "en": "Notes & Search"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "文本排版": {
-      "zh": "文本排版",
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "排版": {
+      "zh": "排版",
       "en": "Formatting"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "命令": {
+      "zh": "命令",
+      "en": "Commands"
     }
   },
   "bindings": [
@@ -24,14 +44,14 @@
       ],
       "code": "KeyN",
       "action": "新建笔记",
-      "note": "创建新笔记文档",
-      "category": "笔记与搜索",
+      "note": "在当前笔记本中创建新笔记",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "新建笔记"
+          "short": "新笔记"
         },
         "en": {
-          "action": "New Note",
+          "action": "New note",
           "short": "New Note",
           "note": "Create a new note"
         }
@@ -41,18 +61,76 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "页内查找",
-      "note": "搜索当前笔记文字",
-      "category": "笔记与搜索",
+      "code": "KeyG",
+      "action": "快速切换/打开",
+      "note": "打开 Quick Access 快速跳转笔记或笔记本",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "页内查找"
+          "short": "快跳"
         },
         "en": {
-          "action": "Find in Note",
+          "action": "Quick Access",
+          "short": "Quick",
+          "note": "Quickly switch notes or notebooks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "在所有笔记中全文检索",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜"
+        },
+        "en": {
+          "action": "Global search",
+          "short": "Search",
+          "note": "Search across all notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "页内查找",
+      "note": "在当前笔记内查找文本",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "页内找"
+        },
+        "en": {
+          "action": "Find in note",
           "short": "Find",
-          "note": "Find text in note"
+          "note": "Find text within current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "切换专注模式",
+      "note": "隐藏笔记本与列表栏进入沉浸写作",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注"
+        },
+        "en": {
+          "action": "Toggle Focus Mode",
+          "short": "Focus",
+          "note": "Hide sidebars for distraction-free writing"
         }
       }
     },
@@ -61,17 +139,17 @@
         "Ctrl"
       ],
       "code": "KeyB",
-      "action": "加粗",
-      "note": "加粗选中文本",
-      "category": "文本排版",
+      "action": "粗体",
+      "note": "切换选中文本粗体样式",
+      "category": "排版",
       "i18n": {
         "zh": {
-          "short": "加粗"
+          "short": "粗体"
         },
         "en": {
           "action": "Bold",
           "short": "Bold",
-          "note": "Toggle bold"
+          "note": "Toggle bold text"
         }
       }
     },
@@ -81,8 +159,8 @@
       ],
       "code": "KeyI",
       "action": "斜体",
-      "note": "斜体选中文本",
-      "category": "文本排版",
+      "note": "切换选中文本斜体样式",
+      "category": "排版",
       "i18n": {
         "zh": {
           "short": "斜体"
@@ -90,7 +168,264 @@
         "en": {
           "action": "Italic",
           "short": "Italic",
-          "note": "Toggle italic"
+          "note": "Toggle italic text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "切换选中文本下划线样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Under",
+          "note": "Toggle underline text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "删除线",
+      "note": "切换选中文本删除线样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Toggle strikethrough text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行内代码",
+      "note": "将选中文本设为行内代码样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "行代码"
+        },
+        "en": {
+          "action": "Inline code",
+          "short": "Code",
+          "note": "Format selection as inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "插入代码块",
+      "note": "插入带语法高亮的多行代码块",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Code block",
+          "short": "Code Blk",
+          "note": "Insert syntax-highlighted code block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "高亮文本",
+      "note": "为选中文本添加背景高亮",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight text",
+          "short": "Highl",
+          "note": "Highlight selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "插入链接",
+      "note": "为选中文本添加网页或笔记内链",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "插链接"
+        },
+        "en": {
+          "action": "Insert link",
+          "short": "Link",
+          "note": "Insert web or internal note link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "一级标题",
+      "note": "将当前行设为 H1 标题",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "标题1"
+        },
+        "en": {
+          "action": "Heading 1",
+          "short": "H1",
+          "note": "Format line as Heading 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "二级标题",
+      "note": "将当前行设为 H2 标题",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "标题2"
+        },
+        "en": {
+          "action": "Heading 2",
+          "short": "H2",
+          "note": "Format line as Heading 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "三级标题",
+      "note": "将当前行设为 H3 标题",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "标题3"
+        },
+        "en": {
+          "action": "Heading 3",
+          "short": "H3",
+          "note": "Format line as Heading 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "有序列表",
+      "note": "切换编号有序列表",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "有序表"
+        },
+        "en": {
+          "action": "Numbered list",
+          "short": "Num List",
+          "note": "Toggle numbered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "无序列表",
+      "note": "切换项目符号列表",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "无序表"
+        },
+        "en": {
+          "action": "Bulleted list",
+          "short": "Bullets",
+          "note": "Toggle bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "待办清单",
+      "note": "切换可勾选的 Checklist 清单",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "待办项"
+        },
+        "en": {
+          "action": "Checklist",
+          "short": "Todo",
+          "note": "Toggle interactive checklist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "引用块",
+      "note": "将当前段落设为引用样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "引用"
+        },
+        "en": {
+          "action": "Blockquote",
+          "short": "Quote",
+          "note": "Toggle blockquote formatting"
         }
       }
     },
@@ -100,8 +435,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步编辑",
-      "category": "文本排版",
+      "note": "撤销上一步文本编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -109,7 +444,46 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "快捷键列表",
+      "note": "查看 UpNote 内置快捷键帮助弹窗",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard shortcuts",
+          "short": "Help",
+          "note": "Open shortcuts reference dialog"
         }
       }
     }
@@ -149,19 +523,34 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyN",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyF",
       "Ctrl::KeyF",
+      "Ctrl::Backslash",
       "Ctrl::KeyB",
       "Ctrl::KeyI",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyU",
+      "Ctrl+Shift::KeyX",
+      "Ctrl::KeyE",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Shift::KeyH",
+      "Ctrl::KeyK",
+      "Ctrl+Shift::Digit7",
+      "Ctrl+Shift::Digit8",
+      "Ctrl+Shift::Digit9",
+      "Ctrl+Shift::KeyQ",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Slash"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 UpNote 官方快捷键指南（https://getupnote.com/）整理。",
-    "sourceNoteEn": "Compiled from official UpNote shortcuts guide (https://getupnote.com/).",
+    "sourceNote": "依据 UpNote 官方帮助文档 Keyboard Shortcuts 章节核验整理笔记管理、排版与聚焦模式快捷键。",
+    "sourceNoteEn": "Verified against UpNote official help documentation Keyboard Shortcuts covering notes, formatting, and focus mode.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

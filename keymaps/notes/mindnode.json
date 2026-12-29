@@ -4,51 +4,361 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "节点操作": "#2563eb",
-    "视图与文件": "#7c3aed"
+    "节点": "#2563eb",
+    "视图": "#7c3aed",
+    "排版": "#0d9488",
+    "检索": "#059669",
+    "编辑": "#d97706",
+    "文件": "#dc2626"
   },
   "categoryLabels": {
-    "节点操作": {
-      "zh": "节点操作",
+    "节点": {
+      "zh": "节点",
       "en": "Nodes"
     },
-    "视图与文件": {
-      "zh": "视图与文件",
-      "en": "View & File"
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Tab",
-      "action": "添加子节点",
-      "note": "在选中节点下创建子分支",
-      "category": "节点操作",
+      "action": "创建子节点",
+      "note": "在当前选中节点下新建子节点",
+      "category": "节点",
       "i18n": {
         "zh": {
           "short": "子节点"
         },
         "en": {
-          "action": "Add Child Node",
-          "short": "Child Node",
-          "note": "Create child node"
+          "action": "Create child node",
+          "short": "Child",
+          "note": "Add a new child node"
         }
       }
     },
     {
       "mods": [],
       "code": "Enter",
-      "action": "添加同级节点",
-      "note": "创建平级兄弟节点",
-      "category": "节点操作",
+      "action": "创建同级节点",
+      "note": "在当前节点下方新建平级节点",
+      "category": "节点",
       "i18n": {
         "zh": {
-          "short": "同级节点"
+          "short": "同级下"
         },
         "en": {
-          "action": "Add Sibling Node",
+          "action": "Create sibling node",
           "short": "Sibling",
-          "note": "Create sibling node"
+          "note": "Add sibling node below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "上方创建同级节点",
+      "note": "在当前节点上方新建平级节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "同级上"
+        },
+        "en": {
+          "action": "Sibling above",
+          "short": "Sib Up",
+          "note": "Add sibling node above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "创建父节点",
+      "note": "在当前节点上级插入新父节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "父节点"
+        },
+        "en": {
+          "action": "Create parent node",
+          "short": "Parent",
+          "note": "Insert a new parent node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "编辑/完成节点",
+      "note": "开始编辑节点标题或确认结束编辑",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "编节点"
+        },
+        "en": {
+          "action": "Edit / Finish node",
+          "short": "Edit",
+          "note": "Start or finish editing node title"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Slash",
+      "action": "折叠/展开节点",
+      "note": "收起或展开当前节点的所有子分支",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "折/展"
+        },
+        "en": {
+          "action": "Fold / Unfold node",
+          "short": "Fold",
+          "note": "Toggle folding of child nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "添加/编辑备注",
+      "note": "为当前节点打开备注（Notes）弹窗",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "备注"
+        },
+        "en": {
+          "action": "Add / Edit note",
+          "short": "Note",
+          "note": "Open note popover for selected node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换任务复选框",
+      "note": "将当前节点设为任务或取消任务",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "任务"
+        },
+        "en": {
+          "action": "Toggle task",
+          "short": "Task",
+          "note": "Add or remove task checkbox"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "新建连接线",
+      "note": "创建指向其他节点的跨分支连线",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "连线"
+        },
+        "en": {
+          "action": "Create connection",
+          "short": "Connect",
+          "note": "Create connection between nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "专注模式",
+      "note": "淡化其余分支仅高亮当前专注分支",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注"
+        },
+        "en": {
+          "action": "Focus mode",
+          "short": "Focus",
+          "note": "Toggle Focus Mode on current branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "切换节点标题粗体",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "切换节点标题斜体",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "切换节点标题下划线",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Under",
+          "note": "Toggle underline text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "放大导图画布视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "缩小导图画布视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out of canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit0",
+      "action": "实际大小 100%",
+      "note": "将画布缩放重置为 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Actual size",
+          "short": "100%",
+          "note": "Reset canvas zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "适配整个导图",
+      "note": "缩放画布以完整显示所有节点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适全图"
+        },
+        "en": {
+          "action": "Zoom to fit",
+          "short": "Fit Map",
+          "note": "Fit entire mind map in window"
         }
       }
     },
@@ -57,17 +367,17 @@
         "Meta"
       ],
       "code": "KeyF",
-      "action": "搜索节点",
-      "note": "按关键词高亮定位节点",
-      "category": "视图与文件",
+      "action": "查找节点",
+      "note": "打开文档搜索栏定位节点",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "查找"
         },
         "en": {
-          "action": "Find Node",
+          "action": "Find",
           "short": "Find",
-          "note": "Search nodes in map"
+          "note": "Search text in mind map"
         }
       }
     },
@@ -77,8 +387,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步导图修改",
-      "category": "视图与文件",
+      "note": "撤销上一步导图操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -86,7 +396,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
         }
       }
     },
@@ -96,8 +426,8 @@
       ],
       "code": "KeyS",
       "action": "保存文档",
-      "note": "保存思维导图文件",
-      "category": "视图与文件",
+      "note": "保存当前 MindNode 导图",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
@@ -105,7 +435,24 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save mind map"
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除节点",
+      "note": "删除当前选中的节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete node",
+          "short": "Delete",
+          "note": "Delete selected node"
         }
       }
     }
@@ -144,11 +491,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 MindNode 官方快捷键文档（https://www.mindnode.com/）整理。",
-    "sourceNoteEn": "Compiled from official MindNode shortcuts documentation (https://www.mindnode.com/).",
+    "sourceNote": "依据 MindNode 官方 macOS 快捷键支持文档整理。",
+    "sourceNoteEn": "Verified against official MindNode macOS keyboard shortcuts support documentation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

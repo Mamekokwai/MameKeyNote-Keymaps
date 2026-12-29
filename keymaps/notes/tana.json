@@ -4,21 +4,41 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "命令与搜索": "#2563eb",
-    "节点层级": "#7c3aed",
-    "编辑与历史": "#0d9488"
+    "命令": "#2563eb",
+    "检索": "#7c3aed",
+    "节点": "#0d9488",
+    "导航": "#059669",
+    "视图": "#d97706",
+    "排版": "#dc2626",
+    "编辑": "#2563eb"
   },
   "categoryLabels": {
-    "命令与搜索": {
-      "zh": "命令与搜索",
-      "en": "Command & Search"
+    "命令": {
+      "zh": "命令",
+      "en": "Commands"
     },
-    "节点层级": {
-      "zh": "节点层级",
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "节点": {
+      "zh": "节点",
       "en": "Nodes"
     },
-    "编辑与历史": {
-      "zh": "编辑与历史",
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
+    },
+    "编辑": {
+      "zh": "编辑",
       "en": "Edit"
     }
   },
@@ -28,32 +48,51 @@
         "Ctrl"
       ],
       "code": "KeyK",
-      "action": "打开命令面板",
-      "note": "搜索节点、执行动作与插入标签",
-      "category": "命令与搜索",
+      "action": "打开命令栏",
+      "note": "唤起 Tana Command Line 执行节点动作",
+      "category": "命令",
       "i18n": {
         "zh": {
-          "short": "命令面板"
+          "short": "命令栏"
         },
         "en": {
-          "action": "Command Line",
-          "short": "Cmd Menu",
-          "note": "Open Tana command line"
+          "action": "Open Command Line",
+          "short": "Cmd Line",
+          "note": "Open Tana Command Line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "全局搜索",
+      "note": "快速搜索并跳转到任意节点或标签",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Quick Search",
+          "short": "Search",
+          "note": "Open global node search"
         }
       }
     },
     {
       "mods": [],
       "code": "Tab",
-      "action": "缩进为子节点",
-      "note": "将当前节点降为上一级子项",
-      "category": "节点层级",
+      "action": "缩进节点",
+      "note": "将当前节点缩进为上一节点的子节点",
+      "category": "节点",
       "i18n": {
         "zh": {
           "short": "缩进"
         },
         "en": {
-          "action": "Indent Node",
+          "action": "Indent node",
           "short": "Indent",
           "note": "Indent node as child"
         }
@@ -64,17 +103,17 @@
         "Shift"
       ],
       "code": "Tab",
-      "action": "提升节点层级",
-      "note": "取消当前节点缩进",
-      "category": "节点层级",
+      "action": "取消缩进",
+      "note": "将当前节点提升一个层级",
+      "category": "节点",
       "i18n": {
         "zh": {
-          "short": "取消缩进"
+          "short": "升层级"
         },
         "en": {
-          "action": "Outdent Node",
+          "action": "Outdent node",
           "short": "Outdent",
-          "note": "Outdent node"
+          "note": "Outdent node one level"
         }
       }
     },
@@ -84,16 +123,16 @@
       ],
       "code": "ArrowUp",
       "action": "上移节点",
-      "note": "在同级节点中向上移动",
-      "category": "节点层级",
+      "note": "将当前节点在同级中向上移动",
+      "category": "节点",
       "i18n": {
         "zh": {
           "short": "上移"
         },
         "en": {
-          "action": "Move Up",
+          "action": "Move node up",
           "short": "Move Up",
-          "note": "Move node up"
+          "note": "Move node up in list"
         }
       }
     },
@@ -103,16 +142,208 @@
       ],
       "code": "ArrowDown",
       "action": "下移节点",
-      "note": "在同级节点中向下移动",
-      "category": "节点层级",
+      "note": "将当前节点在同级中向下移动",
+      "category": "节点",
       "i18n": {
         "zh": {
           "short": "下移"
         },
         "en": {
-          "action": "Move Down",
-          "short": "Move Down",
-          "note": "Move node down"
+          "action": "Move node down",
+          "short": "Move Dn",
+          "note": "Move node down in list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "折叠节点",
+      "note": "收起当前节点的所有子项",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "折叠"
+        },
+        "en": {
+          "action": "Collapse node",
+          "short": "Collapse",
+          "note": "Collapse child nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "展开节点",
+      "note": "展开当前节点的所有子项",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand node",
+          "short": "Expand",
+          "note": "Expand child nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "切换复选框/完成",
+      "note": "添加任务复选框或切换完成状态",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "待办"
+        },
+        "en": {
+          "action": "Toggle checkbox / done",
+          "short": "Todo",
+          "note": "Toggle task checkbox or completion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "跳转到 Today",
+      "note": "快速打开今日日记节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日"
+        },
+        "en": {
+          "action": "Go to Today",
+          "short": "Today",
+          "note": "Navigate to Today node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "后退导航",
+      "note": "返回上一个浏览的节点视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate back",
+          "short": "Back",
+          "note": "Go back to previous view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "前进导航",
+      "note": "前往下一个浏览历史节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate forward",
+          "short": "Forward",
+          "note": "Go forward in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换左侧栏",
+      "note": "展开或收起左侧工作区导航栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "切换选中文本粗体样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "切换选中文本斜体样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "切换选中文本下划线样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Under",
+          "note": "Toggle underline formatting"
         }
       }
     },
@@ -122,8 +353,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步节点修改",
-      "category": "编辑与历史",
+      "note": "撤销上一步节点编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -131,7 +362,44 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo last edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "选中节点/退出编辑",
+      "note": "退出文本光标进入节点选择状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退编辑"
+        },
+        "en": {
+          "action": "Select node / Escape",
+          "short": "Esc",
+          "note": "Exit edit mode or dismiss menu"
         }
       }
     }
@@ -170,16 +438,28 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyK",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyE",
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::Enter",
+      "Ctrl+Shift::KeyD",
+      "Ctrl::BracketLeft",
+      "Ctrl::BracketRight",
+      "Ctrl+Shift::KeyL",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyU",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Tana 官方快捷键文档（https://tana.inc/）整理。",
-    "sourceNoteEn": "Compiled from official Tana shortcuts documentation (https://tana.inc/).",
+    "sourceNote": "依据 Tana 官方文档 Keyboard Shortcuts 章节核验整理大纲节点、命令栏与视图快捷键。",
+    "sourceNoteEn": "Verified against Tana official documentation Keyboard Shortcuts covering outliner nodes, commands, and views.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

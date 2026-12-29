@@ -4,46 +4,210 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb",
+    "模块": "#2563eb",
     "导航": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "节点": "#0d9488",
+    "文件": "#059669",
+    "编辑": "#d97706",
+    "检索": "#dc2626",
+    "排版": "#2563eb",
+    "视图": "#7c3aed"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "模块": {
+      "zh": "模块",
+      "en": "Modules"
     },
     "导航": {
       "zh": "导航",
-      "en": "导航"
+      "en": "Navigation"
+    },
+    "节点": {
+      "zh": "节点",
+      "en": "Nodes"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
     {
       "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换到日历",
+      "note": "打开 Osmo 日历（Calendar）模块",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "日历"
+        },
+        "en": {
+          "action": "Calendar tab",
+          "short": "Calendar",
+          "note": "Switch to Calendar module"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "切换到任务",
+      "note": "打开 Osmo 待办任务（Tasks）模块",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "任务"
+        },
+        "en": {
+          "action": "Tasks tab",
+          "short": "Tasks",
+          "note": "Switch to Tasks module"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "切换到联系人",
+      "note": "打开 Osmo 联系人（Contacts）模块",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "联系人"
+        },
+        "en": {
+          "action": "Contacts tab",
+          "short": "Contacts",
+          "note": "Switch to Contacts module"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "切换到笔记",
+      "note": "打开 Osmo 笔记（Notes）模块",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "笔记"
+        },
+        "en": {
+          "action": "Notes tab",
+          "short": "Notes",
+          "note": "Switch to Notes module"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "跳转到今天",
+      "note": "在日历视图中快速返回当前日期",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Jump to today",
+          "short": "Today",
+          "note": "Select today in calendar"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "code": "Space",
+      "action": "打开日历日备注",
+      "note": "显示或切换选定日期的日程笔记面板",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "日备注"
+        },
+        "en": {
+          "action": "Toggle day note",
+          "short": "Day Note",
+          "note": "Toggle day note panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "新建条目",
+      "note": "在当前模块新建任务、联系人或笔记",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "新建"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
+          "action": "Add item",
+          "short": "Add",
+          "note": "Add new task, contact, or note"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑选中条目",
+      "note": "打开当前选中任务或笔记进行编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit item",
+          "short": "Edit",
+          "note": "Edit selected task, contact, or note"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中条目",
+      "note": "移除选中的任务、联系人或笔记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Remove item",
+          "short": "Delete",
+          "note": "Delete selected item"
         }
       }
     },
@@ -52,17 +216,17 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "action": "聚焦搜索框",
+      "note": "在任务、联系人或笔记列表中检索",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "搜索"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Focus search",
+          "short": "Search",
+          "note": "Focus search filter input"
         }
       }
     },
@@ -70,35 +234,111 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "在笔记编辑器中切换粗体样式",
+      "category": "排版",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "粗体"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold in note editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "在笔记编辑器中切换斜体样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic in note editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "在笔记编辑器中切换下划线样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Under",
+          "note": "Toggle underline in note editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "偏好设置",
+      "note": "打开 Osmo 系统设置对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open Osmo preferences"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "F11",
+      "action": "全屏模式",
+      "note": "切换 Osmo 窗口全屏显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "全屏"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Osmo 程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Osmo"
         }
       }
     }
@@ -129,18 +369,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 osmo 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from osmo open-source docs.",
+    "sourceNote": "依据 Osmo（GTK 个人日程与笔记管理器）官方帮助窗口快捷键表核验整理。",
+    "sourceNoteEn": "Verified against Osmo (GTK personal organizer) official help dialog keyboard shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

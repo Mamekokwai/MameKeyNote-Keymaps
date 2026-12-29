@@ -4,17 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "节点编辑": "#2563eb",
-    "文件与查找": "#7c3aed"
+    "节点": "#2563eb",
+    "排版": "#7c3aed",
+    "检索": "#0d9488",
+    "视图": "#059669",
+    "文件": "#d97706",
+    "编辑": "#dc2626"
   },
   "categoryLabels": {
-    "节点编辑": {
-      "zh": "节点编辑",
+    "节点": {
+      "zh": "节点",
       "en": "Nodes"
     },
-    "文件与查找": {
-      "zh": "文件与查找",
-      "en": "File & Find"
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
@@ -22,16 +42,33 @@
       "mods": [],
       "code": "Insert",
       "action": "新建子节点",
-      "note": "为当前节点添加子主题",
-      "category": "节点编辑",
+      "note": "在当前选中节点下创建子节点",
+      "category": "节点",
       "i18n": {
         "zh": {
           "short": "子节点"
         },
         "en": {
-          "action": "New Child Node",
-          "short": "Child Node",
-          "note": "Add child node"
+          "action": "New child node",
+          "short": "Child",
+          "note": "Insert a new child node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "新建子节点(备用)",
+      "note": "创建当前节点的子节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "子节点"
+        },
+        "en": {
+          "action": "New child node (Tab)",
+          "short": "Child",
+          "note": "Insert a new child node"
         }
       }
     },
@@ -39,16 +76,258 @@
       "mods": [],
       "code": "Enter",
       "action": "新建同级节点",
-      "note": "添加同级兄弟节点",
-      "category": "节点编辑",
+      "note": "在当前节点下方创建同级兄弟节点",
+      "category": "节点",
       "i18n": {
         "zh": {
-          "short": "同级节点"
+          "short": "同级下"
         },
         "en": {
-          "action": "New Sibling Node",
+          "action": "New sibling below",
           "short": "Sibling",
-          "note": "Add sibling node"
+          "note": "Insert sibling node below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "上方新建同级节点",
+      "note": "在当前节点上方创建同级节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "同级上"
+        },
+        "en": {
+          "action": "New sibling above",
+          "short": "Sib Up",
+          "note": "Insert sibling node above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "新建父节点",
+      "note": "为当前节点插入新的上级父节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "父节点"
+        },
+        "en": {
+          "action": "New parent node",
+          "short": "Parent",
+          "note": "Insert a new parent node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑节点文本",
+      "note": "就地编辑当前节点标题内容",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "编节点"
+        },
+        "en": {
+          "action": "Edit node core",
+          "short": "Edit",
+          "note": "Edit selected node text inline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "长文本编辑器",
+      "note": "打开多行富文本节点编辑对话框",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "长编辑"
+        },
+        "en": {
+          "action": "Edit long node",
+          "short": "Long Ed",
+          "note": "Open rich text node editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "折叠/展开分支",
+      "note": "收起或展开当前节点的下级分支",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "折/展"
+        },
+        "en": {
+          "action": "Toggle folded",
+          "short": "Fold",
+          "note": "Fold or unfold child branches"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除节点",
+      "note": "删除当前选中的节点及其子树",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete node",
+          "short": "Delete",
+          "note": "Delete selected node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上移节点顺序",
+      "note": "在同级节点中向上调整位置",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move node up",
+          "short": "Move Up",
+          "note": "Move node up among siblings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下移节点顺序",
+      "note": "在同级节点中向下调整位置",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move node down",
+          "short": "Move Dn",
+          "note": "Move node down among siblings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "切换节点文本粗体样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold font on node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "切换节点文本斜体样式",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic font on node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "添加超链接",
+      "note": "为当前节点插入 URL 或文件链接",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "超链接"
+        },
+        "en": {
+          "action": "Add hyperlink",
+          "short": "Link",
+          "note": "Insert hyperlink on node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "添加节点连接线",
+      "note": "在两个选中节点间创建关系连线",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "连线"
+        },
+        "en": {
+          "action": "Add connector",
+          "short": "Connect",
+          "note": "Add graphical link between nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "添加云框",
+      "note": "为当前分支添加分组云朵边框",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "云框"
+        },
+        "en": {
+          "action": "Toggle cloud",
+          "short": "Cloud",
+          "note": "Add or remove cloud around branch"
         }
       }
     },
@@ -58,16 +337,128 @@
       ],
       "code": "KeyF",
       "action": "查找节点",
-      "note": "搜索导图文本",
-      "category": "文件与查找",
+      "note": "在导图中按关键词搜索节点",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find Node",
+          "action": "Find",
           "short": "Find",
-          "note": "Search nodes"
+          "note": "Search nodes in mind map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到下一个搜索匹配节点",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "下个"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Next",
+          "note": "Jump to next search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "放大导图",
+      "note": "增大导图画布缩放倍率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in on mind map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "缩小导图",
+      "note": "减小导图画布缩放倍率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out of mind map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "居中根节点",
+      "note": "将视图重心快速回到中心根节点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "回中心"
+        },
+        "en": {
+          "action": "Center root node",
+          "short": "Center",
+          "note": "Move selection and view to root"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建导图",
+      "note": "创建空白思维导图文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New map",
+          "short": "New",
+          "note": "Create a new mind map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开导图",
+      "note": "打开本地 .mm 思维导图文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open map",
+          "short": "Open",
+          "note": "Open a .mm mind map"
         }
       }
     },
@@ -77,16 +468,16 @@
       ],
       "code": "KeyS",
       "action": "保存导图",
-      "note": "保存当前 .mm 文件",
-      "category": "文件与查找",
+      "note": "保存当前思维导图",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save Map",
+          "action": "Save map",
           "short": "Save",
-          "note": "Save mind map"
+          "note": "Save current mind map"
         }
       }
     },
@@ -96,8 +487,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步操作",
-      "category": "文件与查找",
+      "note": "撤销上一步导图编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -105,7 +496,26 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo last edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
         }
       }
     }
@@ -144,18 +554,29 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyK",
+      "Ctrl::KeyL",
+      "Ctrl+Shift::KeyB",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
       "Ctrl::KeyS",
       "Ctrl::KeyZ",
-      "Ctrl::KeyF"
+      "Ctrl::KeyY"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Freeplane 官方文档《Hotkeys》（https://docs.freeplane.org/）整理。",
-    "sourceNoteEn": "Compiled from official Freeplane docs 'Hotkeys' (https://docs.freeplane.org/).",
+    "sourceNote": "依据 Freeplane 官方文档 Hotkeys 章节默认快捷键核验整理。",
+    "sourceNoteEn": "Verified against Freeplane official documentation default mind-mapping shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

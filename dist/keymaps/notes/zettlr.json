@@ -4,17 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件与搜索": "#2563eb",
-    "Markdown编辑": "#7c3aed"
+    "文件": "#2563eb",
+    "检索": "#7c3aed",
+    "排版": "#0d9488",
+    "编辑": "#059669",
+    "视图": "#d97706",
+    "节点": "#dc2626"
   },
   "categoryLabels": {
-    "文件与搜索": {
-      "zh": "文件与搜索",
-      "en": "File & Search"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "Markdown编辑": {
-      "zh": "Markdown编辑",
-      "en": "Markdown"
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "排版": {
+      "zh": "排版",
+      "en": "Formatting"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "节点": {
+      "zh": "节点",
+      "en": "Nodes"
     }
   },
   "bindings": [
@@ -24,16 +44,35 @@
       ],
       "code": "KeyN",
       "action": "新建笔记",
-      "note": "在当前目录创建新 Markdown 文件",
-      "category": "文件与搜索",
+      "note": "在当前工作目录创建新 Markdown 文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "新建笔记"
+          "short": "新建"
         },
         "en": {
-          "action": "New Note",
-          "short": "New Note",
-          "note": "Create new Markdown note"
+          "action": "New file",
+          "short": "New",
+          "note": "Create a new Markdown file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开本地 Markdown 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open file",
+          "short": "Open",
+          "note": "Open a local Markdown file"
         }
       }
     },
@@ -42,17 +81,74 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存当前笔记",
-      "note": "写入磁盘",
-      "category": "文件与搜索",
+      "action": "保存文件",
+      "note": "立即将当前文档写入磁盘",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save File",
+          "action": "Save file",
           "short": "Save",
-          "note": "Save active note"
+          "note": "Save active Markdown file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出文档",
+      "note": "打开 Pandoc 导出面板（PDF/DOCX/HTML）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export document",
+          "short": "Export",
+          "note": "Open Pandoc export popover"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印文档",
+      "note": "打开当前笔记打印预览",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print document",
+          "short": "Print",
+          "note": "Print active document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签",
+      "note": "关闭活动文档标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close",
+          "note": "Close active document tab"
         }
       }
     },
@@ -62,16 +158,36 @@
       ],
       "code": "KeyF",
       "action": "文档内查找",
-      "note": "搜索当前笔记内容",
-      "category": "文件与搜索",
+      "note": "在当前 Markdown 文档中查找或替换",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find in File",
+          "action": "Find in file",
           "short": "Find",
-          "note": "Search inside active note"
+          "note": "Search within active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "在所有已打开工作区中全文搜索",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜"
+        },
+        "en": {
+          "action": "Global search",
+          "short": "Glob Srch",
+          "note": "Search across all workspaces"
         }
       }
     },
@@ -80,17 +196,17 @@
         "Ctrl"
       ],
       "code": "KeyB",
-      "action": "加粗",
-      "note": "套用 **粗体** 标记",
-      "category": "Markdown编辑",
+      "action": "粗体",
+      "note": "套用 **粗体** Markdown 语法",
+      "category": "排版",
       "i18n": {
         "zh": {
-          "short": "加粗"
+          "short": "粗体"
         },
         "en": {
           "action": "Bold",
           "short": "Bold",
-          "note": "Toggle bold markup"
+          "note": "Toggle Markdown bold"
         }
       }
     },
@@ -100,8 +216,8 @@
       ],
       "code": "KeyI",
       "action": "斜体",
-      "note": "套用 *斜体* 标记",
-      "category": "Markdown编辑",
+      "note": "套用 *斜体* Markdown 语法",
+      "category": "排版",
       "i18n": {
         "zh": {
           "short": "斜体"
@@ -109,7 +225,86 @@
         "en": {
           "action": "Italic",
           "short": "Italic",
-          "note": "Toggle italic markup"
+          "note": "Toggle Markdown italic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "插入链接",
+      "note": "插入标准 Markdown 链接模板",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "插链接"
+        },
+        "en": {
+          "action": "Insert link",
+          "short": "Link",
+          "note": "Insert Markdown hyperlink"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "插入图片",
+      "note": "插入 Markdown 图片引用语法",
+      "category": "排版",
+      "i18n": {
+        "zh": {
+          "short": "插图片"
+        },
+        "en": {
+          "action": "Insert image",
+          "short": "Image",
+          "note": "Insert Markdown image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴纯文本",
+      "note": "去除格式粘贴剪贴板文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯粘贴"
+        },
+        "en": {
+          "action": "Paste plain text",
+          "short": "Plain Pst",
+          "note": "Paste without formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制为 HTML",
+      "note": "将选中 Markdown 转为 HTML 复制",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复HTML"
+        },
+        "en": {
+          "action": "Copy as HTML",
+          "short": "Copy HTML",
+          "note": "Copy selection as HTML"
         }
       }
     },
@@ -119,8 +314,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销文本修改",
-      "category": "Markdown编辑",
+      "note": "撤销上一步文本修改",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -129,6 +324,100 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换文件管理器",
+      "note": "显示或隐藏左侧文件树与列表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文件树"
+        },
+        "en": {
+          "action": "Toggle file manager",
+          "short": "Files",
+          "note": "Show or hide left file manager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "插入 Zettelkasten ID",
+      "note": "在光标处生成并插入唯一时间戳 ID",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "插ID"
+        },
+        "en": {
+          "action": "Generate ID",
+          "short": "Gen ID",
+          "note": "Insert unique Zettelkasten ID"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "打开 Zettlr 全局偏好设置窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open Zettlr preferences"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏写作",
+      "note": "切换全屏沉浸写作模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen mode"
         }
       }
     }
@@ -168,20 +457,33 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyN",
+      "Ctrl::KeyO",
       "Ctrl::KeyS",
+      "Ctrl::KeyE",
+      "Ctrl::KeyP",
+      "Ctrl::KeyW",
       "Ctrl::KeyF",
+      "Ctrl+Shift::KeyF",
       "Ctrl::KeyB",
       "Ctrl::KeyI",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyK",
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyV",
+      "Ctrl+Shift::KeyC",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyT",
+      "Ctrl::KeyL",
+      "Ctrl::Comma"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zettlr 官方文档《Keyboard Shortcuts》（https://www.zettlr.com/）整理。",
-    "sourceNoteEn": "Compiled from official Zettlr docs 'Keyboard Shortcuts' (https://www.zettlr.com/).",
+    "sourceNote": "依据 Zettlr 官方文档 Shortcuts 参考章节核验整理学术 Markdown 写作与双链检索键位。",
+    "sourceNoteEn": "Verified against Zettlr official documentation Shortcuts reference for academic Markdown editing.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

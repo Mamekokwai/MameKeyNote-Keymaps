@@ -4,109 +4,393 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "阅读与翻页": "#2563eb",
-    "归档与高亮": "#7c3aed",
-    "命令面板": "#0d9488"
+    "命令": "#2563eb",
+    "阅读": "#7c3aed",
+    "整理": "#0d9488",
+    "文件": "#059669",
+    "导航": "#d97706",
+    "视图": "#dc2626",
+    "检索": "#2563eb",
+    "编辑": "#7c3aed"
   },
   "categoryLabels": {
-    "阅读与翻页": {
-      "zh": "阅读与翻页",
+    "命令": {
+      "zh": "命令",
+      "en": "Commands"
+    },
+    "阅读": {
+      "zh": "阅读",
       "en": "Reading"
     },
-    "归档与高亮": {
-      "zh": "归档与高亮",
-      "en": "Archive & Notes"
+    "整理": {
+      "zh": "整理",
+      "en": "Organize"
     },
-    "命令面板": {
-      "zh": "命令面板",
-      "en": "Command"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开命令面板",
+      "note": "搜索并执行任意 Reader 动作或跳转",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "命令板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Palette",
+          "note": "Open global Command Palette"
+        }
+      }
+    },
+    {
       "mods": [],
       "code": "KeyJ",
-      "action": "下一篇文章/段落",
-      "note": "向下导航条目",
-      "category": "阅读与翻页",
+      "action": "下一条/下一段",
+      "note": "在列表中下移或在文章中跳至下一段",
+      "category": "阅读",
       "i18n": {
         "zh": {
           "short": "下一条"
         },
         "en": {
-          "action": "Next Item",
+          "action": "Next item / paragraph",
           "short": "Next",
-          "note": "Move to next item"
+          "note": "Move to next item or paragraph"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyK",
-      "action": "上一篇文章/段落",
-      "note": "向上导航条目",
-      "category": "阅读与翻页",
+      "action": "上一条/上一段",
+      "note": "在列表中上移或在文章中跳至上一段",
+      "category": "阅读",
       "i18n": {
         "zh": {
           "short": "上一条"
         },
         "en": {
-          "action": "Previous Item",
+          "action": "Previous item / paragraph",
           "short": "Prev",
-          "note": "Move to previous item"
+          "note": "Move to previous item or paragraph"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyE",
-      "action": "归档当前文章",
-      "note": "移出收件箱并归档",
-      "category": "归档与高亮",
+      "code": "Enter",
+      "action": "打开文档",
+      "note": "进入阅读当前高亮选中的文章",
+      "category": "阅读",
       "i18n": {
         "zh": {
-          "short": "归档"
+          "short": "打开"
         },
         "en": {
-          "action": "Archive Item",
-          "short": "Archive",
-          "note": "Archive active document"
+          "action": "Open document",
+          "short": "Open",
+          "note": "Open selected document for reading"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyH",
-      "action": "高亮选中句子",
-      "note": "保存当前阅读高亮",
-      "category": "归档与高亮",
+      "action": "高亮当前句/选区",
+      "note": "将选中文本或当前焦点段落保存为高亮",
+      "category": "整理",
       "i18n": {
         "zh": {
           "short": "高亮"
         },
         "en": {
-          "action": "Highlight Selection",
-          "short": "Highlight",
-          "note": "Highlight selected text"
+          "action": "Highlight",
+          "short": "Highl",
+          "note": "Highlight selection or focused paragraph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "添加高亮笔记",
+      "note": "为当前高亮或段落撰写批注笔记",
+      "category": "整理",
+      "i18n": {
+        "zh": {
+          "short": "记笔记"
+        },
+        "en": {
+          "action": "Add note",
+          "short": "Note",
+          "note": "Add a note to highlight or paragraph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "归档文档",
+      "note": "将当前文章移入 Archive 归档区",
+      "category": "整理",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Archive document",
+          "short": "Archive",
+          "note": "Move document to Archive"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "移至稍后读 (Later)",
+      "note": "将当前文章移入 Later 列表",
+      "category": "整理",
+      "i18n": {
+        "zh": {
+          "short": "稍后读"
+        },
+        "en": {
+          "action": "Move to Later",
+          "short": "Later",
+          "note": "Move document to Later queue"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "移至收件箱 (Inbox)",
+      "note": "将当前文章移回 Inbox 收件箱",
+      "category": "整理",
+      "i18n": {
+        "zh": {
+          "short": "收件箱"
+        },
+        "en": {
+          "action": "Move to Inbox",
+          "short": "Inbox",
+          "note": "Move document to Inbox"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加/编辑标签",
+      "note": "为当前文档打标签分类",
+      "category": "整理",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Tag document",
+          "short": "Tag",
+          "note": "Add or edit document tags"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "打开命令菜单",
-      "note": "快速执行动作与跳转",
-      "category": "命令面板",
+      "code": "KeyD",
+      "action": "删除文档",
+      "note": "永久删除当前选中的文档",
+      "category": "整理",
       "i18n": {
         "zh": {
-          "short": "命令菜单"
+          "short": "删除"
         },
         "en": {
-          "action": "Command Menu",
-          "short": "Cmd Menu",
-          "note": "Open command menu"
+          "action": "Delete document",
+          "short": "Delete",
+          "note": "Delete active document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加 URL / 内容",
+      "note": "打开弹窗粘贴链接保存新文章",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加链接"
+        },
+        "en": {
+          "action": "Add content / URL",
+          "short": "Add URL",
+          "note": "Save new URL or content to Reader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "在浏览器打开原文",
+      "note": "跳转至文章原始网页地址",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开原文"
+        },
+        "en": {
+          "action": "Open original URL",
+          "short": "Orig URL",
+          "note": "Open source URL in browser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "切换左侧栏",
+      "note": "展开或收起左侧目录与导航面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左侧栏"
+        },
+        "en": {
+          "action": "Toggle left sidebar",
+          "short": "Left Bar",
+          "note": "Toggle left navigation sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "切换右侧栏",
+      "note": "展开或收起右侧信息与笔记面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右侧栏"
+        },
+        "en": {
+          "action": "Toggle right sidebar",
+          "short": "Right Bar",
+          "note": "Toggle right info and notebook sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换专注模式",
+      "note": "隐藏两侧边栏进入沉浸阅读模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注"
+        },
+        "en": {
+          "action": "Toggle focus mode",
+          "short": "Focus",
+          "note": "Hide both sidebars for focused reading"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索文档库",
+      "note": "打开全文搜索检索已保存文章",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search library",
+          "short": "Search",
+          "note": "Search across saved documents"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "撤销操作",
+      "note": "撤销最近一次归档、移动或高亮操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last triage or highlight action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "打开完整 Readwise Reader 快捷键清单",
+      "category": "命令",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Keyboard shortcuts",
+          "short": "Help",
+          "note": "Show keyboard shortcuts reference"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回列表/关闭弹窗",
+      "note": "退出阅读视图返回列表或关闭浮层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Back / Close",
+          "short": "Back",
+          "note": "Return to list or close modal"
         }
       }
     }
@@ -151,11 +435,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Readwise Reader 官方快捷键说明（https://readwise.io/read）整理。",
-    "sourceNoteEn": "Compiled from official Readwise Reader shortcuts guide (https://readwise.io/read).",
+    "sourceNote": "依据 Readwise Reader 官方快捷键帮助（Shift+?）核验整理，涵盖键盘流阅读、高亮、归档与分栏控制。",
+    "sourceNoteEn": "Verified against Readwise Reader official shortcuts reference (Shift+?) covering triage, highlighting, and reading flow.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

@@ -4,41 +4,67 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb",
-    "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "命令": "#2563eb",
+    "导航": "#7c3aed",
+    "检索": "#0d9488",
+    "编辑": "#059669",
+    "面板": "#d97706",
+    "终端": "#dc2626",
+    "文件": "#2563eb",
+    "视图": "#7c3aed"
   },
   "categoryLabels": {
+    "命令": {
+      "zh": "命令",
+      "en": "Commands"
+    },
     "导航": {
       "zh": "导航",
-      "en": "导航"
+      "en": "Navigation"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
     },
     "终端": {
       "zh": "终端",
-      "en": "终端"
+      "en": "Terminal"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
-      "category": "导航",
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开 Zed 全局命令面板执行动作",
+      "category": "命令",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "命令面板"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Command Palette",
+          "short": "Palette",
+          "note": "Open global Command Palette"
         }
       }
     },
@@ -47,17 +73,37 @@
         "Ctrl"
       ],
       "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
+      "action": "快速打开文件",
+      "note": "模糊搜索并跳转到项目中的文件",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "找文件"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
+          "action": "File Finder",
+          "short": "Find File",
+          "note": "Fuzzy find and open project files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "文档符号跳转",
+      "note": "在当前文件符号大纲中快速跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "文件符号"
+        },
+        "en": {
+          "action": "Outline / Symbols",
+          "short": "Symbols",
+          "note": "Jump to symbol in current file"
         }
       }
     },
@@ -65,35 +111,473 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
-      "category": "终端",
+      "code": "KeyT",
+      "action": "工作区符号跳转",
+      "note": "在整个项目工作区中搜索符号",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "全局符号"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
+          "action": "Project Symbols",
+          "short": "Proj Sym",
+          "note": "Search symbols across workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到行",
+      "note": "输入行号与列号快速跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Go Line",
+          "note": "Jump to specific line number"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
+      "code": "F12",
+      "action": "跳转到定义",
+      "note": "跳转到光标下符号的定义位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳定义"
+        },
+        "en": {
+          "action": "Go to Definition",
+          "short": "Go Def",
+          "note": "Jump to symbol definition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F12",
+      "action": "查找所有引用",
+      "note": "列出符号在项目中的全部引用",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "找引用"
+        },
+        "en": {
+          "action": "Find References",
+          "short": "Refs",
+          "note": "Find all references to symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "文件内查找",
+      "note": "打开当前缓冲区搜索栏",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Buffer Search",
+          "short": "Find",
+          "note": "Search within current buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "文件内替换",
+      "note": "在当前文件执行查找与替换",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find & Replace",
+          "short": "Replace",
+          "note": "Find and replace in buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "项目全局搜索",
+      "note": "在所有项目文件中全文搜索",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "全局搜"
+        },
+        "en": {
+          "action": "Project Search",
+          "short": "Proj Srch",
+          "note": "Search text across entire project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "选中下一相同词",
+      "note": "多光标逐个添加相同匹配词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "多选词"
+        },
+        "en": {
+          "action": "Select Next Match",
+          "short": "Next Mat",
+          "note": "Add next occurrence to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换行注释",
+      "note": "注释或取消注释当前行或选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行注释"
+        },
+        "en": {
+          "action": "Toggle Comment",
+          "short": "Comment",
+          "note": "Toggle line comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前行",
+      "note": "将当前行或选区向上移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "Move selected lines up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前行",
+      "note": "将当前行或选区向下移动一行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Line Dn",
+          "note": "Move selected lines down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "删除整行",
+      "note": "删除光标所在的整行代码",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删整行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Del Line",
+          "note": "Delete current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "代码快速修复",
+      "note": "打开 LSP Code Actions 修复建议菜单",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快修复"
+        },
+        "en": {
+          "action": "Code Actions",
+          "short": "Fix",
+          "note": "Open LSP Code Actions menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名符号",
+      "note": "跨文件安全重命名当前符号",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Symbol",
+          "short": "Rename",
+          "note": "Rename symbol across project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换左侧栏",
+      "note": "显示或隐藏项目文件树侧栏",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "左侧栏"
+        },
+        "en": {
+          "action": "Toggle Left Dock",
+          "short": "Left Dock",
+          "note": "Toggle project panel dock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "切换内置终端",
+      "note": "打开或隐藏底部集成终端面板",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "终端"
+        },
+        "en": {
+          "action": "Toggle Terminal",
+          "short": "Terminal",
+          "note": "Toggle integrated terminal dock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前活动编辑器标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close",
+          "note": "Close active editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文件",
+      "note": "在当前窗格新建空白缓冲区",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New File",
+          "short": "New",
+          "note": "Create a new empty buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前编辑的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save active file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步代码编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的代码编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置文件",
+      "note": "打开 Zed JSON 用户设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open Zed settings.json"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大字体",
+      "note": "增大编辑器显示字号",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Increase Font Size",
+          "short": "Zoom+",
+          "note": "Increase buffer font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小字体",
+      "note": "减小编辑器显示字号",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Zoom-",
+          "note": "Decrease buffer font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置字体大小",
+      "note": "恢复默认编辑器字号",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Reset",
+          "note": "Reset buffer font size"
         }
       }
     }
@@ -124,17 +608,36 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK",
-      "Ctrl::KeyP"
+      "Ctrl+Shift::KeyP",
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyO",
+      "Ctrl::KeyT",
+      "Ctrl::KeyF",
+      "Ctrl::KeyH",
+      "Ctrl+Shift::KeyF",
+      "Ctrl::KeyD",
+      "Ctrl::Slash",
+      "Ctrl+Shift::KeyK",
+      "Ctrl::Period",
+      "Ctrl::KeyB",
+      "Ctrl::KeyW",
+      "Ctrl::KeyN",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Comma",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zed 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Zed docs.",
+    "sourceNote": "依据 Zed 官方文档 Key Bindings 章节默认键位（Linux/Windows 基准及 macOS 映射）核验整理。",
+    "sourceNoteEn": "Verified against Zed official documentation Key Bindings default bindings with macOS equivalents.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

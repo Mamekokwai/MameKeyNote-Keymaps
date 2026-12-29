@@ -4,27 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "分区": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图": "#0d9488",
+    "文件": "#059669",
+    "工具": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "分区": {
+      "zh": "分区",
+      "en": "Partitions"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     }
   },
   "bindings": [
@@ -32,37 +37,52 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
-      "i18n": {
-        "zh": {
-          "short": "搜索"
-        },
-        "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "action": "刷新设备列表",
+      "note": "重新扫描所有本地磁盘与分区表",
+      "category": "分区",
       "i18n": {
         "zh": {
           "short": "刷新"
         },
         "en": {
-          "action": "Refresh",
+          "action": "Refresh devices",
           "short": "Refresh",
-          "note": "Resync state"
+          "note": "Rescan all storage devices"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "新建分区",
+      "note": "在选中的未分配空间上创建新分区",
+      "category": "分区",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New partition",
+          "short": "New",
+          "note": "Create partition in unallocated space"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除分区",
+      "note": "将选中的分区加入删除队列",
+      "category": "分区",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete partition",
+          "short": "Delete",
+          "note": "Queue selected partition for deletion"
         }
       }
     },
@@ -71,34 +91,129 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
+      "action": "复制分区",
+      "note": "复制选中的分区以便粘贴到未分配空间",
+      "category": "分区",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Copy",
+          "action": "Copy partition",
           "short": "Copy",
-          "note": "Copy selection"
+          "note": "Copy selected partition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴分区",
+      "note": "将已复制的分区粘贴到未分配空间",
+      "category": "分区",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste partition",
+          "short": "Paste",
+          "note": "Paste copied partition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销上步操作",
+      "note": "从待执行队列中撤回最后一项分区操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo last operation",
+          "short": "Undo",
+          "note": "Undo last pending operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "应用全部操作",
+      "note": "正式执行队列中的所有分区更改",
+      "category": "分区",
+      "i18n": {
+        "zh": {
+          "short": "应用"
+        },
+        "en": {
+          "action": "Apply all operations",
+          "short": "Apply",
+          "note": "Execute all queued operations"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "分区信息",
+      "note": "查看选中分区的文件系统、UUID 与扇区详情",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "Partition information",
+          "short": "Info",
+          "note": "Show selected partition details"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 GParted",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit GParted"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "code": "F1",
+      "action": "打开手册",
+      "note": "查看 GParted 官方帮助手册",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "帮助"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Manual",
+          "short": "Help",
+          "note": "Open GParted manual"
         }
       }
     }
@@ -129,17 +244,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 gparted 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from gparted open-source docs.",
+    "sourceNote": "依据 GNOME GParted 官方手册默认快捷键核验整理磁盘与分区操作。",
+    "sourceNoteEn": "Verified against GNOME GParted official manual default shortcuts for disk and partition operations.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,101 +4,233 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#2563eb",
+    "恢复": "#7c3aed",
+    "视图": "#0d9488",
+    "分区": "#059669"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "恢复": {
+      "zh": "恢复",
+      "en": "Recovery"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "分区": {
+      "zh": "分区",
+      "en": "Partitions"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移选项",
+      "note": "在磁盘、分区或文件列表中向上移动",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "上移"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Move up",
+          "short": "Up",
+          "note": "Move cursor up"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
+      "code": "ArrowDown",
+      "action": "下移选项",
+      "note": "在磁盘、分区或文件列表中向下移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move down",
+          "short": "Down",
+          "note": "Move cursor down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左切操作/类型",
+      "note": "在底部菜单间左移或修改分区状态（P/L/D/*）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左切"
+        },
+        "en": {
+          "action": "Previous option / status",
+          "short": "Left",
+          "note": "Move left or change partition status"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右切操作/类型",
+      "note": "在底部菜单间右移或修改分区状态（P/L/D/*）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右切"
+        },
+        "en": {
+          "action": "Next option / status",
+          "short": "Right",
+          "note": "Move right or change partition status"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认继续",
+      "note": "确认当前高亮菜单项或进入目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Proceed / Enter",
+          "short": "Enter",
+          "note": "Confirm selection or enter directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "列出分区文件",
+      "note": "预览选中分区内的目录与可恢复文件列表",
+      "category": "恢复",
+      "i18n": {
+        "zh": {
+          "short": "列文件"
+        },
+        "en": {
+          "action": "List files",
+          "short": "List",
+          "note": "List files inside selected partition"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制当前文件",
+      "note": "将光标所在文件或目录复制到目标恢复路径",
+      "category": "恢复",
+      "i18n": {
+        "zh": {
+          "short": "复当前"
+        },
+        "en": {
+          "action": "Copy current file",
+          "short": "Copy",
+          "note": "Copy highlighted file or directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制全部选中文件",
+      "note": "批量复制已标记（:）的所有文件到目标目录",
+      "category": "恢复",
+      "i18n": {
+        "zh": {
+          "short": "批复制"
+        },
+        "en": {
+          "action": "Copy selected files",
+          "short": "Copy All",
+          "note": "Copy all marked files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "全选/取消全选",
+      "note": "在文件列表中一键标记或取消标记全部文件",
+      "category": "恢复",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select / deselect all",
+          "short": "Sel All",
+          "note": "Toggle selection of all files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏/显示已删文件",
+      "note": "切换是否显示红色标记的已删除文件",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "显删项"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Hide/show deleted",
+          "short": "Deleted",
+          "note": "Toggle visibility of deleted files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "更改分区类型",
+      "note": "修改当前选中分区的分区类型代码",
+      "category": "分区",
+      "i18n": {
+        "zh": {
+          "short": "改类型"
+        },
+        "en": {
+          "action": "Change partition type",
+          "short": "Type",
+          "note": "Change selected partition type"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "返回上级/退出",
+      "note": "返回上一级菜单或退出 TestDisk",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Quit / Back",
+          "short": "Back",
+          "note": "Return to previous menu or quit"
         }
       }
     }
@@ -129,17 +261,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 testdisk 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from testdisk open-source docs.",
+    "sourceNote": "依据 CGSecurity TestDisk 官方手册（cgsecurity.org/wiki/TestDisk_Step_By_Step）核验 TUI 交互按键。",
+    "sourceNoteEn": "Verified against CGSecurity TestDisk official documentation for TUI partition and file recovery keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

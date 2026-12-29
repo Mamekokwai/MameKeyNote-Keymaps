@@ -5,26 +5,31 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#7c3aed",
+    "终端": "#0d9488",
+    "视图": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
     "检索": {
       "zh": "检索",
-      "en": "检索"
+      "en": "Search"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "终端": {
+      "zh": "终端",
+      "en": "Terminal"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
@@ -32,18 +37,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索条目或任务",
+      "code": "KeyR",
+      "action": "唤起/切过滤模式",
+      "note": "打开历史搜索；搜索中循环切换全局/主机/会话/目录过滤",
       "category": "检索",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "搜/过滤"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search items or tasks"
+          "action": "Search / Cycle filter",
+          "short": "Filter",
+          "note": "Open search or cycle filter mode"
         }
       }
     },
@@ -51,18 +56,238 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "code": "KeyS",
+      "action": "切换搜索模式",
+      "note": "在前缀、全文、模糊、守护搜索模式间循环",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "搜模式"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Cycle search mode",
+          "short": "Mode",
+          "note": "Cycle prefix/fulltext/fuzzy search mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一条历史",
+      "note": "将高亮光标移至上一条命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上条"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Up",
+          "note": "Move selection up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一条历史",
+      "note": "将高亮光标移至下一条命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下条"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Down",
+          "note": "Move selection down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上一条历史(Emacs)",
+      "note": "向上移动选中命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上条"
+        },
+        "en": {
+          "action": "Previous item (Ctrl-P)",
+          "short": "Prev",
+          "note": "Move selection up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下一条历史(Emacs)",
+      "note": "向下移动选中命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下条"
+        },
+        "en": {
+          "action": "Next item (Ctrl-N)",
+          "short": "Next",
+          "note": "Move selection down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "执行选中命令",
+      "note": "立即在终端执行当前选中的历史命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "执行"
+        },
+        "en": {
+          "action": "Execute command",
+          "short": "Run",
+          "note": "Run selected command immediately"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "填入命令行编辑",
+      "note": "将选中命令填入提示符而不立即执行",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "填入"
+        },
+        "en": {
+          "action": "Insert into prompt",
+          "short": "Insert",
+          "note": "Insert command without executing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "查看命令详情",
+      "note": "打开检视器查看耗时、退出码与执行目录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Inspect command",
+          "short": "Inspect",
+          "note": "Inspect command metadata and stats"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除历史条目",
+      "note": "在检视或搜索中删除选中历史记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete entry",
+          "short": "Delete",
+          "note": "Delete selected history entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "移至查询行首",
+      "note": "将搜索输入光标移至开头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Start of query",
+          "short": "Home",
+          "note": "Move cursor to start of query"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "移至查询行尾",
+      "note": "将搜索输入光标移至末尾",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "End of query",
+          "short": "End",
+          "note": "Move cursor to end of query"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "清空查询前段",
+      "note": "删除光标前的搜索关键词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清前段"
+        },
+        "en": {
+          "action": "Clear before cursor",
+          "short": "Clear",
+          "note": "Clear query text before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除前一词",
+      "note": "删除光标前的一个搜索词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete previous word",
+          "short": "Del Wd",
+          "note": "Delete word before cursor"
         }
       }
     },
@@ -71,34 +296,34 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
+      "action": "取消并退出",
+      "note": "中止搜索并返回终端提示符",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "退出"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Cancel / Exit",
+          "short": "Cancel",
+          "note": "Abort search and exit"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "action": "退出搜索界面",
+      "note": "关闭 Atuin TUI 并返回 Shell",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Exit search",
+          "short": "Exit",
+          "note": "Close Atuin TUI"
         }
       }
     }
@@ -129,17 +354,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 atuin 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from atuin open-source docs.",
+    "sourceNote": "依据 Atuin 官方文档（docs.atuin.sh）核验 TUI 历史搜索与过滤模式默认快捷键。",
+    "sourceNoteEn": "Verified against Atuin official documentation (docs.atuin.sh) for TUI history search and filter bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -5,43 +5,327 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "播放": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "剪辑": "#7c3aed",
+    "导航": "#0d9488",
+    "视图": "#059669",
+    "文件": "#d97706",
+    "编辑": "#dc2626"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
     },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换播放暂停",
+      "action": "播放/暂停",
+      "note": "切换时间线预览播放状态",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播/停"
         },
         "en": {
-          "action": "Play",
+          "action": "Play / Pause",
           "short": "Play",
-          "note": "Toggle playback"
+          "note": "Toggle timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切分片段",
+      "note": "在播放头位置切开选中片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "切分"
+        },
+        "en": {
+          "action": "Split clip",
+          "short": "Split",
+          "note": "Split clip at playhead position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除片段",
+      "note": "从时间线移除选中的片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete clip",
+          "short": "Delete",
+          "note": "Delete selected clip(s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组片段",
+      "note": "将选中的多个音视频片段编为一组",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group clips",
+          "short": "Group",
+          "note": "Group selected clips together"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "拆分已编组的片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup clips",
+          "short": "Ungroup",
+          "note": "Ungroup selected clips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "添加关键帧",
+      "note": "在当前播放头为选中片段插入关键帧",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "关键帧"
+        },
+        "en": {
+          "action": "Add keyframe",
+          "short": "Keyfrm",
+          "note": "Add keyframe at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放头后退 1 帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上帧"
+        },
+        "en": {
+          "action": "Previous frame",
+          "short": "Frm-",
+          "note": "Seek backward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放头前进 1 帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下帧"
+        },
+        "en": {
+          "action": "Next frame",
+          "short": "Frm+",
+          "note": "Seek forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退 1 秒",
+      "note": "播放头向后跳转 1 秒",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "退1秒"
+        },
+        "en": {
+          "action": "Seek back 1s",
+          "short": "-1s",
+          "note": "Seek backward one second"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "前进 1 秒",
+      "note": "播放头向前跳转 1 秒",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "进1秒"
+        },
+        "en": {
+          "action": "Seek forward 1s",
+          "short": "+1s",
+          "note": "Seek forward one second"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大时间线",
+      "note": "放大时间线刻度视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in timeline",
+          "short": "Zoom+",
+          "note": "Zoom in on the timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小时间线",
+      "note": "缩小时间线刻度视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out timeline",
+          "short": "Zoom-",
+          "note": "Zoom out on the timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适配全部视图",
+      "note": "自动缩放以显示整个时间线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适全"
+        },
+        "en": {
+          "action": "Zoom fit",
+          "short": "Fit",
+          "note": "Fit entire timeline in view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏模式",
+      "note": "切换窗口全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的 Pitivi 视频工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开本地 Pitivi 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing project"
         }
       }
     },
@@ -50,17 +334,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存剪辑工程",
+      "action": "保存工程",
+      "note": "保存当前工程更改",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save project"
+          "note": "Save current project"
         }
       }
     },
@@ -70,7 +354,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销时间线操作",
+      "note": "撤销上一步时间线操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +363,65 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo timeline edit"
+          "note": "Undo last action"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "重做"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit mode"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制片段",
+      "note": "复制时间线选中片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy clip",
+          "short": "Copy",
+          "note": "Copy selected clips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴片段",
+      "note": "在播放头处粘贴片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste clip",
+          "short": "Paste",
+          "note": "Paste clips at playhead"
         }
       }
     }
@@ -127,18 +452,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 pitivi 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from pitivi open-source docs.",
+    "sourceNote": "依据 GNOME Pitivi 官方用户手册快捷键章节核验整理，涵盖回放、切分、编组、缩放与渲染。",
+    "sourceNoteEn": "Verified against GNOME Pitivi official user manual shortcuts covering playback, splitting, grouping, zoom, and rendering.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

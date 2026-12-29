@@ -4,101 +4,325 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#2563eb",
+    "文件": "#7c3aed",
+    "检索": "#0d9488",
+    "视图": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
     "检索": {
       "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+      "en": "Search"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索条目或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "KeyJ",
+      "action": "向下滚动",
+      "note": "在文档视图或文件列表中向下移动",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "下移"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search items or tasks"
+          "action": "Move / scroll down",
+          "short": "Down",
+          "note": "Scroll or move down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上滚动",
+      "note": "在文档视图或文件列表中向上移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move / scroll up",
+          "short": "Up",
+          "note": "Scroll or move up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "向下半页",
+      "note": "阅读视图向下滚动半屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下半页"
+        },
+        "en": {
+          "action": "Half page down",
+          "short": "Half Dn",
+          "note": "Scroll half page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "向上半页",
+      "note": "阅读视图向上滚动半屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上半页"
+        },
+        "en": {
+          "action": "Half page up",
+          "short": "Half Up",
+          "note": "Scroll half page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "向下翻页",
+      "note": "向下滚动一整屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page down",
+          "short": "PgDn",
+          "note": "Scroll full page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "向上翻页",
+      "note": "向上滚动一整屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "PgUp",
+          "note": "Scroll full page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳至顶部",
+      "note": "跳转到文档开头或列表第一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "顶部"
+        },
+        "en": {
+          "action": "Go to top",
+          "short": "Top",
+          "note": "Jump to top of document"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
+      "code": "KeyG",
+      "action": "跳至底部",
+      "note": "跳转到文档末尾或列表最后一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "底部"
+        },
+        "en": {
+          "action": "Go to bottom",
+          "short": "Bottom",
+          "note": "Jump to bottom of document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开文档",
+      "note": "在列表中打开选中的 Markdown 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open document",
+          "short": "Open",
+          "note": "Open selected Markdown file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "过滤文件列表",
+      "note": "输入关键词筛选当前目录文档",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter files",
+          "short": "Filter",
+          "note": "Filter Markdown files by name"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "action": "重新加载",
+      "note": "刷新当前 Markdown 文件或列表",
+      "category": "视图",
       "i18n": {
         "zh": {
           "short": "刷新"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload document or list"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "KeyE",
+      "action": "外部编辑器打开",
+      "note": "调用 $EDITOR 编辑当前 Markdown 文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit in $EDITOR",
+          "short": "Edit",
+          "note": "Open file in external $EDITOR"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
+      "action": "复制内容",
+      "note": "复制当前文档内容到剪贴板",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Copy",
+          "action": "Copy content",
           "short": "Copy",
-          "note": "Copy selection"
+          "note": "Copy document content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换视图标签",
+      "note": "在本地文件与已收藏列表间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切标签"
+        },
+        "en": {
+          "action": "Switch tab",
+          "short": "Tab",
+          "note": "Switch between file tabs"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
+      "action": "返回列表",
+      "note": "从阅读视图返回文件列表或取消过滤",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Back / Cancel",
+          "short": "Back",
+          "note": "Return to list or clear filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "切换帮助栏",
+      "note": "展开或收起底部完整快捷键提示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "帮助"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Toggle help",
+          "short": "Help",
+          "note": "Toggle full help bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Glow 阅读器",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Glow"
         }
       }
     }
@@ -129,17 +353,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 glow-md 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from glow-md open-source docs.",
+    "sourceNote": "依据 Charmbracelet Glow 官方文档与内置 TUI 帮助菜单核验整理 Markdown 阅读器默认按键。",
+    "sourceNoteEn": "Verified against Charmbracelet Glow official docs and built-in TUI help bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

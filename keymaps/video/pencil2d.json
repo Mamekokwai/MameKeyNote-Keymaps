@@ -4,32 +4,47 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "绘图与帧": "#2563eb",
-    "文件操作": "#7c3aed"
+    "工具": "#2563eb",
+    "动画": "#7c3aed",
+    "视图": "#0d9488",
+    "文件": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
-    "绘图与帧": {
-      "zh": "绘图与帧",
-      "en": "Draw & Frames"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
-    "文件操作": {
-      "zh": "文件操作",
+    "动画": {
+      "zh": "动画",
+      "en": "Animation"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
       "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [],
-      "code": "KeyP",
+      "code": "KeyN",
       "action": "铅笔工具",
-      "note": "绘制手绘线条",
-      "category": "绘图与帧",
+      "note": "选择铅笔工具绘制草图线条",
+      "category": "工具",
       "i18n": {
         "zh": {
           "short": "铅笔"
         },
         "en": {
-          "action": "Pencil Tool",
+          "action": "Pencil tool",
           "short": "Pencil",
           "note": "Select Pencil tool"
         }
@@ -37,16 +52,50 @@
     },
     {
       "mods": [],
-      "code": "KeyE",
-      "action": "橡皮擦工具",
-      "note": "擦除当前帧内容",
-      "category": "绘图与帧",
+      "code": "KeyB",
+      "action": "画笔工具",
+      "note": "选择画笔工具进行上色与描线",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "橡皮擦"
+          "short": "画笔"
         },
         "en": {
-          "action": "Eraser Tool",
+          "action": "Brush tool",
+          "short": "Brush",
+          "note": "Select Brush tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "钢笔工具",
+      "note": "选择钢笔工具绘制平滑墨线",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "钢笔"
+        },
+        "en": {
+          "action": "Pen tool",
+          "short": "Pen",
+          "note": "Select Pen tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦工具",
+      "note": "擦除当前帧绘图内容",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮"
+        },
+        "en": {
+          "action": "Eraser tool",
           "short": "Eraser",
           "note": "Select Eraser tool"
         }
@@ -54,18 +103,357 @@
     },
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放 / 停止",
-      "note": "预览动画时间轴",
-      "category": "绘图与帧",
+      "code": "KeyK",
+      "action": "油漆桶工具",
+      "note": "填充封闭区域颜色",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "播放停止"
+          "short": "填充"
+        },
+        "en": {
+          "action": "Bucket fill tool",
+          "short": "Bucket",
+          "note": "Select Paint Bucket tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "移动工具",
+      "note": "移动当前选区或图层内容",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move tool",
+          "short": "Move",
+          "note": "Select Move tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "选区工具",
+      "note": "框选画布局部区域",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选区"
+        },
+        "en": {
+          "action": "Select tool",
+          "short": "Select",
+          "note": "Select rectangular selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "吸管工具",
+      "note": "从画布拾取颜色",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "吸管"
+        },
+        "en": {
+          "action": "Eyedropper tool",
+          "short": "Picker",
+          "note": "Select Eyedropper color picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "拖动画布平移视图",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand tool",
+          "short": "Hand",
+          "note": "Select Hand pan tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "折线工具",
+      "note": "绘制多段折线路径",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "折线"
+        },
+        "en": {
+          "action": "Polyline tool",
+          "short": "Line",
+          "note": "Select Polyline tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "涂抹工具",
+      "note": "涂抹柔化位图笔触边缘",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "涂抹"
+        },
+        "en": {
+          "action": "Smudge tool",
+          "short": "Smudge",
+          "note": "Select Smudge tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放/停止动画",
+      "note": "在时间线上预览或停止播放动画",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
         },
         "en": {
           "action": "Play / Stop",
-          "short": "Play/Pause",
-          "note": "Toggle playback"
+          "short": "Play",
+          "note": "Toggle animation playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "循环播放",
+      "note": "开启或关闭时间线循环预览",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle loop",
+          "short": "Loop",
+          "note": "Toggle looped playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "上一帧",
+      "note": "跳转到时间线上一帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "上帧"
+        },
+        "en": {
+          "action": "Previous frame",
+          "short": "Frm-",
+          "note": "Move to previous frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "下一帧",
+      "note": "跳转到时间线下一帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "下帧"
+        },
+        "en": {
+          "action": "Next frame",
+          "short": "Frm+",
+          "note": "Move to next frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "新增空白帧",
+      "note": "在当前图层插入新空白关键帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "新帧"
+        },
+        "en": {
+          "action": "Add frame",
+          "short": "New Frm",
+          "note": "Add a new blank keyframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "删除当前帧",
+      "note": "删除当前图层所在帧",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "删帧"
+        },
+        "en": {
+          "action": "Remove frame",
+          "short": "Del Frm",
+          "note": "Remove current keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "前帧洋葱皮",
+      "note": "开启或关闭上一帧洋葱皮透视",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "前洋葱"
+        },
+        "en": {
+          "action": "Onion skin prev",
+          "short": "Onion-",
+          "note": "Toggle previous frame onion skin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "后帧洋葱皮",
+      "note": "开启或关闭下一帧洋葱皮透视",
+      "category": "动画",
+      "i18n": {
+        "zh": {
+          "short": "后洋葱"
+        },
+        "en": {
+          "action": "Onion skin next",
+          "short": "Onion+",
+          "note": "Toggle next frame onion skin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "水平翻转视图",
+      "note": "水平镜像预览当前画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "水平翻"
+        },
+        "en": {
+          "action": "Flip horizontal",
+          "short": "Flip H",
+          "note": "Flip canvas view horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "垂直翻转视图",
+      "note": "垂直镜像预览当前画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻"
+        },
+        "en": {
+          "action": "Flip vertical",
+          "short": "Flip V",
+          "note": "Flip canvas view vertically"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "重置视图",
+      "note": "重置画布缩放、旋转与位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重视图"
+        },
+        "en": {
+          "action": "Reset view",
+          "short": "Reset",
+          "note": "Reset canvas zoom and rotation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的动画工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new animation project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开本地 .pclx 动画工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open a .pclx project file"
         }
       }
     },
@@ -75,16 +463,16 @@
       ],
       "code": "KeyS",
       "action": "保存工程",
-      "note": "保存 .pclx 工程",
-      "category": "文件操作",
+      "note": "保存当前动画工程",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save Project",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save project"
+          "note": "Save current project"
         }
       }
     },
@@ -94,8 +482,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步操作",
-      "category": "文件操作",
+      "note": "撤销上一步绘图或帧操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -103,7 +491,26 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
         }
       }
     }
@@ -142,18 +549,14 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyS",
-      "Ctrl::KeyZ"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Pencil2D 官方快捷键说明（https://www.pencil2d.org/）整理。",
-    "sourceNoteEn": "Compiled from official Pencil2D shortcuts guide (https://www.pencil2d.org/).",
+    "sourceNote": "依据 Pencil2D 官方用户手册默认快捷键表核验整理，涵盖绘图工具、洋葱皮、帧导航与画布视图。",
+    "sourceNoteEn": "Verified against Pencil2D official user manual default shortcuts covering drawing tools, onion skin, frames, and canvas.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

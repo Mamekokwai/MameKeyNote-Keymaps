@@ -4,44 +4,118 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "工具": "#7c3aed",
+    "面板": "#0d9488"
   },
   "categoryLabels": {
-    "播放": {
-      "zh": "播放",
-      "en": "播放"
-    },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
     }
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换播放暂停",
-      "category": "播放",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建混流标签",
+      "note": "打开新的 Multiplexer 混流工作页",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "新混流"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle playback"
+          "action": "New multiplex tab",
+          "short": "New Tab",
+          "note": "Create a new multiplexer tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "添加源文件",
+      "note": "向当前混流任务添加音视频或字幕源",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加源"
+        },
+        "en": {
+          "action": "Add source files",
+          "short": "Add Src",
+          "note": "Add source files to multiplex"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签",
+      "note": "关闭当前打开的混流或编辑标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close",
+          "note": "Close active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "开始混流",
+      "note": "立即执行当前标签页的封装输出",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "开始混流"
+        },
+        "en": {
+          "action": "Start multiplexing",
+          "short": "Mux Now",
+          "note": "Start multiplexing active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "加入任务队列",
+      "note": "将当前混流配置添加到批处理队列",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "加队列"
+        },
+        "en": {
+          "action": "Add to job queue",
+          "short": "Queue",
+          "note": "Add current job to queue"
         }
       }
     },
@@ -50,17 +124,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存剪辑工程",
+      "action": "保存配置",
+      "note": "保存当前混流参数为 .mtxcfg 文件",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "存配置"
         },
         "en": {
-          "action": "Save",
+          "action": "Save settings",
           "short": "Save",
-          "note": "Save project"
+          "note": "Save multiplexer settings"
         }
       }
     },
@@ -68,35 +142,168 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销时间线操作",
-      "category": "编辑",
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开 MKVToolNix GUI 设置对话框",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "设置"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo timeline edit"
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 MKVToolNix GUI",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit MKVToolNix GUI"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "混流器面板",
+      "note": "切换到 Multiplexer 主混流界面",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "混流器"
+        },
+        "en": {
+          "action": "Multiplexer tool",
+          "short": "Muxer",
+          "note": "Switch to Multiplexer tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "信息工具面板",
+      "note": "切换到 Info Tool 查看 Matroska 结构",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "Info tool",
+          "short": "Info",
+          "note": "Switch to Info tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "头部编辑器",
+      "note": "切换到 Header Editor 修改元数据",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "头部编"
+        },
+        "en": {
+          "action": "Header editor",
+          "short": "Header",
+          "note": "Switch to Header Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "章节编辑器",
+      "note": "切换到 Chapter Editor 编辑章节",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "章节编"
+        },
+        "en": {
+          "action": "Chapter editor",
+          "short": "Chapter",
+          "note": "Switch to Chapter Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "任务队列面板",
+      "note": "切换到 Job Queue 查看批处理进度",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "队列"
+        },
+        "en": {
+          "action": "Job queue",
+          "short": "Queue",
+          "note": "Switch to Job Queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "任务输出日志",
+      "note": "切换到 Job Output 查看混流日志",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "输出"
+        },
+        "en": {
+          "action": "Job output",
+          "short": "Output",
+          "note": "Switch to Job Output"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
+      "code": "F1",
+      "action": "帮助文档",
+      "note": "打开 MKVToolNix 帮助信息",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "帮助"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit mode"
+          "action": "Help",
+          "short": "Help",
+          "note": "Open help documentation"
         }
       }
     }
@@ -127,18 +334,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mkvtoolnix 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from mkvtoolnix open-source docs.",
+    "sourceNote": "依据 MKVToolNix GUI 官方 Qt 界面默认快捷键核验整理，涵盖混流控制与左侧工具面板切换。",
+    "sourceNoteEn": "Verified against MKVToolNix GUI official Qt menu shortcuts covering multiplexing and tool panel switching.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

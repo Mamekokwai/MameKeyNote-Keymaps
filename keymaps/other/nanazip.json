@@ -4,46 +4,190 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "编辑": "#2563eb",
+    "文件": "#7c3aed",
+    "视图": "#0d9488",
+    "导航": "#059669",
+    "排序": "#d97706",
+    "选区": "#dc2626"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "排序": {
+      "zh": "排序",
+      "en": "Sort"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "F2",
+      "action": "重命名",
+      "note": "重命名选中的文件或文件夹",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "重命名"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查看文件",
+      "note": "使用关联查看器查看选中文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查看"
+        },
+        "en": {
+          "action": "View file",
+          "short": "View",
+          "note": "Open file in viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "编辑文件",
+      "note": "使用关联编辑器编辑选中文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit file",
+          "short": "Edit",
+          "note": "Open file in editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "复制到对侧",
+      "note": "复制选中文件到另一面板或指定路径",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy to",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "移动到对侧",
+      "note": "移动选中文件到另一面板或指定路径",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move to",
+          "short": "Move",
+          "note": "Move selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "新建文件夹",
+      "note": "在当前目录创建新文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "建目录"
+        },
+        "en": {
+          "action": "Create folder",
+          "short": "MkDir",
+          "note": "Create a new folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "删除",
+      "note": "删除选中的文件或目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换双栏视图",
+      "note": "在单面板与双面板模式间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "双栏"
+        },
+        "en": {
+          "action": "Toggle 2 panels",
+          "short": "2 Panels",
+          "note": "Switch between 1 and 2 panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换活动面板",
+      "note": "在双栏模式下切换左右焦点面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切栏"
+        },
+        "en": {
+          "action": "Switch panel",
+          "short": "Switch",
+          "note": "Switch between left and right panels"
         }
       }
     },
@@ -52,9 +196,9 @@
         "Ctrl"
       ],
       "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "action": "刷新面板",
+      "note": "重新加载当前目录或归档列表",
+      "category": "视图",
       "i18n": {
         "zh": {
           "short": "刷新"
@@ -62,7 +206,214 @@
         "en": {
           "action": "Refresh",
           "short": "Refresh",
-          "note": "Resync state"
+          "note": "Refresh active panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "大图标视图",
+      "note": "切换为大图标模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "大图标"
+        },
+        "en": {
+          "action": "Large icons",
+          "short": "Lg Icons",
+          "note": "Switch to large icons view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "小图标视图",
+      "note": "切换为小图标模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "小图标"
+        },
+        "en": {
+          "action": "Small icons",
+          "short": "Sm Icons",
+          "note": "Switch to small icons view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "列表视图",
+      "note": "切换为列表模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "列表"
+        },
+        "en": {
+          "action": "List view",
+          "short": "List",
+          "note": "Switch to list view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "详细信息视图",
+      "note": "切换为详细信息模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Details view",
+          "short": "Details",
+          "note": "Switch to details view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "按名称排序",
+      "note": "按文件名对当前列表排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按名排"
+        },
+        "en": {
+          "action": "Sort by name",
+          "short": "By Name",
+          "note": "Sort entries by name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "按类型排序",
+      "note": "按扩展名/类型排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按类排"
+        },
+        "en": {
+          "action": "Sort by type",
+          "short": "By Type",
+          "note": "Sort entries by type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "按时间排序",
+      "note": "按修改时间排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按时间"
+        },
+        "en": {
+          "action": "Sort by date",
+          "short": "By Date",
+          "note": "Sort entries by date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F6",
+      "action": "按大小排序",
+      "note": "按文件大小排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按大小"
+        },
+        "en": {
+          "action": "Sort by size",
+          "short": "By Size",
+          "note": "Sort entries by size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "属性",
+      "note": "显示选中文件或压缩包属性",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Show item properties"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "返回上级",
+      "note": "转到上一级目录或退出压缩包",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent folder",
+          "short": "Up",
+          "note": "Go to parent directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前面板所有条目",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items"
         }
       }
     },
@@ -72,7 +423,7 @@
       ],
       "code": "KeyC",
       "action": "复制",
-      "note": "复制选中内容",
+      "note": "复制选中文件到剪贴板",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +432,26 @@
         "en": {
           "action": "Copy",
           "short": "Copy",
-          "note": "Copy selection"
+          "note": "Copy to clipboard"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴文件",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "粘贴"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
         }
       }
     }
@@ -129,17 +482,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nanazip 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nanazip open-source docs.",
+    "sourceNote": "依据 NanaZip（基于 7-Zip File Manager 开源分支）官方文件管理器默认快捷键核验整理。",
+    "sourceNoteEn": "Verified against NanaZip (7-Zip File Manager fork) official file manager default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

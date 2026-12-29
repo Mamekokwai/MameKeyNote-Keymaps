@@ -4,27 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "工具": "#0d9488",
+    "视图": "#059669",
+    "检索": "#d97706",
+    "选区": "#dc2626"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
     }
   },
   "bindings": [
@@ -32,18 +42,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
+      "code": "KeyN",
+      "action": "新建归档",
+      "note": "创建新的压缩包文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "新建"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
+          "action": "New archive",
+          "short": "New",
+          "note": "Create a new archive"
         }
       }
     },
@@ -51,18 +61,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "code": "KeyO",
+      "action": "打开归档",
+      "note": "打开现有压缩归档",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "打开"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Open archive",
+          "short": "Open",
+          "note": "Open an archive file"
         }
       }
     },
@@ -70,35 +80,219 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
+      "code": "KeyW",
+      "action": "关闭归档",
+      "note": "关闭当前压缩包标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close archive",
+          "short": "Close",
+          "note": "Close current archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Xarchiver",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Xarchiver"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "添加文件",
+      "note": "向当前归档添加文件或文件夹",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "加文件"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Add files",
+          "short": "Add",
+          "note": "Add files to archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "解压文件",
+      "note": "打开解压对话框释放文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "解压"
+        },
+        "en": {
+          "action": "Extract files",
+          "short": "Extract",
+          "note": "Extract files from archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "测试归档",
+      "note": "校验压缩包完整性",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "测试"
+        },
+        "en": {
+          "action": "Test archive",
+          "short": "Test",
+          "note": "Test archive integrity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "归档属性",
+      "note": "显示压缩包详细属性与压缩率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Show archive properties"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找文件",
+      "note": "在归档内搜索文件名",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find files in archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中所有归档条目",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all entries"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除条目",
+      "note": "从归档中删除选中文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected entries"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名",
+      "note": "重命名归档内选中条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected entry"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "action": "停止操作",
+      "note": "取消当前正在进行的压缩或解压",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "停止"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Stop",
+          "short": "Stop",
+          "note": "Cancel active operation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开 Xarchiver 帮助文档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open documentation"
         }
       }
     }
@@ -129,17 +323,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 xarchiver 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from xarchiver open-source docs.",
+    "sourceNote": "依据 Xarchiver 官方手册默认菜单快捷键核验整理。",
+    "sourceNoteEn": "Verified against Xarchiver official manual default menu shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

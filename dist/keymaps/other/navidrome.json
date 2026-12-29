@@ -4,101 +4,219 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "播放": "#2563eb",
+    "音频": "#7c3aed",
+    "工具": "#0d9488",
+    "视图": "#059669",
+    "检索": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "切换当前曲目播放或暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play",
+          "note": "Toggle current track playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一曲",
+      "note": "跳转到播放队列中的下一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一曲"
+        },
+        "en": {
+          "action": "Next track",
+          "short": "Next",
+          "note": "Skip to next track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一曲",
+      "note": "返回上一首曲目或从头重播",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一曲"
+        },
+        "en": {
+          "action": "Previous track",
+          "short": "Prev",
+          "note": "Go to previous track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高播放器音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol+",
+          "note": "Increase player volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低播放器音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol-",
+          "note": "Decrease player volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "静音或恢复音频输出",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute / Unmute",
+          "short": "Mute",
+          "note": "Toggle audio mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "随机播放",
+      "note": "开启或关闭随机播放模式",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "随机"
+        },
+        "en": {
+          "action": "Toggle shuffle",
+          "short": "Shuffle",
+          "note": "Toggle shuffle mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "循环模式",
+      "note": "在列表循环、单曲循环与顺序播放间切换",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Cycle repeat mode",
+          "short": "Repeat",
+          "note": "Cycle repeat playback mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "喜欢/取消喜欢",
+      "note": "为当前播放曲目标记红心收藏",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "收藏"
+        },
+        "en": {
+          "action": "Toggle star/love",
+          "short": "Love",
+          "note": "Star or unstar current track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "切换播放队列",
+      "note": "打开或关闭右侧播放队列抽屉",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "队列"
+        },
+        "en": {
+          "action": "Toggle play queue",
+          "short": "Queue",
+          "note": "Open or close play queue"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索曲库",
+      "note": "聚焦顶部曲库搜索输入框",
       "category": "检索",
       "i18n": {
         "zh": {
           "short": "搜索"
         },
         "en": {
-          "action": "Search",
+          "action": "Focus search",
           "short": "Search",
-          "note": "Search library, items, or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy to clipboard"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "关闭"
-        },
-        "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "note": "Focus music library search"
         }
       }
     }
@@ -129,17 +247,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Navidrome 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Navidrome docs.",
+    "sourceNote": "依据 Navidrome 官方 Web UI 播放器（react-jinke-music-player）默认快捷键核验整理。",
+    "sourceNoteEn": "Verified against Navidrome Web UI built-in player default keyboard shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -5,43 +5,395 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "播放": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#7c3aed",
+    "剪辑": "#0d9488",
+    "工具": "#059669",
+    "文件": "#d97706",
+    "编辑": "#dc2626"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
-    },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+      "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换播放暂停",
+      "action": "播放/暂停",
+      "note": "切换时间线或监视器播放",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播/停"
         },
         "en": {
-          "action": "Play",
+          "action": "Play / Pause",
           "short": "Play",
           "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放",
+      "note": "反向穿梭播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Shuttle left",
+          "short": "Rev",
+          "note": "Shuttle playback backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "停止",
+      "note": "停止穿梭播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Shuttle stop",
+          "short": "Stop",
+          "note": "Stop shuttle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正放",
+      "note": "正向穿梭播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "正放"
+        },
+        "en": {
+          "action": "Shuttle right",
+          "short": "Fwd",
+          "note": "Shuttle playback forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放头后退一帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上帧"
+        },
+        "en": {
+          "action": "Previous frame",
+          "short": "Frm-",
+          "note": "Step back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放头前进一帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下帧"
+        },
+        "en": {
+          "action": "Next frame",
+          "short": "Frm+",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至入点/开头",
+      "note": "跳转至时间线起点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开头"
+        },
+        "en": {
+          "action": "Go to start",
+          "short": "Start",
+          "note": "Jump to timeline start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至出点/末尾",
+      "note": "跳转至时间线末尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末尾"
+        },
+        "en": {
+          "action": "Go to end",
+          "short": "End",
+          "note": "Jump to timeline end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标入点",
+      "note": "在当前帧设置入点",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "入点"
+        },
+        "en": {
+          "action": "Set In point",
+          "short": "In",
+          "note": "Mark In point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标出点",
+      "note": "在当前帧设置出点",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Set Out point",
+          "short": "Out",
+          "note": "Mark Out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "指针选择工具",
+      "note": "切换到默认指针工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "指针"
+        },
+        "en": {
+          "action": "Pointer tool",
+          "short": "Pointer",
+          "note": "Select Pointer tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "范围编辑工具",
+      "note": "切换到 Edit 区域选择工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "范围具"
+        },
+        "en": {
+          "action": "Edit tool",
+          "short": "Edit",
+          "note": "Select Edit range tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "波纹修剪工具",
+      "note": "切换到 Ripple 波纹工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "波纹具"
+        },
+        "en": {
+          "action": "Ripple tool",
+          "short": "Ripple",
+          "note": "Select Ripple trim tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "剃刀工具",
+      "note": "切换到 Razor 切割工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "剃刀"
+        },
+        "en": {
+          "action": "Razor tool",
+          "short": "Razor",
+          "note": "Select Razor cut tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "滑移工具",
+      "note": "切换到 Slip 内容滑移工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "滑移具"
+        },
+        "en": {
+          "action": "Slip tool",
+          "short": "Slip",
+          "note": "Select Slip tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "滑动工具",
+      "note": "切换到 Slide 位置滑动工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "滑动具"
+        },
+        "en": {
+          "action": "Slide tool",
+          "short": "Slide",
+          "note": "Select Slide tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "平移时间线或监视器画面",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand tool",
+          "short": "Hand",
+          "note": "Select Hand pan tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "切换画布或时间线缩放工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "缩放具"
+        },
+        "en": {
+          "action": "Zoom tool",
+          "short": "Zoom",
+          "note": "Select Zoom tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "开启/关闭吸附",
+      "note": "切换时间线片段磁吸对齐",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Toggle snapping",
+          "short": "Snap",
+          "note": "Toggle timeline snapping"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "在播放头切开",
+      "note": "直接切分播放头所在轨道片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "切开"
+        },
+        "en": {
+          "action": "Split at playhead",
+          "short": "Split",
+          "note": "Split clips at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除片段",
+      "note": "移除选中的时间线片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete clip",
+          "short": "Delete",
+          "note": "Delete selected clip"
         }
       }
     },
@@ -50,17 +402,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存剪辑工程",
+      "action": "保存工程",
+      "note": "保存当前 Olive 工程",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save project"
+          "note": "Save current project"
         }
       }
     },
@@ -70,7 +422,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销时间线操作",
+      "note": "撤销上一步编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +431,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo timeline edit"
+          "note": "Undo last action"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "重做"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit mode"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
         }
       }
     }
@@ -127,18 +482,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 olive-editor-oss 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from olive-editor-oss open-source docs.",
+    "sourceNote": "依据 Olive Video Editor 官方默认键盘布局核验整理，涵盖 JKL 穿梭、剪辑工具栏与时间线控制。",
+    "sourceNoteEn": "Verified against Olive Video Editor official default keymap covering JKL shuttle, edit tools, and timeline control.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

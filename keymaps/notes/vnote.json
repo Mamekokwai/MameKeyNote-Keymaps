@@ -34,7 +34,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存笔记页面",
+      "note": "保存当前笔记",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -43,7 +43,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save note page"
+          "note": "Save current note"
         }
       }
     },
@@ -53,16 +53,16 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索笔记内容",
+      "note": "查找并替换当前笔记内容",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find and Replace",
           "short": "Find",
-          "note": "Search notes"
+          "note": "Find and replace in current note"
         }
       }
     },
@@ -72,7 +72,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销文本编辑",
+      "note": "编辑器撤销文本编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +81,750 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo edit in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 VNote",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit VNote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建笔记",
+      "note": "在当前文件夹新建笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新笔记"
+        },
+        "en": {
+          "action": "New Note",
+          "short": "NewNote",
+          "note": "Create a note in current folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "快速笔记",
+      "note": "全局热键创建快速笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "速记"
+        },
+        "en": {
+          "action": "New Quick Note",
+          "short": "QuickNote",
+          "note": "Create a quick note globally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "新建文件夹",
+      "note": "在当前笔记本新建文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新文件夹"
+        },
+        "en": {
+          "action": "New Folder",
+          "short": "NewFolder",
+          "note": "Create a new folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "恢复标签",
+      "note": "重新打开上次关闭的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Open Last Closed File",
+          "short": "Reopen",
+          "note": "Open last closed file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "全局搜索",
+      "note": "打开搜索功能",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Open global search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "快速访问",
+      "note": "打开快速访问",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "快访"
+        },
+        "en": {
+          "action": "Quick Access",
+          "short": "QuickAccess",
+          "note": "Open quick access"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "跳转到下一个查找匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "FindNext",
+          "note": "Find next occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一个",
+      "note": "跳转到上一个查找匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "FindPrev",
+          "note": "Find previous occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "在编辑与阅读位置历史中后退",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate Back",
+          "short": "Back",
+          "note": "Navigate back in location history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "在编辑与阅读位置历史中前进",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate Forward",
+          "short": "Forward",
+          "note": "Navigate forward in location history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "纯文本粘贴",
+      "note": "以纯文本形式粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯粘"
+        },
+        "en": {
+          "action": "Paste as Plain Text",
+          "short": "PastePlain",
+          "note": "Alternative paste"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换编辑阅读",
+      "note": "编辑当前笔记或保存更改并退出编辑模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编读"
+        },
+        "en": {
+          "action": "Edit or Read",
+          "short": "EditRead",
+          "note": "Toggle edit and read mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "一级标题",
+      "note": "输入一级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题1"
+        },
+        "en": {
+          "action": "Heading 1",
+          "short": "Heading1",
+          "note": "Type heading 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "二级标题",
+      "note": "输入二级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题2"
+        },
+        "en": {
+          "action": "Heading 2",
+          "short": "Heading2",
+          "note": "Type heading 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "三级标题",
+      "note": "输入三级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题3"
+        },
+        "en": {
+          "action": "Heading 3",
+          "short": "Heading3",
+          "note": "Type heading 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "四级标题",
+      "note": "输入四级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题4"
+        },
+        "en": {
+          "action": "Heading 4",
+          "short": "Heading4",
+          "note": "Type heading 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "五级标题",
+      "note": "输入五级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题5"
+        },
+        "en": {
+          "action": "Heading 5",
+          "short": "Heading5",
+          "note": "Type heading 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "六级标题",
+      "note": "输入六级标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标题6"
+        },
+        "en": {
+          "action": "Heading 6",
+          "short": "Heading6",
+          "note": "Type heading 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "取消标题",
+      "note": "移除当前行标题标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "正文"
+        },
+        "en": {
+          "action": "No Heading",
+          "short": "NoHeading",
+          "note": "Type heading none"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "输入粗体标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Type bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "输入斜体标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Type italic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "输入下划线标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Type underline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "待办列表",
+      "note": "插入未完成任务列表项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待办"
+        },
+        "en": {
+          "action": "Todo List",
+          "short": "TodoList",
+          "note": "Insert todo list item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "已完待办",
+      "note": "插入已完成任务列表项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "已办"
+        },
+        "en": {
+          "action": "Checked Todo",
+          "short": "CheckedTodo",
+          "note": "Insert checked todo item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "行内代码",
+      "note": "输入行内代码标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行内码"
+        },
+        "en": {
+          "action": "Inline Code",
+          "short": "InlineCode",
+          "note": "Type inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Quote",
+      "action": "代码块",
+      "note": "输入代码块标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Code Block",
+          "short": "CodeBlock",
+          "note": "Type code block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "行内公式",
+      "note": "输入行内数学公式标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行内式"
+        },
+        "en": {
+          "action": "Inline Math",
+          "short": "InlineMath",
+          "note": "Type inline math"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "插入链接",
+      "note": "输入链接标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "链接"
+        },
+        "en": {
+          "action": "Link",
+          "short": "Link",
+          "note": "Type link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "插入表格",
+      "note": "插入 Markdown 表格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "表格"
+        },
+        "en": {
+          "action": "Table",
+          "short": "Table",
+          "note": "Insert table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "文字颜色",
+      "note": "打开文字颜色面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "字色"
+        },
+        "en": {
+          "action": "Text Color",
+          "short": "TextColor",
+          "note": "Open text color palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "背景颜色",
+      "note": "打开背景色面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "底色"
+        },
+        "en": {
+          "action": "Background Color",
+          "short": "BackColor",
+          "note": "Open background color palette"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏",
+      "note": "切换主窗口全屏",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "全屏"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Full Screen",
+          "short": "FullScreen",
+          "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "窗口置顶",
+      "note": "将分离窗口固定在其他窗口之上",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "置顶"
+        },
+        "en": {
+          "action": "Stay on Top",
+          "short": "StayOnTop",
+          "note": "Keep detached window on top"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "演示模式",
+      "note": "演示当前笔记视图，按 Esc 退出",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "演示"
+        },
+        "en": {
+          "action": "Presentation Mode",
+          "short": "Present",
+          "note": "Present current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "设置",
+      "note": "打开设置对话框",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Open settings"
         }
       }
     }
@@ -136,11 +862,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 vnote 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from vnote open-source docs.",
+    "sourceNote": "核验来源：https://github.com/vnotex/vnote/blob/master/src/core/coreconfig.cpp 与 editorconfig.cpp 的 defaultShortcuts()，及 https://docs.vnote.fun/zh/customization/keyboard-shortcuts。剔除模板项 Escape 关闭；Ctrl+Z 为编辑器原生撤销（保留 macEquivalents）。",
+    "sourceNoteEn": "Verified against defaultShortcuts() in vnotex/vnote src/core/coreconfig.cpp and editorconfig.cpp, plus docs.vnote.fun/zh/customization/keyboard-shortcuts. Removed template Escape close; Ctrl+Z kept as native editor undo.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

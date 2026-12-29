@@ -29,76 +29,547 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "mods": [],
+      "code": "KeyW",
+      "action": "打开索引",
+      "note": "<leader>ww [GLOBAL]：打开 wiki 索引首页；<leader>w<leader>w [GLOBAL]：打开当日日志",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "打开索引"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Open Index",
+          "short": "Open Index",
+          "note": "<leader>ww [GLOBAL]: open wiki index; <leader>w<leader>w [GLOBAL]: open journal"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyN",
+      "action": "打开笔记",
+      "note": "<leader>wn [GLOBAL]：打开指定 wiki 页面（WikiOpen）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开笔记"
+        },
+        "en": {
+          "action": "Open Note",
+          "short": "Open Note",
+          "note": "<leader>wn [GLOBAL]: open a wiki page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "重载",
+      "note": "<leader>wx [GLOBAL]：重载 wiki 缓存与配置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload",
+          "short": "Reload",
+          "note": "<leader>wx [GLOBAL]: reload wiki"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除页面",
+      "note": "<leader>wd：删除当前页面",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除页面"
+        },
+        "en": {
+          "action": "Delete Page",
+          "short": "Delete Page",
+          "note": "<leader>wd: delete current page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "归档页面",
+      "note": "<leader>wq：重新归档当前页面（WikiPageRefile）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Refile",
+          "short": "Refile",
+          "note": "<leader>wq: refile current page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重命名页面",
+      "note": "<leader>wr：重命名当前页并更新入链；<leader>wlr：移除链接；<leader>wsr：重载标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "<leader>wr: rename current page and update links"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名小节",
+      "note": "<f2>：重命名当前章节标题（wiki-page-rename-section）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名小节"
+        },
+        "en": {
+          "action": "Rename Section",
+          "short": "Rename Section",
+          "note": "<f2>: rename current section heading"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "导出页面",
+      "note": "<leader>wp：导出当前页面（:WikiExport，默认 pandoc PDF）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "<leader>wp: export current page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "跟随链接",
+      "note": "<cr>：跟随光标下链接或由光标文本创建链接；<c-w><cr>：分屏跟随；<c-w><tab>：垂直分屏跟随；视觉模式 <cr>：把选区转为链接",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跟随链接"
+        },
+        "en": {
+          "action": "Follow Link",
+          "short": "Follow Link",
+          "note": "<cr>: follow or create link; <c-w><cr>: split follow; <c-w><tab>: vsplit follow"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "返回",
+      "note": "<bs>：跟随链接后返回上一位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Go Back",
+          "note": "<bs>: return to previous location after following a link"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一链接",
+      "note": "<tab>：移动到下一个链接",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一链接"
+        },
+        "en": {
+          "action": "Next Link",
+          "short": "Next Link",
+          "note": "<tab>: move to next link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一链接",
+      "note": "<s-tab>：移动到上一个链接",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一链接"
+        },
+        "en": {
+          "action": "Prev Link",
+          "short": "Prev Link",
+          "note": "<s-tab>: move to previous link"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "标签页跟随",
+      "note": "<c-w>u：在新标签页跟随链接；<leader>wu [JOURNAL]：跳转至周记；au/iu：链接 URL 文本对象",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签页"
+        },
+        "en": {
+          "action": "Open Tab",
+          "short": "Open Tab",
+          "note": "<c-w>u: follow link in new tab; <leader>wu: journal to week"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上篇日志",
+      "note": "<c-p> [JOURNAL]：上一篇日志",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上篇日志"
+        },
+        "en": {
+          "action": "Prev Journal",
+          "short": "Prev Journal",
+          "note": "<c-p> [JOURNAL]: previous journal entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下篇日志",
+      "note": "<c-n> [JOURNAL]：下一篇日志；<leader><c-n> [JOURNAL]：复制当日日志到次日",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下篇日志"
+        },
+        "en": {
+          "action": "Next Journal",
+          "short": "Next Journal",
+          "note": "<c-n> [JOURNAL]: next journal; <leader><c-n>: copy to next day"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "跳转月记",
+      "note": "<leader>wm [JOURNAL]：跳转至月记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "月记"
+        },
+        "en": {
+          "action": "Monthly",
+          "short": "Monthly",
+          "note": "<leader>wm [JOURNAL]: go to monthly journal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "查找反链",
+      "note": "<leader>wgb：查找当前页的反向链接",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查反链"
+        },
+        "en": {
+          "action": "Backlinks",
+          "short": "Backlinks",
+          "note": "<leader>wgb: find backlinks to current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "相关页面",
+      "note": "<leader>wgr：显示与当前页相关的页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "相关页"
+        },
+        "en": {
+          "action": "Related",
+          "short": "Related",
+          "note": "<leader>wgr: show related pages"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "入链图",
+      "note": "<leader>wgi：显示入链；<leader>wli：切换入链显示",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "入链图"
+        },
+        "en": {
+          "action": "Links In",
+          "short": "Links In",
+          "note": "<leader>wgi: show incoming links; <leader>wli: toggle incoming links"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "出链图",
+      "note": "<leader>wgo：显示出链",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "出链图"
+        },
+        "en": {
+          "action": "Links Out",
+          "short": "Links Out",
+          "note": "<leader>wgo: show outgoing links"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加链接",
+      "note": "<leader>wa：从选区/操作符文本添加链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加链接"
+        },
+        "en": {
+          "action": "Add Link",
+          "short": "Add Link",
+          "note": "<leader>wa: add link from text or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "插入链接",
+      "note": "<c-q>：插入模式下添加链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入链接"
+        },
+        "en": {
+          "action": "Insert Link",
+          "short": "Insert Link",
+          "note": "<c-q>: add link in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "转换链接",
+      "note": "<leader>wf：转换当前链接类型",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转换链接"
+        },
+        "en": {
+          "action": "Transform",
+          "short": "Transform",
+          "note": "<leader>wf: transform current link"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "链接操作",
+      "note": "<leader>wll：显示链接信息；<leader>wlh：提取标题作链接文本；<leader>wsl：列出标签；gl：链接转换操作符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "链接操作"
+        },
+        "en": {
+          "action": "Link Info",
+          "short": "Link Info",
+          "note": "<leader>wll: show link; <leader>wlh: extract header; <leader>wsl: list tags; gl: transform operator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "悬停反链",
+      "note": "<leader>wlI：悬停显示入链",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "悬停反链"
+        },
+        "en": {
+          "action": "Hover Links",
+          "short": "Hover Links",
+          "note": "<leader>wlI: hover incoming links"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "搜索标签",
+      "note": "<leader>wss：搜索标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "搜标签"
+        },
+        "en": {
+          "action": "Find Tag",
+          "short": "Find Tag",
+          "note": "<leader>wss: search tags"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "生成目录",
+      "note": "<leader>wt：生成目录；at/it：链接文本文本对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "生成目录"
+        },
+        "en": {
+          "action": "Gen TOC",
+          "short": "Gen TOC",
+          "note": "<leader>wt: generate table of contents; at/it: link text objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "局部目录",
+      "note": "<leader>wT：仅生成局部目录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "局部目录"
+        },
+        "en": {
+          "action": "Local TOC",
+          "short": "Local TOC",
+          "note": "<leader>wT: generate local table of contents"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "检查链接",
+      "note": "<leader>wgc：检查当前页失效链接",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "检查链接"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Check Links",
+          "short": "Check Links",
+          "note": "<leader>wgc: check links in current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "全局检查",
+      "note": "<leader>wgC：检查全库失效链接",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全库检查"
+        },
+        "en": {
+          "action": "Check All",
+          "short": "Check All",
+          "note": "<leader>wgC: check links globally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "检查孤立页",
+      "note": "<leader>wgO：检查孤立页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "孤立页"
+        },
+        "en": {
+          "action": "Orphans",
+          "short": "Orphans",
+          "note": "<leader>wgO: check orphan pages"
         }
       }
     }
@@ -129,18 +600,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 wiki-vim 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from wiki-vim open-source docs.",
+    "sourceNote": "核验官方源码 plugin/wiki.vim、autoload/wiki/buffer.vim 与文档 doc/wiki.txt（wiki-mappings-default）：默认 <leader>w 前缀的索引/打开/重命名/链接/目录/标签/日志/图谱等键位，及 <cr>/<tab>/<s-tab>/<bs>/<c-q>/<c-p>/<c-n>/<f2>；模板 Ctrl+S/F/Z/Esc 非默认已剔除。https://github.com/lervag/wiki.vim",
+    "sourceNoteEn": "Verified against official plugin/wiki.vim, autoload/wiki/buffer.vim and doc/wiki.txt (wiki-mappings-default): <leader>w defaults plus <cr>/<tab>/<s-tab>/<bs>/<c-q>/<c-p>/<c-n>/<f2>; template Ctrl+S/F/Z/Esc removed. https://github.com/lervag/wiki.vim",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

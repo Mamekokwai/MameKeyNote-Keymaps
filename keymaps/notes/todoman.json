@@ -34,7 +34,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存笔记页面",
+      "note": "保存待办并退出交互编辑",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -43,7 +43,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save note page"
+          "note": "Save todo and exit editor"
         }
       }
     },
@@ -51,54 +51,219 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "code": "KeyC",
+      "action": "取消",
+      "note": "取消交互编辑（Ctrl-C）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "取消"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel interactive editing"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "F1",
+      "action": "帮助",
+      "note": "显示或隐藏快捷键帮助",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "帮助"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Toggle help",
+          "short": "Help",
+          "note": "Toggle keyboard help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除词",
+      "note": "删除光标前的单词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删词"
+        },
+        "en": {
+          "action": "Delete word",
+          "short": "Del word",
+          "note": "Delete word before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "删至行首",
+      "note": "删除光标至行首的内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行首"
+        },
+        "en": {
+          "action": "Delete until beginning of line",
+          "short": "Del start",
+          "note": "Delete to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删至行尾",
+      "note": "删除光标至行尾的内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete until end of line",
+          "short": "Del end",
+          "note": "Delete to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "行首",
+      "note": "移动光标至行首",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Go to beginning of line",
+          "short": "Line start",
+          "note": "Move cursor to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行尾",
+      "note": "移动光标至行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Go to end of line",
+          "short": "Line end",
+          "note": "Move cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除字符",
+      "note": "删除光标处向前的字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删字符"
+        },
+        "en": {
+          "action": "Delete forward letter",
+          "short": "Del char",
+          "note": "Delete forward character"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "外部编辑",
+      "note": "在 $EDITOR 中编辑当前字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Edit in $EDITOR",
+          "short": "Ext editor",
+          "note": "Edit field in $EDITOR"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "降低优先级",
+      "note": "优先级选择器：降低优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降优先"
+        },
+        "en": {
+          "action": "Lower priority",
+          "short": "Lower prio",
+          "note": "Lower priority in selector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "提高优先级",
+      "note": "优先级选择器：提高优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升优先"
+        },
+        "en": {
+          "action": "Higher priority",
+          "short": "Higher prio",
+          "note": "Raise priority in selector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认优先级",
+      "note": "优先级选择器：按 Enter 提高优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升优先"
+        },
+        "en": {
+          "action": "Raise priority",
+          "short": "Raise prio",
+          "note": "Enter raises priority in selector"
         }
       }
     }
@@ -130,17 +295,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 todoman 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from todoman open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/pimutils/todoman/blob/main/todoman/interactive.py 与 widgets.py：全局 F1/Ctrl-C/Ctrl-S，文本框 Ctrl-W/U/K/A/E/D/O，优先级 Left/Right/Enter；剔除 Ctrl-F/Ctrl-Z/Esc 模板项。",
+    "sourceNoteEn": "Verified from official source https://github.com/pimutils/todoman/blob/main/todoman/interactive.py and widgets.py: global F1/Ctrl-C/Ctrl-S, textfield Ctrl-W/U/K/A/E/D/O, priority Left/Right/Enter; removed template Ctrl-F/Ctrl-Z/Esc.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

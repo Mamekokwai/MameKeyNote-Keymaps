@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建电路板文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "Create new board"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开电路板文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open board file"
         }
       }
     },
@@ -48,7 +67,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存电路板文件",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +76,526 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save board"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将电路板另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save board as new file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "同步原理图",
+      "note": "从原理图更新 PCB",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "同步"
+        },
+        "en": {
+          "action": "Update PCB from Schematic",
+          "short": "Sync Schematic",
+          "note": "Update PCB from schematic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "打开偏好设置对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "原位复制选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "属性",
+      "note": "编辑选中对象属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Properties",
+          "note": "Edit item properties"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加封装",
+      "note": "放置新封装",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "封装"
+        },
+        "en": {
+          "action": "Add Footprint",
+          "short": "Add Footprint",
+          "note": "Add a footprint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "拖动",
+      "note": "以 45 度模式拖动并保持连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拖动"
+        },
+        "en": {
+          "action": "Drag 45°",
+          "short": "Drag",
+          "note": "Drag in 45-degree mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "任意角拖动",
+      "note": "以任意角度拖动走线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自由拖"
+        },
+        "en": {
+          "action": "Drag Free Angle",
+          "short": "Free Drag",
+          "note": "Drag at free angle"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "翻转",
+      "note": "将封装切换至电路板另一面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "翻转"
+        },
+        "en": {
+          "action": "Change Side / Flip",
+          "short": "Flip",
+          "note": "Flip footprint to other side"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "逆时针旋转",
+      "note": "逆时针旋转选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "逆转"
+        },
+        "en": {
+          "action": "Rotate Counterclockwise",
+          "short": "Rotate CCW",
+          "note": "Rotate counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "顺时针旋转",
+      "note": "顺时针旋转选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "顺转"
+        },
+        "en": {
+          "action": "Rotate Clockwise",
+          "short": "Rotate CW",
+          "note": "Rotate clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "布线",
+      "note": "开始单根走线布线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "布线"
+        },
+        "en": {
+          "action": "Route Single Track",
+          "short": "Route Track",
+          "note": "Route a single track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "放置过孔",
+      "note": "放置通孔过孔并切换层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "过孔"
+        },
+        "en": {
+          "action": "Place Through Via",
+          "short": "Place Via",
+          "note": "Place through via"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "填充覆铜",
+      "note": "填充全部覆铜区域",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "填充"
+        },
+        "en": {
+          "action": "Fill All Zones",
+          "short": "Fill Zones",
+          "note": "Fill all zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "取消填充",
+      "note": "取消全部覆铜区域填充",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退填充"
+        },
+        "en": {
+          "action": "Unfill All Zones",
+          "short": "Unfill Zones",
+          "note": "Unfill all zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "添加覆铜",
+      "note": "绘制新的填充覆铜区域",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "覆铜"
+        },
+        "en": {
+          "action": "Add Filled Zone",
+          "short": "Add Zone",
+          "note": "Add a filled zone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "扩展连接",
+      "note": "将选区扩展至同网络相连对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩展"
+        },
+        "en": {
+          "action": "Select/Expand Connection",
+          "short": "Expand Net",
+          "note": "Expand selection to connected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "适配视图",
+      "note": "缩放以适配整块电路板",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "适配"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Zoom to Fit",
+          "short": "Fit View",
+          "note": "Zoom to fit board"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "放大",
+      "note": "在光标处放大视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In at Cursor",
+          "short": "Zoom In",
+          "note": "Zoom in at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "缩小",
+      "note": "在光标处缩小视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out at Cursor",
+          "short": "Zoom Out",
+          "note": "Zoom out at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新",
+      "note": "刷新画布显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh canvas"
         }
       }
     },
@@ -82,7 +603,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
+      "note": "取消当前工具或清除选区",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +612,133 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel current tool or selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "快捷键列表",
+      "note": "显示当前快捷键表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "键位表"
+        },
+        "en": {
+          "action": "List Hotkeys",
+          "short": "Hotkey List",
+          "note": "Show hotkey list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "查找对象或文本",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "跳转到下一个查找结果",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "测量",
+      "note": "打开测量工具",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "测量"
+        },
+        "en": {
+          "action": "Measure Tool",
+          "short": "Measure",
+          "note": "Activate measure tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "高亮网络",
+      "note": "高亮所选对象的网络",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight Net",
+          "short": "Highlight Net",
+          "note": "Highlight selected net"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "切换顶层",
+      "note": "切换到 F.Cu 铜层",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶层"
+        },
+        "en": {
+          "action": "Switch to F.Cu",
+          "short": "Top Layer",
+          "note": "Switch to front copper layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "切换底层",
+      "note": "切换到 B.Cu 铜层",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底层"
+        },
+        "en": {
+          "action": "Switch to B.Cu",
+          "short": "Bottom Layer",
+          "note": "Switch to back copper layer"
         }
       }
     }
@@ -129,11 +776,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 kicad-pcb 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from kicad-pcb open-source docs.",
+    "sourceNote": "依据 KiCad 8.0 官方 PCB Editor 文档 Actions reference（https://docs.kicad.org/8.0/en/pcbnew/pcbnew.html#pcbnew-actions-reference）逐条核对：原 F=适配为模板误配（F 实为 Change Side/Flip），已剔除；Ctrl+Z、Ctrl+S、Esc 属真实默认键位，其余按官方默认表补齐。",
+    "sourceNoteEn": "Verified against KiCad 8.0 official PCB Editor Actions reference (https://docs.kicad.org/8.0/en/pcbnew/pcbnew.html#pcbnew-actions-reference); removed fabricated F=Fit template entry and completed defaults from the official table.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -32,18 +32,94 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "Space",
+      "action": "切换子对象",
+      "note": "切换 Arch/BIM 子对象显示",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "切换子对象"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo current action"
+          "action": "Toggle Subs",
+          "short": "Toggle Subs",
+          "note": "Toggle Arch/BIM subelements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "锁定捕捉",
+      "note": "开启或关闭 Draft 捕捉锁定",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "锁定捕捉"
+        },
+        "en": {
+          "action": "Snap Lock",
+          "short": "Snap Lock",
+          "note": "Toggle Draft snap lock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换显示模式",
+      "note": "切换 Draft 对象显示模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换显示模式"
+        },
+        "en": {
+          "action": "Display Mode",
+          "short": "Disp Mode",
+          "note": "Toggle Draft display mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "新建 FreeCAD 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建文档"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开已有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开文档"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing document"
         }
       }
     },
@@ -68,20 +144,530 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
-      "category": "导航",
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前文档另存为",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "另存为"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save document as"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭当前活动窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close active window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出",
+      "note": "导出选中对象",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "导入文件到当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Import file into document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前视图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 FreeCAD",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit FreeCAD"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销当前操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo current action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新重算",
+      "note": "刷新并重新计算文档",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "刷新重算"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Recompute document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "设置外观",
+      "note": "设置选中对象外观",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设置外观"
+        },
+        "en": {
+          "action": "Appearance",
+          "short": "Appear",
+          "note": "Set object appearance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "等轴测视图",
+      "note": "切换到等轴测视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "等轴测视图"
+        },
+        "en": {
+          "action": "Isometric",
+          "short": "Isometric",
+          "note": "Switch to isometric view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "正视图",
+      "note": "切换到正视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正视图"
+        },
+        "en": {
+          "action": "Front",
+          "short": "Front",
+          "note": "Switch to front view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "俯视图",
+      "note": "切换到俯视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "俯视图"
+        },
+        "en": {
+          "action": "Top",
+          "short": "Top",
+          "note": "Switch to top view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "右视图",
+      "note": "切换到右视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右视图"
+        },
+        "en": {
+          "action": "Right",
+          "short": "Right",
+          "note": "Switch to right view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "后视图",
+      "note": "切换到后视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后视图"
+        },
+        "en": {
+          "action": "Rear",
+          "short": "Rear",
+          "note": "Switch to rear view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "仰视图",
+      "note": "切换到仰视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "仰视图"
+        },
+        "en": {
+          "action": "Bottom",
+          "short": "Bottom",
+          "note": "Switch to bottom view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "左视图",
+      "note": "切换到左视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左视图"
+        },
+        "en": {
+          "action": "Left",
+          "short": "Left",
+          "note": "Switch to left view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换可见性",
+      "note": "切换选中对象可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换可见性"
+        },
+        "en": {
+          "action": "Visibility",
+          "short": "Visibility",
+          "note": "Toggle object visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "框选缩放",
+      "note": "框选区域缩放视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "框选缩放"
+        },
+        "en": {
+          "action": "Box Zoom",
+          "short": "Box Zoom",
+          "note": "Zoom to box selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大当前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大视图"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小当前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小视图"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out current view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏视图",
+      "note": "切换全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏视图"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "初始视图",
+      "note": "恢复初始视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "初始视图"
+        },
+        "en": {
+          "action": "Home View",
+          "short": "Home View",
+          "note": "Reset to home view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "恢复工作视图",
+      "note": "恢复已存储的工作视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复工作视图"
+        },
+        "en": {
+          "action": "Recall View",
+          "short": "Recall View",
+          "note": "Recall stored working view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "存储工作视图",
+      "note": "存储当前工作视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存储工作视图"
+        },
+        "en": {
+          "action": "Store View",
+          "short": "Store View",
+          "note": "Store current working view"
         }
       }
     },
@@ -89,8 +675,8 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前面板或模式",
-      "category": "视图",
+      "note": "退出导航或当前模式",
+      "category": "导航",
       "i18n": {
         "zh": {
           "short": "取消"
@@ -98,7 +684,122 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "note": "Exit navigation or current mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左旋转",
+      "note": "向左旋转视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向左旋转"
+        },
+        "en": {
+          "action": "Rotate Left",
+          "short": "Rotate L",
+          "note": "Rotate view left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "向右旋转",
+      "note": "向右旋转视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向右旋转"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rotate R",
+          "note": "Rotate view right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "框选对象",
+      "note": "框选多个对象",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "框选对象"
+        },
+        "en": {
+          "action": "Box Select",
+          "short": "Box Select",
+          "note": "Select objects by box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "框选元素",
+      "note": "框选子元素",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "框选元素"
+        },
+        "en": {
+          "action": "Elem Select",
+          "short": "Elem Select",
+          "note": "Select elements by box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一窗口",
+      "note": "切换到下一个窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一窗口"
+        },
+        "en": {
+          "action": "Next Window",
+          "short": "Next Win",
+          "note": "Activate next window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一窗口",
+      "note": "切换到上一个窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一窗口"
+        },
+        "en": {
+          "action": "Prev Window",
+          "short": "Prev Win",
+          "note": "Activate previous window"
         }
       }
     }
@@ -135,11 +836,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 FreeCAD BIM 官方文档整理。",
-    "sourceNoteEn": "Compiled from official FreeCAD BIM docs.",
+    "sourceNote": "核验来源：https://github.com/FreeCAD/FreeCAD/blob/1.1.0/src/Gui/PreferencePackTemplates/Shortcuts.cfg（FreeCAD 1.1.0 官方默认快捷键表）。结论：原 Ctrl+Z、Ctrl+S、Esc 为真实默认；Ctrl+F 查找非默认已剔除。BIM/Arch 专属命令多为两键和弦（如 W, A），无法用单键 schema 表达，故收录 BIM 生效的 Arch/Draft 单键默认与 FreeCAD 核心默认。",
+    "sourceNoteEn": "Verified against FreeCAD 1.1.0 official default shortcut table (Shortcuts.cfg). Removed non-default Ctrl+F Find; BIM/Arch two-key chords excluded by single-key schema.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

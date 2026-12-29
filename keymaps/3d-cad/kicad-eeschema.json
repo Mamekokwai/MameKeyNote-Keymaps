@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建文档",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "Create a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开现有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing document"
         }
       }
     },
@@ -48,7 +67,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存更改",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +76,683 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存为其他位置或名称",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save to another location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "热键列表",
+      "note": "显示当前热键与命令表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "热键表"
+        },
+        "en": {
+          "action": "List Hotkeys",
+          "short": "Hotkeys",
+          "note": "Show hotkeys table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "打开首选项设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Show preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选项目到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选项目到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制项目",
+      "note": "复制所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Dup",
+          "note": "Duplicate selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中屏幕上所有项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "重复上项",
+      "note": "重复上次绘制的项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat Last Item",
+          "short": "Repeat",
+          "note": "Duplicate last drawn item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "完成",
+      "note": "结束当前工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "完成"
+        },
+        "en": {
+          "action": "Finish",
+          "short": "Finish",
+          "note": "Finish current tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "查找文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "查找替换",
+      "note": "查找并替换文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "查找下一处匹配",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一个",
+      "note": "查找上一处匹配",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find previous match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "放置符号",
+      "note": "添加符号",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "符号"
+        },
+        "en": {
+          "action": "Add Symbol",
+          "short": "Symbol",
+          "note": "Add a symbol"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "放置导线",
+      "note": "绘制导线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "导线"
+        },
+        "en": {
+          "action": "Add Wire",
+          "short": "Wire",
+          "note": "Draw a wire"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "放置总线",
+      "note": "绘制总线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "总线"
+        },
+        "en": {
+          "action": "Add Bus",
+          "short": "Bus",
+          "note": "Draw a bus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "放置电源",
+      "note": "添加电源符号",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "电源"
+        },
+        "en": {
+          "action": "Add Power",
+          "short": "Power",
+          "note": "Add power symbol"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "放置标签",
+      "note": "绘制网络标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Add Label",
+          "short": "Label",
+          "note": "Draw net label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "属性",
+      "note": "显示项目属性对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Display item properties"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "拖动",
+      "note": "拖动所选项目及其连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拖动"
+        },
+        "en": {
+          "action": "Drag",
+          "short": "Drag",
+          "note": "Drag selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转",
+      "note": "逆时针旋转所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Rotate counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "水平镜像",
+      "note": "左右翻转所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像X"
+        },
+        "en": {
+          "action": "Mirror Horizontally",
+          "short": "Mirror X",
+          "note": "Flip left to right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "垂直镜像",
+      "note": "上下翻转所选项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像Y"
+        },
+        "en": {
+          "action": "Mirror Vertically",
+          "short": "Mirror Y",
+          "note": "Flip top to bottom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "位号",
+      "note": "编辑位号字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "位号"
+        },
+        "en": {
+          "action": "Edit Reference",
+          "short": "Ref",
+          "note": "Edit reference designator"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "数值",
+      "note": "编辑数值字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "数值"
+        },
+        "en": {
+          "action": "Edit Value",
+          "short": "Value",
+          "note": "Edit value field"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "封装",
+      "note": "编辑封装字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "封装"
+        },
+        "en": {
+          "action": "Edit Footprint",
+          "short": "Fprint",
+          "note": "Edit footprint field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "适配视图",
+      "note": "缩放以适配全部内容",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "适配"
         },
         "en": {
-          "action": "Fit View",
+          "action": "Zoom to Fit",
           "short": "Fit",
-          "note": "Fit view to bounds"
+          "note": "Zoom to fit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "放大",
+      "note": "在光标处放大",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "缩小",
+      "note": "在光标处缩小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "居中",
+      "note": "将视图居中于光标",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Center on Cursor",
+          "short": "Center",
+          "note": "Center on cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新",
+      "note": "重绘视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Redraw view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "重置坐标",
+      "note": "将相对坐标重置为零",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset Local Coordinates",
+          "short": "Reset Origin",
+          "note": "Reset relative coordinates"
         }
       }
     },
@@ -82,7 +760,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
+      "note": "取消当前工具或操作",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +769,45 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel current tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "在图纸导航历史中后退",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate Back",
+          "short": "Back",
+          "note": "Navigate back in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "在图纸导航历史中前进",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate Forward",
+          "short": "Forward",
+          "note": "Navigate forward in history"
         }
       }
     }
@@ -129,11 +845,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 kicad-eeschema 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from kicad-eeschema open-source docs.",
+    "sourceNote": "核验 KiCad 8.0 官方文档 https://docs.kicad.org/8.0/en/eeschema/eeschema.html#eeschema-actions-reference 默认热键表：Ctrl+Z、Ctrl+S、Esc 属实；原 F=适配视图为模板误配（F 实为编辑封装，适配视图为 Home），已剔除并补齐 44 条官方默认键位。",
+    "sourceNoteEn": "Verified against KiCad 8.0 official Eeschema Actions Reference (https://docs.kicad.org/8.0/en/eeschema/eeschema.html#eeschema-actions-reference). Removed bogus F=Fit entry (F is Edit Footprint; Zoom to Fit is Home); Ctrl+Z, Ctrl+S, Esc confirmed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

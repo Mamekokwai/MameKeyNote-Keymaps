@@ -21,17 +21,123 @@
     {
       "mods": [],
       "code": "Space",
-      "action": "暂停",
-      "note": "切换暂停",
+      "action": "播放/暂停",
+      "note": "切换播放与暂停；双击可停止实时渲染预览",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "暂停"
+          "short": "播放/暂停"
         },
         "en": {
-          "action": "Pause",
-          "short": "Pause",
-          "note": "Toggle"
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Toggle playback; double press stops live render"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退一帧",
+      "note": "View 菜单：Step backward",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Step Backward",
+          "short": "Step Back",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进一帧",
+      "note": "View 菜单：Step forward",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Step Forward",
+          "short": "Step Fwd",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一个视频",
+      "note": "View 菜单：Previous Video",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一视频"
+        },
+        "en": {
+          "action": "Previous Video",
+          "short": "Prev Video",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一个视频",
+      "note": "View 菜单：Next Video",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一视频"
+        },
+        "en": {
+          "action": "Next Video",
+          "short": "Next Video",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳转至入点",
+      "note": "社区实测：跳到已标记的 In 点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到入点"
+        },
+        "en": {
+          "action": "Jump to In Point",
+          "short": "To In",
+          "note": "Community tested"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "跳转至出点",
+      "note": "社区实测：跳到已标记的 Out 点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到出点"
+        },
+        "en": {
+          "action": "Jump to Out Point",
+          "short": "To Out",
+          "note": "Community tested"
         }
       }
     },
@@ -39,18 +145,373 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "code": "Digit0",
+      "action": "适应窗口",
+      "note": "View 菜单：Fit",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "适应"
+        },
+        "en": {
+          "action": "Fit to Window",
+          "short": "Fit",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "100% 缩放",
+      "note": "View 菜单：100%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Zoom 100%",
+          "short": "Zoom 100%",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "200% 缩放",
+      "note": "View 菜单：200%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "200%"
+        },
+        "en": {
+          "action": "Zoom 200%",
+          "short": "Zoom 200%",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "400% 缩放",
+      "note": "View 菜单：400%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "400%"
+        },
+        "en": {
+          "action": "Zoom 400%",
+          "short": "Zoom 400%",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "6.0.3 更新日志：Ctrl/Cmd +/- 缩放快捷键",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "v6.0.3 release notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "6.0.3 更新日志：Ctrl/Cmd +/- 缩放快捷键",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "v6.0.3 release notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "单视图",
+      "note": "View 菜单：Single View",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "单视图"
+        },
+        "en": {
+          "action": "Single View",
+          "short": "Single View",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "分割视图",
+      "note": "View 菜单：Split View",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "分割视图"
+        },
+        "en": {
+          "action": "Split View",
+          "short": "Split View",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "并排视图",
+      "note": "View 菜单：Side by Side View",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "并排视图"
+        },
+        "en": {
+          "action": "Side by Side View",
+          "short": "SBS View",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "全屏预览",
+      "note": "View 菜单：Full Screen Preview",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen Preview",
+          "short": "Full Screen",
+          "note": "View menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "官方文档：Ctrl+I (Win) / Cmd+I (Mac)",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "导入"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Import",
+          "short": "Import",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "关闭输入",
+      "note": "官方文档：Ctrl/Cmd+Backspace",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "关闭输入"
+        },
+        "en": {
+          "action": "Close Input",
+          "short": "Close Input",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设置入点",
+      "note": "官方文档：I 标记修剪/预览入点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "入点"
+        },
+        "en": {
+          "action": "Mark In",
+          "short": "Mark In",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设置出点",
+      "note": "官方文档：O 标记修剪/预览出点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Mark Out",
+          "short": "Mark Out",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制设置",
+      "note": "官方文档：复制所选源的增强设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制设置"
+        },
+        "en": {
+          "action": "Copy Settings",
+          "short": "Copy",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴设置",
+      "note": "官方文档：向另一源粘贴增强设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴设置"
+        },
+        "en": {
+          "action": "Paste Settings",
+          "short": "Paste",
+          "note": "Official docs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "社区实测：选中视频库中全部素材",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Community tested"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除输入",
+      "note": "官方 4.0.8.0.b 更新日志：Del 键删除输入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除输入"
+        },
+        "en": {
+          "action": "Delete Input",
+          "short": "Delete",
+          "note": "v4.0.8 changelog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "基准测试",
+      "note": "官方说明：Process > Benchmark (Ctrl/Cmd+B)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "基准测试"
+        },
+        "en": {
+          "action": "Benchmark",
+          "short": "Benchmark",
+          "note": "Official staff post"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "注销账号",
+      "note": "官方人员说明：Ctrl/Cmd+L 退出登录并弹出激活框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注销"
+        },
+        "en": {
+          "action": "Sign Out",
+          "short": "Sign Out",
+          "note": "Official staff post"
         }
       }
     }
@@ -80,16 +541,21 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ"
+      "Ctrl::KeyI",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyF",
+      "Ctrl::KeyB",
+      "Ctrl::KeyL"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Topaz Video AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Topaz Video AI docs.",
+    "sourceNote": "核对官方文档 docs.topazlabs.com/video-ai/reference-guide/importing-previewing-and-exporting、官方 View 菜单截图 community.topazlabs.com/t/video-ai-3-2-7-whered-the-keyboard-shortcuts-go/45864/3 及官方更新日志；剔除无依据的 Ctrl+Z，补齐 27 条可核验默认键位。",
+    "sourceNoteEn": "Verified against official docs at docs.topazlabs.com/video-ai/reference-guide/importing-previewing-and-exporting, the official View menu screenshot on community.topazlabs.com, and official release notes; removed unfounded Ctrl+Z, added 27 verifiable defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

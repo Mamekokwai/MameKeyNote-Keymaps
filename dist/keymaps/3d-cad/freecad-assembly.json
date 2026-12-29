@@ -6,7 +6,9 @@
   "categoryColors": {
     "编辑": "#2563eb",
     "文件": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "装配": "#059669",
+    "约束": "#d97706"
   },
   "categoryLabels": {
     "编辑": {
@@ -20,16 +22,381 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "装配": {
+      "zh": "装配",
+      "en": "Assembly"
+    },
+    "约束": {
+      "zh": "约束",
+      "en": "Joints"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "新建装配",
+      "note": "Assembly_CreateAssembly，新建装配对象",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "新建装配"
+        },
+        "en": {
+          "action": "New Assembly",
+          "short": "New Assembly",
+          "note": "Create an assembly object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "物料清单",
+      "note": "Assembly_CreateBom，生成装配物料清单",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "物料清单"
+        },
+        "en": {
+          "action": "Bill of Materials",
+          "short": "BOM",
+          "note": "Create a bill of materials"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "切换固定",
+      "note": "Assembly_ToggleGrounded，切换零件接地固定状态",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "切换固定"
+        },
+        "en": {
+          "action": "Toggle Grounded",
+          "short": "Grounded",
+          "note": "Toggle grounding of a part"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "装配仿真",
+      "note": "Assembly_CreateSimulation，创建装配运动仿真",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "仿真"
+        },
+        "en": {
+          "action": "Simulation",
+          "short": "Simulate",
+          "note": "Create an assembly simulation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "爆炸视图",
+      "note": "Assembly_CreateView，创建爆炸视图",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "爆炸视图"
+        },
+        "en": {
+          "action": "Exploded View",
+          "short": "Exploded",
+          "note": "Create an exploded view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入部件",
+      "note": "Assembly_InsertLink，插入现有部件链接",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "插入部件"
+        },
+        "en": {
+          "action": "Insert Component",
+          "short": "Component",
+          "note": "Insert a component into the assembly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "新建零件",
+      "note": "Assembly_InsertNewPart，在装配中新建零件",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "新建零件"
+        },
+        "en": {
+          "action": "New Part",
+          "short": "New Part",
+          "note": "Create a new part in the assembly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "求解装配",
+      "note": "Assembly_SolveAssembly，求解当前装配约束",
+      "category": "装配",
+      "i18n": {
+        "zh": {
+          "short": "求解装配"
+        },
+        "en": {
+          "action": "Solve Assembly",
+          "short": "Solve",
+          "note": "Solve the active assembly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "固定约束",
+      "note": "Assembly_CreateJointFixed，创建固定约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "固定约束"
+        },
+        "en": {
+          "action": "Fixed Joint",
+          "short": "Fixed",
+          "note": "Create a fixed joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转约束",
+      "note": "Assembly_CreateJointRevolute，创建旋转约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "旋转约束"
+        },
+        "en": {
+          "action": "Revolute Joint",
+          "short": "Revolute",
+          "note": "Create a revolute joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "圆柱约束",
+      "note": "Assembly_CreateJointCylindrical，创建圆柱约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "圆柱约束"
+        },
+        "en": {
+          "action": "Cylindrical Joint",
+          "short": "Cylindrical",
+          "note": "Create a cylindrical joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "滑动约束",
+      "note": "Assembly_CreateJointSlider，创建滑动约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "滑动约束"
+        },
+        "en": {
+          "action": "Slider Joint",
+          "short": "Slider",
+          "note": "Create a slider joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "球约束",
+      "note": "Assembly_CreateJointBall，创建球铰链约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "球约束"
+        },
+        "en": {
+          "action": "Ball Joint",
+          "short": "Ball",
+          "note": "Create a ball joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "距离约束",
+      "note": "Assembly_CreateJointDistance，创建距离约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "距离约束"
+        },
+        "en": {
+          "action": "Distance Joint",
+          "short": "Distance",
+          "note": "Create a distance joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "平行约束",
+      "note": "Assembly_CreateJointParallel，创建平行约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "平行约束"
+        },
+        "en": {
+          "action": "Parallel Joint",
+          "short": "Parallel",
+          "note": "Create a parallel joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "垂直约束",
+      "note": "Assembly_CreateJointPerpendicular，创建垂直约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "垂直约束"
+        },
+        "en": {
+          "action": "Perpendicular Joint",
+          "short": "Perpendicular",
+          "note": "Create a perpendicular joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "角度约束",
+      "note": "Assembly_CreateJointAngle，创建角度约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "角度约束"
+        },
+        "en": {
+          "action": "Angle Joint",
+          "short": "Angle",
+          "note": "Create an angle joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "齿轮齿条约束",
+      "note": "Assembly_CreateJointRackPinion，创建齿轮齿条约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "齿轮齿条"
+        },
+        "en": {
+          "action": "Rack and Pinion Joint",
+          "short": "Rack-Pinion",
+          "note": "Create a rack and pinion joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "螺旋约束",
+      "note": "Assembly_CreateJointScrew，创建螺旋约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "螺旋约束"
+        },
+        "en": {
+          "action": "Screw Joint",
+          "short": "Screw",
+          "note": "Create a screw joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "齿轮约束",
+      "note": "Assembly_CreateJointGears，创建齿轮约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "齿轮约束"
+        },
+        "en": {
+          "action": "Gears Joint",
+          "short": "Gears",
+          "note": "Create a gears joint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "皮带约束",
+      "note": "Assembly_CreateJointBelt，创建皮带轮约束",
+      "category": "约束",
+      "i18n": {
+        "zh": {
+          "short": "皮带约束"
+        },
+        "en": {
+          "action": "Belt Joint",
+          "short": "Belt",
+          "note": "Create a belt joint"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销建模操作",
+      "note": "Std_Undo，FreeCAD 全局默认",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,7 +405,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo modeling step"
+          "note": "Undo last operation (Std_Undo)"
         }
       }
     },
@@ -48,7 +415,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "Std_Save，FreeCAD 全局默认",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +424,227 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save document (Std_Save)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "Std_Redo，FreeCAD 全局默认",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "Std_New，FreeCAD 全局默认",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Document",
+          "short": "New",
+          "note": "Create a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "Std_Open，FreeCAD 全局默认",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "Std_SaveAs，FreeCAD 全局默认",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save document under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "Std_Copy，FreeCAD 全局默认",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Std_Cut，FreeCAD 全局默认",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "Std_Paste，FreeCAD 全局默认",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste selection"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除",
+      "note": "Std_Delete，FreeCAD 全局默认",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "删除"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "Space",
+      "action": "切换可见性",
+      "note": "Std_ToggleVisibility，FreeCAD 全局默认",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "可见性"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Toggle Visibility",
+          "short": "Visibility",
+          "note": "Toggle visibility of selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "等轴测视图",
+      "note": "Std_ViewIsometric，FreeCAD 全局默认",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "等轴测"
+        },
+        "en": {
+          "action": "Isometric View",
+          "short": "Isometric",
+          "note": "Set isometric camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "前视图",
+      "note": "Std_ViewFront，FreeCAD 全局默认",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前视图"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Set front camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "俯视图",
+      "note": "Std_ViewTop，FreeCAD 全局默认",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "俯视图"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Set top camera"
         }
       }
     }
@@ -129,11 +682,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 freecad-assembly 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from freecad-assembly open-source docs.",
+    "sourceNote": "核验 FreeCAD 1.1.0 官方源码 https://github.com/FreeCAD/FreeCAD/tree/1.1.0/src/Mod/Assembly 各 Command*.py 的 Accel 及 https://github.com/FreeCAD/FreeCAD/blob/1.1.0/src/Gui/PreferencePackTemplates/Shortcuts.cfg ，并核对本机 FreeCAD 1.1 实装。结论：原 F 适配、Esc 取消非默认已剔除；Ctrl+Z/S 属 Std_Undo/Save；补齐 21 项装配专属单键与核心全局默认。",
+    "sourceNoteEn": "Verified against FreeCAD 1.1.0 sources (src/Mod/Assembly/Command*.py Accel and Shortcuts.cfg) plus local FreeCAD 1.1. Removed non-default F (Fit) and Esc (Cancel); kept Std_Undo/Save and added 21 Assembly-specific keys plus core global defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -24,74 +24,223 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
+      "mods": [],
+      "code": "Equal",
+      "action": "加密四边形",
+      "note": "提高四边形密度，梯度×1.5（+ 或 =）",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "加密"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Denser Quads",
+          "short": "Denser",
+          "note": "Increase quad density (gradient x1.5)"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "Minus",
+      "action": "稀疏四边形",
+      "note": "降低四边形密度，梯度÷1.5（- 或 _）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "稀疏"
+        },
+        "en": {
+          "action": "Coarser Quads",
+          "short": "Coarser",
+          "note": "Decrease quad density (gradient /1.5)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "预览四边形网格",
+      "note": "提取并显示四边形网格预览",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Preview Quads",
+          "short": "Preview",
+          "note": "Extract and display quad mesh preview"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存四边形网格",
+      "note": "提取并保存四边形网格至输出 OBJ 文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Quads",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Extract and save quad mesh to output file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "原始网格视图",
+      "note": "视图 1：输入网格、帧场与积分线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原始"
+        },
+        "en": {
+          "action": "Original Mesh",
+          "short": "Original",
+          "note": "View 1: input mesh with field and integration lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "变形网格视图",
+      "note": "视图 2：各向异性内部变形网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "变形"
+        },
+        "en": {
+          "action": "Deformed Mesh",
+          "short": "Deformed",
+          "note": "View 2: internal anisotropic deformed mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "输入帧场视图",
+      "note": "视图 3：用户提供的原始输入帧场",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "输入场"
+        },
+        "en": {
+          "action": "Input Field",
+          "short": "Input",
+          "note": "View 3: input frame field as given"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "插值帧场视图",
+      "note": "视图 4：插值后的帧场",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "插值场"
+        },
+        "en": {
+          "action": "Interpolated Field",
+          "short": "Interp",
+          "note": "View 4: interpolated frame field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "积分交叉场视图",
+      "note": "视图 5：积分（梳理）后的交叉场",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "积分场"
+        },
+        "en": {
+          "action": "Integrated Field",
+          "short": "Integrated",
+          "note": "View 5: integrated combed cross field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "接缝与奇点视图",
+      "note": "视图 6：接缝与奇点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "接缝奇点"
+        },
+        "en": {
+          "action": "Seams And Singularities",
+          "short": "Seams",
+          "note": "View 6: seams and singularities"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "变形交叉场视图",
+      "note": "视图 7：变形网格及其交叉场",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "变形场"
+        },
+        "en": {
+          "action": "Deformed Field",
+          "short": "Deform Field",
+          "note": "View 7: deformed mesh with its cross field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "切换接缝叠加",
+      "note": "在视图 3–7 切换接缝与奇点叠加显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "叠加"
+        },
+        "en": {
+          "action": "Toggle Seams",
+          "short": "Overlay",
+          "note": "Toggle seam/singularity overlay on views 3-7"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "边界条件场视图",
+      "note": "显示每面 bc1/bc2 边界条件方向",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "条件场"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Boundary Condition Field",
+          "short": "BC Field",
+          "note": "Display per-face bc1/bc2 boundary condition directions"
         }
       }
     }
@@ -122,18 +271,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 quadremesher-oss 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from quadremesher-oss open-source docs.",
+    "sourceNote": "核对官方开源仓库 https://github.com/anthonyramos47/QuadRemesher/blob/main/Quad_Remesher/quadRemesher.cpp 与 README.md 交互查看器按键表：+/-、R、S、0-7、F 共 13 键；原 Ctrl+Z、Ctrl+S、F=适配、Escape 模板条目无源码依据已剔除。",
+    "sourceNoteEn": "Verified official repo quadRemesher.cpp key handler and README viewer table: +/-, R, S, 0-7, F (13 keys). Removed unfounded template entries Ctrl+Z, Ctrl+S, F=Fit, Escape.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

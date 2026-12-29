@@ -27,18 +27,115 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建原理图或文本文档",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "New schematic or text document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "新建文本文档",
+      "note": "新建文本文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建文本"
+        },
+        "en": {
+          "action": "New Text Document",
+          "short": "New Text",
+          "note": "New text document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开原理图或项目文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open schematic or document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "关闭",
+      "note": "关闭当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "全部关闭",
+      "note": "关闭全部文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全关"
+        },
+        "en": {
+          "action": "Close All",
+          "short": "Close All",
+          "note": "Close all documents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "关闭其他",
+      "note": "关闭除当前外的所有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关其他"
+        },
+        "en": {
+          "action": "Close Others",
+          "short": "Close Others",
+          "note": "Close all documents but current"
         }
       }
     },
@@ -48,7 +145,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存当前原理图或文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +154,517 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "全部保存",
+      "note": "保存所有打开文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全存"
+        },
+        "en": {
+          "action": "Save All",
+          "short": "Save All",
+          "note": "Save all documents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "导出图像",
+      "note": "导出为图像文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导图"
+        },
+        "en": {
+          "action": "Export Image",
+          "short": "Export Image",
+          "note": "Export as image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "适应页面打印",
+      "note": "缩放以适应页面打印",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "适页打印"
+        },
+        "en": {
+          "action": "Print Fit",
+          "short": "Print Fit",
+          "note": "Print fit to page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "文档设置",
+      "note": "打开当前文档设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "文档设置"
+        },
+        "en": {
+          "action": "Document Settings",
+          "short": "Doc Settings",
+          "note": "Document settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "应用设置",
+      "note": "打开应用程序设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "应用设置"
+        },
+        "en": {
+          "action": "Application Settings",
+          "short": "App Settings",
+          "note": "Application settings"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "F9",
+      "action": "编辑电路符号",
+      "note": "编辑当前元件电路符号",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "编符号"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Edit Circuit Symbol",
+          "short": "Edit Symbol",
+          "note": "Edit circuit symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "刷新路径",
+      "note": "刷新元件库搜索路径",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "刷新路径"
+        },
+        "en": {
+          "action": "Refresh Search Path",
+          "short": "Refresh Path",
+          "note": "Refresh search path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "上一标签",
+      "note": "切换到上一个标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Previous document tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "下一标签",
+      "note": "切换到下一个标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Next document tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步原理图编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴元件到原理图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前文档全部对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "选择标记",
+      "note": "选中图表标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选标记"
+        },
+        "en": {
+          "action": "Select Markers",
+          "short": "Select Markers",
+          "note": "Select graph markers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在文档中查找",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find in document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "替换",
+      "note": "替换元件属性或文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Replace properties or text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动拉伸",
+      "note": "移动并拉伸导线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拉伸"
+        },
+        "en": {
+          "action": "Move and Stretch",
+          "short": "Stretch",
+          "note": "Move and stretch wires"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move components"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "旋转",
+      "note": "旋转选中元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Rotate selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "X轴镜像",
+      "note": "沿 X 轴镜像元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "X镜像"
+        },
+        "en": {
+          "action": "Mirror X",
+          "short": "Mirror X",
+          "note": "Mirror about X axis"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "Y轴镜像",
+      "note": "沿 Y 轴镜像元件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Y镜像"
+        },
+        "en": {
+          "action": "Mirror Y",
+          "short": "Mirror Y",
+          "note": "Mirror about Y axis"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "激活切换",
+      "note": "切换元件激活或停用状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "激活"
+        },
+        "en": {
+          "action": "Deactivate Activate",
+          "short": "Activate",
+          "note": "Toggle component activation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "进入子电路",
+      "note": "进入所选子电路",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "进子电路"
+        },
+        "en": {
+          "action": "Go into Subcircuit",
+          "short": "Enter Sub",
+          "note": "Enter subcircuit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "退出子电路",
+      "note": "从子电路返回上层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "出子电路"
+        },
+        "en": {
+          "action": "Pop out",
+          "short": "Pop Out",
+          "note": "Leave subcircuit"
         }
       }
     },
@@ -82,7 +672,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
+      "note": "取消当前编辑操作并返回选择模式",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +681,96 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel operation and return to select"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "全部显示",
+      "note": "缩放以显示整页内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全显"
+        },
+        "en": {
+          "action": "View All",
+          "short": "View All",
+          "note": "Show whole page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "1:1 视图",
+      "note": "按原始比例显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "1:1"
+        },
+        "en": {
+          "action": "View 1:1",
+          "short": "1:1 View",
+          "note": "Show at 1:1 scale"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放选区",
+      "note": "缩放到选中元件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放选区"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom to selected components"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "显示网格",
+      "note": "切换网格显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Show Grid",
+          "short": "Show Grid",
+          "note": "Toggle grid display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "显示网络名",
+      "note": "切换网络名称显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网络名"
+        },
+        "en": {
+          "action": "Show Net Names",
+          "short": "Net Names",
+          "note": "Toggle net name display"
         }
       }
     }
@@ -129,11 +808,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 qucs-s 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from qucs-s open-source docs.",
+    "sourceNote": "核对官方源码 https://github.com/ra3xdh/qucs_s/blob/master/qucs/qucs_init.cpp（setDefaultShortcut 默认键位表及 Escape 绑定）：原 Ctrl+Z、Ctrl+S、Escape 属实但模板备注已修正；KeyF「适配」无此默认键位，已剔除并替换为官方 Digit0（View All）。共 40 条官方默认键位。",
+    "sourceNoteEn": "Verified against official source https://github.com/ra3xdh/qucs_s/blob/master/qucs/qucs_init.cpp (setDefaultShortcut table and Escape binding). Removed bogus KeyF 'Fit' entry and corrected template notes; 40 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

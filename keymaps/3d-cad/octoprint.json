@@ -6,7 +6,9 @@
   "categoryColors": {
     "编辑": "#2563eb",
     "文件": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "控制": "#2563eb",
+    "终端": "#7c3aed"
   },
   "categoryLabels": {
     "编辑": {
@@ -20,78 +22,269 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "控制": {
+      "zh": "控制",
+      "en": "Control"
+    },
+    "终端": {
+      "zh": "终端",
+      "en": "Terminal"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "X 轴负向点动",
+      "note": "控制页键盘控制模式：X 轴 -",
+      "category": "控制",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "X-"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Jog X Minus",
+          "short": "X-",
+          "note": "Jog X axis - in Control tab keyboard mode"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "X 轴正向点动",
+      "note": "控制页键盘控制模式：X 轴 +",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "X+"
+        },
+        "en": {
+          "action": "Jog X Plus",
+          "short": "X+",
+          "note": "Jog X axis + in Control tab keyboard mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "Y 轴正向点动",
+      "note": "控制页键盘控制模式：Y 轴 +",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "Y+"
+        },
+        "en": {
+          "action": "Jog Y Plus",
+          "short": "Y+",
+          "note": "Jog Y axis + in Control tab keyboard mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "Y 轴负向点动",
+      "note": "控制页键盘控制模式：Y 轴 -",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "Y-"
+        },
+        "en": {
+          "action": "Jog Y Minus",
+          "short": "Y-",
+          "note": "Jog Y axis - in Control tab keyboard mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "Z 轴抬升",
+      "note": "控制页键盘控制模式：Z 轴 +（抬升）",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "Z+"
+        },
+        "en": {
+          "action": "Lift Z Up",
+          "short": "Z+",
+          "note": "Lift Z up in Control tab keyboard mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "Z 轴抬升",
+      "note": "控制页键盘控制模式：Z 轴 +（W 的替代键）",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "Z+"
+        },
+        "en": {
+          "action": "Lift Z Up",
+          "short": "Z+",
+          "note": "Alternate key for lifting Z up in Control tab"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
-      "category": "文件",
+      "action": "Z 轴下降",
+      "note": "控制页键盘控制模式：Z 轴 -（下降）",
+      "category": "控制",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "Z-"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Lower Z Down",
+          "short": "Z-",
+          "note": "Lower Z down in Control tab keyboard mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "PageDown",
+      "action": "Z 轴下降",
+      "note": "控制页键盘控制模式：Z 轴 -（S 的替代键）",
+      "category": "控制",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "Z-"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Lower Z Down",
+          "short": "Z-",
+          "note": "Alternate key for lowering Z down in Control tab"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
-      "category": "视图",
+      "code": "Home",
+      "action": "XY 归零",
+      "note": "控制页键盘控制模式：X/Y 轴回原点",
+      "category": "控制",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "XY 归零"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Home X/Y",
+          "short": "XY Home",
+          "note": "Home X and Y axes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "Z 轴归零",
+      "note": "控制页键盘控制模式：Z 轴回原点",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "Z 归零"
+        },
+        "en": {
+          "action": "Home Z",
+          "short": "Z Home",
+          "note": "Home Z axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "步长 0.1mm",
+      "note": "控制页键盘控制模式：点动步长 0.1mm",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "0.1mm"
+        },
+        "en": {
+          "action": "Stepsize 0.1mm",
+          "short": "0.1mm",
+          "note": "Set jog stepsize to 0.1mm"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "步长 1mm",
+      "note": "控制页键盘控制模式：点动步长 1mm",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "1mm"
+        },
+        "en": {
+          "action": "Stepsize 1mm",
+          "short": "1mm",
+          "note": "Set jog stepsize to 1mm"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "步长 10mm",
+      "note": "控制页键盘控制模式：点动步长 10mm",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "10mm"
+        },
+        "en": {
+          "action": "Stepsize 10mm",
+          "short": "10mm",
+          "note": "Set jog stepsize to 10mm"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "步长 100mm",
+      "note": "控制页键盘控制模式：点动步长 100mm",
+      "category": "控制",
+      "i18n": {
+        "zh": {
+          "short": "100mm"
+        },
+        "en": {
+          "action": "Stepsize 100mm",
+          "short": "100mm",
+          "note": "Set jog stepsize to 100mm"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送命令",
+      "note": "终端页发送 GCODE 命令；温度输入框确认目标/偏移值",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send Command",
+          "short": "Send",
+          "note": "Send terminal command or confirm temperature target/offset"
         }
       }
     }
@@ -122,18 +315,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 octoprint 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from octoprint open-source docs.",
+    "sourceNote": "核验 OctoPrint 官方源码 dev 分支：src/octoprint/static/js/app/viewmodels/control.js 的 onKeyDown 与 templates/tabs/control.jinja2 帮助面板定义默认键盘点动键位（feature.keyboardControl 默认 true），terminal.js/temperature.js 定义 Enter 提交。原 4 条模板项非官方默认，已剔除。https://github.com/OctoPrint/OctoPrint",
+    "sourceNoteEn": "Verified from OctoPrint official source (dev): control.js onKeyDown and control.jinja2 help define default keyboard jog keys (feature.keyboardControl defaults true); terminal.js/temperature.js handle Enter. Removed 4 template entries. https://github.com/OctoPrint/OctoPrint",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

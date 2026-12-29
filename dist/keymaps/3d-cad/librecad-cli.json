@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建空白 DXF 图纸",
+      "note": "创建新的二维 CAD 图纸文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New Drawing",
+          "short": "New",
+          "note": "Create a new drawing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开 DXF 图纸",
+      "note": "打开已有二维 CAD 图纸文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Drawing",
+          "short": "Open",
+          "note": "Open an existing drawing file"
         }
       }
     },
@@ -47,51 +66,466 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存图纸",
+      "note": "保存当前 DXF 图纸更改",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Drawing",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current drawing file"
         }
       }
     },
     {
-      "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前图纸另存到新位置或新文件名",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "另存为"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save drawing to a different file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印图纸",
+      "note": "输出当前二维图纸到打印设备",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print Drawing",
+          "short": "Print",
+          "note": "Print current drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前图纸",
+      "note": "关闭活动的图纸窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Drawing",
+          "short": "Close",
+          "note": "Close active drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出程序",
+      "note": "关闭 LibreCAD 应用",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Close the application"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
-      "category": "视图",
+      "action": "取消当前操作",
+      "note": "退回选择指针，取消当前绘图命令或选择",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Selection Pointer",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel current operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步绘图或修改操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Reverse previous operations"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的绘图或修改操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Reapply previously undone operations"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切图元",
+      "note": "移除选中图元并放入剪贴板以备用基点粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Entities",
+          "short": "Cut",
+          "note": "Cut selected entities to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制图元",
+      "note": "将选中图元复制到剪贴板以备用基点粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Entities",
+          "short": "Copy",
+          "note": "Copy selected entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴图元",
+      "note": "在指定参考点粘贴剪贴板中的图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Entities",
+          "short": "Paste",
+          "note": "Paste entities at reference point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中图元",
+      "note": "从当前图纸移除已选中的图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Remove selected entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "新增图层",
+      "note": "在当前图纸中添加新图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新增图层"
+        },
+        "en": {
+          "action": "Add Layer",
+          "short": "Add Layer",
+          "note": "Add a new layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "激活命令行",
+      "note": "将键盘焦点切至底部 CAD 命令行输入快捷键命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Command Line",
+          "short": "Cmd Line",
+          "note": "Activate command line input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "聚焦命令行",
+      "note": "将焦点切至命令行提示输入框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "聚焦命令"
+        },
+        "en": {
+          "action": "Focus Command Line",
+          "short": "Focus Cmd",
+          "note": "Set focus on command line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "强制聚焦命令行",
+      "note": "强制将键盘焦点切至命令提示行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "强制聚焦"
+        },
+        "en": {
+          "action": "Force Focus Prompt",
+          "short": "Force Focus",
+          "note": "Force focus on command prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "命令行输入",
+      "note": "激活命令行以输入快捷键命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "命令输入"
+        },
+        "en": {
+          "action": "Activate Prompt",
+          "short": "Cmd Input",
+          "note": "Enter command via command line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏切换",
+      "note": "隐藏标题栏并切换至全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "状态栏开关",
+      "note": "显示或隐藏窗口底部状态栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "状态栏"
+        },
+        "en": {
+          "action": "Toggle Statusbar",
+          "short": "Statusbar",
+          "note": "Show or hide status bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "网格开关",
+      "note": "显示或隐藏绘图参考网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Show or hide drafting grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "草图模式",
+      "note": "切换草稿模式以加速图纸显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "草图模式"
+        },
+        "en": {
+          "action": "Draft Mode",
+          "short": "Draft",
+          "note": "Toggle draft display mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重绘视图",
+      "note": "刷新当前图纸视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw View",
+          "short": "Redraw",
+          "note": "Refresh current drawing view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "按档位放大图纸（对应官方 [Ctrl]+[+]）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase drawing view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "按档位缩小图纸（对应官方 [Ctrl]+[-]）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease drawing view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "重载样式表",
+      "note": "重新加载界面样式表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重载样式"
+        },
+        "en": {
+          "action": "Reload Style Sheet",
+          "short": "Reload UI",
+          "note": "Reload application style sheet"
         }
       }
     }
@@ -129,11 +563,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 librecad-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from librecad-cli open-source docs.",
+    "sourceNote": "librecad-cli 为 LibreCAD 可执行文件的 CLI 模式，共用官方默认键位。核对：Ctrl+Z、Ctrl+S、Esc 属实，KeyF 非默认已剔除。来源：https://docs.librecad.org/en/stable/ref/menu.html 、https://docs.librecad.org/en/stable/guides/cmdline.html 及 https://github.com/LibreCAD/LibreCAD 源码。",
+    "sourceNoteEn": "librecad-cli is the CLI mode of LibreCAD, sharing its official default keybindings. Verified Ctrl+Z, Ctrl+S and Esc; removed non-default KeyF. Sources: https://docs.librecad.org/en/stable/ref/menu.html and https://docs.librecad.org/en/stable/guides/cmdline.html.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

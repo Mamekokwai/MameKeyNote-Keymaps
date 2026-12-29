@@ -27,18 +27,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建 RapCAD 文档",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "Create a new RapCAD document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开已有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭",
+      "note": "关闭当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close the current document"
         }
       }
     },
@@ -48,7 +86,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存当前文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +95,402 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save the current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save the current document with a new file name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 RapCAD",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit RapCAD"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste the clipboard text"
         }
       }
     },
     {
       "mods": [],
+      "code": "F6",
+      "action": "编译并渲染",
+      "note": "编译并渲染当前文档",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "渲染"
+        },
+        "en": {
+          "action": "Compile and Render",
+          "short": "Render",
+          "note": "Compile and render the current document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "生成 GCODE",
+      "note": "为当前文档生成 GCODE",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "GCODE"
+        },
+        "en": {
+          "action": "Generate GCODE",
+          "short": "GCODE",
+          "note": "Generate GCODE for the current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "查找",
+      "note": "查找文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找替换",
+      "note": "查找并替换文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "显示边线",
+      "note": "切换边线显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "边线"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Show Edges",
+          "short": "Edges",
+          "note": "Toggle edges display"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "F11",
+      "action": "骨架视图",
+      "note": "切换骨架显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "骨架"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Skeleton",
+          "short": "Skeleton",
+          "note": "Toggle skeleton view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "显示坐标轴",
+      "note": "切换坐标轴显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "坐标轴"
+        },
+        "en": {
+          "action": "Show Axes",
+          "short": "Axes",
+          "note": "Toggle axes display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "默认视图",
+      "note": "恢复默认视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "默认"
+        },
+        "en": {
+          "action": "Default View",
+          "short": "Default",
+          "note": "Reset to default view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "顶视图",
+      "note": "从上方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶视"
+        },
+        "en": {
+          "action": "Top",
+          "short": "Top",
+          "note": "View from the top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "底视图",
+      "note": "从下方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底视"
+        },
+        "en": {
+          "action": "Bottom",
+          "short": "Bottom",
+          "note": "View from the bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "北视图",
+      "note": "从北方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "北视"
+        },
+        "en": {
+          "action": "North",
+          "short": "North",
+          "note": "View from the north"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "南视图",
+      "note": "从南方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "南视"
+        },
+        "en": {
+          "action": "South",
+          "short": "South",
+          "note": "View from the south"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "东视图",
+      "note": "从东方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "东视"
+        },
+        "en": {
+          "action": "East",
+          "short": "East",
+          "note": "View from the east"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "西视图",
+      "note": "从西方观察",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "西视"
+        },
+        "en": {
+          "action": "West",
+          "short": "West",
+          "note": "View from the west"
         }
       }
     }
@@ -129,11 +528,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 rapcad 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from rapcad open-source docs.",
+    "sourceNote": "逐条核验官方源码 GilesBathgate/RapCAD 的 gui/src/ui/mainwindow.ui（https://github.com/GilesBathgate/RapCAD/blob/master/gui/src/ui/mainwindow.ui）QAction shortcut，共 25 项；剔除无依据的 F 适配与 Esc 取消，按官方默认键位补全。",
+    "sourceNoteEn": "Verified against QAction shortcuts in official source gui/src/ui/mainwindow.ui (GilesBathgate/RapCAD); removed unfounded F and Esc template entries.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

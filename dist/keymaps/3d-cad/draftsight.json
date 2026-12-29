@@ -29,7 +29,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销最近执行的命令（U）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,7 +38,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Reverse most recent command (U)"
         }
       }
     },
@@ -48,7 +48,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "以当前文件名或指定名称保存图形（Save）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +57,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "居中显示",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "适配"
-        },
-        "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
+          "note": "Save drawing under current or specified name"
         }
       }
     },
@@ -82,7 +65,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前操作",
+      "note": "取消当前正在执行的命令",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +74,706 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Cancel current command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "撤销上一次 U 或 UndoN 命令的效果（Redo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Reverse effects of previous U or UndoN"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "复制实体到剪贴板并删除原实体（Cut）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Copy entities to clipboard and delete them"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选实体到剪贴板（ClipboardCopy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy entities to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "带基点复制",
+      "note": "以指定参照点复制实体到剪贴板（Copy@）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "基点复制"
+        },
+        "en": {
+          "action": "Copy with Reference Point",
+          "short": "Copy Ref",
+          "note": "Copy entities with a specified reference point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "插入剪贴板中的数据（Paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Insert data from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴为块",
+      "note": "将剪贴板中的实体作为图块插入（PasteAsBlock）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴为块"
+        },
+        "en": {
+          "action": "Paste as Block",
+          "short": "Paste Block",
+          "note": "Insert clipboard entities as a block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "从图形中移除高亮实体（Delete）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Remove highlighted entities from drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选择当前视口中所有未冻结实体（SelectAll）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all non-frozen entities in viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找替换",
+      "note": "查找并替换注释、标注与尺寸文字（Find）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Find",
+          "note": "Find and replace text in notes and dimensions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "超链接",
+      "note": "为实体附加或修改超链接（Hyperlink）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "超链接"
+        },
+        "en": {
+          "action": "Hyperlink",
+          "short": "Hyperlink",
+          "note": "Attach or modify hyperlink on entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "坐标显示",
+      "note": "命令执行中切换坐标显示（Coordinates）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "坐标显示"
+        },
+        "en": {
+          "action": "Toggle Coordinates",
+          "short": "Coords",
+          "note": "Toggle coordinate display during command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ShiftLeft",
+      "action": "强制正交",
+      "note": "按住 Shift 临时强制执行正交模式（Ortho）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "强制正交"
+        },
+        "en": {
+          "action": "Enforce Ortho Mode",
+          "short": "Force Ortho",
+          "note": "Hold Shift to enforce ortho mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "创建新的图形文件（New）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create a new drawing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开现有图形文件（Open）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing drawing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存未命名图形或重命名当前图形（SaveAs）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save with a new filename"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印图形到绘图仪、打印机或文件（Print）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Plot drawing to plotter, printer, or file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 DraftSight 软件（Exit）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit",
+          "short": "Exit",
+          "note": "Exit the software"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "关闭图形",
+      "note": "关闭当前图形但不退出程序（Close）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭图形"
+        },
+        "en": {
+          "action": "Close Drawing",
+          "short": "Close",
+          "note": "Exit drawing but not the program"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F4",
+      "action": "退出程序",
+      "note": "退出 DraftSight 程序（Exit，Windows 系统快捷键）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出程序"
+        },
+        "en": {
+          "action": "Exit Program",
+          "short": "Exit",
+          "note": "Exit the program"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "全屏显示",
+      "note": "最大化绘图区域或返回常规显示模式（FullScreen）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Screen",
+          "note": "Maximize drawing area or return to generic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "属性面板",
+      "note": "打开或关闭属性调色板（Properties）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "属性面板"
+        },
+        "en": {
+          "action": "Properties Palette",
+          "short": "Properties",
+          "note": "Toggle Properties Palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "设计资源",
+      "note": "打开或关闭设计资源调色板（DesignResources）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设计资源"
+        },
+        "en": {
+          "action": "Design Resources",
+          "short": "Resources",
+          "note": "Toggle Design Resources Palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "命令窗口",
+      "note": "打开或关闭命令窗口（CommandWindow）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令窗口"
+        },
+        "en": {
+          "action": "Command Window",
+          "short": "Cmd Window",
+          "note": "Toggle Command Window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "在线帮助",
+      "note": "显示在线帮助（Help）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Online Help",
+          "short": "Help",
+          "note": "Display online help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "命令历史",
+      "note": "显示或隐藏独立命令窗口中的命令历史（CommandHistory）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令历史"
+        },
+        "en": {
+          "action": "Command History",
+          "short": "History",
+          "note": "Show or hide command history window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "实体捕捉",
+      "note": "开启或关闭实体捕捉（EntitySnap）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对象捕捉"
+        },
+        "en": {
+          "action": "Entity Snaps",
+          "short": "ESnaps",
+          "note": "Turn EntitySnaps on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "等轴测平面",
+      "note": "切换等轴测网格到下一个等轴测平面（IsometricGrid）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "等轴测"
+        },
+        "en": {
+          "action": "Isometric Plane",
+          "short": "Isoplane",
+          "note": "Switch isometric grid to next isoplane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "动态坐标系",
+      "note": "开启或关闭动态坐标系（Dynamic Coordinate System）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动态坐标"
+        },
+        "en": {
+          "action": "Dynamic CCS",
+          "short": "Dyn CCS",
+          "note": "Activate or deactivate Dynamic Coordinate System"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "网格显示",
+      "note": "开启或关闭网格显示（Grid）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Grid Display",
+          "short": "Grid",
+          "note": "Turn grid display on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "正交模式",
+      "note": "开启或关闭正交模式（Ortho）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正交"
+        },
+        "en": {
+          "action": "Ortho Mode",
+          "short": "Ortho",
+          "note": "Turn ortho mode on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "捕捉模式",
+      "note": "开启或关闭捕捉模式（Snap）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "捕捉"
+        },
+        "en": {
+          "action": "Snap Mode",
+          "short": "Snap",
+          "note": "Turn snap mode on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "极轴引导",
+      "note": "开启或关闭极轴引导（Polar Guides）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "极轴"
+        },
+        "en": {
+          "action": "Polar Guides",
+          "short": "Polar",
+          "note": "Turn Polar Guides on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "实体追踪",
+      "note": "开启或关闭实体追踪（Entity Tracking）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "实体追踪"
+        },
+        "en": {
+          "action": "Entity Tracking",
+          "short": "Tracking",
+          "note": "Turn Entity Tracking on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "快速输入",
+      "note": "开启或关闭快速输入模式（QuickInput）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快速输入"
+        },
+        "en": {
+          "action": "Quick Input",
+          "short": "QuickInput",
+          "note": "Turn QuickInput on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "命令行捕捉",
+      "note": "命令执行中切换捕捉模式（Snap）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "捕捉切换"
+        },
+        "en": {
+          "action": "Toggle Snap",
+          "short": "Snap",
+          "note": "Toggle snap mode during command execution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "动态 CCS",
+      "note": "命令执行中切换动态 CCS（Dynamic CCS）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动态CCS"
+        },
+        "en": {
+          "action": "Toggle Dynamic CCS",
+          "short": "Dyn CCS",
+          "note": "Toggle dynamic CCS during command execution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "命令行网格",
+      "note": "命令执行中切换网格显示（Grid）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格切换"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Toggle grid display during command execution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "命令行正交",
+      "note": "命令执行中切换正交模式（Ortho）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正交切换"
+        },
+        "en": {
+          "action": "Toggle Ortho",
+          "short": "Ortho",
+          "note": "Toggle ortho mode during command execution"
         }
       }
     }
@@ -127,11 +809,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 DraftSight 官方文档整理。",
-    "sourceNoteEn": "Compiled from official DraftSight docs.",
+    "sourceNote": "核验来源：SOLIDWORKS 官方 DraftSight 2025 帮助「Keyboard Shortcuts」https://help.solidworks.com/2025/English/DraftSight/html/keyboard_shortcuts.htm 。原 4 条中 Ctrl+Z、Ctrl+S、Esc 属实，无官方依据的 F「适配」已剔除；按官方 Windows 默认表补全 41 条。",
+    "sourceNoteEn": "Verified against official DraftSight 2025 Help 'Keyboard Shortcuts' (https://help.solidworks.com/2025/English/DraftSight/html/keyboard_shortcuts.htm). Removed unsupported F Fit entry; kept Ctrl+Z, Ctrl+S, Esc and completed 41 official Windows defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

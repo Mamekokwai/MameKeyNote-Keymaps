@@ -15,35 +15,122 @@
   "bindings": [
     {
       "mods": [],
-      "code": "KeyV",
-      "action": "移动视角模式",
-      "note": "漫游场景相机",
+      "code": "KeyW",
+      "action": "漫游前进",
+      "note": "漫游模式下向前移动视角",
       "category": "视口与渲染",
       "i18n": {
         "zh": {
-          "short": "漫游"
+          "short": "前进"
         },
         "en": {
-          "action": "Walk Mode",
-          "short": "Walk",
-          "note": "Switch to walk camera"
+          "action": "Move Forward",
+          "short": "Forward",
+          "note": "Move forward in Fly mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "聚焦选中模型",
-      "note": "相机拉近居中对象",
+      "code": "KeyA",
+      "action": "漫游左移",
+      "note": "漫游模式下向左移动视角",
       "category": "视口与渲染",
       "i18n": {
         "zh": {
-          "short": "聚焦"
+          "short": "左移"
         },
         "en": {
-          "action": "Focus Selection",
-          "short": "Focus",
-          "note": "Focus on selection"
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move left in Fly mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "漫游后退",
+      "note": "漫游模式下向后移动视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Move Back",
+          "short": "Back",
+          "note": "Move backward in Fly mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "漫游右移",
+      "note": "漫游模式下向右移动视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move right in Fly mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "镜头上升",
+      "note": "漫游模式下向上移动视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "上升"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move up in Fly mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "镜头下降",
+      "note": "漫游模式下向下移动视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "下降"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down in Fly mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "切换环视/漫游",
+      "note": "切换环视、漫游或行走视图模式",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "视图模式"
+        },
+        "en": {
+          "action": "Switch Orbit/Fly",
+          "short": "Orbit/Fly",
+          "note": "Switch between orbit and fly modes"
         }
       }
     },
@@ -52,17 +139,37 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存场景 (.drs)",
-      "note": "保存渲染工程",
+      "action": "保存场景",
+      "note": "保存当前项目",
       "category": "视口与渲染",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save Scene",
+          "action": "Save",
           "short": "Save",
           "note": "Save scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前项目另存为新文件",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save scene as new file"
         }
       }
     },
@@ -72,7 +179,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销场景编辑",
+      "note": "撤销上一步操作",
       "category": "视口与渲染",
       "i18n": {
         "zh": {
@@ -81,7 +188,579 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中的对象",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "聚焦选中物体",
+      "note": "预览画面快速聚焦到选中物体",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "聚焦"
+        },
+        "en": {
+          "action": "Focus On",
+          "short": "Focus",
+          "note": "Focus view on selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制对象",
+      "note": "复制选中的模型",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "独立复制",
+      "note": "以独立副本方式复制选中对象",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "独立复制"
+        },
+        "en": {
+          "action": "Unique Copy",
+          "short": "Unique",
+          "note": "Create unique duplicate"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定/解锁",
+      "note": "锁定或解锁选中的模型",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock / Unlock",
+          "short": "Lock",
+          "note": "Lock or unlock selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏/显示",
+      "note": "隐藏或显示选中的对象",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide / Unhide",
+          "short": "Hide",
+          "note": "Hide or unhide selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "成组",
+      "note": "将选中的模型合并为组",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "成组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected models"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "解组",
+      "note": "解散选中的模型组",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected models"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "列表上移",
+      "note": "在列表或层级中上移当前选中项",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Navigate Up",
+          "short": "Nav Up",
+          "note": "Move selection up in list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "列表下移",
+      "note": "在列表或层级中下移当前选中项",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Navigate Down",
+          "short": "Nav Down",
+          "note": "Move selection down in list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "移至顶部",
+      "note": "将选中对象在对象列表中置顶",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "置顶"
+        },
+        "en": {
+          "action": "Move To Top",
+          "short": "To Top",
+          "note": "Move selection to top of list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "移至底部",
+      "note": "将选中对象在对象列表中置底",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "置底"
+        },
+        "en": {
+          "action": "Move To Bottom",
+          "short": "To Bottom",
+          "note": "Move selection to bottom of list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "显示/隐藏载体",
+      "note": "切换场景中全部灯光、粒子、路径载体的显示",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "载体"
+        },
+        "en": {
+          "action": "Toggle Carriers",
+          "short": "Carriers",
+          "note": "Show or hide all source carriers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "预览",
+      "note": "打开渲染预览",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Preview",
+          "short": "Preview",
+          "note": "Open render preview"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "透视视角",
+      "note": "切换到透视视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "透视"
+        },
+        "en": {
+          "action": "Perspective",
+          "short": "Persp",
+          "note": "Switch to perspective view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "两点透视",
+      "note": "切换到两点透视视角",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "两点透视"
+        },
+        "en": {
+          "action": "Two-Point",
+          "short": "2-Point",
+          "note": "Two-point perspective view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "顶视图",
+      "note": "切换到顶视图",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "顶视图"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Switch to top view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "底视图",
+      "note": "切换到底视图",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "底视图"
+        },
+        "en": {
+          "action": "Bottom View",
+          "short": "Bottom",
+          "note": "Switch to bottom view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "前视图",
+      "note": "切换到前视图",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "前视图"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Switch to front view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "后视图",
+      "note": "切换到后视图",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "后视图"
+        },
+        "en": {
+          "action": "Back View",
+          "short": "Back",
+          "note": "Switch to back view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "精细画质",
+      "note": "切换精细/高画质预览",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "精细"
+        },
+        "en": {
+          "action": "High Quality",
+          "short": "High",
+          "note": "Precise or high preview quality"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "流畅画质",
+      "note": "切换流畅/中画质预览以降低资源占用",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "流畅"
+        },
+        "en": {
+          "action": "Smooth Quality",
+          "short": "Smooth",
+          "note": "Smooth or middle preview quality"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换移动旋转/缩放",
+      "note": "选中模型后在移动旋转与缩放工具间切换",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "变换"
+        },
+        "en": {
+          "action": "Transform Tool",
+          "short": "Transform",
+          "note": "Switch rotate and scale gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "选择材质",
+      "note": "激活材质吸管并调出材质面板",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "吸管"
+        },
+        "en": {
+          "action": "Material Picker",
+          "short": "Picker",
+          "note": "Pick material from surface"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "材质笔刷",
+      "note": "启用材质笔刷工具",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "材质刷"
+        },
+        "en": {
+          "action": "Material Brush",
+          "short": "M Brush",
+          "note": "Activate material brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "放置前缩放",
+      "note": "从素材库拖出模型时调整大小",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "放置缩放"
+        },
+        "en": {
+          "action": "Scale Before Place",
+          "short": "Pre Scale",
+          "note": "Scale asset before placing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "放置前旋转",
+      "note": "从素材库拖出模型时调整角度",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "放置旋转"
+        },
+        "en": {
+          "action": "Rotate Before Place",
+          "short": "Pre Rotate",
+          "note": "Rotate asset before placing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "素材库",
+      "note": "打开内置素材库",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "素材库"
+        },
+        "en": {
+          "action": "Asset Library",
+          "short": "Assets",
+          "note": "Open built-in asset library"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "显示/隐藏左侧栏",
+      "note": "切换左侧边栏显示",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "左侧栏"
+        },
+        "en": {
+          "action": "Left Sidebar",
+          "short": "Left Bar",
+          "note": "Toggle left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "显示/隐藏右侧栏",
+      "note": "切换右侧边栏显示",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "右侧栏"
+        },
+        "en": {
+          "action": "Right Sidebar",
+          "short": "Right Bar",
+          "note": "Toggle right sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏场景控制",
+      "note": "切换场景控制栏显示",
+      "category": "视口与渲染",
+      "i18n": {
+        "zh": {
+          "short": "场景控制"
+        },
+        "en": {
+          "action": "Scene Control",
+          "short": "Controls",
+          "note": "Show or hide scene control"
         }
       }
     }
@@ -121,11 +800,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 D5 Render 官方帮助中心快捷键说明（https://www.d5render.com/）整理。",
-    "sourceNoteEn": "Compiled from official D5 Render Help shortcuts (https://www.d5render.com/).",
+    "sourceNote": "核对官方帮助中心快捷键表：https://docs.d5render.com/learn-more/shortcuts 与 https://docs.d5render.com/user-guide/preference/how-to-view-and-change-the-default-shortcuts；原 KeyV 漫游、KeyF 聚焦与官方不符已剔除，仅保留 Ctrl+S/Ctrl+Z 并按官方表补全，鼠标及范围类组合未收录。",
+    "sourceNoteEn": "Verified against official D5 Help Center shortcut tables; removed inaccurate KeyV Walk and KeyF Focus entries and completed core defaults from official docs.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

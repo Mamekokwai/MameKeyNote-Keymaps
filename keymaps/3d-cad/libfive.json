@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建脚本文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "New script file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开脚本文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open script file"
         }
       }
     },
@@ -48,7 +67,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存当前脚本",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +76,226 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出",
+      "note": "导出 STL 模型",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export STL",
+          "short": "Export",
+          "note": "Export STL mesh"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "F7",
+      "action": "导出",
+      "note": "导出 STL 模型（备用键）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export STL",
+          "short": "Export",
+          "note": "Export STL mesh (alternate)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销脚本编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo script edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "撤销",
+      "note": "撤销脚本编辑（Qt Windows 备用键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo script edit (Qt alternate)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做脚本编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo script edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做脚本编辑（备用键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo script edit (alternate)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "缩进",
+      "note": "插入两空格对齐缩进；选中时为行块缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Insert aligned 2-space indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反缩进",
+      "note": "取消选中行的两空格缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反缩进"
+        },
+        "en": {
+          "action": "Unindent",
+          "short": "Unindent",
+          "note": "Remove 2-space indent from selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "智能缩进",
+      "note": "换行并按未闭合括号自动缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Smart Indent",
+          "short": "Newline",
+          "note": "Newline with automatic indentation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "退格",
+      "note": "按两空格对齐删除缩进或单个字符",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Backspace",
+          "short": "Backspace",
+          "note": "Delete aligned indent or previous char"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "形状参考",
+      "note": "打开形状参考文档窗格",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "参考"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Shape Reference",
+          "short": "Shape Ref",
+          "note": "Show shape documentation pane"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "action": "关闭参考",
+      "note": "关闭形状参考文档窗格",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "关闭"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Close Reference",
+          "short": "Close",
+          "note": "Close shape documentation pane"
         }
       }
     }
@@ -129,11 +333,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 libfive 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from libfive open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/libfive/libfive/blob/master/studio/src/window.cpp（菜单快捷键）、documentation.cpp（Esc 关参考）、guile/formatter.cpp（缩进键）及 Qt 5.15 qplatformtheme.cpp Windows 标准键；剔除无据的 F 适配与 Esc 取消，按实有键位补全。",
+    "sourceNoteEn": "Verified against official libfive Studio source (window.cpp, documentation.cpp, guile/formatter.cpp) and Qt 5.15 Windows standard keys; removed unsupported F fit and Esc cancel.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

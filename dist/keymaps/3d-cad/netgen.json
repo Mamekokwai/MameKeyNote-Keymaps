@@ -24,57 +24,121 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 NETGEN（menustat.tcl: bind . <q>）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "退出"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit NETGEN"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "KeyL",
+      "action": "加载",
+      "note": "两键序列首键：<l><g> 加载几何、<l><m> 加载网格（menustat.tcl）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加载"
+        },
+        "en": {
+          "action": "Load",
+          "short": "Load",
+          "note": "Chord prefix: <l><g> Load Geometry, <l><m> Load Mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存网格",
+      "note": "两键序列首键：<s><m> 保存网格（menustat.tcl）",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Mesh",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Chord prefix: <s><m> Save Mesh"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "KeyR",
+      "action": "最近文件",
+      "note": "两键序列首键：<r><f> 打开最近文件菜单（menustat.tcl）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "最近"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Recent Files",
+          "short": "Recent",
+          "note": "Chord prefix: <r><f> Recent Files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "新建图元",
+      "note": "两键序列首键：<n><p> 新建 CSG 图元对话框（menustat.tcl）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新图元"
+        },
+        "en": {
+          "action": "New Primitive",
+          "short": "Primitive",
+          "note": "Chord prefix: <n><p> New Primitive"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑几何",
+      "note": "两键序列首键：<e><p> 编辑图元、<e><s> 新建实体（menustat.tcl）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit Solid",
+          "short": "Edit",
+          "note": "Chord prefix: <e><p> Edit Primitive, <e><s> New Solid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "生成网格",
+      "note": "两键序列首键：<g><m> 生成网格（menustat.tcl）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "生成"
+        },
+        "en": {
+          "action": "Generate Mesh",
+          "short": "Generate",
+          "note": "Chord prefix: <g><m> Generate Mesh"
         }
       }
     },
@@ -82,8 +146,8 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
-      "category": "视图",
+      "note": "关闭或取消当前对话框（csgeom.tcl、onetcl.cpp）",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
@@ -91,7 +155,206 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel or close dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认",
+      "note": "确认当前对话框输入（csgeom.tcl）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Confirm",
+          "short": "Confirm",
+          "note": "Confirm dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左旋转",
+      "note": "向左旋转视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左转"
+        },
+        "en": {
+          "action": "Rotate Left",
+          "short": "Rotate L",
+          "note": "Rotate view left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右旋转",
+      "note": "向右旋转视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右转"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rotate R",
+          "note": "Rotate view right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上旋转",
+      "note": "向上旋转视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上转"
+        },
+        "en": {
+          "action": "Rotate Up",
+          "short": "Rotate Up",
+          "note": "Rotate view up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下旋转",
+      "note": "向下旋转视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下转"
+        },
+        "en": {
+          "action": "Rotate Down",
+          "short": "Rotate Down",
+          "note": "Rotate view down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "左平移",
+      "note": "Shift+方向键平移（移动）视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move L",
+          "note": "Pan view left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "右平移",
+      "note": "Shift+方向键平移（移动）视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move R",
+          "note": "Pan view right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上平移",
+      "note": "Shift+方向键平移（移动）视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Pan view up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下平移",
+      "note": "Shift+方向键平移（移动）视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Pan view down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "放大",
+      "note": "Ctrl+上/下方向键缩放视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "缩小",
+      "note": "Ctrl+上/下方向键缩放视图（drawing.tcl、doc/ng4.tex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out view"
         }
       }
     }
@@ -123,17 +386,17 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 netgen 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from netgen open-source docs.",
+    "sourceNote": "核验来源：https://github.com/NGSolve/netgen/blob/master/ng/menustat.tcl、ng/drawing.tcl、ng/csgeom.tcl 与 doc/ng4.tex（官方默认键位）。结论：原 Ctrl+Z、Ctrl+S、KeyF 均非默认已剔除；Escape 仅对话框取消属实保留。收录方向键视图控制、q 退出、对话框按键及两键序列首键（note 标注完整序列）。",
+    "sourceNoteEn": "Verified against NGSolve/netgen official sources: ng/menustat.tcl, ng/drawing.tcl, ng/csgeom.tcl and doc/ng4.tex. Removed non-default Ctrl+Z, Ctrl+S and KeyF; kept Escape (dialog cancel). Includes arrow-key view controls, q quit, dialog keys, and chord prefixes with full sequences in notes.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -24,75 +24,465 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "新建项目（全局）",
+      "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "New Project", "short": "New", "note": "New project" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开项目（全局）",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "打开" },
+        "en": { "action": "Open Project", "short": "Open", "note": "Open project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存项目（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save Project", "short": "Save", "note": "Save project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存工程",
+      "note": "Save Project as（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存" },
+        "en": { "action": "Save Project as", "short": "Save As", "note": "Save project as" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "导入几何体",
+      "note": "导入 STL/STEP/3MF/OBJ/AMF 文件（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "导入" },
+        "en": { "action": "Import Geometry", "short": "Import", "note": "Import STL/STEP/3MF/OBJ/AMF" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "切片排版",
+      "note": "Slice plate（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "切片" },
+        "en": { "action": "Slice Plate", "short": "Slice", "note": "Slice plate" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "导出切片文件",
+      "note": "Export plate sliced file（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "导出" },
+        "en": { "action": "Export Sliced File", "short": "Export", "note": "Export plate sliced file" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "打印排版",
+      "note": "Print plate（全局）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print Plate", "short": "Print Plate", "note": "Print plate" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "默认视角",
+      "note": "Camera view - Default（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "默认" },
+        "en": { "action": "Camera View Default", "short": "Default View", "note": "Default camera view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "顶视图",
+      "note": "Camera view - Top（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "顶视" },
+        "en": { "action": "Camera View Top", "short": "Top View", "note": "Top camera view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "前视图",
+      "note": "Camera view - Front（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "前视" },
+        "en": { "action": "Camera View Front", "short": "Front View", "note": "Front camera view" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit7",
+      "action": "当前排版视角",
+      "note": "Camera view - Current plate（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "排版" },
+        "en": { "action": "Camera View Current Plate", "short": "Plate View", "note": "Frame current plate" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "显示物体标签",
+      "note": "Show object labels in 3D scene（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "标签" },
+        "en": { "action": "Show Object Labels", "short": "Obj Labels", "note": "Show object labels in 3D scene" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "Preferences（Win/Linux，全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "设置" },
+        "en": { "action": "Preferences", "short": "Preferences", "note": "Open preferences" }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "居中显示",
+      "code": "Space",
+      "action": "打开速度拨盘",
+      "note": "Open the Speed Dial（全局）",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "适配"
-        },
-        "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
-        }
+        "zh": { "short": "拨盘" },
+        "en": { "action": "Open Speed Dial", "short": "Speed Dial", "note": "Open the Speed Dial" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Tab",
+      "action": "切换主标签页",
+      "note": "Switch to the next main tab（全局）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "切页" },
+        "en": { "action": "Switch Main Tab", "short": "Next Tab", "note": "Switch to next main tab" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选物体",
+      "note": "Select all objects（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all objects" }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
+      "action": "取消选择",
+      "note": "Deselect all（Prepare / 对象列表，固定键）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Deselect All", "short": "Deselect", "note": "Deselect all" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Undo（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "Redo（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Cut（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "Copy to clipboard（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy to clipboard" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "Paste from clipboard（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste from clipboard" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中",
+      "note": "Delete Selected（Win/Linux，Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Delete Selected", "short": "Delete", "note": "Delete selected" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "删除全部",
+      "note": "Delete All（Prepare）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全删" },
+        "en": { "action": "Delete All", "short": "Delete All", "note": "Delete all objects" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "克隆选中",
+      "note": "Clone Selected（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "克隆" },
+        "en": { "action": "Clone Selected", "short": "Clone", "note": "Clone selected" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换可打印",
+      "note": "Toggle printable for object/part（Prepare / 对象列表）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Toggle Printable", "short": "Printable", "note": "Toggle printable state" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "排列全部物体",
+      "note": "Arrange all objects（Prepare）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "排列" },
+        "en": { "action": "Arrange All", "short": "Arrange All", "note": "Arrange all objects" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "自动定向",
+      "note": "Auto orient all/selected objects（Prepare）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "定向" },
+        "en": { "action": "Auto Orient", "short": "Auto Orient", "note": "Auto orient objects" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移选中 10mm",
+      "note": "Move selection 10 mm in positive Y direction（Prepare）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Move +Y 10mm", "short": "Move +Y", "note": "Move selection +Y 10 mm" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动工具",
+      "note": "Gizmo move（Prepare）",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
-        }
+        "zh": { "short": "移动" },
+        "en": { "action": "Gizmo Move", "short": "Move", "note": "Move gizmo" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转工具",
+      "note": "Gizmo rotate（Prepare）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "旋转" },
+        "en": { "action": "Gizmo Rotate", "short": "Rotate", "note": "Rotate gizmo" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "缩放工具",
+      "note": "Gizmo scale（Prepare）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩放" },
+        "en": { "action": "Gizmo Scale", "short": "Scale", "note": "Scale gizmo" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "面朝平台放置",
+      "note": "Gizmo place face on bed（Prepare，非 Fit View）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "贴面" },
+        "en": { "action": "Place Face on Bed", "short": "Place Face", "note": "Place selected face on bed" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切割工具",
+      "note": "Gizmo cut（Prepare）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "切割" },
+        "en": { "action": "Gizmo Cut", "short": "Cut Tool", "note": "Cut gizmo" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "放大视图",
+      "note": "Zoom in（Prepare / Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "放大" },
+        "en": { "action": "Zoom In", "short": "Zoom In", "note": "Zoom in" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "缩小视图",
+      "note": "Zoom out（Prepare / Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩小" },
+        "en": { "action": "Zoom Out", "short": "Zoom Out", "note": "Zoom out" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换准备/预览",
+      "note": "Switch between Prepare/Preview",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "切换" },
+        "en": { "action": "Switch Prepare/Preview", "short": "Switch Tab", "note": "Switch between Prepare and Preview" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "折叠/展开侧栏",
+      "note": "Collapse/Expand the sidebar（Prepare / Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "侧栏" },
+        "en": { "action": "Toggle Sidebar", "short": "Sidebar", "note": "Collapse or expand sidebar" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Enter",
+      "action": "显示/隐藏线框",
+      "note": "Show/Hide wireframe（Prepare / Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "线框" },
+        "en": { "action": "Toggle Wireframe", "short": "Wireframe", "note": "Show or hide wireframe" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "快捷键列表",
+      "note": "? 显示快捷键列表（US ANSI，Prepare / Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "键位" },
+        "en": { "action": "Show Shortcuts", "short": "Shortcuts", "note": "Show keyboard shortcuts list" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyG",
+      "action": "跳转到图层",
+      "note": "Jump to layer（Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "跳层" },
+        "en": { "action": "Jump to Layer", "short": "Jump Layer", "note": "Jump to layer in Preview" }
       }
     }
   ],
@@ -128,11 +518,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 OrcaSlicer 官方文档整理。",
-    "sourceNoteEn": "Compiled from official OrcaSlicer docs.",
+    "sourceNote": "核验来源：OrcaSlicer 官方 Wiki https://www.orcaslicer.com/wiki/general_settings/keyboard_shortcuts.html （仓库 github.com/OrcaSlicer/OrcaSlicer_WIKI）。核对结论：Ctrl+Z、Ctrl+S 属实；模板误配 KeyF「适配」剔除并更正为放置面到平台，Esc 更正为取消选择；补齐 42 条 Global/Prepare/Preview 官方默认键位（Win ANSI）。",
+    "sourceNoteEn": "Verified against the official OrcaSlicer Wiki (https://www.orcaslicer.com/wiki/general_settings/keyboard_shortcuts.html). Kept Ctrl+Z and Ctrl+S, removed the bogus KeyF 'Fit View' entry, corrected Esc to Deselect, and added 42 official default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

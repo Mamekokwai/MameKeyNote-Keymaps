@@ -24,12 +24,10 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销文档中最近操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,43 +36,75 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo recent activity in the document"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo recently undone activity"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选特征",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected feature"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的特征",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied feature"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "居中显示",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选特征",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "删除"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Remove selected features"
         }
       }
     },
@@ -82,8 +112,8 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
+      "note": "退出当前命令",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
@@ -91,7 +121,653 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Exits the command in use"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认",
+      "note": "提交当前命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Accept",
+          "short": "Accept",
+          "note": "Commits the command in use"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Enter",
+      "action": "重复确认",
+      "note": "提交命令并重复打开同命令对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Accept and Repeat",
+          "short": "Repeat",
+          "note": "Commits the command and opens another dialog of the same command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "取消选择",
+      "note": "清除所选特征",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清选"
+        },
+        "en": {
+          "action": "Clear Selection",
+          "short": "Deselect",
+          "note": "Deselects selected features"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyN",
+      "action": "重命名",
+      "note": "重命名所选实例或特征",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Prompts for a new name of a selected instance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入零件",
+      "note": "打开插入零件与装配体对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入"
+        },
+        "en": {
+          "action": "Insert Instance",
+          "short": "Insert",
+          "note": "Opens Insert parts and assemblies dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "创建配合",
+      "note": "打开快速配合对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "配合"
+        },
+        "en": {
+          "action": "Create Mate",
+          "short": "Mate",
+          "note": "Opens Fasten mate dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "显隐配合",
+      "note": "显示或隐藏装配配合",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "显隐配合"
+        },
+        "en": {
+          "action": "Show/Hide Mates",
+          "short": "Mates",
+          "note": "Shows or hides mates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "配合显示模式",
+      "note": "切换工具栏上的显示配合模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "配合模式"
+        },
+        "en": {
+          "action": "Show Mates Mode",
+          "short": "Show Mates",
+          "note": "Selects or deselects Show mates mode"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyS",
+      "action": "捕捉模式",
+      "note": "切换工具栏上的捕捉模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "捕捉"
+        },
+        "en": {
+          "action": "Snap Mode",
+          "short": "Snap Mode",
+          "note": "Selects or deselects Snap mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "翻转主轴",
+      "note": "编辑时翻转 z 轴方向",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "翻转轴"
+        },
+        "en": {
+          "action": "Flip Primary Axis",
+          "short": "Flip Axis",
+          "note": "Flips the z-axis when editing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "显隐连接器",
+      "note": "显示或隐藏配合连接器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "连接器"
+        },
+        "en": {
+          "action": "Show/Hide Connectors",
+          "short": "Connectors",
+          "note": "Shows or hides Mate connectors"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "配合连接器",
+      "note": "打开配合连接器对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "建连接器"
+        },
+        "en": {
+          "action": "Mate Connector",
+          "short": "Connector",
+          "note": "Opens the Mate connector dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "选择其他",
+      "note": "打开光标附近的备选实体列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选其他"
+        },
+        "en": {
+          "action": "Select Other",
+          "short": "Select Other",
+          "note": "Opens a list of entities relative to the cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "测量",
+      "note": "打开测量对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "测量"
+        },
+        "en": {
+          "action": "Measure",
+          "short": "Measure",
+          "note": "Opens the Measure dialog"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyC",
+      "action": "曲面分析",
+      "note": "打开曲线与曲面分析对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "曲面分析"
+        },
+        "en": {
+          "action": "Curve/Surface Analysis",
+          "short": "Analysis",
+          "note": "Opens the curve and surface analysis dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "快捷工具栏",
+      "note": "在光标位置打开快捷工具栏",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Shortcut Toolbar",
+          "short": "Toolbar",
+          "note": "Opens shortcut toolbar at the cursor"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "快捷键表",
+      "note": "打开或关闭快捷键列表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Toggles the keyboard shortcuts list"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyC",
+      "action": "搜索工具",
+      "note": "打开搜索工具栏",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search Tools",
+          "short": "Search",
+          "note": "Opens the Search tools bar"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "切换标签",
+      "note": "切换到最近打开的文档标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "切标签"
+        },
+        "en": {
+          "action": "Switch Tab",
+          "short": "Switch Tab",
+          "note": "Switches between recently opened tabs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "适配视图",
+      "note": "缩放使设计完整可见",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配"
+        },
+        "en": {
+          "action": "Zoom Fit",
+          "short": "Fit",
+          "note": "Fits the design in the design window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩小",
+      "note": "缩小当前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zooms out of the current view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyZ",
+      "action": "放大",
+      "note": "放大当前视图中心",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zooms in on the center of current view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "框选缩放",
+      "note": "框选区域并放大所选范围",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "框缩放"
+        },
+        "en": {
+          "action": "Zoom Box",
+          "short": "Zoom Box",
+          "note": "Drag to create a zoom bounding box"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "前视",
+      "note": "切换到前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前视"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Displays the front view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit2",
+      "action": "后视",
+      "note": "切换到后视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后视"
+        },
+        "en": {
+          "action": "Back View",
+          "short": "Back",
+          "note": "Displays the back view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit3",
+      "action": "左视",
+      "note": "切换到左视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左视"
+        },
+        "en": {
+          "action": "Left View",
+          "short": "Left",
+          "note": "Displays the left view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit4",
+      "action": "右视",
+      "note": "切换到右视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右视"
+        },
+        "en": {
+          "action": "Right View",
+          "short": "Right",
+          "note": "Displays the right view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit5",
+      "action": "顶视",
+      "note": "切换到顶视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶视"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Displays the top view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit6",
+      "action": "底视",
+      "note": "切换到底视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底视"
+        },
+        "en": {
+          "action": "Bottom View",
+          "short": "Bottom",
+          "note": "Displays the bottom view"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit7",
+      "action": "等轴测",
+      "note": "切换到等轴测视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "等轴测"
+        },
+        "en": {
+          "action": "Isometric View",
+          "short": "Isometric",
+          "note": "Displays the isometric view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "显隐基准面",
+      "note": "显示或隐藏基准面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "基准面"
+        },
+        "en": {
+          "action": "Hide/Show Planes",
+          "short": "Planes",
+          "note": "Hides or shows planes"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyP",
+      "action": "隐藏构造",
+      "note": "隐藏全部构造几何",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐构造"
+        },
+        "en": {
+          "action": "Hide Construction",
+          "short": "Hide Construct",
+          "note": "Hides all construction geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "隐藏",
+      "note": "隐藏所选或悬停的实例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "Hides selected or hovered instances"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyY",
+      "action": "显示",
+      "note": "显示实例列表中已隐藏的实例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示"
+        },
+        "en": {
+          "action": "Show Selected",
+          "short": "Show",
+          "note": "Shows hidden instances in the Instances list"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyI",
+      "action": "隔离",
+      "note": "将周围实例设透明以隔离所选实例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隔离"
+        },
+        "en": {
+          "action": "Isolate",
+          "short": "Isolate",
+          "note": "Isolates selected instances by making surroundings transparent"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyT",
+      "action": "透明",
+      "note": "将所选或悬停实例设为透明",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "透明"
+        },
+        "en": {
+          "action": "Make Transparent",
+          "short": "Transparent",
+          "note": "Makes selected or hovered instances transparent"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyX",
+      "action": "剖视图",
+      "note": "打开剖视图对话框",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "剖视"
+        },
+        "en": {
+          "action": "Section View",
+          "short": "Section",
+          "note": "Opens the Section view dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "法向视图",
+      "note": "将视图对齐所选平面或面的法向",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "法向"
+        },
+        "en": {
+          "action": "View Normal",
+          "short": "Normal",
+          "note": "Repositions design parallel to the screen"
         }
       }
     }
@@ -127,11 +803,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Onshape Asm 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Onshape Asm docs.",
+    "sourceNote": "核验来源：Onshape 官方帮助 Keyboard Shortcuts and Hotkeys（https://cad.onshape.com/help/Content/Home/keyboard_shortcuts_and_hotkeys.htm，镜像 https://softbank.onshape.com/help/Content/shortcut_keys.htm）。已剔除无官方依据的 Ctrl+S 保存，确认 Ctrl+Z、F、Esc 为默认键位，并据 Assembly/General/3D View 官方表补全至 44 条。",
+    "sourceNoteEn": "Verified against the official Onshape Keyboard Shortcuts and Hotkeys help (https://cad.onshape.com/help/Content/Home/keyboard_shortcuts_and_hotkeys.htm); removed undocumented Ctrl+S and expanded to official default bindings for Assembly, General and 3D View.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

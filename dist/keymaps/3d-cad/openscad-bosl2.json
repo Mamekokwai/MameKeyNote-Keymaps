@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建脚本",
+      "note": "新建空白 OpenSCAD 脚本（File/New）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New",
+          "short": "New",
+          "note": "Create a new empty script file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开脚本",
+      "note": "打开已有的 .scad 脚本（File/Open...）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing .scad script"
         }
       }
     },
@@ -47,8 +66,8 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存脚本",
+      "note": "保存当前脚本文件（File/Save）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +76,709 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save the current script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前脚本另存为新路径（File/Save As）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save current script under a new path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭脚本",
+      "note": "关闭当前脚本文档（File/Close）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close the current script tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出程序",
+      "note": "退出 OpenSCAD（File/Quit）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit OpenSCAD"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载脚本",
+      "note": "从磁盘重新读取当前脚本（File/Reload）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload current script from disk"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "F7",
+      "action": "导出 STL",
+      "note": "将当前模型导出为 STL 文件（File/Export/Export as STL）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出STL"
+        },
+        "en": {
+          "action": "Export as STL",
+          "short": "Export STL",
+          "note": "Export current model as an STL file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "预览显示模式",
+      "note": "切换视口为 Preview 模式（View/Preview）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "预览模式"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Preview Mode",
+          "short": "Preview",
+          "note": "Switch viewport to Preview rendering mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "曲面显示模式",
+      "note": "切换视口为 Surfaces 模式（View/Surfaces）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "曲面模式"
+        },
+        "en": {
+          "action": "Surfaces Mode",
+          "short": "Surfaces",
+          "note": "Switch viewport to Surfaces mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "线框显示模式",
+      "note": "切换视口为 Wireframe 线框模式（View/Wireframe）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框模式"
+        },
+        "en": {
+          "action": "Wireframe Mode",
+          "short": "Wireframe",
+          "note": "Switch viewport to Wireframe mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "混合叠加模式",
+      "note": "切换视口为 Thrown Together 模式（View/Thrown Together）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "混合叠加"
+        },
+        "en": {
+          "action": "Thrown Together",
+          "short": "Thrown",
+          "note": "Switch viewport to Thrown Together mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "显示边线",
+      "note": "切换模型边线显示（View/Show Edges）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示边线"
+        },
+        "en": {
+          "action": "Show Edges",
+          "short": "Edges",
+          "note": "Toggle display of model edges"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "显示坐标轴",
+      "note": "切换坐标轴显示（View/Show Axis）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "坐标轴"
+        },
+        "en": {
+          "action": "Show Axis",
+          "short": "Axis",
+          "note": "Toggle display of coordinate axes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "显示十字准星",
+      "note": "切换十字准星显示（View/Show Crosshairs）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "十字准星"
+        },
+        "en": {
+          "action": "Show Crosshairs",
+          "short": "Crosshair",
+          "note": "Toggle display of crosshairs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "顶视图",
+      "note": "将视角对齐到顶部（View/Top）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶视图"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Align view to the top direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "底视图",
+      "note": "将视角对齐到底部（View/Bottom）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底视图"
+        },
+        "en": {
+          "action": "Bottom View",
+          "short": "Bottom",
+          "note": "Align view to the bottom direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "左视图",
+      "note": "将视角对齐到左侧（View/Left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左视图"
+        },
+        "en": {
+          "action": "Left View",
+          "short": "Left",
+          "note": "Align view to the left direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "右视图",
+      "note": "将视角对齐到右侧（View/Right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右视图"
+        },
+        "en": {
+          "action": "Right View",
+          "short": "Right",
+          "note": "Align view to the right direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "前视图",
+      "note": "将视角对齐到前方（View/Front）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前视图"
+        },
+        "en": {
+          "action": "Front View",
+          "short": "Front",
+          "note": "Align view to the front direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "后视图",
+      "note": "将视角对齐到后方（View/Back）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后视图"
+        },
+        "en": {
+          "action": "Back View",
+          "short": "Back",
+          "note": "Align view to the back direction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "对角视图",
+      "note": "重置旋转到默认对角视角（View/Diagonal）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对角视图"
+        },
+        "en": {
+          "action": "Diagonal View",
+          "short": "Diagonal",
+          "note": "Reset rotation to default diagonal view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "居中视图",
+      "note": "将坐标原点居中，重置视图平移（View/Center）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中视图"
+        },
+        "en": {
+          "action": "Center View",
+          "short": "Center",
+          "note": "Center the coordinate origin and reset translation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "放大视图",
+      "note": "放大 3D 视口显示（View/Zoom In）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大视图"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in the 3D viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "缩小视图",
+      "note": "缩小 3D 视口显示（View/Zoom Out）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小视图"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out the 3D viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "查看全部",
+      "note": "缩放视口以完整显示全部几何体（View/View All）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "查看全部"
+        },
+        "en": {
+          "action": "View All",
+          "short": "View All",
+          "note": "Zoom viewport to fit all geometry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制视口图像",
+      "note": "将当前 3D 视口画面复制到剪贴板（Edit/Copy viewport image）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制视口"
+        },
+        "en": {
+          "action": "Copy Viewport Image",
+          "short": "Copy Image",
+          "note": "Copy the current viewport image to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中编辑器中的全部文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all text in the editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的脚本文本（Edit/Copy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected script text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "将剪贴板内容粘贴到编辑器（Edit/Paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content into editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的脚本文本（Edit/Cut）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected script text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑操作（Edit/Undo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last editor action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的编辑操作（Edit/Redo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone editor action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "打开查找面板搜索脚本文本（Edit/Find...）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open the find panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "查找并替换",
+      "note": "打开查找与替换面板（Edit/Find and Replace...）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Open the find and replace panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到下一个匹配结果（Edit/Find Next）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Jump to the next search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "跳转到上一个匹配结果（Edit/Find Previous）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Jump to the previous search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "取消注释",
+      "note": "取消选中代码行的注释（Edit/Uncomment）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消注释"
+        },
+        "en": {
+          "action": "Uncomment",
+          "short": "Uncomment",
+          "note": "Uncomment selected lines of code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "缩进",
+      "note": "将选中代码行向右缩进（Edit/Indent）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Indent selected lines of code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "取消缩进",
+      "note": "将选中代码行向左减少缩进（Edit/Unindent）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消缩进"
+        },
+        "en": {
+          "action": "Unindent",
+          "short": "Unindent",
+          "note": "Remove indentation from selected lines"
         }
       }
     },
@@ -82,8 +786,8 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
-      "category": "视图",
+      "note": "取消或关闭当前对话框（编辑器 Escape/Cancel）",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
@@ -91,7 +795,7 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel or close the current dialog"
         }
       }
     }
@@ -129,11 +833,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 openscad-bosl2 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from openscad-bosl2 open-source docs.",
+    "sourceNote": "核验 OpenSCAD 官方 Wiki 快捷键表 https://github.com/openscad/openscad/wiki/Keyboard-Shortcuts 及官方手册：openscad-bosl2 为 BOSL2 库（Fedora 包名），无独立界面与键位，沿用宿主 OpenSCAD 默认快捷键。原 Ctrl+Z、Ctrl+S、Esc 属实，裸 F 适配非默认（实为 Ctrl+Shift+V）已剔除，补齐 41 条。",
+    "sourceNoteEn": "Verified against official OpenSCAD Wiki 'Keyboard Shortcuts' (https://github.com/openscad/openscad/wiki/Keyboard-Shortcuts): openscad-bosl2 is the BOSL2 library with no standalone UI, using host OpenSCAD defaults. Ctrl+Z, Ctrl+S, Esc confirmed; bare F 'Fit' removed; 41 defaults included.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

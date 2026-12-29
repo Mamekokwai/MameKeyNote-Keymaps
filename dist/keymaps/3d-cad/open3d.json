@@ -24,74 +24,731 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小视野",
+      "note": "减小视场角",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "视野-"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Decrease FOV",
+          "short": "FOV -",
+          "note": "Decrease field of view"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "BracketRight",
+      "action": "增大视野",
+      "note": "增大视场角",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "视野+"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Increase FOV",
+          "short": "FOV +",
+          "note": "Increase field of view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置视角",
+      "note": "重置视点到默认位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset View",
+          "short": "Reset",
+          "note": "Reset view point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制视图",
+      "note": "复制当前视图状态到剪贴板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制视图"
+        },
+        "en": {
+          "action": "Copy View",
+          "short": "Copy",
+          "note": "Copy view status to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴视图",
+      "note": "从剪贴板粘贴视图状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "粘贴视图"
+        },
+        "en": {
+          "action": "Paste View",
+          "short": "Paste",
+          "note": "Paste view status from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏",
+      "note": "在全屏与窗口模式间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出窗口",
+      "note": "关闭可视化窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Window",
+          "short": "Exit",
+          "note": "Exit visualizer window"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "action": "退出窗口",
+      "note": "关闭可视化窗口",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Exit Window",
+          "short": "Exit",
+          "note": "Exit visualizer window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "帮助",
+      "note": "在控制台打印快捷键帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Print Help",
+          "short": "Help",
+          "note": "Print visualizer help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "屏幕截图",
+      "note": "截取当前画面图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "截图"
+        },
+        "en": {
+          "action": "Screen Capture",
+          "short": "Capture",
+          "note": "Take a screen capture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PrintScreen",
+      "action": "屏幕截图",
+      "note": "截取当前画面图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "截图"
+        },
+        "en": {
+          "action": "Screen Capture",
+          "short": "Capture",
+          "note": "Take a screen capture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "深度截图",
+      "note": "截取当前深度图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "深度图"
+        },
+        "en": {
+          "action": "Depth Capture",
+          "short": "Depth",
+          "note": "Take a depth capture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "捕获设置",
+      "note": "捕获并保存当前渲染设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Capture Settings",
+          "short": "Settings",
+          "note": "Capture current rendering settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换光照",
+      "note": "开关光照渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "光照"
+        },
+        "en": {
+          "action": "Toggle Lighting",
+          "short": "Lighting",
+          "note": "Turn lighting on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "增大点尺寸",
+      "note": "增大点云点大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "点+"
+        },
+        "en": {
+          "action": "Point Size +",
+          "short": "Point +",
+          "note": "Increase point size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减小点尺寸",
+      "note": "减小点云点大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "点-"
+        },
+        "en": {
+          "action": "Point Size -",
+          "short": "Point -",
+          "note": "Decrease point size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "增大线宽",
+      "note": "增大 LineSet 线宽",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线宽+"
+        },
+        "en": {
+          "action": "Line Width +",
+          "short": "Line +",
+          "note": "Increase LineSet width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "减小线宽",
+      "note": "减小 LineSet 线宽",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线宽-"
+        },
+        "en": {
+          "action": "Line Width -",
+          "short": "Line -",
+          "note": "Decrease LineSet width"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "点云法线",
+      "note": "开关点云法线渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "法线"
+        },
+        "en": {
+          "action": "Point Normals",
+          "short": "Normals",
+          "note": "Toggle point cloud normal rendering"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "网格着色",
+      "note": "在平面与平滑着色间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "着色"
+        },
+        "en": {
+          "action": "Mesh Shading",
+          "short": "Shading",
+          "note": "Toggle flat and smooth shading"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "线框",
+      "note": "开关网格线框渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框"
+        },
+        "en": {
+          "action": "Wireframe",
+          "short": "Wireframe",
+          "note": "Toggle mesh wireframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "背面渲染",
+      "note": "开关背面渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "背面"
+        },
+        "en": {
+          "action": "Back Face",
+          "short": "Backface",
+          "note": "Toggle back face rendering"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "图像插值",
+      "note": "开关图像缩放插值",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "插值"
+        },
+        "en": {
+          "action": "Image Interpolation",
+          "short": "Interp",
+          "note": "Toggle image zoom interpolation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "图像拉伸",
+      "note": "切换图像拉伸模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "拉伸"
+        },
+        "en": {
+          "action": "Image Stretch",
+          "short": "Stretch",
+          "note": "Toggle image stretch mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "点云默认色",
+      "note": "点云默认颜色模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "点默认"
+        },
+        "en": {
+          "action": "Point Default",
+          "short": "Pt Def",
+          "note": "Default point color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "点颜色",
+      "note": "使用点自身颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "点色"
+        },
+        "en": {
+          "action": "Point Color",
+          "short": "Pt Col",
+          "note": "Render point color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "X 坐标色",
+      "note": "按 X 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "X色"
+        },
+        "en": {
+          "action": "X Color",
+          "short": "X",
+          "note": "Color by X coordinate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "Y 坐标色",
+      "note": "按 Y 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Y色"
+        },
+        "en": {
+          "action": "Y Color",
+          "short": "Y",
+          "note": "Color by Y coordinate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "Z 坐标色",
+      "note": "按 Z 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Z色"
+        },
+        "en": {
+          "action": "Z Color",
+          "short": "Z",
+          "note": "Color by Z coordinate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "法线色",
+      "note": "按法线着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "法线色"
+        },
+        "en": {
+          "action": "Normal Color",
+          "short": "Normal",
+          "note": "Color by normal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "网格默认色",
+      "note": "网格默认颜色模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网默认"
+        },
+        "en": {
+          "action": "Mesh Default",
+          "short": "Mesh Def",
+          "note": "Default mesh color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "网格顶点色",
+      "note": "网格顶点颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网顶色"
+        },
+        "en": {
+          "action": "Mesh Color",
+          "short": "Mesh Col",
+          "note": "Mesh vertex color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "网格 X 色",
+      "note": "网格按 X 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网X"
+        },
+        "en": {
+          "action": "Mesh X",
+          "short": "Mesh X",
+          "note": "Mesh color by X"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "网格 Y 色",
+      "note": "网格按 Y 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网Y"
+        },
+        "en": {
+          "action": "Mesh Y",
+          "short": "Mesh Y",
+          "note": "Mesh color by Y"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "网格 Z 色",
+      "note": "网格按 Z 坐标着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网Z"
+        },
+        "en": {
+          "action": "Mesh Z",
+          "short": "Mesh Z",
+          "note": "Mesh color by Z"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "网格法线色",
+      "note": "网格按法线着色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "网法线"
+        },
+        "en": {
+          "action": "Mesh Normal",
+          "short": "Mesh Nrm",
+          "note": "Mesh color by normal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "灰度色图",
+      "note": "切换灰度色图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "灰度"
+        },
+        "en": {
+          "action": "Gray Map",
+          "short": "Gray",
+          "note": "Gray scale color map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "JET 色图",
+      "note": "切换 JET 色图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "JET"
+        },
+        "en": {
+          "action": "JET Map",
+          "short": "JET",
+          "note": "JET color map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "SUMMER 色图",
+      "note": "切换 SUMMER 色图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "SUMMER"
+        },
+        "en": {
+          "action": "Summer Map",
+          "short": "Summer",
+          "note": "Summer color map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "WINTER 色图",
+      "note": "切换 WINTER 色图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "WINTER"
+        },
+        "en": {
+          "action": "Winter Map",
+          "short": "Winter",
+          "note": "Winter color map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "HOT 色图",
+      "note": "切换 HOT 色图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "HOT"
+        },
+        "en": {
+          "action": "Hot Map",
+          "short": "Hot",
+          "note": "Hot color map"
         }
       }
     }
@@ -123,17 +780,17 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyC",
+      "Ctrl::KeyV"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 open3d 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from open3d open-source docs.",
+    "sourceNote": "核对：原4条Ctrl+Z/Ctrl+S/F非默认、Esc实为退出窗口，已剔除/更正。来源：https://github.com/isl-org/Open3D/blob/main/cpp/open3d/visualization/visualizer/VisualizerCallback.cpp、https://www.open3d.org/html/tutorial/visualization/visualization.html ，按官方源码补齐41条可视化默认键位。",
+    "sourceNoteEn": "Verified against isl-org/Open3D VisualizerCallback.cpp and PrintVisualizerHelp in Visualizer.cpp plus the official visualization tutorial. Removed template entries (Ctrl+Z, Ctrl+S, F), corrected Esc to Exit Window, and completed 41 official visualizer defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

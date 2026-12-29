@@ -24,31 +24,10 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
+      "mods": [],
+      "code": "F2",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "官方在线编辑器保存当前脚本（editor.coffee）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,41 +36,561 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "io-bar 保存当前脚本（meta+s）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save current script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "io-bar 打开另存为对话框（meta+shift+s）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Open save-as dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "io-bar 打开本地文件（meta+o）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open local file"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除文件",
+      "note": "文件列表弹窗中删除所选文件（io-bar del）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "删除"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Delete File",
+          "short": "Delete",
+          "note": "Delete selected file in modal"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "F4",
+      "action": "渲染",
+      "note": "在线编辑器渲染预览（editor.coffee）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "渲染"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Render",
+          "short": "Render",
+          "note": "Render model"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "渲染",
+      "note": "在线编辑器渲染预览（editor.coffee）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染"
+        },
+        "en": {
+          "action": "Render",
+          "short": "Render",
+          "note": "Render model"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "渲染",
+      "note": "在线编辑器渲染预览（editor.coffee）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染"
+        },
+        "en": {
+          "action": "Render",
+          "short": "Render",
+          "note": "Render model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "文档开头",
+      "note": "CodeMirror pcDefault goDocStart",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文首"
+        },
+        "en": {
+          "action": "Doc Start",
+          "short": "Doc Start",
+          "note": "Move to document start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "文档开头",
+      "note": "CodeMirror pcDefault goDocStart",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文首"
+        },
+        "en": {
+          "action": "Doc Start",
+          "short": "Doc Start",
+          "note": "Move to document start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "文档末尾",
+      "note": "CodeMirror pcDefault goDocEnd",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文末"
+        },
+        "en": {
+          "action": "Doc End",
+          "short": "Doc End",
+          "note": "Move to document end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "文档末尾",
+      "note": "CodeMirror pcDefault goDocEnd",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文末"
+        },
+        "en": {
+          "action": "Doc End",
+          "short": "Doc End",
+          "note": "Move to document end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "CodeMirror basic goLineStartSmart",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Move to line start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "CodeMirror basic goLineEnd",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Move to line end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "CodeMirror basic goPageUp",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll one page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "CodeMirror basic goPageDown",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll one page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "CodeMirror pcDefault undo",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "CodeMirror pcDefault redo",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "CodeMirror pcDefault redo",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "CodeMirror pcDefault selectAll",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select entire document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除行",
+      "note": "CodeMirror pcDefault deleteLine",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Delete Line",
+          "note": "Delete current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "前一词",
+      "note": "CodeMirror pcDefault goWordLeft",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前词"
+        },
+        "en": {
+          "action": "Word Left",
+          "short": "Word Left",
+          "note": "Move one word left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "后一词",
+      "note": "CodeMirror pcDefault goWordRight",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后词"
+        },
+        "en": {
+          "action": "Word Right",
+          "short": "Word Right",
+          "note": "Move one word right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "行首",
+      "note": "CodeMirror pcDefault goLineStart",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Move to line start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "行尾",
+      "note": "CodeMirror pcDefault goLineEnd",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Move to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删前词",
+      "note": "CodeMirror pcDefault delWordLeft",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete Word",
+          "short": "Del Word",
+          "note": "Delete word before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "删后词",
+      "note": "CodeMirror pcDefault delWordRight",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "Delete Word",
+          "short": "Del Word",
+          "note": "Delete word after cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减缩进",
+      "note": "CodeMirror pcDefault indentLess",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减缩进"
+        },
+        "en": {
+          "action": "Indent Less",
+          "short": "Outdent",
+          "note": "Decrease indentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增缩进",
+      "note": "CodeMirror pcDefault indentMore",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增缩进"
+        },
+        "en": {
+          "action": "Indent More",
+          "short": "Indent",
+          "note": "Increase indentation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "缩进",
+      "note": "CodeMirror basic defaultTab",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Insert tab indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "自动缩进",
+      "note": "CodeMirror basic indentAuto",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动缩进"
+        },
+        "en": {
+          "action": "Auto Indent",
+          "short": "Auto Indent",
+          "note": "Auto indent selection"
         }
       }
     }
@@ -124,16 +623,17 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyA",
+      "Ctrl::KeyD"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 implicitcad 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from implicitcad open-source docs.",
+    "sourceNote": "核验官方在线编辑器源码 https://github.com/colah/implicitcad.org/blob/master/app/assets/javascripts/editor.coffee 与 https://github.com/Haskell-Things/ImplicitCAD ：官方仅提供 CLI 与在线编辑器，无桌面 GUI；原 Ctrl+Z/S、F、Escape 模板项无依据已剔除，按在线编辑器 F2/F4-F6、Meta 组合键及内置 CodeMirror 默认键位重建。",
+    "sourceNoteEn": "Verified from official implicitcad.org online editor source (editor.coffee, io-bar.coffee, bundled CodeMirror) and Haskell-Things/ImplicitCAD; CLI has no GUI, template entries removed, rebuilt from official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

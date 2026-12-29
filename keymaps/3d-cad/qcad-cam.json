@@ -27,18 +27,96 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建图纸",
+      "note": "创建空白 DXF 工程图",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New Drawing",
+          "short": "New",
+          "note": "Create a new empty drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "从模板新建",
+      "note": "基于模板创建新图纸",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "模板新建"
+        },
+        "en": {
+          "action": "New from Template",
+          "short": "New Tpl",
+          "note": "Create new drawing from template"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开图纸",
+      "note": "打开已有 DXF / DWG 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Drawing",
+          "short": "Open",
+          "note": "Open an existing drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "导入文件",
+      "note": "导入外部图形或 CAM 数据",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Import external file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "恢复图纸",
+      "note": "放弃更改并还原到上次保存状态",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Revert",
+          "short": "Revert",
+          "note": "Revert drawing to saved state"
         }
       }
     },
@@ -48,7 +126,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存模型或配置",
+      "note": "保存当前图纸及 CAM 配置",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +135,594 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存图纸副本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save drawing under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭图纸",
+      "note": "关闭当前图纸窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Drawing",
+          "short": "Close",
+          "note": "Close current drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭全部",
+      "note": "关闭所有已打开图纸窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全关"
+        },
+        "en": {
+          "action": "Close All",
+          "short": "Close All",
+          "note": "Close all drawing windows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出程序",
+      "note": "退出 QCAD/CAM",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前图纸",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打印预览",
+      "note": "预览打印图幅与比例",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Print Preview",
+          "short": "Preview",
+          "note": "Preview printout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "打印当前视图",
+      "note": "仅打印当前可见画布区域",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印视图"
+        },
+        "en": {
+          "action": "Print Current View",
+          "short": "Print View",
+          "note": "Print current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打印窗口",
+      "note": "按指定窗口范围打印",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印窗口"
+        },
+        "en": {
+          "action": "Print Window",
+          "short": "Print Win",
+          "note": "Print selected window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步制图或 CAM 操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone operation"
         }
       }
     },
     {
       "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中图元到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "带参考剪切",
+      "note": "指定参考基点剪切图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "参考剪切"
+        },
+        "en": {
+          "action": "Cut with Reference",
+          "short": "Cut Ref",
+          "note": "Cut with reference point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中图元到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "带参考复制",
+      "note": "指定参考基点复制图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "参考复制"
+        },
+        "en": {
+          "action": "Copy with Reference",
+          "short": "Copy Ref",
+          "note": "Copy with reference point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板图元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste entities"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "沿实体粘贴",
+      "note": "沿已有图元路径粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "沿实体粘"
+        },
+        "en": {
+          "action": "Paste along Entity",
+          "short": "Paste Ent",
+          "note": "Paste along an entity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "查找替换",
+      "note": "查找并替换图纸中的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find/Replace",
+          "short": "Find",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "绘图首选项",
+      "note": "设置当前图纸绘图参数",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "图纸设置"
+        },
+        "en": {
+          "action": "Drawing Preferences",
+          "short": "Draw Prefs",
+          "note": "Open drawing preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "应用首选项",
+      "note": "打开应用程序全局设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用设置"
+        },
+        "en": {
+          "action": "Application Preferences",
+          "short": "App Prefs",
+          "note": "Open application preferences"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "聚焦命令行",
+      "note": "输入两字母命令如 KK 打开 CAM 配置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Focus Command Line",
+          "short": "Cmd Line",
+          "note": "Focus command line input"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "以光标为中心放大图纸",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "放大"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in around cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小当前图纸视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out of drawing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "逆时针旋转",
+      "note": "快速修改：逆时针旋转选中图元",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "逆时针"
+        },
+        "en": {
+          "action": "Rotate CCW",
+          "short": "Rot CCW",
+          "note": "Rotate selected entities counter-clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "顺时针旋转",
+      "note": "快速修改：顺时针旋转选中图元",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顺时针"
+        },
+        "en": {
+          "action": "Rotate CW",
+          "short": "Rot CW",
+          "note": "Rotate selected entities clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "显示距离角度",
+      "note": "切换距离与角度显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "距离角度"
+        },
+        "en": {
+          "action": "Show Distance/Angle",
+          "short": "Dist/Ang",
+          "note": "Toggle distance and angle display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "聚焦选项工具栏",
+      "note": "跳转到当前工具选项栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选项栏"
+        },
+        "en": {
+          "action": "Focus Options Toolbar",
+          "short": "Opt Bar",
+          "note": "Focus options toolbar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "聚焦工具矩阵",
+      "note": "跳转到工具矩阵面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "工具矩阵"
+        },
+        "en": {
+          "action": "Focus Tool Matrix",
+          "short": "Tool Matrix",
+          "note": "Focus tool matrix"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "下一窗口",
+      "note": "切换到下一张图纸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Drawing",
+          "short": "Next",
+          "note": "Switch to next drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一窗口",
+      "note": "切换到上一张图纸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Drawing",
+          "short": "Prev",
+          "note": "Switch to previous drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全屏切换",
+      "note": "切换全屏绘图窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Scr",
+          "note": "Toggle full screen"
         }
       }
     },
@@ -82,7 +730,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "取消当前命令",
+      "note": "退出或取消当前命令",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +739,7 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel current command"
         }
       }
     }
@@ -129,11 +777,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 qcad-cam 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from qcad-cam open-source docs.",
+    "sourceNote": "核对结论：原4条中Ctrl+Z、Ctrl+S、Esc属官方默认，KeyF适配无出处已剔除。依据QCAD官方快捷键表 https://www.qcad.org/shortcuts/shortcuts_zh_CN.pdf 与官方用户手册 https://qcad.org/doc/qcad/latest/reference/en/qcad_reference_manual_en.pdf 补齐；CAM专属双键命令(KK/KX/KA等)非单键组合，未纳入。",
+    "sourceNoteEn": "Verified against official QCAD shortcut chart and QCAD User Reference Manual; removed unverified KeyF Fit. CAM two-key command sequences omitted.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

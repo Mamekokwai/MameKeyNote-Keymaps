@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +43,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last action"
         }
       }
     },
@@ -52,17 +52,136 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
+      "action": "保存（创建版本）",
+      "note": "保存当前设计并创建版本",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save (Version)",
           "short": "Save",
-          "note": "Save project or document"
+          "note": "Save design and create a version"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "停止命令",
+      "note": "停止当前命令（ESC）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop",
+          "short": "Stop",
+          "note": "Stop the current command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "激活命令行",
+      "note": "激活 Electronics 命令行输入",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Activate Command Line",
+          "short": "Cmd Line",
+          "note": "Activate the command line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "添加孔",
+      "note": "在 PCB 上添加钻孔",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "打孔"
+        },
+        "en": {
+          "action": "Add Hole",
+          "short": "Hole",
+          "note": "Add a hole to the PCB"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加元件",
+      "note": "放置元件/器件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加元件"
+        },
+        "en": {
+          "action": "Add Part",
+          "short": "Add Part",
+          "note": "Place a component"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加文本",
+      "note": "放置文本注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "文本"
+        },
+        "en": {
+          "action": "Add Text",
+          "short": "Text",
+          "note": "Add text annotation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "绘制总线",
+      "note": "绘制总线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "总线"
+        },
+        "en": {
+          "action": "Bus",
+          "short": "Bus",
+          "note": "Draw a bus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "修改属性",
+      "note": "修改对象属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修改"
+        },
+        "en": {
+          "action": "Change",
+          "short": "Change",
+          "note": "Change object properties"
         }
       }
     },
@@ -70,35 +189,606 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
-      "category": "导航",
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选对象",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "复制"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "尺寸标注",
+      "note": "添加尺寸标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标注"
+        },
+        "en": {
+          "action": "Dimension",
+          "short": "Dimension",
+          "note": "Add a dimension"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "设计规则检查",
+      "note": "运行 DRC 设计规则检查",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "DRC"
+        },
+        "en": {
+          "action": "Design Rules Check",
+          "short": "DRC",
+          "note": "Run design rules check"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "电气规则检查",
+      "note": "运行 ERC 电气规则检查",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "ERC"
+        },
+        "en": {
+          "action": "Electrical Rules Check",
+          "short": "ERC",
+          "note": "Run electrical rules check"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "显示错误",
+      "note": "显示/定位错误",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "错误"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Errors",
+          "short": "Errors",
+          "note": "Show errors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "栅格设置",
+      "note": "设置栅格间距",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "栅格"
+        },
+        "en": {
+          "action": "Grid",
+          "short": "Grid",
+          "note": "Set grid spacing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "添加标签",
+      "note": "添加网络标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Label",
+          "short": "Label",
+          "note": "Add a net label"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "手动布线",
+      "note": "手动布线（亦对应 Net 命令）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "布线"
+        },
+        "en": {
+          "action": "Manual Route",
+          "short": "Route",
+          "note": "Manual routing (also Net)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "移动所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "命名",
+      "note": "为对象命名",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "命名"
+        },
+        "en": {
+          "action": "Name",
+          "short": "Name",
+          "note": "Name an object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "新建符号",
+      "note": "在符号库编辑器中新建符号",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建符号"
+        },
+        "en": {
+          "action": "New Symbol",
+          "short": "New Symbol",
+          "note": "Create a new symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "新建封装",
+      "note": "在封装库编辑器中新建封装",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建封装"
+        },
+        "en": {
+          "action": "New Footprint",
+          "short": "New Footprint",
+          "note": "Create a new footprint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "新建器件",
+      "note": "新建器件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建器件"
+        },
+        "en": {
+          "action": "New Device",
+          "short": "New Device",
+          "note": "Create a new device"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "创建 3D 封装",
+      "note": "创建封装的 3D 模型",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "3D 封装"
+        },
+        "en": {
+          "action": "Package 3D Create",
+          "short": "3D Package",
+          "note": "Create 3D package"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "添加焊盘",
+      "note": "放置焊盘（Pad）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "焊盘"
+        },
+        "en": {
+          "action": "Pad",
+          "short": "Pad",
+          "note": "Place a pad"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "焊盘阵列",
+      "note": "放置焊盘阵列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "焊盘阵列"
+        },
+        "en": {
+          "action": "Pad Array",
+          "short": "Pad Array",
+          "note": "Place a pad array"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "放置引脚",
+      "note": "放置引脚（亦对应 SMD 命令）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "引脚"
+        },
+        "en": {
+          "action": "Pin",
+          "short": "Pin",
+          "note": "Place a pin (also SMD)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "引脚阵列",
+      "note": "放置引脚阵列（亦对应 SMD Array）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "引脚阵列"
+        },
+        "en": {
+          "action": "Pin Array",
+          "short": "Pin Array",
+          "note": "Place a pin array (also SMD Array)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "拆除布线",
+      "note": "拆除所选布线（Ripup）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拆线"
+        },
+        "en": {
+          "action": "Ripup",
+          "short": "Ripup",
+          "note": "Rip up selected traces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "拆除所有覆铜",
+      "note": "拆除所有覆铜多边形",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拆覆铜"
+        },
+        "en": {
+          "action": "Ripup All Polygons",
+          "short": "Ripup Polys",
+          "note": "Rip up all polygons"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "差分对布线",
+      "note": "差分对布线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "差分对"
+        },
+        "en": {
+          "action": "Route Diff Pair",
+          "short": "Diff Pair",
+          "note": "Route a differential pair"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "多路布线",
+      "note": "多路同时布线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "多路布线"
+        },
+        "en": {
+          "action": "Route Multi",
+          "short": "Multi Route",
+          "note": "Route multiple traces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "运行脚本",
+      "note": "运行 Automation 脚本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "运行脚本"
+        },
+        "en": {
+          "action": "Run Script",
+          "short": "Run Script",
+          "note": "Run a script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "运行 ULP",
+      "note": "运行用户语言程序（ULP）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "运行 ULP"
+        },
+        "en": {
+          "action": "Run ULP",
+          "short": "Run ULP",
+          "note": "Run a user language program"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "设置元件值",
+      "note": "修改元件值（Value）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "元件值"
+        },
+        "en": {
+          "action": "Value",
+          "short": "Value",
+          "note": "Edit component value"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "添加过孔",
+      "note": "放置过孔（Via）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "过孔"
+        },
+        "en": {
+          "action": "Via",
+          "short": "Via",
+          "note": "Place a via"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "适配全图",
+      "note": "缩放以适配全部内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配全图"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom to fit all content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换到原理图",
+      "note": "切换到原理图文档",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "原理图"
+        },
+        "en": {
+          "action": "Switch to Schematic",
+          "short": "Schematic",
+          "note": "Switch to schematic document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "切换到 PCB",
+      "note": "切换到 2D PCB 文档",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "PCB"
+        },
+        "en": {
+          "action": "Switch to PCB",
+          "short": "PCB",
+          "note": "Switch to 2D PCB document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "PCB 3D 视图",
+      "note": "打开 PCB 3D 视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D 视图"
+        },
+        "en": {
+          "action": "PCB 3D View",
+          "short": "3D View",
+          "note": "Open PCB 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "快捷键对话框",
+      "note": "打开 Electronics 快捷键设置对话框",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Shortcut Dialog",
+          "short": "Shortcuts",
+          "note": "Open shortcut dialog"
         }
       }
     }
@@ -134,11 +824,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Fusion Electronics 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Fusion Electronics docs.",
+    "sourceNote": "核验官方 https://help.autodesk.com/sfdcarticles/attachments/migration-guide-EAGLE.pdf（Fusion Electronics 默认快捷键表）与 https://www.autodesk.com/shortcuts/fusion-360（Electronics 工作空间及系统键位）；原 Ctrl+Z、Ctrl+S、ESC 属实保留，模板 Ctrl+F 查找无官方依据已剔除。",
+    "sourceNoteEn": "Verified against Autodesk's official Fusion 360 Electronics Migration Guide (default shortcut table) and the official Fusion shortcuts page (Electronics workspace and system keys); kept Ctrl+Z, Ctrl+S, ESC and removed the unsourced template Ctrl+F.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

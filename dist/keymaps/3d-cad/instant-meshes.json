@@ -24,74 +24,713 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "Digit1",
+      "action": "显示/隐藏输入网格",
+      "note": "切换渲染层 1：输入网格（Input mesh）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "输入网格"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Toggle input mesh layer",
+          "short": "Input mesh",
+          "note": "Toggle render layer 1: input mesh"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "mods": [],
+      "code": "Digit2",
+      "action": "显示/隐藏输入网格线框",
+      "note": "切换渲染层 2：输入网格线框（Input mesh wireframe）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "输入线框"
+        },
+        "en": {
+          "action": "Toggle input wireframe layer",
+          "short": "Input wire",
+          "note": "Toggle render layer 2: input mesh wireframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "显示/隐藏面编号",
+      "note": "切换渲染层 3：面 ID（Face IDs）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "面编号"
+        },
+        "en": {
+          "action": "Toggle face IDs layer",
+          "short": "Face IDs",
+          "note": "Toggle render layer 3: face IDs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "显示/隐藏顶点编号",
+      "note": "切换渲染层 4：顶点 ID（Vertex IDs）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶点编号"
+        },
+        "en": {
+          "action": "Toggle vertex IDs layer",
+          "short": "Vertex IDs",
+          "note": "Toggle render layer 4: vertex IDs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "显示/隐藏流线",
+      "note": "切换渲染层 5：方向场流线（Flow lines）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "流线"
+        },
+        "en": {
+          "action": "Toggle flow lines layer",
+          "short": "Flow lines",
+          "note": "Toggle render layer 5: orientation field flow lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "显示/隐藏方向场",
+      "note": "切换渲染层 6：方向场 n-RoSy（Orientation field）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "方向场"
+        },
+        "en": {
+          "action": "Toggle orientation field layer",
+          "short": "Orient field",
+          "note": "Toggle render layer 6: orientation field (n-RoSy)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "显示/隐藏方向场奇点",
+      "note": "切换渲染层 7：方向场奇点（Orientation field singularities）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "方向奇点"
+        },
+        "en": {
+          "action": "Toggle orientation singularities layer",
+          "short": "Orient sing",
+          "note": "Toggle render layer 7: orientation field singularities"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "显示/隐藏位置场",
+      "note": "切换渲染层 8：位置场（Position field）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "位置场"
+        },
+        "en": {
+          "action": "Toggle position field layer",
+          "short": "Position field",
+          "note": "Toggle render layer 8: position field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "显示/隐藏位置场奇点",
+      "note": "切换渲染层 9：位置场奇点（Position field singularities）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "位置奇点"
+        },
+        "en": {
+          "action": "Toggle position singularities layer",
+          "short": "Pos sing",
+          "note": "Toggle render layer 9: position field singularities"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "显示/隐藏笔刷轨迹",
+      "note": "切换渲染层 10：笔刷轨迹（Brush strokes）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔刷轨迹"
+        },
+        "en": {
+          "action": "Toggle brush strokes layer",
+          "short": "Brush strokes",
+          "note": "Toggle render layer 10: brush strokes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "显示/隐藏输出网格",
+      "note": "切换渲染层 11：输出网格（Output mesh）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "输出网格"
+        },
+        "en": {
+          "action": "Toggle output mesh layer",
+          "short": "Output mesh",
+          "note": "Toggle render layer 11: output mesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "显示/隐藏输出网格线框",
+      "note": "切换渲染层 12：输出网格线框（Output mesh wireframe）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "输出线框"
+        },
+        "en": {
+          "action": "Toggle output wireframe layer",
+          "short": "Output wire",
+          "note": "Toggle render layer 12: output mesh wireframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "切换输入/输出网格视图",
+      "note": "在输入网格与输出网格视图之间切换（对应 Switch 按钮）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换视图"
+        },
+        "en": {
+          "action": "Switch input/output view",
+          "short": "Switch view",
+          "note": "Toggle between input and output mesh views"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "载入状态",
+      "note": "从当前目录的 state.ply 载入工作状态",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "载入状态"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Load state",
+          "short": "Load state",
+          "note": "Load working state from state.ply"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "code": "KeyS",
+      "action": "保存状态",
+      "note": "将当前工作状态保存到 state.ply",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "保存状态"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Save state",
+          "short": "Save state",
+          "note": "Save working state to state.ply"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "保存视角 1",
+      "note": "将当前相机视角存入快照槽 1",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "存视角1"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Store camera snapshot 1",
+          "short": "Store 1",
+          "note": "Save current camera to snapshot slot 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "保存视角 2",
+      "note": "将当前相机视角存入快照槽 2",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角2"
+        },
+        "en": {
+          "action": "Store camera snapshot 2",
+          "short": "Store 2",
+          "note": "Save current camera to snapshot slot 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "保存视角 3",
+      "note": "将当前相机视角存入快照槽 3",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角3"
+        },
+        "en": {
+          "action": "Store camera snapshot 3",
+          "short": "Store 3",
+          "note": "Save current camera to snapshot slot 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "保存视角 4",
+      "note": "将当前相机视角存入快照槽 4",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角4"
+        },
+        "en": {
+          "action": "Store camera snapshot 4",
+          "short": "Store 4",
+          "note": "Save current camera to snapshot slot 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "保存视角 5",
+      "note": "将当前相机视角存入快照槽 5",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角5"
+        },
+        "en": {
+          "action": "Store camera snapshot 5",
+          "short": "Store 5",
+          "note": "Save current camera to snapshot slot 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "保存视角 6",
+      "note": "将当前相机视角存入快照槽 6",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角6"
+        },
+        "en": {
+          "action": "Store camera snapshot 6",
+          "short": "Store 6",
+          "note": "Save current camera to snapshot slot 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "保存视角 7",
+      "note": "将当前相机视角存入快照槽 7",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角7"
+        },
+        "en": {
+          "action": "Store camera snapshot 7",
+          "short": "Store 7",
+          "note": "Save current camera to snapshot slot 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "保存视角 8",
+      "note": "将当前相机视角存入快照槽 8",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角8"
+        },
+        "en": {
+          "action": "Store camera snapshot 8",
+          "short": "Store 8",
+          "note": "Save current camera to snapshot slot 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "保存视角 9",
+      "note": "将当前相机视角存入快照槽 9",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角9"
+        },
+        "en": {
+          "action": "Store camera snapshot 9",
+          "short": "Store 9",
+          "note": "Save current camera to snapshot slot 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "保存视角 10",
+      "note": "将当前相机视角存入快照槽 10",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角10"
+        },
+        "en": {
+          "action": "Store camera snapshot 10",
+          "short": "Store 10",
+          "note": "Save current camera to snapshot slot 10"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "保存视角 11",
+      "note": "将当前相机视角存入快照槽 11",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角11"
+        },
+        "en": {
+          "action": "Store camera snapshot 11",
+          "short": "Store 11",
+          "note": "Save current camera to snapshot slot 11"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "保存视角 12",
+      "note": "将当前相机视角存入快照槽 12",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存视角12"
+        },
+        "en": {
+          "action": "Store camera snapshot 12",
+          "short": "Store 12",
+          "note": "Save current camera to snapshot slot 12"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "恢复视角 1",
+      "note": "恢复快照槽 1 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角1"
+        },
+        "en": {
+          "action": "Restore camera snapshot 1",
+          "short": "Recall 1",
+          "note": "Restore camera from snapshot slot 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "恢复视角 2",
+      "note": "恢复快照槽 2 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角2"
+        },
+        "en": {
+          "action": "Restore camera snapshot 2",
+          "short": "Recall 2",
+          "note": "Restore camera from snapshot slot 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "恢复视角 3",
+      "note": "恢复快照槽 3 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角3"
+        },
+        "en": {
+          "action": "Restore camera snapshot 3",
+          "short": "Recall 3",
+          "note": "Restore camera from snapshot slot 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "恢复视角 4",
+      "note": "恢复快照槽 4 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角4"
+        },
+        "en": {
+          "action": "Restore camera snapshot 4",
+          "short": "Recall 4",
+          "note": "Restore camera from snapshot slot 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "恢复视角 5",
+      "note": "恢复快照槽 5 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角5"
+        },
+        "en": {
+          "action": "Restore camera snapshot 5",
+          "short": "Recall 5",
+          "note": "Restore camera from snapshot slot 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "恢复视角 6",
+      "note": "恢复快照槽 6 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角6"
+        },
+        "en": {
+          "action": "Restore camera snapshot 6",
+          "short": "Recall 6",
+          "note": "Restore camera from snapshot slot 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "恢复视角 7",
+      "note": "恢复快照槽 7 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角7"
+        },
+        "en": {
+          "action": "Restore camera snapshot 7",
+          "short": "Recall 7",
+          "note": "Restore camera from snapshot slot 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "恢复视角 8",
+      "note": "恢复快照槽 8 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角8"
+        },
+        "en": {
+          "action": "Restore camera snapshot 8",
+          "short": "Recall 8",
+          "note": "Restore camera from snapshot slot 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "恢复视角 9",
+      "note": "恢复快照槽 9 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角9"
+        },
+        "en": {
+          "action": "Restore camera snapshot 9",
+          "short": "Recall 9",
+          "note": "Restore camera from snapshot slot 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "恢复视角 10",
+      "note": "恢复快照槽 10 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角10"
+        },
+        "en": {
+          "action": "Restore camera snapshot 10",
+          "short": "Recall 10",
+          "note": "Restore camera from snapshot slot 10"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "恢复视角 11",
+      "note": "恢复快照槽 11 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角11"
+        },
+        "en": {
+          "action": "Restore camera snapshot 11",
+          "short": "Recall 11",
+          "note": "Restore camera from snapshot slot 11"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "恢复视角 12",
+      "note": "恢复快照槽 12 的相机视角",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "恢复视角12"
+        },
+        "en": {
+          "action": "Restore camera snapshot 12",
+          "short": "Recall 12",
+          "note": "Restore camera from snapshot slot 12"
         }
       }
     }
@@ -122,18 +761,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 instant-meshes 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from instant-meshes open-source docs.",
+    "sourceNote": "核对官方源码 https://github.com/wjakob/instant-meshes/blob/master/src/viewer.cpp 中 Viewer::keyboardEvent 与 src/viewer.h 的 Layers 枚举：1-9/0/-/=切换 12 个渲染层，Ctrl+同键存相机快照、Shift+同键恢复，\\ 切换输入/输出视图，L/S 载入与保存 state.ply。原 4 条 Ctrl+Z/Ctrl+S/F/Esc 无官方依据已剔除；本机未安装，共 39 条。",
+    "sourceNoteEn": "Verified via official source https://github.com/wjakob/instant-meshes/blob/master/src/viewer.cpp (Viewer::keyboardEvent): digits/-/= toggle 12 layers, Ctrl stores and Shift recalls camera views, Backslash switches view, L/S load/save state.ply. Removed 4 template entries; 39 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

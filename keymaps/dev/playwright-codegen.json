@@ -24,21 +24,36 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
-      "category": "导航",
+      "mods": [],
+      "code": "F8",
+      "action": "暂停/继续",
+      "note": "Playwright Inspector 暂停或恢复执行",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "暂停"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Pause / Resume",
+          "short": "Pause",
+          "note": "Toggle pause or resume in Inspector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "单步",
+      "note": "暂停时单步执行下一步操作",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "单步"
+        },
+        "en": {
+          "action": "Step",
+          "short": "Step",
+          "note": "Step to next action when paused"
         }
       }
     },
@@ -46,37 +61,35 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
+      "code": "KeyF",
+      "action": "查找",
+      "note": "Inspector 编辑器内查找",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "查找"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
+          "action": "Find",
+          "short": "Find",
+          "note": "Find in Inspector editor"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
-      "category": "终端",
+      "mods": [],
+      "code": "Enter",
+      "action": "复制定位器",
+      "note": "确认并复制 Pick Locator 定位器",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "复制"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
+          "action": "Confirm",
+          "short": "Confirm",
+          "note": "Copy picked locator to clipboard"
         }
       }
     },
@@ -84,7 +97,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "关闭浮层",
+      "note": "取消选择定位器或关闭浮层",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -93,7 +106,7 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Cancel locator pick or close dialog"
         }
       }
     }
@@ -126,11 +139,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Playwright 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Playwright docs.",
+    "sourceNote": "核对官方源码与文档：github.com/microsoft/playwright 的 packages/recorder/src/recorder.tsx 定义 F8 暂停/继续、F10 单步；packages/web/src/components/codeMirrorWrapper.tsx 定义 Ctrl+F 查找；playwright.dev/docs/codegen 记载 Enter 复制定位器、Escape 取消。剔除无法证实的 Ctrl+K/P/L 模板条目。",
+    "sourceNoteEn": "From official source: microsoft/playwright recorder.tsx (F8 pause/resume, F10 step), codeMirrorWrapper.tsx (Ctrl+F find), playwright.dev/docs/codegen (Enter copy locator, Escape cancel). Removed unverified Ctrl+K/P/L.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

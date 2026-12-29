@@ -27,47 +27,9 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyC",
       "action": "中断",
-      "note": "终止当前进程",
+      "note": "发送 SIGINT 停止抓包",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -76,24 +38,26 @@
         "en": {
           "action": "Interrupt",
           "short": "Stop",
-          "note": "Stop current process"
+          "note": "Send SIGINT to stop capture"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "状态统计",
+      "note": "发送 SIGINFO 输出抓包计数并继续（BSD/macOS）",
+      "category": "终端",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "状态"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "action": "Status",
+          "short": "Status",
+          "note": "SIGINFO: report capture counts and continue"
         }
       }
     }
@@ -124,17 +88,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 tcpdump 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from tcpdump open-source docs.",
+    "sourceNote": "核验官方手册 https://www.tcpdump.org/manpages/tcpdump.1.html：tcpdump 为命令行抓包工具，无交互式快捷键表；仅 Ctrl+C(SIGINT) 停止抓包、Ctrl+T(SIGINFO，BSD/macOS) 输出计数有官方文档依据，已剔除 Ctrl+F/Ctrl+L/Esc 模板条目。",
+    "sourceNoteEn": "Verified against official man page https://www.tcpdump.org/manpages/tcpdump.1.html: tcpdump has no interactive keymap; only Ctrl+C (SIGINT) and Ctrl-T (SIGINFO, BSD/macOS) are documented. Template entries Ctrl+F/Ctrl+L/Esc removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

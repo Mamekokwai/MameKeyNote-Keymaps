@@ -24,77 +24,487 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图或日志",
+      "mods": [],
+      "code": "KeyH",
+      "action": "向左移动",
+      "note": "可视化模式光标左移（hjkl）",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view or logs"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端或控制台输出",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal or console output"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "发送中断信号",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Send interrupt signal"
-        }
+        "zh": { "short": "左移" },
+        "en": { "action": "Move Left", "short": "Left", "note": "Move cursor left in visual mode" }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭弹窗或返回上级",
+      "code": "KeyJ",
+      "action": "向下移动",
+      "note": "可视化模式光标下移（hjkl）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下移" },
+        "en": { "action": "Move Down", "short": "Down", "note": "Move cursor down in visual mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上移动",
+      "note": "可视化模式光标上移（hjkl）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Move Up", "short": "Up", "note": "Move cursor up in visual mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "向右移动",
+      "note": "可视化模式光标右移（hjkl）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "右移" },
+        "en": { "action": "Move Right", "short": "Right", "note": "Move cursor right in visual mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转到指定地址",
+      "note": "输入偏移地址并跳转（gg/GG 到文件首尾）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "跳转" },
+        "en": { "action": "Seek to Offset", "short": "Seek", "note": "Go or seek to given offset" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "跳到下一个目标",
+      "note": "定位下一个函数/标志/搜索命中（scr.nkey）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一项" },
+        "en": { "action": "Seek Next", "short": "Next", "note": "Seek next function, flag or hit" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyN",
+      "action": "跳到上一个目标",
+      "note": "定位上一个函数/标志/搜索命中（scr.nkey）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": { "action": "Seek Previous", "short": "Prev", "note": "Seek previous function, flag or hit" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "定位到程序计数器",
+      "note": "跳转到当前 PC 所在地址",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "定位 PC" },
+        "en": { "action": "Seek to PC", "short": "Seek PC", "note": "Seek to program counter" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit6",
+      "action": "跳到函数开头",
+      "note": "定位到当前函数的起始地址（^）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "函数首" },
+        "en": { "action": "Function Start", "short": "Func Start", "note": "Seek to beginning of function" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "光标移到下一词",
+      "note": "将光标移到下一个词",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一词" },
+        "en": { "action": "Next Word", "short": "Next Word", "note": "Seek cursor to next word" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyW",
+      "action": "光标移到上一词",
+      "note": "将光标移到上一个词",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一词" },
+        "en": { "action": "Previous Word", "short": "Prev Word", "note": "Seek cursor to previous word" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "跟随跳转地址",
+      "note": "跟随当前跳转/调用指令的目标地址",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "跟随" },
+        "en": { "action": "Follow Jump", "short": "Follow", "note": "Follow address of jump or call" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "块内搜索",
+      "note": "光标模式下在当前块内搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Search Block", "short": "Search", "note": "Search in current block in cursor mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出可视化模式",
+      "note": "返回 radare2 命令行",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Back to Shell", "short": "Quit", "note": "Back to radare shell" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换下一格式",
+      "note": "切换下一种显示格式或光标字段",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close modal or go back"
-        }
+        "zh": { "short": "下格式" },
+        "en": { "action": "Next Format", "short": "Format", "note": "Next format or cursor element" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "轮换打印模式",
+      "note": "在十六进制、反汇编、调试等打印模式间轮换",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "轮换视图" },
+        "en": { "action": "Rotate Print Mode", "short": "Print Mode", "note": "Rotate print modes" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyP",
+      "action": "反向轮换打印模式",
+      "note": "沿相反方向轮换打印模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "反向轮换" },
+        "en": { "action": "Rotate Print Back", "short": "Prev Mode", "note": "Rotate print modes backwards" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "下一种格式",
+      "note": "切换到下一种输出格式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "下格式" },
+        "en": { "action": "Next Format", "short": "Next Fmt", "note": "Next format" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyO",
+      "action": "上一种格式",
+      "note": "切换到上一种输出格式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "上格式" },
+        "en": { "action": "Previous Format", "short": "Prev Fmt", "note": "Previous format" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "打开函数关系图",
+      "note": "进入交互式 ASCII 函数流图（agfv）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "关系图" },
+        "en": { "action": "View Graph", "short": "Graph", "note": "View interactive ascii art graph" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "进入可视化面板",
+      "note": "切换到 visual panels 模式（!）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "面板" },
+        "en": { "action": "Enter Panels", "short": "Panels", "note": "Swap into visual panels mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换光标模式",
+      "note": "开启或关闭可视化光标",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "光标" },
+        "en": { "action": "Toggle Cursor", "short": "Cursor", "note": "Toggle cursor" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyC",
+      "action": "切换配色",
+      "note": "开启或关闭颜色显示",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "配色" },
+        "en": { "action": "Toggle Colors", "short": "Colors", "note": "Toggle colors" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "随机配色方案",
+      "note": "随机更换调色板（ecr）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "随机色" },
+        "en": { "action": "Random Palette", "short": "Palette", "note": "Randomize color palette" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "切换分屏模式",
+      "note": "开启或关闭可视化分屏",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "分屏" },
+        "en": { "action": "Toggle Split", "short": "Split", "note": "Toggle visual split mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Quote",
+      "action": "切换列模式",
+      "note": "切换列显示模式（pC..）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "列模式" },
+        "en": { "action": "Toggle Columns", "short": "Columns", "note": "Toggle column mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "折叠或展开注释",
+      "note": "在反汇编中折叠/展开注释",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "折叠注释" },
+        "en": { "action": "Fold Comments", "short": "Fold", "note": "Fold or unfold disassembly comments" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "浏览符号与标志",
+      "note": "浏览 eval 变量、符号、标志、挂载点、类等",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "浏览" },
+        "en": { "action": "Browse Symbols", "short": "Browse", "note": "Browse evals, symbols, flags, classes" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "显示可视化帮助",
+      "note": "显示可视化模式完整快捷键帮助（?）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Visual Help", "short": "Help", "note": "Show visual mode help" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Minus",
+      "action": "打开 HUD 面板",
+      "note": "进入标志/注释/函数等 HUD 选择界面（_）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "HUD" },
+        "en": { "action": "Open HUD", "short": "HUD", "note": "Enter the flag/comment/functions hud" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "单步进入",
+      "note": "调试时执行单步入（step into）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "单步" },
+        "en": { "action": "Step Into", "short": "Step", "note": "Step into" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyS",
+      "action": "单步步过",
+      "note": "调试时执行步过（step over）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "步过" },
+        "en": { "action": "Step Over", "short": "Step Over", "note": "Step over" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销跳转",
+      "note": "撤销上一次 seek 位置",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo Seek", "short": "Undo", "note": "Undo seek" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyU",
+      "action": "重做跳转",
+      "note": "重做上一次撤销的 seek 位置",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo Seek", "short": "Redo", "note": "Redo seek" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入十六进制",
+      "note": "在十六进制视图中插入十六进制或字符串",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "插入" },
+        "en": { "action": "Insert Hex", "short": "Insert", "note": "Insert hex or string in hexdump" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制选区",
+      "note": "复制光标选中的内容",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy Selection", "short": "Copy", "note": "Copy selection" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyY",
+      "action": "粘贴选区",
+      "note": "粘贴已复制的内容",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste Selection", "short": "Paste", "note": "Paste selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "添加或删除注释",
+      "note": "在当前地址添加/移除注释（;[-]cmt）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "注释" },
+        "en": { "action": "Add Comment", "short": "Comment", "note": "Add or remove comment" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Semicolon",
+      "action": "运行 radare 命令",
+      "note": "在命令行提示中执行 radare2 命令（:cmd）",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "命令" },
+        "en": { "action": "Run Command", "short": "Command", "note": "Run radare command" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "切换断点",
+      "note": "可视化模式功能键默认：切换断点",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "断点" },
+        "en": { "action": "Toggle Breakpoint", "short": "Break", "note": "Toggle breakpoint" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "运行到光标",
+      "note": "可视化模式功能键默认：运行至光标地址",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "至光标" },
+        "en": { "action": "Run to Cursor", "short": "To Cursor", "note": "Run to cursor" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "单步进入",
+      "note": "可视化模式功能键默认：单步进入",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "步入" },
+        "en": { "action": "Single Step", "short": "Step In", "note": "Single step" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "单步步过",
+      "note": "可视化模式功能键默认：单步步过",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "步过" },
+        "en": { "action": "Step Over", "short": "Step Over", "note": "Step over" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "继续运行",
+      "note": "可视化模式功能键默认：继续执行",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "继续" },
+        "en": { "action": "Continue", "short": "Continue", "note": "Continue execution" }
       }
     }
   ],
@@ -127,11 +537,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 radare2 官方文档整理。",
-    "sourceNoteEn": "Compiled from official radare2 docs.",
+    "sourceNote": "核验官方源码 https://raw.githubusercontent.com/radareorg/radare2/master/libr/core/visual.c（help_msg_visual/help_msg_visual_fn 及 F 键分支）：原 4 条 Ctrl+F/Ctrl+L/Ctrl+C/Esc 非官方默认，已剔除并按官方表补全。",
+    "sourceNoteEn": "Verified against official radare2 source libr/core/visual.c (help_msg_visual, help_msg_visual_fn, F-key defaults). Removed 4 template entries; rebuilt from official visual-mode defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

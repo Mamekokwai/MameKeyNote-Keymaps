@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销画布或编辑器的上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +43,193 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last canvas or editor action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复上一步被撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制区块",
+      "note": "复制选中的区块、注释或分组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Blocks",
+          "short": "Copy",
+          "note": "Copy selected blocks, annotations, or groups"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴区块",
+      "note": "粘贴已复制的区块并保留其配置与连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Blocks",
+          "short": "Paste",
+          "note": "Paste copied blocks with configuration and connections"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的项目或内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected item or content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制项目",
+      "note": "为选中的项目创建副本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "创建副本"
+        },
+        "en": {
+          "action": "Duplicate Item",
+          "short": "Duplicate",
+          "note": "Create a duplicate of selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除项目",
+      "note": "删除选中的区块或项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Item",
+          "short": "Delete",
+          "note": "Delete selected block or item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "重命名",
+      "note": "重命名选中的项目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Item",
+          "short": "Rename",
+          "note": "Rename selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "分组",
+      "note": "将选中的项目编为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group Items",
+          "short": "Group",
+          "note": "Group selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加文本注释",
+      "note": "在画布上放置文本注释块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加文本"
+        },
+        "en": {
+          "action": "Add Text",
+          "short": "Add Text",
+          "note": "Add a text annotation on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "美化正文",
+      "note": "格式化原始请求正文排版",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Beautify Body",
+          "short": "Beautify",
+          "note": "Format raw request body"
         }
       }
     },
@@ -53,7 +239,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或文档",
+      "note": "保存当前请求或更改",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +248,85 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or document"
+          "note": "Save current request or changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新名称或位置保存请求",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save request under a new name or location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "导入",
+      "note": "打开导入对话框加载数据",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Open import dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "全局搜索",
+      "note": "聚焦顶部搜索框检索 Postman 内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Search Postman",
+          "short": "Search",
+          "note": "Focus global search bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开命令面板以导航界面功能",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Palette",
+          "note": "Open command palette"
         }
       }
     },
@@ -72,7 +336,7 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索当前视图",
+      "note": "在补充工具栏或编辑器中查找文本",
       "category": "导航",
       "i18n": {
         "zh": {
@@ -81,24 +345,275 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Search current view"
+          "note": "Find text in toolbar or editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全工作区查找替换",
+      "note": "在当前工作区搜索并替换内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Find All",
+          "note": "Find and replace in workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "打开一个新的标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "Open New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前活动标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换到下一个标签",
+      "note": "向右切换至下一个打开的标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next open tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "切换到最后一个标签",
+      "note": "跳转至最右侧打开的标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末尾标签"
+        },
+        "en": {
+          "action": "Last Tab",
+          "short": "Last Tab",
+          "note": "Jump to last open tab"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "action": "取消选择",
+      "note": "取消当前选中项或关闭弹出面板",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Clear selection or dismiss popup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大画布或界面视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in canvas or interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小画布或界面视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out canvas or interface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "将缩放比例恢复为默认值",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zoom",
+          "note": "Reset zoom to default level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "切换双栏视图",
+      "note": "在单栏与双栏布局之间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "双栏视图"
+        },
+        "en": {
+          "action": "Two-Pane View",
+          "short": "Two-Pane",
+          "note": "Toggle two-pane layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换到侧边栏",
+      "note": "聚焦或切换侧边栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Focus or toggle sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "切换到生成器",
+      "note": "聚焦或切换生成器面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "生成器"
+        },
+        "en": {
+          "action": "Toggle Builder",
+          "short": "Builder",
+          "note": "Focus or toggle builder panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 Postman 应用设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open Postman app settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "打开默认快捷键帮助列表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Shortcuts Help",
+          "short": "Shortcuts",
+          "note": "Open keyboard shortcuts help"
         }
       }
     }
@@ -135,11 +650,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Postman Flows 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Postman Flows docs.",
+    "sourceNote": "核验来源：learning.postman.com/docs/getting-started/installation/settings/shortcut-settings、learning.postman.com/flows/latest-v-12/build-flows/create/create-blocks；参考 blog.csdn.net/chengxuyuznguoke/article/details/135087161 实测表。已剔除模板凑数项，按官方默认补齐。",
+    "sourceNoteEn": "Verified via learning.postman.com/docs/getting-started/installation/settings/shortcut-settings and flows/latest-v-12/build-flows/create/create-blocks; community shortcut table as supplement. Template filler removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

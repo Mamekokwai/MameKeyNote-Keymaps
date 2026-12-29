@@ -28,72 +28,550 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
+      "action": "增量搜索",
+      "note": "在视图条目或窗口内容中增量搜索",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "搜索"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前进程",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current process"
+          "action": "Incremental Search",
+          "short": "Search",
+          "note": "Incremental search in view entries or window content"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
+      "code": "Slash",
+      "action": "增量搜索",
+      "note": "等同 Ctrl+F，增量搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Incremental Search",
+          "short": "Search",
+          "note": "Incremental search (alias of Ctrl+F)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "在 Echo/sysdig 窗口中查找下一处",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Next",
+          "note": "Find next match in echo/sysdig window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "选择视图",
+      "note": "打开视图选择器切换视图；Echo 窗口切换输出格式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "视图"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "action": "View Picker",
+          "short": "Views",
+          "note": "Show view picker or choose output rendering format"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "增量过滤",
+      "note": "增量过滤视图条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Incremental Filter",
+          "short": "Filter",
+          "note": "Incrementally filter view entries"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "下钻",
+      "note": "下钻到当前高亮条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下钻"
+        },
+        "en": {
+          "action": "Drill Down",
+          "short": "Drill",
+          "note": "Drill down into the highlighted entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "返回",
+      "note": "返回上一级视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Navigate Back",
+          "short": "Back",
+          "note": "Navigate back to previous view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "向上移动选择或滚动内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move selection up or scroll content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "向下移动选择或滚动内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move selection down or scroll content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移",
+      "note": "向左滚动视图内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Scroll view content left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移",
+      "note": "向右滚动视图内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Scroll view content right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "向上翻页滚动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Scroll one page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "向下翻页滚动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Scroll one page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首行",
+      "note": "移至首行或内容开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首行"
+        },
+        "en": {
+          "action": "Home",
+          "short": "Home",
+          "note": "Move to first row or beginning"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末行",
+      "note": "移至末行或内容结尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末行"
+        },
+        "en": {
+          "action": "End",
+          "short": "End",
+          "note": "Move to last row or end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "列排序",
+      "note": "打开列排序面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Column Sort",
+          "short": "Sort",
+          "note": "Open column sort panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "列排序",
+      "note": "等同 F9，打开列排序面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Column Sort",
+          "short": "Sort",
+          "note": "Open column sort panel (alias of F9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转至行",
+      "note": "在 Echo/sysdig 窗口中跳转到指定行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Goto",
+          "note": "Go to line in echo/sysdig window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "显示帮助屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "帮助",
+      "note": "等同 F1，显示帮助屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help screen (alias of F1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "帮助",
+      "note": "等同 F1，显示帮助屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help screen (alias of F1)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "视图图例",
+      "note": "显示当前视图的帮助/图例页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图例"
+        },
+        "en": {
+          "action": "View Legend",
+          "short": "Legend",
+          "note": "Show help page for current view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "动作面板",
+      "note": "打开当前视图的动作热键面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动作"
+        },
+        "en": {
+          "action": "Actions Panel",
+          "short": "Actions",
+          "note": "Open the view's actions panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "回显 FD",
+      "note": "查看所选条目的 FD 输入/输出",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "回显"
+        },
+        "en": {
+          "action": "Echo FDs",
+          "short": "Echo",
+          "note": "Echo FDs for the highlighted entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "回显 FD",
+      "note": "等同 F5，查看 FD 输入/输出",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "回显"
+        },
+        "en": {
+          "action": "Echo FDs",
+          "short": "Echo",
+          "note": "Echo FDs (alias of F5)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "深入事件",
+      "note": "查看所选条目的 sysdig 事件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "深入"
+        },
+        "en": {
+          "action": "Dig Into",
+          "short": "Dig",
+          "note": "View sysdig events for the selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "深入事件",
+      "note": "等同 F6，查看 sysdig 事件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "深入"
+        },
+        "en": {
+          "action": "Dig Into",
+          "short": "Dig",
+          "note": "Dig into selection (alias of F6)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停刷新",
+      "note": "暂停或恢复屏幕更新",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause Updates",
+          "short": "Pause",
+          "note": "Pause or resume screen updates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "退出",
+      "note": "退出 csysdig",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit csysdig"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "等同 F10，退出 csysdig",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit csysdig (alias of F10)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "清空内容",
+      "note": "清空当前视图或窗口内容",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Content",
+          "short": "Clear",
+          "note": "Clear view or screen content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "清空内容",
+      "note": "等同 Delete，清空内容",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Content",
+          "short": "Clear",
+          "note": "Clear content (alias of Delete)"
         }
       }
     }
@@ -130,11 +608,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 sysdig 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from sysdig open-source docs.",
+    "sourceNote": "核对 sysdig 官方 csysdig 手册 INTERACTIVE COMMANDS 节：https://raw.githubusercontent.com/draios/sysdig/dev/userspace/sysdig/man/csysdig.md；剔除 Ctrl+L/Ctrl+C/Esc 模板项，按官方默认补齐 32 条。",
+    "sourceNoteEn": "Verified against official csysdig man page INTERACTIVE COMMANDS: https://raw.githubusercontent.com/draios/sysdig/dev/userspace/sysdig/man/csysdig.md ; removed template entries and added 32 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

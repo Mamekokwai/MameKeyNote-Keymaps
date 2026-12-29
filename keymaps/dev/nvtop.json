@@ -24,21 +24,106 @@
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开或关闭帮助画面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Toggle help screen"
+        }
+      }
+    },
+    {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "code": "Slash",
+      "action": "帮助",
+      "note": "按 ? 打开帮助画面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open help screen with ?"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "设置",
+      "note": "打开设置窗口，设置中再按则关闭",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Setup",
+          "short": "Setup",
+          "note": "Open or close setup window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "过滤",
+      "note": "编辑进程过滤条件",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "过滤"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Edit process filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "过滤",
+      "note": "按 / 编辑进程过滤条件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Edit process filter with /"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "重绘",
+      "note": "重绘并刷新界面尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw",
+          "short": "Redraw",
+          "note": "Redraw and refresh window size"
         }
       }
     },
@@ -47,36 +132,85 @@
         "Ctrl"
       ],
       "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
+      "action": "重绘",
+      "note": "重绘并刷新界面尺寸（非清屏）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "重绘"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Redraw",
+          "short": "Redraw",
+          "note": "Redraw and refresh window size"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "mods": [],
+      "code": "F6",
+      "action": "排序",
+      "note": "打开进程排序窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort",
+          "short": "Sort",
+          "note": "Open process sort window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "信号",
+      "note": "向选中进程发送信号",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "信号"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Signal",
+          "short": "Signal",
+          "note": "Send signal to selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "退出",
+      "note": "退出 nvtop",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit nvtop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "按 q 退出 nvtop",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit nvtop with q"
         }
       }
     },
@@ -84,7 +218,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前模式",
+      "note": "清除过滤或关闭选项窗口；无过滤时退出",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -93,7 +227,525 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current mode"
+          "note": "Clear filter or close option window; quit otherwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认",
+      "note": "应用过滤、确认排序或发送信号",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Confirm",
+          "short": "Confirm",
+          "note": "Apply filter, confirm sort or send signal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "升序",
+      "note": "排序窗口设为升序；设置中增大数值或提升排序优先级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "升序"
+        },
+        "en": {
+          "action": "Ascending",
+          "short": "Ascending",
+          "note": "Sort ascending or increase value in setup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "降序",
+      "note": "排序窗口设为降序；设置中减小数值或降低排序优先级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "降序"
+        },
+        "en": {
+          "action": "Descending",
+          "short": "Descending",
+          "note": "Sort descending or decrease value in setup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "上移选中项或向上滚动帮助",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move selection up or scroll help up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "下移选中项或向下滚动帮助",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move selection down or scroll help down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移",
+      "note": "向左滚动进程列；设置中返回上级菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Scroll columns left or leave setup submenu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移",
+      "note": "向右滚动进程列；设置中进入下级菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Scroll columns right or enter setup submenu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移",
+      "note": "上移选中项（Vi 风格）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move selection up (Vi style)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移",
+      "note": "下移选中项（Vi 风格）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move selection down (Vi style)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "左移",
+      "note": "向左滚动进程列（Vi 风格）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Scroll process columns left (Vi style)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "右移",
+      "note": "向右滚动进程列（Vi 风格）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Scroll process columns right (Vi style)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上页",
+      "note": "帮助画面向上翻页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll help up one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下页",
+      "note": "帮助画面向下翻页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll help down one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首行",
+      "note": "帮助画面跳到顶部",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "首行"
+        },
+        "en": {
+          "action": "Go to Top",
+          "short": "Top",
+          "note": "Jump to top of help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末行",
+      "note": "帮助画面跳到底部",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "末行"
+        },
+        "en": {
+          "action": "Go to Bottom",
+          "short": "Bottom",
+          "note": "Jump to bottom of help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "行首",
+      "note": "文本编辑时光标移到行首",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Move cursor to start of text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行尾",
+      "note": "文本编辑时光标移到行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Move cursor to end of text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "清空",
+      "note": "文本编辑时清空当前输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Line",
+          "short": "Clear",
+          "note": "Clear current text entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "退格",
+      "note": "文本编辑时删除光标前字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Backspace",
+          "short": "Backspace",
+          "note": "Delete character before cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "文本编辑时删除光标处字符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete character at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 0",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 0"
+        },
+        "en": {
+          "action": "Signal Number 0",
+          "short": "Signal 0",
+          "note": "Enter signal number 0 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 1",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 1"
+        },
+        "en": {
+          "action": "Signal Number 1",
+          "short": "Signal 1",
+          "note": "Enter signal number 1 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 2",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 2"
+        },
+        "en": {
+          "action": "Signal Number 2",
+          "short": "Signal 2",
+          "note": "Enter signal number 2 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 3",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 3"
+        },
+        "en": {
+          "action": "Signal Number 3",
+          "short": "Signal 3",
+          "note": "Enter signal number 3 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 4",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 4"
+        },
+        "en": {
+          "action": "Signal Number 4",
+          "short": "Signal 4",
+          "note": "Enter signal number 4 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 5",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 5"
+        },
+        "en": {
+          "action": "Signal Number 5",
+          "short": "Signal 5",
+          "note": "Enter signal number 5 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 6",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 6"
+        },
+        "en": {
+          "action": "Signal Number 6",
+          "short": "Signal 6",
+          "note": "Enter signal number 6 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 7",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 7"
+        },
+        "en": {
+          "action": "Signal Number 7",
+          "short": "Signal 7",
+          "note": "Enter signal number 7 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 8",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 8"
+        },
+        "en": {
+          "action": "Signal Number 8",
+          "short": "Signal 8",
+          "note": "Enter signal number 8 in kill window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "信号编号",
+      "note": "信号窗口输入信号编号 9",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号 9"
+        },
+        "en": {
+          "action": "Signal Number 9",
+          "short": "Signal 9",
+          "note": "Enter signal number 9 in kill window"
         }
       }
     }
@@ -124,17 +776,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nvtop 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nvtop open-source docs.",
+    "sourceNote": "核对 nvtop 官方源码 src/interface.c、src/interface_setup_win.c 与 README.md：https://raw.githubusercontent.com/Syllo/nvtop/master/src/interface.c；剔除 Ctrl+F、Ctrl+C 模板项，Ctrl+L 更正为重绘，补齐 42 条官方默认键位。",
+    "sourceNoteEn": "Verified against official nvtop source src/interface.c, src/interface_setup_win.c and README.md: https://raw.githubusercontent.com/Syllo/nvtop/master/src/interface.c ; removed template entries, corrected Ctrl+L to Redraw, added 42 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

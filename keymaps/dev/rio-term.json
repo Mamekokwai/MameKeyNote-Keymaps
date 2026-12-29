@@ -25,20 +25,101 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
+      "code": "Comma",
+      "action": "打开配置",
+      "note": "在默认编辑器中打开配置文件",
+      "category": "终端",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "配置"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Open Config",
+          "short": "Config",
+          "note": "Open config file in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换 VI 模式",
+      "note": "开启或关闭 VI 模式",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "VI模式"
+        },
+        "en": {
+          "action": "Toggle VI Mode",
+          "short": "VI Mode",
+          "note": "Toggle VI mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中内容到剪贴板",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容到终端",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "创建新的 Rio 窗口",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Window",
+          "note": "Create a new Rio window"
         }
       }
     },
@@ -48,7 +129,7 @@
       ],
       "code": "KeyL",
       "action": "清屏",
-      "note": "清空终端缓冲",
+      "note": "发送换页符清屏并清除提示",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -57,7 +138,27 @@
         "en": {
           "action": "Clear",
           "short": "Clear",
-          "note": "Clear terminal buffer"
+          "note": "Send form feed to clear screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "新建标签",
+      "note": "在当前窗口创建新标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Create a new tab"
         }
       }
     },
@@ -65,35 +166,631 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
+      "code": "Tab",
+      "action": "下一标签",
+      "note": "切换到下一个标签页",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "下标签"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Select next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一标签",
+      "note": "切换到上一个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Prev Tab",
+          "short": "Prev Tab",
+          "note": "Select previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "向前搜索",
+      "note": "向前搜索终端输出",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Forward",
+          "short": "Find Fwd",
+          "note": "Search forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "向后搜索",
+      "note": "向后搜索终端输出",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "反查找"
+        },
+        "en": {
+          "action": "Find Backward",
+          "short": "Find Back",
+          "note": "Search backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "选择标签 1",
+      "note": "切换到第 1 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签1"
+        },
+        "en": {
+          "action": "Select Tab 1",
+          "short": "Tab 1",
+          "note": "Select the first tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "选择标签 2",
+      "note": "切换到第 2 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签2"
+        },
+        "en": {
+          "action": "Select Tab 2",
+          "short": "Tab 2",
+          "note": "Select the second tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "选择标签 3",
+      "note": "切换到第 3 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签3"
+        },
+        "en": {
+          "action": "Select Tab 3",
+          "short": "Tab 3",
+          "note": "Select the third tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "选择标签 4",
+      "note": "切换到第 4 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签4"
+        },
+        "en": {
+          "action": "Select Tab 4",
+          "short": "Tab 4",
+          "note": "Select the fourth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "选择标签 5",
+      "note": "切换到第 5 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签5"
+        },
+        "en": {
+          "action": "Select Tab 5",
+          "short": "Tab 5",
+          "note": "Select the fifth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "选择标签 6",
+      "note": "切换到第 6 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签6"
+        },
+        "en": {
+          "action": "Select Tab 6",
+          "short": "Tab 6",
+          "note": "Select the sixth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "选择标签 7",
+      "note": "切换到第 7 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签7"
+        },
+        "en": {
+          "action": "Select Tab 7",
+          "short": "Tab 7",
+          "note": "Select the seventh tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "选择标签 8",
+      "note": "切换到第 8 个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签8"
+        },
+        "en": {
+          "action": "Select Tab 8",
+          "short": "Tab 8",
+          "note": "Select the eighth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "选择末标签",
+      "note": "切换到最后一个标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末标签"
+        },
+        "en": {
+          "action": "Select Last Tab",
+          "short": "Last Tab",
+          "note": "Select the last tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签",
+      "note": "关闭当前分屏或标签页，无标签时退出",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close current split or tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "滚至顶部",
+      "note": "滚动到缓冲区顶部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到顶"
+        },
+        "en": {
+          "action": "Scroll Top",
+          "short": "Scroll Top",
+          "note": "Scroll to top of buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "滚至底部",
+      "note": "滚动到缓冲区底部",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "到底"
+        },
+        "en": {
+          "action": "Scroll Bottom",
+          "short": "Scroll Bottom",
+          "note": "Scroll to bottom of buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "上翻一页",
+      "note": "向上滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll page up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "下翻一页",
+      "note": "向下滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增大字号",
+      "note": "增大终端字体大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "减小字号",
+      "note": "减小终端字体大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置字号",
+      "note": "恢复默认字体大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset Size",
+          "short": "Reset Size",
+          "note": "Reset font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "右侧分屏",
+      "note": "在当前面板右侧新建分屏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右分屏"
+        },
+        "en": {
+          "action": "Split Right",
+          "short": "Split Right",
+          "note": "Split right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "下侧分屏",
+      "note": "在当前面板下方新建分屏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下分屏"
+        },
+        "en": {
+          "action": "Split Down",
+          "short": "Split Down",
+          "note": "Split down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "下一分屏",
+      "note": "选中下一个分屏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下分屏"
+        },
+        "en": {
+          "action": "Next Split",
+          "short": "Next Split",
+          "note": "Select next split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "上一分屏",
+      "note": "选中上一个分屏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上分屏"
+        },
+        "en": {
+          "action": "Prev Split",
+          "short": "Prev Split",
+          "note": "Select previous split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移分隔线",
+      "note": "向上拖动分屏分隔线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分隔上"
+        },
+        "en": {
+          "action": "Divider Up",
+          "short": "Divider Up",
+          "note": "Move divider up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移分隔线",
+      "note": "向下拖动分屏分隔线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分隔下"
+        },
+        "en": {
+          "action": "Divider Down",
+          "short": "Divider Down",
+          "note": "Move divider down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移分隔线",
+      "note": "向左拖动分屏分隔线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分隔左"
+        },
+        "en": {
+          "action": "Divider Left",
+          "short": "Divider Left",
+          "note": "Move divider left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "右移分隔线",
+      "note": "向右拖动分屏分隔线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分隔右"
+        },
+        "en": {
+          "action": "Divider Right",
+          "short": "Divider Right",
+          "note": "Move divider right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏",
+      "note": "切换全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "命令面板",
+      "note": "打开命令面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Open command palette"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "action": "取消搜索",
+      "note": "搜索模式下退出搜索",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Cancel Search",
           "short": "Cancel",
-          "note": "Exit current mode"
+          "note": "Quit search while search is open"
         }
       }
     }
@@ -124,17 +821,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 rio-term 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from rio-term open-source docs.",
+    "sourceNote": "依据 Rio 官方键位文档 https://rioterm.com/docs/key-bindings#windows 及官方仓库默认键位源码核对；剔除模板 Ctrl+F/Ctrl+C，保留并修正 Ctrl+L、Esc，补齐 Windows 默认键位。",
+    "sourceNoteEn": "Verified against Rio official key-bindings docs https://rioterm.com/docs/key-bindings#windows and upstream default bindings source; removed template entries, kept verified Ctrl+L/Esc, completed Windows defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

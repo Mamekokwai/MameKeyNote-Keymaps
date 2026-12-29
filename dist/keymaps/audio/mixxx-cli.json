@@ -30,37 +30,390 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "code": "KeyD",
+      "action": "Deck 1 播放/暂停",
+      "note": "启动或暂停 Deck 1 回放 (play)",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播1"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Play Deck 1",
+          "short": "Play D1",
+          "note": "Start or pause Deck 1 playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "Deck 2 播放/暂停",
+      "note": "启动或暂停 Deck 2 回放 (play)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播2"
+        },
+        "en": {
+          "action": "Play Deck 2",
+          "short": "Play D2",
+          "note": "Start or pause Deck 2 playback"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
+      "code": "KeyD",
+      "action": "Deck 1 设置 Cue 点",
+      "note": "在当前位置设置 Deck 1 Cue 点 (cue_set)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "设Cue1"
+        },
+        "en": {
+          "action": "Set Cue Point Deck 1",
+          "short": "Set Cue",
+          "note": "Set Deck 1 cue point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "Deck 1 Cue",
+      "note": "Deck 1 Cue 播放 (cue_default)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "Cue1"
+        },
+        "en": {
+          "action": "Cue Deck 1",
+          "short": "Cue D1",
+          "note": "Cue playback on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "Deck 1 跳转至 Cue 并停止",
+      "note": "跳回 Cue 点并停止 (cue_gotoandstop)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停Cue1"
+        },
+        "en": {
+          "action": "Cue Go-to-and-stop Deck 1",
+          "short": "Cue Stop",
+          "note": "Go to cue and stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "Deck 1 向后搜索",
+      "note": "Deck 1 向后跳转/搜索 (beatjump_backward)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退1"
+        },
+        "en": {
+          "action": "Seek Backwards Deck 1",
+          "short": "Seek Back",
+          "note": "Seek backwards on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "action": "Deck 1 向前搜索",
+      "note": "Deck 1 向前跳转/搜索 (beatjump_forward)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "进1"
+        },
+        "en": {
+          "action": "Seek Forwards Deck 1",
+          "short": "Seek Fwd",
+          "note": "Seek forwards on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "Deck 1 反向播放",
+      "note": "Deck 1 反向播放/倒放 (beatjump_1_backward)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放1"
+        },
+        "en": {
+          "action": "Reverse Playback Deck 1",
+          "short": "Reverse",
+          "note": "Reverse playback on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "Deck 1 BPM 同步",
+      "note": "将 Deck 1 速度同步至另一 Deck (sync_enabled)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "同步1"
+        },
+        "en": {
+          "action": "Tempo Sync Deck 1",
+          "short": "Sync D1",
+          "note": "Enable BPM sync on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "Deck 1 BPM Tap",
+      "note": "手动敲击设定 Deck 1 速度 (bpm_tap)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "Tap1"
+        },
+        "en": {
+          "action": "BPM Tap Deck 1",
+          "short": "Tap D1",
+          "note": "Tap tempo for Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "交叉推子向左",
+      "note": "交叉推子移向 Deck 1 (crossfader_down)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "交左"
+        },
+        "en": {
+          "action": "Crossfade Left",
+          "short": "Cross L",
+          "note": "Crossfade towards Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "交叉推子向右",
+      "note": "交叉推子移向 Deck 2 (crossfader_up)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "交右"
+        },
+        "en": {
+          "action": "Crossfade Right",
+          "short": "Cross R",
+          "note": "Crossfade towards Deck 2"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "Deck 1 耳机预听",
+      "note": "切换 Deck 1 预听监听 (pfl)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "监听1"
+        },
+        "en": {
+          "action": "Headphone Cue Deck 1",
+          "short": "PFL D1",
+          "note": "Toggle pre-fader listen on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "Deck 1 快速效果开关",
+      "note": "启用/禁用 Deck 1 快速效果 (enabled)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "效果1"
+        },
+        "en": {
+          "action": "Quick Effect Deck 1",
+          "short": "FX D1",
+          "note": "Toggle Quick Effect on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "Deck 1 激活 4 拍循环",
+      "note": "激活 Deck 1 的 4 拍循环 (beatloop_activate)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "4拍循1"
+        },
+        "en": {
+          "action": "Activate 4 Beat Loop Deck 1",
+          "short": "4-Beat Loop",
+          "note": "Activate a 4 beat loop on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "Deck 1 循环减半",
+      "note": "将 Deck 1 循环长度减半 (loop_halve)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循半1"
+        },
+        "en": {
+          "action": "Halve Loop Deck 1",
+          "short": "Loop Halve",
+          "note": "Halve loop size on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "Deck 1 循环加倍",
+      "note": "将 Deck 1 循环长度加倍 (loop_double)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循倍1"
+        },
+        "en": {
+          "action": "Double Loop Deck 1",
+          "short": "Loop Double",
+          "note": "Double loop size on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "Deck 1 热 Cue 1",
+      "note": "触发或设置 Deck 1 热 Cue 1 (hotcue_1_activate)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "热Cue1"
+        },
+        "en": {
+          "action": "Hot Cue 1 Deck 1",
+          "short": "Hotcue 1",
+          "note": "Activate hot cue 1 on Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "麦克风 Talkover",
+      "note": "麦克风 Talkover 对讲 (talkover)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "话筒"
+        },
+        "en": {
+          "action": "Microphone Talkover",
+          "short": "Talkover",
+          "note": "Toggle microphone talkover"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "载入曲目到 Deck 1",
+      "note": "将所选曲目载入 Deck 1 (LoadSelectedTrack)",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "载1"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
+          "action": "Load Selected to Deck 1",
+          "short": "Load D1",
+          "note": "Load selected track to Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "载入曲目到 Deck 2",
+      "note": "将所选曲目载入 Deck 2 (LoadSelectedTrack)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "载2"
+        },
+        "en": {
+          "action": "Load Selected to Deck 2",
+          "short": "Load D2",
+          "note": "Load selected track to Deck 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "从 Deck 1 卸载曲目",
+      "note": "卸载 Deck 1 当前曲目 (eject)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "卸1"
+        },
+        "en": {
+          "action": "Eject Deck 1",
+          "short": "Eject D1",
+          "note": "Unload track from Deck 1"
         }
       }
     },
@@ -68,35 +421,374 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
+      "code": "KeyO",
+      "action": "打开曲目到 Deck 1",
+      "note": "文件菜单：加载曲目到 Deck 1 (FileMenu_LoadDeck1)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "开1"
+        },
+        "en": {
+          "action": "Load Track to Deck 1",
+          "short": "Open D1",
+          "note": "Load a file to Deck 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "打开曲目到 Deck 2",
+      "note": "文件菜单：加载曲目到 Deck 2 (FileMenu_LoadDeck2)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "开2"
+        },
+        "en": {
+          "action": "Load Track to Deck 2",
+          "short": "Open D2",
+          "note": "Load a file to Deck 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建播放列表",
+      "note": "曲库菜单：新建播放列表 (LibraryMenu_NewPlaylist)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新列表"
+        },
+        "en": {
+          "action": "Add New Playlist",
+          "short": "Playlist",
+          "note": "Create a new playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建 Crate",
+      "note": "曲库菜单：新建 Crate (LibraryMenu_NewCrate)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新Crate"
+        },
+        "en": {
+          "action": "Add New Crate",
+          "short": "New Crate",
+          "note": "Create a new crate"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 Mixxx",
+      "note": "退出应用程序 (FileMenu_Quit)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Mixxx",
+          "short": "Quit",
+          "note": "Quit the application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "聚焦搜索栏",
+      "note": "在当前视图搜索 (LibraryMenu_SearchInCurrentView)",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "搜索"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Focus Search Bar",
+          "short": "Search",
+          "note": "Search in current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索全部曲目",
+      "note": "在所有曲目中搜索 (LibraryMenu_SearchInAllTracks)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全搜索"
+        },
+        "en": {
+          "action": "Search All Tracks",
+          "short": "All Search",
+          "note": "Search in all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选当前列表",
+      "note": "选中当前列表中的所有文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Files",
+          "short": "Select All",
+          "note": "Select all files in current list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "清空搜索输入",
+      "note": "清除搜索栏内容 (Windows/Linux)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清搜索"
+        },
+        "en": {
+          "action": "Clear Search Input",
+          "short": "Clear",
+          "note": "Clear search bar input"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "action": "聚焦曲目表",
+      "note": "退出搜索并聚焦曲目表 (Focus tracks table)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "曲目表"
+        },
+        "en": {
+          "action": "Focus Tracks Table",
+          "short": "Tracks",
+          "note": "Exit search and focus tracks table"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移除所选曲目",
+      "note": "移除或隐藏所选曲目 (Windows/Linux)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移除"
+        },
+        "en": {
+          "action": "Remove Selected Tracks",
+          "short": "Remove",
+          "note": "Remove or hide selected tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "最大化曲库视图",
+      "note": "最大化/还原曲库视图 (ViewMenu_MaximizeLibrary)",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "大曲库"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Maximize Library",
+          "short": "Max Library",
+          "note": "Maximize the library view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "显示皮肤设置",
+      "note": "显示皮肤设置菜单 (ViewMenu_ShowSkinSettings)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "皮肤"
+        },
+        "en": {
+          "action": "Show Skin Settings",
+          "short": "Skin Menu",
+          "note": "Show skin settings menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "显示麦克风区",
+      "note": "显示麦克风区域 (ViewMenu_ShowMicrophone)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "话筒区"
+        },
+        "en": {
+          "action": "Show Microphone Section",
+          "short": "Mic Section",
+          "note": "Show microphone section"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "显示黑胶控制区",
+      "note": "显示黑胶控制区域 (ViewMenu_ShowVinylControl)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "黑胶区"
+        },
+        "en": {
+          "action": "Show Vinyl Control",
+          "short": "Vinyl Section",
+          "note": "Show vinyl control section"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "显示预听 Deck",
+      "note": "显示预听 Deck 区域 (ViewMenu_ShowPreviewDeck)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预听Deck"
+        },
+        "en": {
+          "action": "Show Preview Deck",
+          "short": "Preview Deck",
+          "note": "Show preview deck section"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "显示封面图",
+      "note": "显示封面图区域 (ViewMenu_ShowCoverArt)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "封面"
+        },
+        "en": {
+          "action": "Show Cover Art",
+          "short": "Cover Art",
+          "note": "Show cover art section"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏",
+      "note": "切换全屏显示 (Windows/Linux)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen on Windows/Linux"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "录制混音",
+      "note": "开始/停止录制混音 (OptionsMenu_RecordMix)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "录音"
+        },
+        "en": {
+          "action": "Record Mix",
+          "short": "Record",
+          "note": "Toggle mix recording"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "键盘快捷键开关",
+      "note": "启用/禁用键盘快捷键 (OptionsMenu_EnableShortcuts)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Enable Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Enable or disable keyboard shortcuts"
         }
       }
     }
@@ -127,18 +819,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mixxx-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from mixxx-cli open-source docs.",
+    "sourceNote": "mixxx-cli 为 Mixxx 命令行模式，共用官方键位。核验源码 https://raw.githubusercontent.com/mixxxdj/mixxx/main/res/keyboard/en_US.kbd.cfg 与手册 https://manual.mixxx.org/2.6/en/chapters/appendix/keyboard_mapping_table ：原 Space=最大化库、Esc=聚焦曲目表，Ctrl+S/Ctrl+Z 非默认，剔除模板项后补全 42 条。",
+    "sourceNoteEn": "Mixxx CLI shares official defaults: https://github.com/mixxxdj/mixxx (res/keyboard/en_US.kbd.cfg) and https://manual.mixxx.org/2.6/en/chapters/appendix/keyboard_mapping_table . Space=Maximize Library, Esc=Focus Tracks; Ctrl+S/Ctrl+Z absent. 42 keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

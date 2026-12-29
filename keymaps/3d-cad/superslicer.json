@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建项目并清空热床",
+      "note": "新建项目并清空打印热床",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New Project",
+          "short": "New",
+          "note": "New project, clear platter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目文件",
+      "note": "打开 AMF/3MF 项目及其配置并清空热床",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open project AMF/3MF with config"
         }
       }
     },
@@ -47,51 +66,774 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存项目",
+      "note": "保存当前项目为 3mf 文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Project",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save project (3mf)"
         }
       }
     },
     {
-      "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "另存项目",
+      "note": "将项目另存为 3mf 文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "另存"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Save Project As",
+          "short": "Save As",
+          "note": "Save project as (3mf)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "立即切片",
+      "note": "重新切片当前热床生成 G-code",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "切片"
+        },
+        "en": {
+          "action": "Slice Now",
+          "short": "Slice",
+          "note": "(Re)slice current plate"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入模型",
+      "note": "导入 STL/3MF/STEP/OBJ/AMF 且保留热床现有对象",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import Model",
+          "short": "Import",
+          "note": "Import model without config"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "导入配置",
+      "note": "从 ini/amf/3mf/gcode 导入配置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入配置"
+        },
+        "en": {
+          "action": "Import Config",
+          "short": "Load Config",
+          "note": "Import config from ini/amf/3mf/gcode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "合并配置",
+      "note": "载入配置并与当前配置合并",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "合并配置"
+        },
+        "en": {
+          "action": "Load and Merge Config",
+          "short": "Merge Config",
+          "note": "Load config and merge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "导出 G-code",
+      "note": "导出当前热床的 G-code 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出Gcode"
+        },
+        "en": {
+          "action": "Export G-code",
+          "short": "Export G-code",
+          "note": "Export G-code file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "发送 G-code",
+      "note": "通过打印主机发送 G-code",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send G-code",
+          "short": "Send G-code",
+          "note": "Send G-code to print host"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出配置",
+      "note": "导出当前配置到文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出配置"
+        },
+        "en": {
+          "action": "Export Config",
+          "short": "Export Config",
+          "note": "Export configuration file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "导出到存储卡",
+      "note": "导出 G-code 到 SD 卡 / U 盘",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出到盘"
+        },
+        "en": {
+          "action": "Export to SD Card",
+          "short": "Export SD",
+          "note": "Export G-code to SD / flash drive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中热床上的全部对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "action": "取消选择",
+      "note": "取消全部选择或退出当前 Gizmo",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all / unselect gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "删除当前选中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "删除全部对象",
+      "note": "清空热床上的所有对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全删"
+        },
+        "en": {
+          "action": "Delete All",
+          "short": "Delete All",
+          "note": "Delete all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last step"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone step"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "从磁盘重载",
+      "note": "从磁盘重新载入热床或 G-code",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload from Disk",
+          "short": "Reload",
+          "note": "Reload platter from disk"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索设置",
+      "note": "搜索配置选项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Search settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "自动排列",
+      "note": "自动排列热床上的全部对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "排列"
+        },
+        "en": {
+          "action": "Arrange",
+          "short": "Arrange",
+          "note": "Auto-arrange objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "排列选中对象",
+      "note": "仅自动排列选中的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "排列选中"
+        },
+        "en": {
+          "action": "Arrange Selection",
+          "short": "Arrange Sel",
+          "note": "Arrange selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "增加实例",
+      "note": "为选中对象添加一个副本实例（+）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加实例"
+        },
+        "en": {
+          "action": "Add Instance",
+          "short": "Add Instance",
+          "note": "Add instance of selected object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "移除实例",
+      "note": "移除选中对象的一个副本实例（-）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减实例"
+        },
+        "en": {
+          "action": "Remove Instance",
+          "short": "Remove Inst",
+          "note": "Remove instance of selected object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动 Gizmo",
+      "note": "激活移动操作柄",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Gizmo",
+          "short": "Move Gizmo",
+          "note": "Activate move gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "缩放 Gizmo",
+      "note": "激活缩放操作柄",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale Gizmo",
+          "short": "Scale Gizmo",
+          "note": "Activate scale gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转 Gizmo",
+      "note": "激活旋转操作柄",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Gizmo",
+          "short": "Rotate Gizmo",
+          "note": "Activate rotate gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切割 Gizmo",
+      "note": "激活平面切割操作柄",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切割"
+        },
+        "en": {
+          "action": "Cut Gizmo",
+          "short": "Cut Gizmo",
+          "note": "Activate cut gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "按面放平",
+      "note": "激活将所选面放置到热床的操作柄",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "按面放平"
+        },
+        "en": {
+          "action": "Place Face on Bed",
+          "short": "Lay Face",
+          "note": "Gizmo: place face on bed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "3D 托盘标签",
+      "note": "切换到 3D 编辑标签页",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "3D标签"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "3D Platter Tab",
+          "short": "3D Tab",
+          "note": "Select 3D editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "图层预览标签",
+      "note": "切换到切片图层预览标签页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图层标签"
+        },
+        "en": {
+          "action": "Layer Preview Tab",
+          "short": "Layer Tab",
+          "note": "Select layer preview tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "G-code 预览标签",
+      "note": "切换到 G-code 预览标签页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Gcode标签"
+        },
+        "en": {
+          "action": "G-code Preview Tab",
+          "short": "Gcode Tab",
+          "note": "Select G-code preview tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "打印设置标签",
+      "note": "切换到打印设置标签页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打印设置"
+        },
+        "en": {
+          "action": "Print Settings Tab",
+          "short": "Print Tab",
+          "note": "Select print settings tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "耗材设置标签",
+      "note": "切换到耗材设置标签页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "耗材设置"
+        },
+        "en": {
+          "action": "Filament Settings Tab",
+          "short": "Filament Tab",
+          "note": "Select filament settings tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "打印机设置标签",
+      "note": "切换到打印机设置标签页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打印机设置"
+        },
+        "en": {
+          "action": "Printer Settings Tab",
+          "short": "Printer Tab",
+          "note": "Select printer settings tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "打印主机上传队列",
+      "note": "打开打印主机上传队列窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上传队列"
+        },
+        "en": {
+          "action": "Print Host Upload Queue",
+          "short": "Upload Queue",
+          "note": "Open print host upload queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "打开新实例",
+      "note": "启动新的 SuperSlicer 实例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "新实例"
+        },
+        "en": {
+          "action": "Open New Instance",
+          "short": "New Instance",
+          "note": "Open a new application instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开首选项设置（Windows/Linux）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "快捷键列表",
+      "note": "显示官方键盘快捷键对话框（? 键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Show keyboard shortcuts list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "缩放至热床",
+      "note": "将视图缩放到完整打印热床",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "热床视图"
+        },
+        "en": {
+          "action": "Zoom to Bed",
+          "short": "Zoom Bed",
+          "note": "Zoom view to print bed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放至选中对象",
+      "note": "聚焦选中对象，无选中时聚焦全部对象",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "聚焦对象"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Object",
+          "note": "Zoom to selected or all objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "等轴测视角",
+      "note": "切换到等轴测相机视角（0-6 为标准视图）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "等轴测"
+        },
+        "en": {
+          "action": "Isometric View",
+          "short": "Iso View",
+          "note": "Switch to isometric camera view"
         }
       }
     }
@@ -129,11 +871,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 superslicer 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from superslicer open-source docs.",
+    "sourceNote": "核对官方源码 supermerill/SuperSlicer 的 KBShortcutsDialog.cpp 与 MainFrame.cpp（https://github.com/supermerill/SuperSlicer/blob/master/src/slic3r/GUI/KBShortcutsDialog.cpp）：剔除无据的 F 适配与 Esc 取消命令模板项，保留 Ctrl+Z/Ctrl+S，补齐官方默认键位。",
+    "sourceNoteEn": "Verified against official SuperSlicer source (https://github.com/supermerill/SuperSlicer/blob/master/src/slic3r/GUI/KBShortcutsDialog.cpp): dropped unlisted F-fit/Esc-cancel, added official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

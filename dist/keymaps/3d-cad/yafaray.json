@@ -27,18 +27,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 YafaRay 渲染窗口（Quit）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "退出"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit YafaRay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开场景",
+      "note": "打开 YafaRay XML 场景文件（Open）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a YafaRay XML file"
         }
       }
     },
@@ -47,51 +66,107 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "另存渲染图",
+      "note": "保存渲染结果为图像（Save As...）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "另存"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save the render"
         }
       }
     },
     {
-      "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "渲染",
+      "note": "渲染已加载的场景（Render）",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "渲染"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Render",
+          "short": "Render",
+          "note": "Render the loaded scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "取消渲染",
+      "note": "取消当前渲染进程（Cancel）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel Render",
+          "short": "Cancel",
+          "note": "Cancel current rendering process"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "action": "取消渲染",
+      "note": "Blender YafRay 插件渲染时按 ESC 取消",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "中止"
+        },
+        "en": {
+          "action": "Cancel Render",
+          "short": "Abort",
+          "note": "Cancel render in Blender YafRay plug-in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大渲染图像显示（Zoom In，源码加号键）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in render image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小渲染图像显示（Zoom Out，源码减号键）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out render image"
         }
       }
     }
@@ -123,17 +198,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 yafaray 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from yafaray open-source docs.",
+    "sourceNote": "核对官方 libYafaRay-Gui/src/gui_qt/main_window.cc（https://github.com/YafaRay/libYafaRay-Gui/blob/master/src/gui_qt/main_window.cc）setupActions 的 7 个 QKeySequence 默认键，剔除 Ctrl+Z/KeyF 模板条目；ESC 取消渲染据 Blender 2.34 YafRay 插件日志。",
+    "sourceNoteEn": "Verified 7 QKeySequence defaults in setupActions() of https://github.com/YafaRay/libYafaRay-Gui/blob/master/src/gui_qt/main_window.cc; removed unverified Ctrl+Z/F template keys; ESC cancel from Blender 2.34 Yafray plug-in log.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

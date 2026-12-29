@@ -30,73 +30,770 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "code": "ArrowLeft",
+      "action": "上一声道",
+      "note": "选择上一个混音声道",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "上一声道"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Previous channel",
+          "short": "Prev",
+          "note": "Select previous channel"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
-      "category": "文件",
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一声道",
+      "note": "选择下一个混音声道",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "下一声道"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
+          "action": "Next channel",
+          "short": "Next",
+          "note": "Select next channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一声道",
+      "note": "选择上一个混音声道（Left 替代键）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一声道"
+        },
+        "en": {
+          "action": "Previous channel",
+          "short": "Prev",
+          "note": "Select previous channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一声道",
+      "note": "选择下一个混音声道（Right 替代键）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一声道"
+        },
+        "en": {
+          "action": "Next channel",
+          "short": "Next",
+          "note": "Select next channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高当前声道音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "增大音量"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol Up",
+          "note": "Increase volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低当前声道音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减小音量"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol Down",
+          "note": "Decrease volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减小音量",
+      "note": "降低当前声道音量（- 键）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减小音量"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol Down",
+          "note": "Decrease volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "左右平衡",
+      "note": "调整左右声道音量平衡",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "左右平衡"
+        },
+        "en": {
+          "action": "Balance",
+          "short": "Balance",
+          "note": "Adjust left/right balance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "左右平衡",
+      "note": "调整左右声道音量平衡（= 键）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "左右平衡"
+        },
+        "en": {
+          "action": "Balance",
+          "short": "Balance",
+          "note": "Adjust left/right balance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "切换当前声道左右静音",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Toggle mute",
+          "short": "Mute",
+          "note": "Toggle mute for current channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "左静音",
+      "note": "独立切换左声道静音（, 或 <）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "左静音"
+        },
+        "en": {
+          "action": "Mute left",
+          "short": "Mute L",
+          "note": "Toggle left channel mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "右静音",
+      "note": "独立切换右声道静音（. 或 >）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "右静音"
+        },
+        "en": {
+          "action": "Mute right",
+          "short": "Mute R",
+          "note": "Toggle right channel mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "录音开关",
+      "note": "为当前输入声道启用录音",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "录音"
+        },
+        "en": {
+          "action": "Toggle capture",
+          "short": "Capture",
+          "note": "Enable recording for channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "重绘屏幕",
+      "note": "重新绘制界面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw",
+          "short": "Redraw",
+          "note": "Redraw the screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助模式",
+      "note": "切换至帮助模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "系统信息",
+      "note": "切换至声卡 proc 信息模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "系统信息"
+        },
+        "en": {
+          "action": "System info",
+          "short": "Sys Info",
+          "note": "Show proc info mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "系统信息",
+      "note": "无功能键终端的系统信息替代键（/）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "系统信息"
+        },
+        "en": {
+          "action": "System info",
+          "short": "Sys Info",
+          "note": "Proc info alternative"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
+      "code": "Slash",
+      "action": "帮助模式",
+      "note": "无功能键终端的帮助替代键（?）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Help mode alternative"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "播放视图",
+      "note": "切换至播放视图模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "播放视图"
+        },
+        "en": {
+          "action": "Playback view",
+          "short": "Playback",
+          "note": "Switch to playback view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "录制视图",
+      "note": "切换至录制视图模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "录制视图"
+        },
+        "en": {
+          "action": "Capture view",
+          "short": "Capture",
+          "note": "Switch to capture view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "全部视图",
+      "note": "切换至全部视图模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部视图"
+        },
+        "en": {
+          "action": "All view",
+          "short": "All",
+          "note": "Switch to all view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换视图",
+      "note": "循环切换当前视图模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换视图"
+        },
+        "en": {
+          "action": "Cycle view",
+          "short": "Cycle View",
+          "note": "Cycle view modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "音量加五",
+      "note": "将音量增加 5",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量+5"
+        },
+        "en": {
+          "action": "Volume +5",
+          "short": "Vol +5",
+          "note": "Increase volume by 5"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "音量减五",
+      "note": "将音量降低 5",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量-5"
+        },
+        "en": {
+          "action": "Volume -5",
+          "short": "Vol -5",
+          "note": "Decrease volume by 5"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "音量归零",
+      "note": "将音量设为 0",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量归零"
+        },
+        "en": {
+          "action": "Volume zero",
+          "short": "Vol Zero",
+          "note": "Set volume to 0"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "左声道升",
+      "note": "单独调高左声道电平",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "左声道+"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Up left",
+          "short": "Up Left",
+          "note": "Turn up left level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "双声道升",
+      "note": "同时调高左右声道电平",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "双声道+"
+        },
+        "en": {
+          "action": "Up both",
+          "short": "Up Both",
+          "note": "Turn up both levels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "右声道升",
+      "note": "单独调高右声道电平",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右声道+"
+        },
+        "en": {
+          "action": "Up right",
+          "short": "Up Right",
+          "note": "Turn up right level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "左声道降",
+      "note": "单独调低左声道电平",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左声道-"
+        },
+        "en": {
+          "action": "Down left",
+          "short": "Down L",
+          "note": "Turn down left level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "双声道降",
+      "note": "同时调低左右声道电平",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "双声道-"
+        },
+        "en": {
+          "action": "Down both",
+          "short": "Down Both",
+          "note": "Turn down both levels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "右声道降",
+      "note": "单独调低右声道电平",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右声道-"
+        },
+        "en": {
+          "action": "Down right",
+          "short": "Down R",
+          "note": "Turn down right level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "音量 0%",
+      "note": "快速设置绝对音量为 0%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量0%"
+        },
+        "en": {
+          "action": "Set volume 0%",
+          "short": "Vol 0%",
+          "note": "Set absolute volume to 0%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "音量 10%",
+      "note": "快速设置绝对音量为 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量10%"
+        },
+        "en": {
+          "action": "Set volume 10%",
+          "short": "Vol 10%",
+          "note": "Set absolute volume to 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "音量 20%",
+      "note": "快速设置绝对音量为 20%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量20%"
+        },
+        "en": {
+          "action": "Set volume 20%",
+          "short": "Vol 20%",
+          "note": "Set absolute volume to 20%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "音量 30%",
+      "note": "快速设置绝对音量为 30%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量30%"
+        },
+        "en": {
+          "action": "Set volume 30%",
+          "short": "Vol 30%",
+          "note": "Set absolute volume to 30%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "音量 40%",
+      "note": "快速设置绝对音量为 40%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量40%"
+        },
+        "en": {
+          "action": "Set volume 40%",
+          "short": "Vol 40%",
+          "note": "Set absolute volume to 40%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "音量 50%",
+      "note": "快速设置绝对音量为 50%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量50%"
+        },
+        "en": {
+          "action": "Set volume 50%",
+          "short": "Vol 50%",
+          "note": "Set absolute volume to 50%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "音量 60%",
+      "note": "快速设置绝对音量为 60%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量60%"
+        },
+        "en": {
+          "action": "Set volume 60%",
+          "short": "Vol 60%",
+          "note": "Set absolute volume to 60%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "音量 70%",
+      "note": "快速设置绝对音量为 70%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量70%"
+        },
+        "en": {
+          "action": "Set volume 70%",
+          "short": "Vol 70%",
+          "note": "Set absolute volume to 70%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "音量 80%",
+      "note": "快速设置绝对音量为 80%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量80%"
+        },
+        "en": {
+          "action": "Set volume 80%",
+          "short": "Vol 80%",
+          "note": "Set absolute volume to 80%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "音量 90%",
+      "note": "快速设置绝对音量为 90%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量90%"
+        },
+        "en": {
+          "action": "Set volume 90%",
+          "short": "Vol 90%",
+          "note": "Set absolute volume to 90%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "选择声卡",
+      "note": "打开声卡与混音设备选择列表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选择声卡"
+        },
+        "en": {
+          "action": "Select card",
+          "short": "Card",
+          "note": "Select sound card or device"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择声卡",
+      "note": "打开声卡与混音设备选择列表（F6 替代键）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选择声卡"
+        },
+        "en": {
+          "action": "Select card",
+          "short": "Card",
+          "note": "Select sound card or device"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 alsamixer",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Exit alsamixer"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "action": "退出",
+      "note": "退出 alsamixer（部分终端需按两次）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Exit alsamixer"
         }
       }
     }
@@ -127,18 +824,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 alsa-mixer 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from alsa-mixer open-source docs.",
+    "sourceNote": "核对 alsa-utils 官方 alsamixer(1) 手册（https://git.alsa-project.org/?p=alsa-utils.git;a=blob_plain;f=alsamixer/alsamixer.1;hb=HEAD）：原 4 条为模板凑数已剔除，按官方 KEYBOARD COMMANDS 补齐默认键位。",
+    "sourceNoteEn": "Verified against official alsa-utils alsamixer(1) man page (https://git.alsa-project.org/?p=alsa-utils.git;a=blob_plain;f=alsamixer/alsamixer.1;hb=HEAD); removed 4 templated entries and added documented defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

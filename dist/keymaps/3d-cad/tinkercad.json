@@ -29,7 +29,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,7 +38,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
         }
       }
     },
@@ -46,18 +46,613 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "备用重做",
+      "note": "重做的备用快捷键",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo (Alternate)",
+          "short": "Redo Alt",
+          "note": "Alternate redo shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "创建副本或重复上一次复制",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate or repeat duplicate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "对齐",
+      "note": "打开对齐工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对齐"
+        },
+        "en": {
+          "action": "Align",
+          "short": "Align",
+          "note": "Align selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "镜像翻转",
+      "note": "镜像或翻转所选形状",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像"
+        },
+        "en": {
+          "action": "Mirror or Flip",
+          "short": "Mirror",
+          "note": "Mirror or flip selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "转为孔",
+      "note": "将所选形状改为孔",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "孔"
+        },
+        "en": {
+          "action": "Change to Hole",
+          "short": "Hole",
+          "note": "Change shape to hole"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "转为实心",
+      "note": "将所选形状改为纯色实心",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "实心"
+        },
+        "en": {
+          "action": "Change to Solid Color",
+          "short": "Solid",
+          "note": "Change shape to solid color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换透明",
+      "note": "在实心与透明之间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "透明"
+        },
+        "en": {
+          "action": "Solid or Transparent",
+          "short": "Transparent",
+          "note": "Change between solid and transparent"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换可见性",
+      "note": "切换所选形状的可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显隐"
+        },
+        "en": {
+          "action": "Toggle Shape Visibility",
+          "short": "Visibility",
+          "note": "Toggle shape visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "捆绑分组",
+      "note": "将所选形状捆绑为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "捆绑"
+        },
+        "en": {
+          "action": "Bundle Group",
+          "short": "Bundle",
+          "note": "Bundle selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "合并分组",
+      "note": "将所选形状合并为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Union Group",
+          "short": "Union",
+          "note": "Union selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "相交分组",
+      "note": "保留所选形状的交集",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "相交"
+        },
+        "en": {
+          "action": "Intersect Group",
+          "short": "Intersect",
+          "note": "Intersect selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定或解锁",
+      "note": "锁定或解锁所选形状",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock or Unlock",
+          "short": "Lock",
+          "note": "Lock or unlock shape"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏所选",
+      "note": "隐藏选中的形状",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "Hide selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "显示隐藏",
+      "note": "显示已隐藏的形状",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显隐"
+        },
+        "en": {
+          "action": "Show Hidden",
+          "short": "Show Hidden",
+          "note": "Show hidden shapes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "落到工作平面",
+      "note": "将形状落至工作平面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "落平"
+        },
+        "en": {
+          "action": "Drop to Workplane",
+          "short": "Drop",
+          "note": "Drop shape to workplane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "漫游工具",
+      "note": "启用漫游（Cruise）工具",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "漫游"
+        },
+        "en": {
+          "action": "Cruise Tool",
+          "short": "Cruise",
+          "note": "Activate cruise tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移一格",
+      "note": "沿 Y 轴移动一个网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Move one grid space up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移一格",
+      "note": "沿 Y 轴移动一个网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Move one grid space down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移一格",
+      "note": "沿 X 轴移动一个网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move Left",
+          "note": "Move one grid space left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移一格",
+      "note": "沿 X 轴移动一个网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move Right",
+          "note": "Move one grid space right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "沿 Z 轴上升",
+      "note": "沿 Z 轴向上移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上升"
+        },
+        "en": {
+          "action": "Move Up Z",
+          "short": "Raise",
+          "note": "Move up along Z axis"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "沿 Z 轴下降",
+      "note": "沿 Z 轴向下移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下降"
+        },
+        "en": {
+          "action": "Move Down Z",
+          "short": "Lower",
+          "note": "Move down along Z axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "添加工作平面",
+      "note": "放置一个新的工作平面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "工作面"
+        },
+        "en": {
+          "action": "Add a Workplane",
+          "short": "Workplane",
+          "note": "Add a workplane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "设为工作平面",
+      "note": "以所选形状表面设置工作平面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设平面"
+        },
+        "en": {
+          "action": "Set Workplane at Shape",
+          "short": "Set Plane",
+          "note": "Set workplane at shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "添加标尺",
+      "note": "放置标尺以测量和设定尺寸",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标尺"
+        },
+        "en": {
+          "action": "Add a Ruler",
+          "short": "Ruler",
+          "note": "Add a ruler"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "两点测距",
+      "note": "测量两点之间的距离",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "测距"
+        },
+        "en": {
+          "action": "Measure Distance",
+          "short": "Measure",
+          "note": "Measure distance between two points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "添加注释",
+      "note": "在设计中添加注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Add a Note",
+          "short": "Note",
+          "note": "Add a note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "显隐注释",
+      "note": "显示或隐藏所有注释",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Show or Hide Notes",
+          "short": "Notes",
+          "note": "Show or hide notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "显示形状工作平面",
+      "note": "显示所选形状的工作平面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "形平面"
+        },
+        "en": {
+          "action": "Show Shape Workplane",
+          "short": "Shape Plane",
+          "note": "Show the shape workplane"
         }
       }
     },
@@ -74,24 +669,7 @@
         "en": {
           "action": "Fit View",
           "short": "Fit",
-          "note": "Fit"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "note": "Fit selection to view"
         }
       }
     }
@@ -127,11 +705,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Tinkercad 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Tinkercad docs.",
+    "sourceNote": "核验官方快捷键表 https://images.tinkercad.com/jl5ii4oqrdmc/24W19aTK6wTT0YydFO3xZd/31a0e0317f61936274fbfca322d41dc6/Tinkercad_keyboard_shortcuts_1_up.pdf 及 https://www.tinkercad.com/help-center/undo-and-redo；剔除无官方依据的Ctrl+S保存与Esc取消，按官方表补全。",
+    "sourceNoteEn": "Verified against official Tinkercad keyboard shortcuts PDF (https://images.tinkercad.com/jl5ii4oqrdmc/24W19aTK6wTT0YydFO3xZd/31a0e0317f61936274fbfca322d41dc6/Tinkercad_keyboard_shortcuts_1_up.pdf); removed undocumented Ctrl+S Save and Esc Cancel.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

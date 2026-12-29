@@ -30,73 +30,256 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
-      "i18n": {
-        "zh": {
-          "short": "播放"
-        },
-        "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "code": "KeyA",
+      "action": "应用匹配",
+      "note": "导入交互提示：A 应用建议的标签匹配并继续（默认项）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "应用"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Apply Match",
+          "short": "Apply",
+          "note": "Apply suggested tag match"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
-      "category": "视图",
+      "code": "KeyM",
+      "action": "更多候选",
+      "note": "导入交互提示：M 显示更多匹配候选；重复提示为 Merge all",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "更多"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "More Candidates",
+          "short": "More",
+          "note": "Show more candidates; Merge all in duplicate prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "跳过",
+      "note": "导入交互提示：S 跳过当前专辑；重复提示为 Skip new",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "跳过"
+        },
+        "en": {
+          "action": "Skip",
+          "short": "Skip",
+          "note": "Skip album; Skip new in duplicate prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "按原样导入",
+      "note": "导入交互提示：U 保留原标签导入；重复提示为 Upgrade",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "原样"
+        },
+        "en": {
+          "action": "Use As-Is",
+          "short": "As-Is",
+          "note": "Import unchanged; Upgrade in duplicate prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "按单曲导入",
+      "note": "导入交互提示：T 将目录按单曲（singleton）模式导入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "单曲"
+        },
+        "en": {
+          "action": "As Tracks",
+          "short": "Tracks",
+          "note": "Import directory as singleton tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "分组专辑",
+      "note": "导入交互提示：G 按专辑艺术家与专辑分组导入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group Albums",
+          "short": "Group",
+          "note": "Group tracks by album artist and album"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重新扫描",
+      "note": "导入交互提示：R 从磁盘重新扫描目录并重跑匹配；重复提示为 Remove old",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重扫"
+        },
+        "en": {
+          "action": "Rescan",
+          "short": "Rescan",
+          "note": "Rescan directory; Remove old in duplicate prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "输入搜索",
+      "note": "导入交互提示：E 手动输入艺术家与专辑名进行搜索",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Enter Search",
+          "short": "Search",
+          "note": "Enter artist and album to search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "输入 ID",
+      "note": "导入交互提示：I 输入元数据后端实体 ID（如 MusicBrainz 发行 ID）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "ID"
+        },
+        "en": {
+          "action": "Enter ID",
+          "short": "ID",
+          "note": "Enter metadata backend entity ID"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "中止导入",
+      "note": "导入交互提示：B 中止本次导入任务",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "中止"
+        },
+        "en": {
+          "action": "Abort",
+          "short": "Abort",
+          "note": "Abort the import task"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "保留全部",
+      "note": "重复专辑提示：K 同时保留库中旧项与新导入项",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保留"
+        },
+        "en": {
+          "action": "Keep All",
+          "short": "Keep",
+          "note": "Keep both old and new items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "确认是",
+      "note": "交互确认提示：Y 同意（如恢复中断导入、确认修改）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "是"
+        },
+        "en": {
+          "action": "Yes",
+          "short": "Yes",
+          "note": "Confirm yes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "确认否",
+      "note": "交互确认提示：N 拒绝（如不恢复中断导入、放弃修改）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "否"
+        },
+        "en": {
+          "action": "No",
+          "short": "No",
+          "note": "Confirm no"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出选择",
+      "note": "逐项选择提示：Q 退出并应用已选项目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit and apply selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认默认",
+      "note": "空回车选择提示中 [方括号] 标注的默认项（通常为 Apply）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "默认"
+        },
+        "en": {
+          "action": "Confirm Default",
+          "short": "Confirm",
+          "note": "Accept bracketed default option"
         }
       }
     }
@@ -127,18 +310,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 beets-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from beets-cli open-source docs.",
+    "sourceNote": "核对 beetbox/beets 官方源码及 https://beets.readthedocs.io/en/v2.15.0/guides/tagger.html ：beet 为命令行音乐库工具，无播放/保存/撤销等 GUI 快捷键；剔除 4 条模板项，仅保留官方导入与交互提示单键。",
+    "sourceNoteEn": "Verified via beetbox/beets source and https://beets.readthedocs.io/en/v2.15.0/guides/tagger.html : beet is a CLI with no GUI playback/save/undo keys; template entries removed, only official interactive prompt keys kept.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -31,17 +31,161 @@
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "action": "播放/停止",
+      "note": "播放或停止当前音频",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Play / Stop",
+          "short": "Play/Stop",
+          "note": "Start or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "播放全部",
+      "note": "播放整个文件",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "全播"
+        },
+        "en": {
+          "action": "Play all",
+          "short": "Play all",
+          "note": "Play entire file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "从光标播放",
+      "note": "从当前光标位置开始播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "光标播"
+        },
+        "en": {
+          "action": "Play from cursor",
+          "short": "Play cursor",
+          "note": "Play from cursor position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "停止",
+      "note": "停止播放或录音",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop",
+          "short": "Stop",
+          "note": "Stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "播放选区",
+      "note": "播放当前选中的音频片段",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播选区"
+        },
+        "en": {
+          "action": "Play selection",
+          "short": "Play sel",
+          "note": "Play selected region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "录音",
+      "note": "开始或停止录音",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "录音"
+        },
+        "en": {
+          "action": "Record",
+          "short": "Record",
+          "note": "Start or stop recording"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "播放选区前段",
+      "note": "播放选区开头 3 秒（字符 (）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前3秒"
+        },
+        "en": {
+          "action": "Play first 3s of selection",
+          "short": "First 3s",
+          "note": "Play first 3 seconds of selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "播放选区后段",
+      "note": "播放选区末尾 3 秒（字符 )）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后3秒"
+        },
+        "en": {
+          "action": "Play last 3s of selection",
+          "short": "Last 3s",
+          "note": "Play last 3 seconds of selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开音频文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open file",
+          "short": "Open",
+          "note": "Open audio file"
         }
       }
     },
@@ -50,17 +194,148 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "action": "保存文件",
+      "note": "保存当前音频文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save file",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save current audio file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "另存选区",
+      "note": "将选中区域另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存选区"
+        },
+        "en": {
+          "action": "Save selection as",
+          "short": "Save as",
+          "note": "Save selection as new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开首选项设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中音频到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中音频到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除",
+      "note": "删除选中音频",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选区",
+      "note": "按 Delete 键删除选中音频",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标处粘贴剪贴板音频",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste at cursor"
         }
       }
     },
@@ -70,7 +345,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销上一步编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +354,475 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中整个文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "Select all",
+          "note": "Select entire file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "选区起点",
+      "note": "将选区起点设为光标位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区首"
+        },
+        "en": {
+          "action": "Selection start at cursor",
+          "short": "Sel start",
+          "note": "Set selection start at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "选区终点",
+      "note": "将选区终点设为光标位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区尾"
+        },
+        "en": {
+          "action": "Selection end at cursor",
+          "short": "Sel end",
+          "note": "Set selection end at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "定位光标",
+      "note": "打开定位光标对话框（Go to）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Position cursor",
+          "short": "Goto",
+          "note": "Position cursor (Go to)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "光标至文件首",
+      "note": "将光标移到文件开头",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "至首"
+        },
+        "en": {
+          "action": "Cursor at file start",
+          "short": "Start",
+          "note": "Position cursor at file start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "光标至文件尾",
+      "note": "将光标移到文件末尾",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "至尾"
+        },
+        "en": {
+          "action": "Cursor at file end",
+          "short": "End",
+          "note": "Position cursor at file end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "光标至选区首",
+      "note": "将光标移到选区起点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "至选首"
+        },
+        "en": {
+          "action": "Cursor at selection start",
+          "short": "Sel start",
+          "note": "Position cursor at selection start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "光标至选区尾",
+      "note": "将光标移到选区终点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "至选尾"
+        },
+        "en": {
+          "action": "Cursor at selection end",
+          "short": "Sel end",
+          "note": "Position cursor at selection end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "效果",
+      "note": "打开效果对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "效果"
+        },
+        "en": {
+          "action": "Effects",
+          "short": "Effects",
+          "note": "Open effects dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "设置标记1",
+      "note": "在光标处设置数字标记 1（Ctrl+数字 0~9）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设标记"
+        },
+        "en": {
+          "action": "Set mark 1",
+          "short": "Set mark",
+          "note": "Set numbered mark at cursor (Ctrl+number)"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "Digit1",
+      "action": "跳转标记1",
+      "note": "将光标跳转到标记 1（数字键 0~9）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跳标记"
+        },
+        "en": {
+          "action": "Goto mark 1",
+          "short": "Goto mark",
+          "note": "Move cursor to numbered mark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "全声道过零",
+      "note": "移动光标到最近全声道过零点（Y/U）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全过零"
+        },
+        "en": {
+          "action": "All-channel zero crossing",
+          "short": "Cross all",
+          "note": "Move cursor to nearest all-channel zero-crossing (Y/U)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "全声道过零",
+      "note": "移动光标到最近全声道过零点（Y/U）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全过零"
+        },
+        "en": {
+          "action": "All-channel zero crossing",
+          "short": "Cross all",
+          "note": "Move cursor to nearest all-channel zero-crossing (Y/U)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "任声道过零",
+      "note": "移动光标到最近任一声道过零点（I/O）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "任过零"
+        },
+        "en": {
+          "action": "Any-channel zero crossing",
+          "short": "Cross any",
+          "note": "Move cursor to nearest any-channel zero-crossing (I/O)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "任声道过零",
+      "note": "移动光标到最近任一声道过零点（I/O）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "任过零"
+        },
+        "en": {
+          "action": "Any-channel zero crossing",
+          "short": "Cross any",
+          "note": "Move cursor to nearest any-channel zero-crossing (I/O)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大波形视图（+/=）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Zoom in",
+          "short": "Zoom in",
+          "note": "Zoom in waveform (+/=)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小波形视图（-）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom out",
+          "note": "Zoom out waveform (-)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "缩放至选区",
+      "note": "缩放波形至选中区域（>）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放选区"
+        },
+        "en": {
+          "action": "Zoom to selection",
+          "short": "Zoom sel",
+          "note": "Zoom to selection (>)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "缩放全部",
+      "note": "缩放波形以显示整个文件（<）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全缩放"
+        },
+        "en": {
+          "action": "Zoom all",
+          "short": "Zoom all",
+          "note": "Zoom to show entire file (<)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "视图左移",
+      "note": "向左滚动波形视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Scroll left",
+          "short": "Scroll",
+          "note": "Scroll sample view left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "视图右移",
+      "note": "向右滚动波形视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Scroll right",
+          "short": "Scroll",
+          "note": "Scroll sample view right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "视图至文件首",
+      "note": "将视图移到文件开头",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图首"
+        },
+        "en": {
+          "action": "View to file start",
+          "short": "View start",
+          "note": "Move view to file start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "视图至文件尾",
+      "note": "将视图移到文件末尾",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图尾"
+        },
+        "en": {
+          "action": "View to file end",
+          "short": "View end",
+          "note": "Move view to file end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "视图至光标",
+      "note": "将视图移到光标位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "至光标"
+        },
+        "en": {
+          "action": "View to cursor",
+          "short": "To cursor",
+          "note": "Move view to cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "光标居中",
+      "note": "将光标置于视图中央",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Center cursor",
+          "short": "Center",
+          "note": "Move cursor to center of view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开帮助文档",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open help documentation"
         }
       }
     }
@@ -134,11 +860,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mhwaveedit 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from mhwaveedit open-source docs.",
+    "sourceNote": "依据 mhwaveedit 官方帮助文档 docgen/D09_keyboard.doc（https://github.com/magnush/mhwaveedit/blob/master/docgen/D09_keyboard.doc）及 src/help.c 核对；剔除无官方依据的 Esc 取消条目，保留并更正 Space/Ctrl+S/Ctrl+Z，补齐 44 条默认键位。",
+    "sourceNoteEn": "Verified against official mhwaveedit help doc docgen/D09_keyboard.doc (https://github.com/magnush/mhwaveedit/blob/master/docgen/D09_keyboard.doc) and src/help.c; removed unsupported Escape entry, kept Space/Ctrl+S/Ctrl+Z, added 41 official bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

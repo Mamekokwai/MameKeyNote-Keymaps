@@ -30,9 +30,9 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
+      "code": "KeyX",
       "action": "播放",
-      "note": "切换音频播放",
+      "note": "开始播放当前曲目",
       "category": "播放",
       "i18n": {
         "zh": {
@@ -41,62 +41,737 @@
         "en": {
           "action": "Play",
           "short": "Play",
-          "note": "Toggle audio"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "player-play"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "KeyC",
+      "action": "暂停",
+      "note": "暂停播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause",
+          "short": "Pause",
+          "note": "player-pause"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "停止",
+      "note": "停止播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop",
+          "short": "Stop",
+          "note": "player-stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "下一曲",
+      "note": "播放下一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一曲"
+        },
+        "en": {
+          "action": "Next Track",
+          "short": "Next",
+          "note": "player-next"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "上一曲",
+      "note": "播放上一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一曲"
+        },
+        "en": {
+          "action": "Prev Track",
+          "short": "Prev",
+          "note": "player-prev"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "下一专辑",
+      "note": "切换至下一专辑",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一专辑"
+        },
+        "en": {
+          "action": "Next Album",
+          "short": "Next Album",
+          "note": "player-next-album"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "上一专辑",
+      "note": "切换至上一专辑",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一专辑"
+        },
+        "en": {
+          "action": "Prev Album",
+          "short": "Prev Album",
+          "note": "player-prev-album"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "增大音量",
+      "note": "音量增加 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加音量"
+        },
+        "en": {
+          "action": "Volume Up",
+          "short": "Vol Up",
+          "note": "vol +10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减小音量",
+      "note": "音量减少 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减音量"
+        },
+        "en": {
+          "action": "Volume Down",
+          "short": "Vol Down",
+          "note": "vol -10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "前进一分钟",
+      "note": "快进 1 分钟",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Seek Forward",
+          "short": "Seek Fwd",
+          "note": "seek +1m"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "后退一分钟",
+      "note": "快退 1 分钟",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Seek Backward",
+          "short": "Seek Back",
+          "note": "seek -1m"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "循环播放",
+      "note": "切换列表循环",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Repeat",
+          "short": "Repeat",
+          "note": "toggle repeat"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "随机播放",
+      "note": "切换随机播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "随机"
+        },
+        "en": {
+          "action": "Shuffle",
+          "short": "Shuffle",
+          "note": "toggle shuffle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "单曲循环",
+      "note": "切换当前曲目循环",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "单曲循环"
+        },
+        "en": {
+          "action": "Repeat Current",
+          "short": "Rep One",
+          "note": "toggle repeat_current"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "加入媒体库",
+      "note": "将选中曲目加入媒体库",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "入库"
+        },
+        "en": {
+          "action": "Add To Library",
+          "short": "Add Lib",
+          "note": "win-add-l"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "加入待播队列",
+      "note": "将选中曲目加入播放队列",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加队列"
+        },
+        "en": {
+          "action": "Add To Queue",
+          "short": "Add Queue",
+          "note": "win-add-q"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "加入播放列表",
+      "note": "将选中曲目加入播放列表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加列表"
+        },
+        "en": {
+          "action": "Add To Playlist",
+          "short": "Add Pl",
+          "note": "win-add-p"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "更新缓存",
+      "note": "更新媒体库缓存",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "更新"
+        },
+        "en": {
+          "action": "Update Cache",
+          "short": "Update",
+          "note": "update-cache"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "上级目录",
+      "note": "文件浏览器返回上一级",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上一级"
+        },
+        "en": {
+          "action": "Parent Dir",
+          "short": "Parent",
+          "note": "browser-up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "激活条目",
+      "note": "打开或播放选中条目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "激活"
+        },
+        "en": {
+          "action": "Activate",
+          "short": "Activate",
+          "note": "win-activate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换选中",
+      "note": "切换当前条目的选中状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中"
+        },
+        "en": {
+          "action": "Toggle Select",
+          "short": "Toggle",
+          "note": "win-toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "移除选中",
+      "note": "从当前视图移除选中曲目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移除"
+        },
+        "en": {
+          "action": "Remove",
+          "short": "Remove",
+          "note": "win-remove"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中",
+      "note": "从当前视图删除选中曲目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "win-remove"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "下移条目",
+      "note": "将选中条目移至当前项之后",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后移"
+        },
+        "en": {
+          "action": "Move After",
+          "short": "Move Down",
+          "note": "win-mv-after"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "上移条目",
+      "note": "将选中条目移至当前项之前",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前移"
+        },
+        "en": {
+          "action": "Move Before",
+          "short": "Move Up",
+          "note": "win-mv-before"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "排序播放",
+      "note": "切换按排序顺序播放",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Play Sorted",
+          "short": "Sorted",
+          "note": "toggle play_sorted"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "跟随播放",
+      "note": "切换跟随当前播放曲目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跟随"
+        },
+        "en": {
+          "action": "Follow",
+          "short": "Follow",
+          "note": "toggle follow"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "树视图",
+      "note": "切换到媒体库树视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "树视图"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Tree View",
+          "short": "Tree",
+          "note": "view tree"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "排序视图",
+      "note": "切换到排序视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "排序视图"
+        },
+        "en": {
+          "action": "Sorted View",
+          "short": "Sorted View",
+          "note": "view sorted"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "播放列表",
+      "note": "切换到播放列表视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "列表"
+        },
+        "en": {
+          "action": "Playlist View",
+          "short": "Playlist",
+          "note": "view playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "播放队列",
+      "note": "切换到播放队列视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "队列"
+        },
+        "en": {
+          "action": "Queue View",
+          "short": "Queue",
+          "note": "view queue"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "文件浏览器",
+      "note": "切换到文件浏览器视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "Browser View",
+          "short": "Browser",
+          "note": "view browser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "过滤器",
+      "note": "切换到过滤器视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤器"
+        },
+        "en": {
+          "action": "Filters View",
+          "short": "Filters",
+          "note": "view filters"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "设置视图",
+      "note": "切换到设置视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings View",
+          "short": "Settings",
+          "note": "view settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换窗口",
+      "note": "切换到下一个窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切窗口"
+        },
+        "en": {
+          "action": "Next Window",
+          "short": "Next Win",
+          "note": "win-next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "刷新",
+      "note": "刷新当前视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "refresh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移光标",
+      "note": "光标向下移动一行",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下行"
+        },
+        "en": {
+          "action": "Cursor Down",
+          "short": "Down",
+          "note": "win-down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移光标",
+      "note": "光标向上移动一行",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上行"
+        },
+        "en": {
+          "action": "Cursor Up",
+          "short": "Up",
+          "note": "win-up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索",
+      "note": "开始正向搜索",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "search-start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "反向搜索",
+      "note": "开始反向搜索",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反搜"
+        },
+        "en": {
+          "action": "Backward Search",
+          "short": "Rev Search",
+          "note": "search-b-start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一匹配",
+      "note": "跳到下一个搜索结果",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Match",
+          "short": "Next",
+          "note": "search-next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "上一匹配",
+      "note": "跳到上一个搜索结果",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Prev Match",
+          "short": "Prev",
+          "note": "search-prev"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 cmus",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "quit"
         }
       }
     }
@@ -127,18 +802,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 cmus-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from cmus-cli open-source docs.",
+    "sourceNote": "核对 cmus 官方源码默认键位表 Doc/cmus.txt（https://github.com/cmus/cmus/blob/master/Doc/cmus.txt）。原 4 条 Space/Ctrl+S/Ctrl+Z/Escape 均非官方默认键位（Space 实际为 win-toggle），已剔除并按官方表补全 43 条核心默认键位。",
+    "sourceNoteEn": "Verified against the official cmus default keybindings table Doc/cmus.txt (https://github.com/cmus/cmus/blob/master/Doc/cmus.txt). Removed 4 template entries (Space/Ctrl+S/Ctrl+Z/Escape) and rebuilt 43 core default bindings from official docs.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

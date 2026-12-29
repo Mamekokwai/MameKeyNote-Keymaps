@@ -31,17 +31,106 @@
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "action": "播放/停止",
+      "note": "开始或暂停播放",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play",
+          "action": "Play/Stop",
           "short": "Play",
-          "note": "Toggle audio"
+          "note": "Start/stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "播放起点",
+      "note": "将播放位置移至开头",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "起点"
+        },
+        "en": {
+          "action": "Playback Start",
+          "short": "Home",
+          "note": "Move playback position to beginning"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "播放点前移",
+      "note": "歌曲编辑器：将播放点向前移动",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前移"
+        },
+        "en": {
+          "action": "Play Point Back",
+          "short": "Prev",
+          "note": "Move play point earlier"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "播放点后移",
+      "note": "歌曲编辑器：将播放点向后移动",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后移"
+        },
+        "en": {
+          "action": "Play Point Forward",
+          "short": "Next",
+          "note": "Move play point later"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "使用默认模板新建工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project"
         }
       }
     },
@@ -51,7 +140,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存音频工程",
+      "note": "保存当前工程",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -60,7 +149,65 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新名称保存当前工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save current project under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出",
+      "note": "导出当前工程音频",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 LMMS",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit LMMS"
         }
       }
     },
@@ -70,7 +217,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销最近一次更改",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +226,538 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中音符或数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的音符或数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中音符或数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "全选音符或数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all notes or values"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中音符或数值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected notes or values"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "画笔工具",
+      "note": "钢琴卷帘与自动化编辑器：选择画笔",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "画笔"
+        },
+        "en": {
+          "action": "Draw Tool",
+          "short": "Draw",
+          "note": "Select draw tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "橡皮工具",
+      "note": "钢琴卷帘与自动化编辑器：选择橡皮擦",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "橡皮"
+        },
+        "en": {
+          "action": "Erase Tool",
+          "short": "Erase",
+          "note": "Select erase tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "选择工具",
+      "note": "钢琴卷帘与自动化编辑器：选择框选工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Select selector tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "失谐工具",
+      "note": "钢琴卷帘：选择失谐工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "失谐"
+        },
+        "en": {
+          "action": "Detune Tool",
+          "short": "Detune",
+          "note": "Select detuning tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "移动工具",
+      "note": "自动化编辑器：选择选区移动工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "Select selection movement tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "插入小节",
+      "note": "歌曲编辑器：在当前播放点后插入一小节",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插小节"
+        },
+        "en": {
+          "action": "Insert Bar",
+          "short": "Insert Bar",
+          "note": "Insert bar after play point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "删除小节",
+      "note": "歌曲编辑器：在当前播放点后删除一小节",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删小节"
+        },
+        "en": {
+          "action": "Delete Bar",
+          "short": "Delete Bar",
+          "note": "Delete bar after play point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "音符左移",
+      "note": "钢琴卷帘：将选中音符左移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Notes Left",
+          "short": "Nudge Left",
+          "note": "Move selected notes left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "音符右移",
+      "note": "钢琴卷帘：将选中音符右移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Notes Right",
+          "short": "Nudge Right",
+          "note": "Move selected notes right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "升高八度",
+      "note": "钢琴卷帘：将选中音符上移一个八度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升八度"
+        },
+        "en": {
+          "action": "Octave Up",
+          "short": "Octave Up",
+          "note": "Move notes up an octave"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "降低八度",
+      "note": "钢琴卷帘：将选中音符下移一个八度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降八度"
+        },
+        "en": {
+          "action": "Octave Down",
+          "short": "Octave Down",
+          "note": "Move notes down an octave"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "工程笔记：切换粗体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "工程笔记：切换斜体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "两端对齐",
+      "note": "工程笔记：文本两端对齐",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对齐"
+        },
+        "en": {
+          "action": "Justify",
+          "short": "Justify",
+          "note": "Justify text to both margins"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新列表",
+      "note": "侧栏文件浏览器：刷新文件列表",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "刷新"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh file listing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "节拍编辑器",
+      "note": "显示节拍与贝斯编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "节拍窗"
+        },
+        "en": {
+          "action": "Beat+Bassline Editor",
+          "short": "BB Editor",
+          "note": "Show Beat+Bassline Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "钢琴卷帘",
+      "note": "显示钢琴卷帘编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "钢琴窗"
+        },
+        "en": {
+          "action": "Piano Roll Editor",
+          "short": "Piano Roll",
+          "note": "Show Piano Roll Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "歌曲编辑器",
+      "note": "显示歌曲编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "歌曲窗"
+        },
+        "en": {
+          "action": "Song Editor",
+          "short": "Song Editor",
+          "note": "Show Song Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "自动化编辑器",
+      "note": "显示自动化编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "自动化"
+        },
+        "en": {
+          "action": "Automation Editor",
+          "short": "Automation",
+          "note": "Show Automation Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "工程笔记",
+      "note": "显示工程笔记窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔记"
+        },
+        "en": {
+          "action": "Project Notes",
+          "short": "Notes",
+          "note": "Show Project Notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "控制器机架",
+      "note": "显示控制器机架",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "控制器"
+        },
+        "en": {
+          "action": "Controller Rack",
+          "short": "Controller",
+          "note": "Show Controller Rack"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "向上滚动页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "向下滚动页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll page down"
         }
       }
     }
@@ -134,11 +795,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 lmms-vst 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from lmms-vst open-source docs.",
+    "sourceNote": "lmms-vst 指 LMMS 的 VST 宿主/插件能力，无独立默认键位；依据 LMMS 官方手册快捷键表 https://docs.lmms.io/user-manual/jian-ti-zhong-wen/zi-yuan/kuai-jie-jian 核对，剔除无法证实的 Escape 模板条目并按官方表补全。",
+    "sourceNoteEn": "lmms-vst refers to LMMS VST hosting, sharing LMMS default shortcuts. Verified against the official LMMS Shortcuts manual https://docs.lmms.io/user-manual/jian-ti-zhong-wen/zi-yuan/kuai-jie-jian; unverified Escape template entry removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

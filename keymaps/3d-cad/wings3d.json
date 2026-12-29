@@ -24,75 +24,476 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建模型",
+      "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "New", "short": "New", "note": "Create new model" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开模型",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
-        }
+        "zh": { "short": "打开" },
+        "en": { "action": "Open", "short": "Open", "note": "Open model" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "合并",
+      "note": "合并模型文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "合并" },
+        "en": { "action": "Merge", "short": "Merge", "note": "Merge model file" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存模型",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save model" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "Save model as" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Wings 3D",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Quit", "short": "Quit", "note": "Quit Wings 3D" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销/重做",
+      "note": "切换撤销与重做",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo/Redo", "short": "Undo", "note": "Toggle undo and redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last edit" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last undone edit" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "重复",
+      "note": "重复上次命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重复" },
+        "en": { "action": "Repeat", "short": "Repeat", "note": "Repeat last command" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "重复参数",
+      "note": "重复上次命令并重新输入参数",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重复参数" },
+        "en": { "action": "Repeat Args", "short": "Repeat Args", "note": "Repeat with arguments" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyD",
+      "action": "重复拖拽",
+      "note": "重复上次拖拽命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重复拖拽" },
+        "en": { "action": "Repeat Drag", "short": "Repeat Drag", "note": "Repeat drag command" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "平滑",
+      "note": "平滑面或对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "平滑" },
+        "en": { "action": "Smooth", "short": "Smooth", "note": "Smooth face or object" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "折叠/删除",
+      "note": "折叠顶点或解散删除选中元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "折叠" },
+        "en": { "action": "Collapse / Dissolve", "short": "Collapse", "note": "Collapse or dissolve selected" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "解散/删除",
+      "note": "解散或删除选中元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "解散" },
+        "en": { "action": "Dissolve / Delete", "short": "Dissolve", "note": "Dissolve or delete selected" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "全选当前模式元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all in current mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "反选" },
+        "en": { "action": "Select Inverse", "short": "Invert", "note": "Invert current selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "取消选择",
+      "note": "清除当前选择",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "取消选择" },
+        "en": { "action": "Deselect", "short": "Deselect", "note": "Clear selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "连接",
+      "note": "连接顶点或边",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "连接" },
+        "en": { "action": "Connect", "short": "Connect", "note": "Connect vertices or edges" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "顶点模式",
+      "note": "切换到顶点选择模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "顶点模式" },
+        "en": { "action": "Vertex Mode", "short": "Vertex", "note": "Switch to vertex mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "边模式",
+      "note": "切换到边选择模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "边模式" },
+        "en": { "action": "Edge Mode", "short": "Edge", "note": "Switch to edge mode" }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "action": "面模式",
+      "note": "切换到面选择模式",
+      "category": "编辑",
       "i18n": {
-        "zh": {
-          "short": "适配"
-        },
-        "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
-        }
+        "zh": { "short": "面模式" },
+        "en": { "action": "Face Mode", "short": "Face", "note": "Switch to face mode" }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "KeyB",
+      "action": "体模式",
+      "note": "切换到对象/体选择模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "体模式" },
+        "en": { "action": "Body Mode", "short": "Body", "note": "Switch to body mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "相似选择",
+      "note": "选择相似元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "相似" },
+        "en": { "action": "Select Similar", "short": "Similar", "note": "Select similar elements" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "边环",
+      "note": "选择边环",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "边环" },
+        "en": { "action": "Edge Ring", "short": "Edge Ring", "note": "Select edge ring" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "边循环",
+      "note": "选择边循环",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "边循环" },
+        "en": { "action": "Edge Loop", "short": "Edge Loop", "note": "Select edge loop" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyA",
+      "action": "适配视图",
+      "note": "将模型框选适配到视图",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
-        }
+        "zh": { "short": "适配" },
+        "en": { "action": "Frame", "short": "Frame", "note": "Frame view to model" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "高亮瞄准",
+      "note": "高亮瞄准点",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "瞄准" },
+        "en": { "action": "Highlight Aim", "short": "Highlight Aim", "note": "Highlight aim point" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "正交视图",
+      "note": "切换正交投影视图",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "正交" },
+        "en": { "action": "Orthogonal View", "short": "Orthogonal", "note": "Toggle orthogonal view" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置视图",
+      "note": "重置视图方向",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "重置" },
+        "en": { "action": "Reset View", "short": "Reset View", "note": "Reset view" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "自动旋转",
+      "note": "自动旋转视图",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "自动旋转" },
+        "en": { "action": "Auto Rotate", "short": "Auto Rotate", "note": "Toggle auto rotation" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "线框切换",
+      "note": "切换线框显示",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "线框" },
+        "en": { "action": "Wireframe", "short": "Wireframe", "note": "Toggle wireframe" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "工作模式",
+      "note": "切换工作/预览模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "工作模式" },
+        "en": { "action": "Work Mode", "short": "Work Mode", "note": "Toggle work mode" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "快速预览",
+      "note": "切换快速平滑预览",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "快速预览" },
+        "en": { "action": "Quick Preview", "short": "Quick Preview", "note": "Toggle quick smoothed preview" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "沿X轴",
+      "note": "沿 X 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿X轴" },
+        "en": { "action": "Along X", "short": "Along X", "note": "View along X axis" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyX",
+      "action": "沿-X轴",
+      "note": "沿负 X 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿-X轴" },
+        "en": { "action": "Along -X", "short": "Along -X", "note": "View along negative X axis" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "沿Y轴",
+      "note": "沿 Y 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿Y轴" },
+        "en": { "action": "Along Y", "short": "Along Y", "note": "View along Y axis" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyY",
+      "action": "沿-Y轴",
+      "note": "沿负 Y 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿-Y轴" },
+        "en": { "action": "Along -Y", "short": "Along -Y", "note": "View along negative Y axis" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "沿Z轴",
+      "note": "沿 Z 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿Z轴" },
+        "en": { "action": "Along Z", "short": "Along Z", "note": "View along Z axis" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyZ",
+      "action": "沿-Z轴",
+      "note": "沿负 Z 轴查看",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "沿-Z轴" },
+        "en": { "action": "Along -Z", "short": "Along -Z", "note": "View along negative Z axis" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "X轴约束",
+      "note": "约束到 X 轴",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "X轴约束" },
+        "en": { "action": "Axis X", "short": "Axis X", "note": "Constrain to X axis" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "Y轴约束",
+      "note": "约束到 Y 轴",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "Y轴约束" },
+        "en": { "action": "Axis Y", "short": "Axis Y", "note": "Constrain to Y axis" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "Z轴约束",
+      "note": "约束到 Z 轴",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "Z轴约束" },
+        "en": { "action": "Axis Z", "short": "Axis Z", "note": "Constrain to Z axis" }
       }
     }
   ],
@@ -129,11 +530,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 wings3d 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from wings3d open-source docs.",
+    "sourceNote": "核验官方源码 github.com/dgud/wings/blob/master/src/wings_hotkey.erl 的 default_keybindings() 与 wings3d.com?p=265 官方热键表：剔除误标的 F=适配、Esc=取消，纠正 F 为面模式，补齐 43 条官方默认键位。",
+    "sourceNoteEn": "Verified against default_keybindings() in github.com/dgud/wings/blob/master/src/wings_hotkey.erl and the official hotkey table at wings3d.com?p=265. Removed mislabeled F=Fit and Esc=Cancel, corrected F=Face Mode, and completed 43 official default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

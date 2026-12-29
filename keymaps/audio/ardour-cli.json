@@ -31,17 +31,180 @@
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "action": "播放/停止走带",
+      "note": "启动或停止走带回放 (Transport/ToggleRoll)",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Play / Stop Transport",
+          "short": "Play/Stop",
+          "note": "Toggle transport roll"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "开始录音",
+      "note": "边播放边录制 (Transport/record-roll)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "录音"
+        },
+        "en": {
+          "action": "Start Recording",
+          "short": "Rec Start",
+          "note": "Start recording while rolling"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "播放编辑区间",
+      "note": "播放所选编辑范围 (Transport/PlaySelection)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播区间"
+        },
+        "en": {
+          "action": "Play Edit Range",
+          "short": "Edit Range",
+          "note": "Play the edit range selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "全局录音使能",
+      "note": "开启录音待命状态 (Transport/Record)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "录音使能"
+        },
+        "en": {
+          "action": "Engage Record",
+          "short": "Rec Arm",
+          "note": "Engage global record"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "循环播放区间",
+      "note": "循环播放已设定的循环范围 (Transport/Loop)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Play Loop Range",
+          "short": "Loop",
+          "note": "Play the loop range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "快退",
+      "note": "走带向后快退 (Transport/Rewind)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Rewind",
+          "short": "Rewind",
+          "note": "Rewind transport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "快进",
+      "note": "走带向前快进 (Transport/Forward)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Fast Forward",
+          "short": "Forward",
+          "note": "Fast forward transport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "播放头跳至起点",
+      "note": "播放头回到起始标记 (Transport/GotoStart)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "回起点"
+        },
+        "en": {
+          "action": "Go to Start",
+          "short": "To Start",
+          "note": "Move playhead to start marker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "播放头跳至末尾",
+      "note": "播放头跳到会话末尾 (Transport/GotoEnd)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到末尾"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "To End",
+          "note": "Move playhead to end marker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "独奏所选",
+      "note": "仅独奏当前选中轨道 (Transport/solo-selection)",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "独奏"
+        },
+        "en": {
+          "action": "Solo Selection",
+          "short": "Solo Sel",
+          "note": "Solo the selected tracks"
         }
       }
     },
@@ -50,17 +213,191 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "action": "保存会话",
+      "note": "保存当前 Ardour 会话 (Common/Save)",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Session",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save the current session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "快照保存",
+      "note": "创建会话快照并继续当前版本 (Main/SnapshotStay)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快照"
+        },
+        "en": {
+          "action": "Snapshot Session",
+          "short": "Snapshot",
+          "note": "Snapshot and keep working on current version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建会话",
+      "note": "打开新建会话对话框 (Main/New)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Session",
+          "short": "New",
+          "note": "Create a new session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新增音轨/总线",
+      "note": "向会话添加音轨、总线或 VCA (Main/AddTrackBus)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加音轨"
+        },
+        "en": {
+          "action": "Add Track or Bus",
+          "short": "Add Track",
+          "note": "Add track(s), bus(ses) or VCA"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开会话",
+      "note": "打开已有 Ardour 会话 (Main/Open)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Session",
+          "short": "Open",
+          "note": "Open an existing session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "最近会话",
+      "note": "打开最近使用的会话列表 (Main/Recent)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "最近"
+        },
+        "en": {
+          "action": "Recent Sessions",
+          "short": "Recent",
+          "note": "Open a recent session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 Ardour",
+      "note": "退出程序 (Common/Quit)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Ardour"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入音频文件",
+      "note": "导入音频文件到会话 (Common/addExistingAudioFiles)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import Audio Files",
+          "short": "Import",
+          "note": "Import audio files into session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "快速导出音频",
+      "note": "使用当前设置快速导出会话 (Main/QuickExport)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快导"
+        },
+        "en": {
+          "action": "Quick Audio Export",
+          "short": "Quick Export",
+          "note": "Quick export the session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "导出音频文件",
+      "note": "打开会话导出对话框 (Main/ExportAudio)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export Audio",
+          "short": "Export",
+          "note": "Export session to audio file(s)"
         }
       }
     },
@@ -70,7 +407,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销上一步编辑 (Editing/undo)",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +416,355 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的编辑 (Editing/alternate-alternate-redo)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选片段 (Editing/editor-cut)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected regions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选片段 (Editing/editor-copy)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected regions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板片段 (Editing/editor-paste)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste regions from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中",
+      "note": "删除所选对象 (Editor/delete)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切分片段",
+      "note": "在编辑点切分所选片段 (Editor/split-region)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切分"
+        },
+        "en": {
+          "action": "Split Region",
+          "short": "Split",
+          "note": "Split/separate selected regions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大时间线",
+      "note": "放大编辑视图时间轴 (Editing/temporal-zoom-in)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Temporal zoom in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小时间线",
+      "note": "缩小编辑视图时间轴 (Editing/temporal-zoom-out)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Temporal zoom out"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "片段静音开关",
+      "note": "切换所选片段的静音状态 (Region/toggle-region-mute)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "片段静音"
+        },
+        "en": {
+          "action": "Toggle Region Mute",
+          "short": "Region Mute",
+          "note": "Mute/unmute selected regions"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "action": "中断拖拽/取消选中",
+      "note": "中断当前拖拽或取消全部选中 (Main/Escape)",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "取消选中"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Escape / Deselect All",
+          "short": "Deselect",
+          "note": "Break drag or deselect all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "显示混音器窗口",
+      "note": "切换混音器窗口显示 (Common/show-mixer)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "混音器"
+        },
+        "en": {
+          "action": "Show Mixer",
+          "short": "Mixer",
+          "note": "Toggle mixer window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "显示电平表桥",
+      "note": "切换电平表桥显示 (Common/toggle-meterbridge)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "电平表"
+        },
+        "en": {
+          "action": "Meterbridge",
+          "short": "Meterbridge",
+          "note": "Toggle meter bridge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "显示位置列表",
+      "note": "切换位置/标记列表对话框 (Window/toggle-locations)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "位置表"
+        },
+        "en": {
+          "action": "Locations",
+          "short": "Locations",
+          "note": "Toggle locations dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "虚拟 MIDI 键盘",
+      "note": "显示虚拟 MIDI 键盘 (Window/toggle-virtual-keyboard)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "MIDI键盘"
+        },
+        "en": {
+          "action": "Virtual MIDI Keyboard",
+          "short": "Keyboard",
+          "note": "Toggle virtual MIDI keyboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "最大化编辑器空间",
+      "note": "最大化编辑器区域 (Common/ToggleMaximalEditor)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏编辑"
+        },
+        "en": {
+          "action": "Maximise Editor Space",
+          "short": "Max Editor",
+          "note": "Maximise editor space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "最大化混音器空间",
+      "note": "最大化混音器区域 (Common/ToggleMaximalMixer)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏混音"
+        },
+        "en": {
+          "action": "Maximise Mixer Space",
+          "short": "Max Mixer",
+          "note": "Maximise mixer space"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "在播放头添加标记",
+      "note": "于当前播放头位置添加位置标记 (Common/add-location-from-playhead)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Mark",
+          "short": "Add Mark",
+          "note": "Add marker from playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "跳至上个标记",
+      "note": "跳转至前一个位置标记 (Common/jump-backward-to-mark)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上标记"
+        },
+        "en": {
+          "action": "Previous Mark",
+          "short": "Prev Mark",
+          "note": "Jump to previous mark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "跳至下个标记",
+      "note": "跳转至下一个位置标记 (Common/jump-forward-to-mark)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下标记"
+        },
+        "en": {
+          "action": "Next Mark",
+          "short": "Next Mark",
+          "note": "Jump to next mark"
         }
       }
     }
@@ -134,11 +802,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 ardour-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from ardour-cli open-source docs.",
+    "sourceNote": "ardour-cli 为 Ardour 命令行模式，共用官方默认键位。核对源码 https://raw.githubusercontent.com/Ardour/ardour/master/gtk2_ardour/ardour.keys.in 与手册 https://manual.ardour.org/appendix/default-keyboard-shortcuts ：原 Space/Ctrl+S/Ctrl+Z 属实，Esc 实为取消选中，已修正并补全至 40 条。",
+    "sourceNoteEn": "ardour-cli is Ardour's CLI mode sharing official defaults. Verified Space/Ctrl+S/Ctrl+Z; Escape corrected to deselect. Sources: https://manual.ardour.org/appendix/default-keyboard-shortcuts and https://github.com/Ardour/ardour (ardour.keys.in).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

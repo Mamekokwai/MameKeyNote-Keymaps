@@ -30,73 +30,273 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
-      "i18n": {
-        "zh": {
-          "short": "播放"
-        },
-        "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
+      "code": "KeyA",
+      "action": "应用匹配",
+      "note": "beet import 交互提示：应用推荐匹配并继续（[A]pply，默认项）",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "应用"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Apply Match",
+          "short": "Apply",
+          "note": "Apply the suggested MusicBrainz match in beet import"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "KeyM",
+      "action": "更多候选",
+      "note": "beet import 交互提示：显示更多匹配候选（More candidates）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "更多候选"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "More Candidates",
+          "short": "More",
+          "note": "Show more tag candidates in beet import"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "跳过",
+      "note": "beet import 交互提示：跳过当前专辑或重复项（[S]kip）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "跳过"
+        },
+        "en": {
+          "action": "Skip",
+          "short": "Skip",
+          "note": "Skip the current album or duplicate entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "按原样导入",
+      "note": "beet import 交互提示：不改动标签直接导入（Use as-is）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "原样导入"
+        },
+        "en": {
+          "action": "Import As-Is",
+          "short": "As-Is",
+          "note": "Import without changing any tags"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "作为单曲导入",
+      "note": "beet import 交互提示：按单曲而非专辑逐首匹配（as Tracks）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "单曲导入"
+        },
+        "en": {
+          "action": "Import as Tracks",
+          "short": "Tracks",
+          "note": "Import the directory as singleton tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "分组专辑",
+      "note": "beet import 交互提示：按专辑艺术家与专辑分组导入（Group albums）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group Albums",
+          "short": "Group",
+          "note": "Group tracks by album artist and album"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重新扫描",
+      "note": "beet import 交互提示：从磁盘重新扫描目录并重跑匹配（Rescan directory）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重扫"
+        },
+        "en": {
+          "action": "Rescan Directory",
+          "short": "Rescan",
+          "note": "Rescan the directory from disk and re-run matching"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "手动搜索",
+      "note": "beet import 交互提示：输入艺术家与专辑名手动搜索（Enter search）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "手动搜索"
+        },
+        "en": {
+          "action": "Enter Search",
+          "short": "Search",
+          "note": "Enter artist and album to search manually"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "输入 ID",
+      "note": "beet import 交互提示：输入元数据后端实体 ID（enter Id）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "输入 ID"
+        },
+        "en": {
+          "action": "Enter Backend ID",
+          "short": "Enter ID",
+          "note": "Enter a metadata backend entity ID directly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "中止导入",
+      "note": "beet import 交互提示：中止当前导入任务（aBort）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "中止"
+        },
+        "en": {
+          "action": "Abort Import",
+          "short": "Abort",
+          "note": "Cancel the import task altogether"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "保留全部",
+      "note": "重复项提示：新旧条目全部保留（Keep all）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保留全部"
+        },
+        "en": {
+          "action": "Keep All",
+          "short": "Keep All",
+          "note": "Keep both old and new duplicate entries"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "确认",
+      "note": "交互确认提示：回答 yes，确认执行（Y/n、Yes/no/select）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "确认"
+        },
+        "en": {
+          "action": "Confirm Yes",
+          "short": "Yes",
+          "note": "Answer yes to interactive confirmation prompts"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "否定",
+      "note": "交互确认提示：回答 no，取消执行（Y/n、Yes/no/select）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "否定"
+        },
+        "en": {
+          "action": "Answer No",
+          "short": "No",
+          "note": "Answer no to interactive confirmation prompts"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出选择",
+      "note": "beet remove/modify 逐项选择时退出并应用已选项（yes/no/quit）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退出选择"
+        },
+        "en": {
+          "action": "Quit Selection",
+          "short": "Quit",
+          "note": "Quit per-item selection, keeping chosen items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "采用默认项",
+      "note": "交互提示中直接回车采用方括号括起的默认选项",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "默认项"
+        },
+        "en": {
+          "action": "Accept Default",
+          "short": "Default",
+          "note": "Press return to accept the bracketed default choice"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "Shell 补全",
+      "note": "官方补全脚本：按 Tab 补全子命令、选项及查询字段名",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Shell Completion",
+          "short": "Complete",
+          "note": "Complete subcommands, options, and query field names"
         }
       }
     }
@@ -127,18 +327,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 beets 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from beets open-source docs.",
+    "sourceNote": "核验结论：beets 为纯 CLI 音乐库管理器，无 GUI 快捷键；原 4 条模板项无据已剔除。依据官方文档 https://beets.readthedocs.io/en/stable/guides/tagger.html 、/reference/cli.html 与源码 github.com/beetbox/beets 收录导入及确认交互默认按键 16 条。",
+    "sourceNoteEn": "beets is a CLI music library manager with no GUI shortcuts; the 4 template entries were removed. 16 interactive prompt keys verified against https://beets.readthedocs.io/en/stable/guides/tagger.html and github.com/beetbox/beets source.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

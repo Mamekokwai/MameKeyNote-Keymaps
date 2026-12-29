@@ -24,74 +24,706 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "PageDown",
+      "action": "下一层",
+      "note": "切换到下一个 Gerber 图层",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "下一层"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Next Layer",
+          "short": "Next Layer",
+          "note": "Switch to next layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上一层",
+      "note": "切换到上一个 Gerber 图层",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一层"
+        },
+        "en": {
+          "action": "Previous Layer",
+          "short": "Prev Layer",
+          "note": "Switch to previous layer"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "Equal",
+      "action": "图层上移",
+      "note": "上移当前图层顺序",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "上移"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Move Layer Up",
+          "short": "Move Up",
+          "note": "Move layer up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "图层下移",
+      "note": "下移当前图层顺序",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Layer Down",
+          "short": "Move Down",
+          "note": "Move layer down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "线框显示",
+      "note": "以轮廓线显示线条",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框"
+        },
+        "en": {
+          "action": "Sketch Lines",
+          "short": "Sketch Lines",
+          "note": "Show lines in outline mode"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
+      "action": "焊盘线框",
+      "note": "以轮廓线显示闪光图元",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "闪光"
+        },
+        "en": {
+          "action": "Sketch Flashed Items",
+          "short": "Sketch Flashed",
+          "note": "Show flashed items in outline mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "多边形线框",
+      "note": "以轮廓线显示多边形",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "多边形"
+        },
+        "en": {
+          "action": "Sketch Polygons",
+          "short": "Sketch Polygons",
+          "note": "Show polygons in outline mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "显示 D 码",
+      "note": "切换 D 码编号显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "D 码"
+        },
+        "en": {
+          "action": "Show DCodes",
+          "short": "DCodes",
+          "note": "Show dcode numbers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "放大",
+      "note": "在光标处放大",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In at Cursor",
+          "short": "Zoom In",
+          "note": "Zoom in at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "缩小",
+      "note": "在光标处缩小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out at Cursor",
+          "short": "Zoom Out",
+          "note": "Zoom out at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "居中",
+      "note": "将视图居中于光标",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Center on Cursor",
+          "short": "Center",
+          "note": "Center on cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "重绘",
+      "note": "刷新重绘视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Redraw view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
       "action": "适配",
-      "note": "居中显示",
+      "note": "缩放以适配整页",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "适配"
         },
         "en": {
-          "action": "Fit View",
+          "action": "Zoom to Fit",
           "short": "Fit",
-          "note": "Fit"
+          "note": "Zoom to fit page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "全部对象",
+      "note": "缩放至所有对象",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全对象"
+        },
+        "en": {
+          "action": "Zoom to All Objects",
+          "short": "Fit Objects",
+          "note": "Zoom to all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "缩放选区",
+      "note": "缩放至选区范围",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选区"
+        },
+        "en": {
+          "action": "Zoom to Selection Area",
+          "short": "Zoom Area",
+          "note": "Zoom to selection area"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "切换单位",
+      "note": "在公制与英制间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "单位"
+        },
+        "en": {
+          "action": "Switch Units",
+          "short": "Units",
+          "note": "Toggle units"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
+      "code": "Space",
+      "action": "重置坐标",
+      "note": "重置相对坐标原点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset Local Coordinates",
+          "short": "Reset Origin",
+          "note": "Reset local coordinates"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "高对比",
+      "note": "循环非活动层显示模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "对比"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Inactive Layer View Mode",
+          "short": "Contrast",
+          "note": "Cycle inactive layer mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "测量",
+      "note": "测量两点间距离",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "测量"
+        },
+        "en": {
+          "action": "Measure Tool",
+          "short": "Measure",
+          "note": "Measure distance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "快捷键",
+      "note": "列出全部快捷键",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "List Hotkeys",
+          "short": "Hotkeys",
+          "note": "List hotkeys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "打开首选项设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Open preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印视图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一网格",
+      "note": "切换到下一个网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下网格"
+        },
+        "en": {
+          "action": "Switch to Next Grid",
+          "short": "Next Grid",
+          "note": "Switch to next grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "上一网格",
+      "note": "切换到上一个网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上网格"
+        },
+        "en": {
+          "action": "Switch to Previous Grid",
+          "short": "Prev Grid",
+          "note": "Switch to previous grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "快速网格 1",
+      "note": "切换到快速网格 1",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格 1"
+        },
+        "en": {
+          "action": "Switch to Fast Grid 1",
+          "short": "Grid 1",
+          "note": "Switch to fast grid 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "快速网格 2",
+      "note": "切换到快速网格 2",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格 2"
+        },
+        "en": {
+          "action": "Switch to Fast Grid 2",
+          "short": "Grid 2",
+          "note": "Switch to fast grid 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "循环网格",
+      "note": "循环切换快速网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Cycle Fast Grid",
+          "short": "Cycle Grid",
+          "note": "Cycle fast grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "光标上移",
+      "note": "按网格上移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Cursor Up",
+          "short": "Cursor Up",
+          "note": "Move cursor up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "光标下移",
+      "note": "按网格下移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Cursor Down",
+          "short": "Cursor Down",
+          "note": "Move cursor down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "光标左移",
+      "note": "按网格左移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Cursor Left",
+          "short": "Cursor Left",
+          "note": "Move cursor left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "光标右移",
+      "note": "按网格右移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Cursor Right",
+          "short": "Cursor Right",
+          "note": "Move cursor right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "光标快移上",
+      "note": "快速上移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快上"
+        },
+        "en": {
+          "action": "Cursor Up Fast",
+          "short": "Fast Up",
+          "note": "Move cursor up fast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "光标快移下",
+      "note": "快速下移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快下"
+        },
+        "en": {
+          "action": "Cursor Down Fast",
+          "short": "Fast Down",
+          "note": "Move cursor down fast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "光标快移左",
+      "note": "快速左移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快左"
+        },
+        "en": {
+          "action": "Cursor Left Fast",
+          "short": "Fast Left",
+          "note": "Move cursor left fast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "光标快移右",
+      "note": "快速右移光标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快右"
+        },
+        "en": {
+          "action": "Cursor Right Fast",
+          "short": "Fast Right",
+          "note": "Move cursor right fast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "视图上移",
+      "note": "向上平移视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移上"
+        },
+        "en": {
+          "action": "Pan Up",
+          "short": "Pan Up",
+          "note": "Pan view up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "视图下移",
+      "note": "向下平移视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移下"
+        },
+        "en": {
+          "action": "Pan Down",
+          "short": "Pan Down",
+          "note": "Pan view down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "视图左移",
+      "note": "向左平移视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移左"
+        },
+        "en": {
+          "action": "Pan Left",
+          "short": "Pan Left",
+          "note": "Pan view left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "视图右移",
+      "note": "向右平移视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平移右"
+        },
+        "en": {
+          "action": "Pan Right",
+          "short": "Pan Right",
+          "note": "Pan view right"
         }
       }
     }
@@ -121,18 +753,14 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 KiCad Gerber 官方文档整理。",
-    "sourceNoteEn": "Compiled from official KiCad Gerber docs.",
+    "sourceNote": "核验 KiCad 官方源码 https://gitlab.com/kicad/code/kicad/-/raw/master/gerbview/tools/gerbview_actions.cpp 与 https://gitlab.com/kicad/code/kicad/-/raw/master/common/tool/actions.cpp：GerbView 为查看器，无撤销/保存/Escape 默认键，原 4 条模板项剔除并按官方默认补齐 39 条。",
+    "sourceNoteEn": "Verified against KiCad official sources gerbview/tools/gerbview_actions.cpp and common/tool/actions.cpp plus installed KiCad 10.0 defaults; template entries removed and official defaults filled.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

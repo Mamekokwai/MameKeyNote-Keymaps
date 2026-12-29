@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销上一步操作（Undo）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +43,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last action"
         }
       }
     },
@@ -53,7 +53,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或文档",
+      "note": "保存当前模型文件（Save）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +62,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or document"
+          "note": "Save current file"
         }
       }
     },
@@ -71,17 +71,17 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
+      "action": "查找文字",
+      "note": "搜索文字方块、尺寸标注、标注引线与注解点中的文字（FindText）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "查找文字"
         },
         "en": {
-          "action": "Find",
+          "action": "Find Text",
           "short": "Find",
-          "note": "Search current view"
+          "note": "Find text in text objects, dimensions and annotations"
         }
       }
     },
@@ -89,7 +89,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前面板或模式",
+      "note": "取消当前指令、清除选取或关闭控制点",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +98,773 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "note": "Cancel active command or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "彩现显示模式",
+      "note": "将工作视口切换为 Rendered 实时渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "Rendered Display Mode",
+          "short": "Rendered",
+          "note": "Set viewport to Rendered mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "着色显示模式",
+      "note": "将工作视口切换为 Shaded 着色模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "着色模式"
+        },
+        "en": {
+          "action": "Shaded Display Mode",
+          "short": "Shaded",
+          "note": "Set viewport to Shaded mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "线框显示模式",
+      "note": "将工作视口切换为 Wireframe 线框模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框模式"
+        },
+        "en": {
+          "action": "Wireframe Display Mode",
+          "short": "Wireframe",
+          "note": "Set viewport to Wireframe mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "半透明显示模式",
+      "note": "将工作视口切换为 Ghosted 半透明模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "半透模式"
+        },
+        "en": {
+          "action": "Ghosted Display Mode",
+          "short": "Ghosted",
+          "note": "Set viewport to Ghosted mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "X 光显示模式",
+      "note": "将工作视口切换为 XRay 透视模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "X 光模式"
+        },
+        "en": {
+          "action": "XRay Display Mode",
+          "short": "XRay",
+          "note": "Set viewport to XRay mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "显示/隐藏视口相机",
+      "note": "切换视口相机锥体显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换相机"
+        },
+        "en": {
+          "action": "Toggle Viewport Camera",
+          "short": "Camera",
+          "note": "Show or hide viewport camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "显示/隐藏工作平面网格",
+      "note": "切换工作平面格线与格线轴显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换网格"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Show or hide construction plane grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "切换正交模式",
+      "note": "开启或关闭正交方向锁定",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正交模式"
+        },
+        "en": {
+          "action": "Toggle Ortho",
+          "short": "Ortho",
+          "note": "Turn Ortho mode on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换格点锁定",
+      "note": "开启或关闭格点捕捉（Snap）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "格点锁定"
+        },
+        "en": {
+          "action": "Toggle Grid Snap",
+          "short": "Snap",
+          "note": "Turn Grid Snap on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开帮助",
+      "note": "打开 Rhino 命令帮助文档",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Open Help",
+          "short": "Help",
+          "note": "Open Rhino help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "显示/隐藏命令历史",
+      "note": "打开 CommandHistory 历史窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令历史"
+        },
+        "en": {
+          "action": "Command History",
+          "short": "History",
+          "note": "Show or hide command history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开对象属性",
+      "note": "显示选中对象的属性面板（Properties）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对象属性"
+        },
+        "en": {
+          "action": "Object Properties",
+          "short": "Properties",
+          "note": "Open Properties panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换选取过滤器",
+      "note": "开启或关闭 SelectionFilterToggle 选取过滤器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选取过滤"
+        },
+        "en": {
+          "action": "Toggle Selection Filter",
+          "short": "Filter",
+          "note": "Toggle selection filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换 SubD 显示",
+      "note": "切换 SubD 控制网显示（SubDDisplayToggle）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "SubD 显示"
+        },
+        "en": {
+          "action": "Toggle SubD Display",
+          "short": "SubD",
+          "note": "Toggle SubD display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "全部视口缩放至最大范围",
+      "note": "在所有工作视口中适配显示全模型",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全视适配"
+        },
+        "en": {
+          "action": "Zoom Extents All",
+          "short": "Fit All",
+          "note": "Zoom all viewports to extents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "当前视口缩放至最大范围",
+      "note": "将当前工作视口适配显示全模型",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "缩放全图"
+        },
+        "en": {
+          "action": "Zoom Extents",
+          "short": "Zoom Fit",
+          "note": "Zoom active viewport to extents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "框选缩放",
+      "note": "以框选区域缩放当前视口（Zoom Window）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "框选缩放"
+        },
+        "en": {
+          "action": "Zoom Window",
+          "short": "Zoom Win",
+          "note": "Zoom to a window selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "撤销视图更改",
+      "note": "返回上一个视口视角（UndoView）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "撤销视图"
+        },
+        "en": {
+          "action": "Undo View",
+          "short": "Undo View",
+          "note": "Revert previous viewport view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "重做视图更改",
+      "note": "恢复已撤销的视口视角（RedoView）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重做视图"
+        },
+        "en": {
+          "action": "Redo View",
+          "short": "Redo View",
+          "note": "Redo previous viewport view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "撤销工作平面",
+      "note": "返回上一个工作平面（CPlane > Undo）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "撤销平面"
+        },
+        "en": {
+          "action": "Undo CPlane",
+          "short": "Undo Plane",
+          "note": "Revert previous construction plane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "重做工作平面",
+      "note": "恢复已撤销的工作平面（CPlane > Redo）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重做平面"
+        },
+        "en": {
+          "action": "Redo CPlane",
+          "short": "Redo Plane",
+          "note": "Redo construction plane change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "最大化/还原视口",
+      "note": "在单视口最大化与多视口布局间切换（MaxViewport）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "最大视口"
+        },
+        "en": {
+          "action": "Maximize Viewport",
+          "short": "Max View",
+          "note": "Maximize or restore active viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换下一视口",
+      "note": "循环激活下一个工作视口（NextViewport）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换视口"
+        },
+        "en": {
+          "action": "Next Viewport",
+          "short": "Next View",
+          "note": "Cycle to next active viewport"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "最大化 Top 视口",
+      "note": "将顶视口设为最大化工作视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶视口"
+        },
+        "en": {
+          "action": "Maximize Top Viewport",
+          "short": "Max Top",
+          "note": "Set Top viewport maximized"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F2",
+      "action": "最大化 Front 视口",
+      "note": "将前视口设为最大化工作视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前视口"
+        },
+        "en": {
+          "action": "Maximize Front Viewport",
+          "short": "Max Front",
+          "note": "Set Front viewport maximized"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "最大化 Right 视口",
+      "note": "将右视口设为最大化工作视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右视口"
+        },
+        "en": {
+          "action": "Maximize Right Viewport",
+          "short": "Max Right",
+          "note": "Set Right viewport maximized"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "最大化透视视口",
+      "note": "将透视视口设为最大化工作视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "透视口"
+        },
+        "en": {
+          "action": "Maximize Perspective Viewport",
+          "short": "Max Persp",
+          "note": "Set Perspective viewport maximized"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建模型",
+      "note": "新建 3DM 模型文件（New）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create a new model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开模型",
+      "note": "打开现有模型文件（Open）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印设置（Print）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open print dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "结束程序",
+      "note": "退出 Rhino（Exit）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit",
+          "short": "Exit",
+          "note": "Exit Rhino"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "插入文件",
+      "note": "将外部模型或图块插入当前文件（Insert）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "插入"
+        },
+        "en": {
+          "action": "Insert File",
+          "short": "Insert",
+          "note": "Insert an external file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作（Redo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象至剪贴板（Cut）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "将选中对象复制到剪贴板（CopyToClipboard）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴对象（Paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选取全部物件（SelAll）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏对象",
+      "note": "隐藏所选对象（Hide）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide Objects",
+          "short": "Hide",
+          "note": "Hide selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示所有对象",
+      "note": "恢复所有已隐藏的对象（Show）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全部显示"
+        },
+        "en": {
+          "action": "Show All",
+          "short": "Show All",
+          "note": "Show all hidden objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定对象",
+      "note": "锁定所选对象（Lock）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock Objects",
+          "short": "Lock",
+          "note": "Lock selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "解锁所有对象",
+      "note": "解除全部对象的锁定（Unlock）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全部解锁"
+        },
+        "en": {
+          "action": "Unlock All",
+          "short": "Unlock All",
+          "note": "Unlock all objects"
         }
       }
     }
@@ -134,11 +900,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Rhino Rendering 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Rhino Rendering docs.",
+    "sourceNote": "核验来源：McNeel Rhino 8 官方默认键盘表 https://docs.mcneel.com/rhino/8/help/zh-tw/options/keyboard.htm 及功能快捷键 https://docs.mcneel.com/rhino/8/help/en-us/user_interface/shortcuts.htm 。原 Ctrl+Z/S/F、Esc 属实保留，Ctrl+F 修正为 FindText；补齐至 45 条。",
+    "sourceNoteEn": "Verified against McNeel Rhino 8 official default keyboard table (docs.mcneel.com/rhino/8/help/zh-tw/options/keyboard.htm). Original Ctrl+Z/S/F and Esc confirmed genuine; Ctrl+F corrected to FindText.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

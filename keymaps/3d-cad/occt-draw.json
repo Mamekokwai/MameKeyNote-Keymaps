@@ -24,21 +24,384 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "KeyF",
+      "action": "适配全部",
+      "note": "3D 视图适配全部；有选中对象时适配所选对象（F : FitAll）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "适配"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Fit All",
+          "short": "Fit",
+          "note": "Fit all or selected objects in the 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "顶视图",
+      "note": "切换顶视图 (+X+Y)（T : TopView）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶视"
+        },
+        "en": {
+          "action": "Top View",
+          "short": "Top",
+          "note": "Set top view (+X+Y)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "底视图",
+      "note": "切换底视图（B : BottomView）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "底视"
+        },
+        "en": {
+          "action": "Bottom View",
+          "short": "Bottom",
+          "note": "Set bottom view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "右视图",
+      "note": "切换右视图（R : RightView）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右视"
+        },
+        "en": {
+          "action": "Right View",
+          "short": "Right",
+          "note": "Set right view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "左视图",
+      "note": "切换左视图（L : LeftView）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左视"
+        },
+        "en": {
+          "action": "Left View",
+          "short": "Left",
+          "note": "Set left view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "轴测视图",
+      "note": "切换轴测视图（Backspace : AxonometricView）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "轴测"
+        },
+        "en": {
+          "action": "Axonometric View",
+          "short": "Axo",
+          "note": "Set axonometric view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "向前飞行",
+      "note": "3D 导航：向前移动（W : Fly forward）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Fly Forward",
+          "short": "Forward",
+          "note": "Fly forward in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "向后飞行",
+      "note": "3D 导航：向后移动（S : Fly backward）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Fly Backward",
+          "short": "Backward",
+          "note": "Fly backward in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "向左滑移",
+      "note": "3D 导航：向左平移（A : Slide left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Slide Left",
+          "short": "Slide Left",
+          "note": "Slide left in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "向右滑移",
+      "note": "3D 导航：向右平移（D : Slide right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Slide Right",
+          "short": "Slide Right",
+          "note": "Slide right in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "向左翻滚",
+      "note": "3D 导航：逆时针侧倾（Q : Bank left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Bank Left",
+          "short": "Bank Left",
+          "note": "Bank left (roll counter-clockwise)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "向右翻滚",
+      "note": "3D 导航：顺时针侧倾（E : Bank right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Bank Right",
+          "short": "Bank Right",
+          "note": "Bank right (roll clockwise)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "降低飞行速度",
+      "note": "3D 导航：降低飞行/平移速度（- : Change flying speed）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Slower",
+          "short": "Slower",
+          "note": "Decrease flying speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "提高飞行速度",
+      "note": "3D 导航：提高飞行/平移速度（VHelp 记为 +，源码 Aspect_VKey_Equal）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Faster",
+          "short": "Faster",
+          "note": "Increase flying speed (+)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上观察",
+      "note": "3D 导航：向上环视（Arrows : look up）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上看"
+        },
+        "en": {
+          "action": "Look Up",
+          "short": "Look Up",
+          "note": "Look up in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下观察",
+      "note": "3D 导航：向下环视（Arrows : look down）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下看"
+        },
+        "en": {
+          "action": "Look Down",
+          "short": "Look Down",
+          "note": "Look down in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左观察",
+      "note": "3D 导航：向左环视（Arrows : look left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左看"
+        },
+        "en": {
+          "action": "Look Left",
+          "short": "Look Left",
+          "note": "Look left in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右观察",
+      "note": "3D 导航：向右环视（Arrows : look right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右看"
+        },
+        "en": {
+          "action": "Look Right",
+          "short": "Look Right",
+          "note": "Look right in 3D view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左滑移",
+      "note": "3D 导航：Shift+方向键向左平移（Arrows+Shift : slide left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滑左"
+        },
+        "en": {
+          "action": "Slide Left",
+          "short": "Slide Left",
+          "note": "Slide left with Shift+arrow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "向右滑移",
+      "note": "3D 导航：Shift+方向键向右平移（Arrows+Shift : slide right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滑右"
+        },
+        "en": {
+          "action": "Slide Right",
+          "short": "Slide Right",
+          "note": "Slide right with Shift+arrow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上滑移",
+      "note": "3D 导航：Shift+方向键向上平移（Arrows+Shift : slide up）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滑上"
+        },
+        "en": {
+          "action": "Slide Up",
+          "short": "Slide Up",
+          "note": "Slide up with Shift+arrow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下滑移",
+      "note": "3D 导航：Shift+方向键向下平移（Arrows+Shift : slide down）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滑下"
+        },
+        "en": {
+          "action": "Slide Down",
+          "short": "Slide Down",
+          "note": "Slide down with Shift+arrow"
         }
       }
     },
@@ -47,51 +410,278 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
-      "category": "文件",
+      "action": "着色显示",
+      "note": "将选中对象或全部对象切换为着色模式（S + Ctrl : Shading）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "着色"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Shaded",
+          "short": "Shaded",
+          "note": "Set shaded display mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "线框显示",
+      "note": "将选中对象或全部对象切换为线框模式（W + Ctrl : Wireframe）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框"
+        },
+        "en": {
+          "action": "Wireframe",
+          "short": "Wireframe",
+          "note": "Set wireframe display mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "KeyH",
+      "action": "隐藏线消除",
+      "note": "开关隐藏线消除计算模式（H : HiddenLineRemoval）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "消隐"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Toggle HLR",
+          "short": "HLR",
+          "note": "Toggle hidden line removal computed mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "KeyP",
+      "action": "切换 HLR 算法",
+      "note": "在 Algo 与 PolyAlgo 隐藏线消除算法之间切换（源码 KeyP）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "算法"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "HLR Algorithm",
+          "short": "HLR Type",
+          "note": "Switch HLR algorithm between Algo and PolyAlgo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "重置显示模式",
+      "note": "将显示模式恢复为默认（U : Unset display mode）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置模式"
+        },
+        "en": {
+          "action": "Unset Mode",
+          "short": "Unset Mode",
+          "note": "Reset display mode to defaults"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "从视图中擦除选中对象，执行 verase（Delete : Remove selection from viewer）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Erase",
+          "short": "Erase",
+          "note": "Remove selection from viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "选择形状",
+      "note": "选择模式 0：Shape（0 : Shape）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "形状"
+        },
+        "en": {
+          "action": "Shape Selection",
+          "short": "Shape",
+          "note": "Selection mode 0: Shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "选择顶点",
+      "note": "选择模式 1：Vertex（1 : Vertex）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "顶点"
+        },
+        "en": {
+          "action": "Vertex Selection",
+          "short": "Vertex",
+          "note": "Selection mode 1: Vertex"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "选择边",
+      "note": "选择模式 2：Edge（2 : Edge）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "边"
+        },
+        "en": {
+          "action": "Edge Selection",
+          "short": "Edge",
+          "note": "Selection mode 2: Edge"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "选择线框",
+      "note": "选择模式 3：Wire（3 : Wire）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "环线"
+        },
+        "en": {
+          "action": "Wire Selection",
+          "short": "Wire",
+          "note": "Selection mode 3: Wire"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "选择面",
+      "note": "选择模式 4：Face（4 : Face）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "面"
+        },
+        "en": {
+          "action": "Face Selection",
+          "short": "Face",
+          "note": "Selection mode 4: Face"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "选择壳",
+      "note": "选择模式 5：Shell（5 : Shell）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "壳"
+        },
+        "en": {
+          "action": "Shell Selection",
+          "short": "Shell",
+          "note": "Selection mode 5: Shell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "选择实体",
+      "note": "选择模式 6：Solid（6 : Solid）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "实体"
+        },
+        "en": {
+          "action": "Solid Selection",
+          "short": "Solid",
+          "note": "Selection mode 6: Solid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "选择复合体",
+      "note": "选择模式 7：Compound（7 : Compound）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复合体"
+        },
+        "en": {
+          "action": "Compound Selection",
+          "short": "Compound",
+          "note": "Selection mode 7: Compound"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "高亮下一个",
+      "note": "高亮下一个检测到的对象（VHelp 记为 <）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Hilight Next",
+          "short": "Hilight Next",
+          "note": "Hilight next detected (<)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "高亮上一个",
+      "note": "高亮上一个检测到的对象（VHelp 记为 >）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一个"
+        },
+        "en": {
+          "action": "Hilight Prev",
+          "short": "Hilight Prev",
+          "note": "Hilight previous detected (>)"
         }
       }
     }
@@ -123,17 +713,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 occt-draw 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from occt-draw open-source docs.",
+    "sourceNote": "核验 OCCT 官方仓库 V8_0_2 源码 ViewerTest_ViewerCommands.cxx(VHelp) 与 ViewerTest_EventManager.cxx：3D 视图默认热键 F/T/B/R/L/Backspace、WASD/QE、方向键、Ctrl+S/W、H/U/Delete、0-7 等；原 4 条仅 F 属实，其余模板项已剔除。https://github.com/Open-Cascade-SAS/OCCT",
+    "sourceNoteEn": "Verified from OCCT V8_0_2 source VHelp (ViewerTest_ViewerCommands.cxx) and ViewerTest_EventManager.cxx: F/T/B/R/L/Backspace, WASD/QE, arrows, Ctrl+S/W, H/U/Delete, 0-7. Only F of 4 originals was real. https://github.com/Open-Cascade-SAS/OCCT",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

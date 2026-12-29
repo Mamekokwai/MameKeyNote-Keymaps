@@ -345,7 +345,7 @@
         "en": {
           "action": "Toggle Annotation Toolbar",
           "short": "Toolbar",
-          "note": "Show or hide annotation toolbar"
+          "note": "Hide or show annotation toolbar during snipping or on pinned images"
         }
       }
     },
@@ -418,19 +418,21 @@
       }
     },
     {
-      "mods": [],
-      "code": "KeyE",
-      "action": "编辑贴图内容",
-      "note": "在已固定的贴图窗口上重新开启标注编辑",
+      "mods": [
+        "Shift"
+      ],
+      "code": "Escape",
+      "action": "销毁当前贴图窗口",
+      "note": "彻底关闭并销毁选中的贴图窗口（不同于 Esc 仅隐藏贴图）",
       "category": "贴图窗口",
       "i18n": {
         "zh": {
-          "short": "编辑贴图"
+          "short": "销毁贴图"
         },
         "en": {
-          "action": "Edit Pinned Image",
-          "short": "Edit Pin",
-          "note": "Enter annotation mode on pinned image"
+          "action": "Destroy Pinned Image",
+          "short": "Destroy Pin",
+          "note": "Permanently close the selected pinned image window (Esc only hides it)"
         }
       }
     },
@@ -494,11 +496,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Snipaste 官方文档《Key Bindings》（https://docs.snipaste.com/key-bindings）整理。",
-    "sourceNoteEn": "Compiled from official Snipaste documentation 'Key Bindings' (https://docs.snipaste.com/key-bindings).",
+    "sourceNote": "已核验 Snipaste 官方 Key Bindings 文档：将贴图窗口下无据的 E 替换为官方 Shift+Esc（销毁贴图），其余 23 条均一致（F1/F3、WASD 微调、1-4 旋转翻转、Space 显隐工具栏）。",
+    "sourceNoteEn": "Audited against Snipaste Key Bindings docs: replaced unsourced E on pinned image with Shift+Esc (destroy pin); remaining 23 bindings match default docs.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-28T00:00:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T20:30:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

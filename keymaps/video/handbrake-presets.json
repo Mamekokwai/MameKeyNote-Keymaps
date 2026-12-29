@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "转码": "#7c3aed",
+    "视图": "#0d9488",
+    "应用": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "转码": {
+      "zh": "转码",
+      "en": "转码"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "视图"
+    },
+    "应用": {
+      "zh": "应用",
+      "en": "应用"
     }
   },
   "bindings": [
@@ -17,18 +32,437 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "code": "KeyO",
+      "action": "打开视频源文件（File Scan）",
+      "note": "选择单个视频文件作为转码片源",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "打开片源"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Open Source File",
+          "short": "Open File",
+          "note": "Select a single video file as source"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "扫描文件夹作为片源",
+      "note": "扫描整个目录中的视频以批量转码",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "扫描目录"
+        },
+        "en": {
+          "action": "Scan Source Folder",
+          "short": "Scan Folder",
+          "note": "Scan a folder of videos for batch encoding"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "打开片源选择窗口",
+      "note": "打开 HandBrake 片源选择界面",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "片源窗口"
+        },
+        "en": {
+          "action": "Open Source Window",
+          "short": "Source Win",
+          "note": "Open the source selection window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "浏览并选择输出目标文件（Browse Destination）",
+      "note": "指定转码结果保存路径，非保存工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "输出目标"
+        },
+        "en": {
+          "action": "Browse Destination",
+          "short": "Destination",
+          "note": "Choose the output destination file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "开始转码（Start Encode）",
+      "note": "启动当前任务或队列中的编码",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "开始转码"
+        },
+        "en": {
+          "action": "Start Encode",
+          "short": "Start Enc",
+          "note": "Start encoding the current job or queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "暂停 / 继续转码",
+      "note": "临时暂停或恢复正在进行的编码",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "暂停转码"
+        },
+        "en": {
+          "action": "Pause / Resume Encode",
+          "short": "Pause Enc",
+          "note": "Pause or resume active encoding"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "停止转码（Stop Encode）",
+      "note": "中止当前正在运行的编码任务",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "停止转码"
+        },
+        "en": {
+          "action": "Stop Encode",
+          "short": "Stop Enc",
+          "note": "Stop the currently running encode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "添加当前任务到队列",
+      "note": "将当前片源与预设参数加入队列",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "加入队列"
+        },
+        "en": {
+          "action": "Add to Queue",
+          "short": "Add Queue",
+          "note": "Add current source and settings to queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "全部添加到队列",
+      "note": "把所有标题或片源加入转码队列",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "全部入队"
+        },
+        "en": {
+          "action": "Add All to Queue",
+          "short": "Add All",
+          "note": "Add all titles or sources to the queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加所选标题到队列",
+      "note": "把当前选中的标题加入转码队列",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "所选入队"
+        },
+        "en": {
+          "action": "Add Selection to Queue",
+          "short": "Add Sel",
+          "note": "Add selected titles to the queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "打开队列窗口（Show Queue）",
+      "note": "查看与管理批量转码任务列表",
+      "category": "转码",
+      "i18n": {
+        "zh": {
+          "short": "队列窗口"
+        },
+        "en": {
+          "action": "Show Queue Window",
+          "short": "Show Queue",
+          "note": "Open the batch encoding queue window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "打开活动日志窗口（Activity Log）",
+      "note": "查看编码参数、进度与报错信息",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "活动日志"
+        },
+        "en": {
+          "action": "Open Activity Log",
+          "short": "Activity Log",
+          "note": "Show the encoding activity log window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开官方在线用户指南",
+      "note": "在浏览器打开 HandBrake 官方文档",
+      "category": "应用",
+      "i18n": {
+        "zh": {
+          "short": "帮助文档"
+        },
+        "en": {
+          "action": "Open Online Help",
+          "short": "Help",
+          "note": "Open HandBrake online user guide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F4",
+      "action": "退出 HandBrake",
+      "note": "关闭程序窗口（菜单标注 Alt+F4）",
+      "category": "应用",
+      "i18n": {
+        "zh": {
+          "short": "退出程序"
+        },
+        "en": {
+          "action": "Exit HandBrake",
+          "short": "Exit",
+          "note": "Close the HandBrake application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换到「摘要」选项卡",
+      "note": "跳转至 Summary 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "摘要页"
+        },
+        "en": {
+          "action": "Summary Tab",
+          "short": "Summary",
+          "note": "Switch to the Summary tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "切换到「画面」选项卡",
+      "note": "跳转至 Picture 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "画面页"
+        },
+        "en": {
+          "action": "Picture Tab",
+          "short": "Picture",
+          "note": "Switch to the Picture tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "切换到「滤镜」选项卡",
+      "note": "跳转至 Filters 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "滤镜页"
+        },
+        "en": {
+          "action": "Filters Tab",
+          "short": "Filters",
+          "note": "Switch to the Filters tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "切换到「视频」选项卡",
+      "note": "跳转至 Video 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视频页"
+        },
+        "en": {
+          "action": "Video Tab",
+          "short": "Video",
+          "note": "Switch to the Video tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "切换到「音频」选项卡",
+      "note": "跳转至 Audio 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "音频页"
+        },
+        "en": {
+          "action": "Audio Tab",
+          "short": "Audio",
+          "note": "Switch to the Audio tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "切换到「字幕」选项卡",
+      "note": "跳转至 Subtitles 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "字幕页"
+        },
+        "en": {
+          "action": "Subtitles Tab",
+          "short": "Subtitles",
+          "note": "Switch to the Subtitles tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit7",
+      "action": "切换到「章节」选项卡",
+      "note": "跳转至 Chapters 选项卡",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "章节页"
+        },
+        "en": {
+          "action": "Chapters Tab",
+          "short": "Chapters",
+          "note": "Switch to the Chapters tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "切换到下一个标题",
+      "note": "在扫描出的多个标题间切换至下一个",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下个标题"
+        },
+        "en": {
+          "action": "Next Title",
+          "short": "Next Title",
+          "note": "Switch to the next scanned title"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "切换到上一个标题",
+      "note": "在扫描出的多个标题间切换至上一个",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上个标题"
+        },
+        "en": {
+          "action": "Previous Title",
+          "short": "Prev Title",
+          "note": "Switch to the previous scanned title"
         }
       }
     }
@@ -64,11 +498,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 HandBrake Presets 官方文档整理。",
-    "sourceNoteEn": "Compiled from official HandBrake Presets docs.",
+    "sourceNote": "核对 HandBrake 官方源码（https://github.com/HandBrake/HandBrake）：ShellView.xaml.cs 与 ProcessShortcutCommand.cs 注册默认快捷键；原 Ctrl+S「保存工程」不符，实为浏览输出目标，已剔除模板并补齐。",
+    "sourceNoteEn": "Verified against official HandBrake WinGUI source (https://github.com/HandBrake/HandBrake): removed template Save project; Ctrl+S browses destination. Defaults filled from ShellView.xaml.cs and ProcessShortcutCommand.cs.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

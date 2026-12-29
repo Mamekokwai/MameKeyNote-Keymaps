@@ -29,76 +29,104 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换色彩配置",
+      "note": "切换是否使用 ICC 色彩配置文件",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "色彩配置"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "Toggle color profile",
+          "short": "Color Profile",
+          "note": "Toggle use of color profile"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或素材",
-      "category": "文件",
+      "mods": [],
+      "code": "KeyB",
+      "action": "切换背景色",
+      "note": "切换 ANIM 背景色显示",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "背景色"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or asset"
+          "action": "Toggle background color",
+          "short": "Background",
+          "note": "Toggle display of background color"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "mods": [],
+      "code": "KeyI",
+      "action": "叠加文件信息",
+      "note": "在画面上叠加显示文件信息",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "文件信息"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Overlay file information",
+          "short": "File Info",
+          "note": "Overlay file information"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "停用混合处置",
+      "note": "调试用：停用帧混合与处置流程",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "停用混合"
+        },
+        "en": {
+          "action": "Disable blending and disposal",
+          "short": "No Blending",
+          "note": "Disable blending & disposal (debug)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 vwebp 查看器（q / Q）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit vwebp viewer (q / Q)"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "action": "退出",
+      "note": "按 Esc 退出 vwebp 查看器",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit vwebp viewer with Esc"
         }
       }
     }
@@ -129,18 +157,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 webp-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from webp-cli open-source docs.",
+    "sourceNote": "核验 libwebp 官方源码 examples/vwebp.c 的 HandleKey()/Help()（https://github.com/webmproject/libwebp）与 https://developers.google.com/speed/webp/docs/vwebp：WebP CLI 仅 vwebp 查看器有 5 组默认键位；已剔除模板 Ctrl+Z/S/F，原 Esc 属实（退出）。",
+    "sourceNoteEn": "Verified from libwebp examples/vwebp.c HandleKey()/Help() (https://github.com/webmproject/libwebp) and https://developers.google.com/speed/webp/docs/vwebp: only vwebp viewer has 5 default shortcuts; template Ctrl+Z/S/F removed, Esc confirmed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -24,21 +24,53 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 ATAC（main_menu.exit）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit",
+          "short": "Exit",
+          "note": "Quit ATAC"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "取消选中",
+      "note": "取消选中当前请求（main_menu.unselect_request）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "返回"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Unselect",
+          "short": "Back",
+          "note": "Unselect current request"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "展开集合",
+      "note": "展开集合（main_menu.expand_collection）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand",
+          "short": "Expand",
+          "note": "Expand collection"
         }
       }
     },
@@ -46,18 +78,54 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "code": "ArrowUp",
+      "action": "上移请求",
+      "note": "上移请求或向上滚动结果（main_menu.move_request_up）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Move request up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下移请求",
+      "note": "下移请求或向下滚动结果（main_menu.move_request_down）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Move request down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "切换环境",
+      "note": "切换下一个环境（main_menu.next_environment）",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "环境"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Next Env",
+          "short": "Env",
+          "note": "Switch to next environment"
         }
       }
     },
@@ -65,18 +133,71 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyE",
+      "action": "环境编辑器",
+      "note": "打开环境变量编辑器（main_menu.display_env_editor）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "环境编辑"
+        },
+        "en": {
+          "action": "Env Editor",
+          "short": "Env Edit",
+          "note": "Display environment editor"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "查看 Cookie",
+      "note": "显示 Cookie 视图（main_menu.display_cookies）",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "Cookie"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Cookies",
+          "short": "Cookies",
+          "note": "Display cookies"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "查看日志",
+      "note": "显示日志视图（main_menu.display_logs）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "日志"
+        },
+        "en": {
+          "action": "Logs",
+          "short": "Logs",
+          "note": "Display logs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "帮助",
+      "note": "打开键位帮助弹窗（generic.display_help）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Display help popup"
         }
       }
     },
@@ -84,7 +205,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前模式",
+      "note": "退出当前模式或返回（generic.navigation.go_back）",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -93,7 +214,598 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current mode"
+          "note": "Go back or quit editing without saving"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "选择",
+      "note": "确认选择或编辑当前项（generic.navigation.select）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select",
+          "short": "Select",
+          "note": "Select or edit current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存编辑",
+      "note": "保存并退出多行编辑（text_input.save_and_quit_area）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save and quit area editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制文本（text_input.mode.custom.copy）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴文本（text_input.mode.custom.paste）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在文本输入区搜索（text_input.mode.custom.search）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Search in text input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销输入（text_input.mode.custom.undo）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo text input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做输入（text_input.mode.custom.redo）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo text input"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换标签",
+      "note": "下一个参数标签或缩进（request_selected.param_next_tab）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Tab",
+          "note": "Next parameter tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "向后删除",
+      "note": "文本输入向后删除（text_input.mode.custom.delete_backward）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Back",
+          "short": "Del Back",
+          "note": "Delete backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "向前删除",
+      "note": "文本输入向前删除（text_input.mode.custom.delete_forward）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Delete Fwd",
+          "short": "Del Fwd",
+          "note": "Delete forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "词右跳转",
+      "note": "向右跳过一个词或结果右滚（text_input.mode.custom.skip_word_right）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右跳词"
+        },
+        "en": {
+          "action": "Word Right",
+          "short": "Word Right",
+          "note": "Skip word right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "词左跳转",
+      "note": "向左跳过一个词或结果左滚（text_input.mode.custom.skip_word_left）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左跳词"
+        },
+        "en": {
+          "action": "Word Left",
+          "short": "Word Left",
+          "note": "Skip word left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移光标",
+      "note": "列表与弹窗中上移（generic.navigation.move_cursor_up）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Cursor Up",
+          "short": "Up",
+          "note": "Move cursor up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移光标",
+      "note": "列表与弹窗中下移（generic.navigation.move_cursor_down）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Cursor Down",
+          "short": "Down",
+          "note": "Move cursor down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "光标移至行首（text_input.mode.custom.move_cursor_line_start）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Move cursor to line start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "光标移至行尾（text_input.mode.custom.move_cursor_line_end）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Move cursor to line end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建集合或请求（list_and_table_actions.create_element）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除元素",
+      "note": "删除集合、请求或表格行（list_and_table_actions.delete_element）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重命名",
+      "note": "重命名集合或请求（list_and_table_actions.rename_element）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换启用",
+      "note": "切换表格行启用状态（list_and_table_actions.toggle_element）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "切换"
+        },
+        "en": {
+          "action": "Toggle",
+          "short": "Toggle",
+          "note": "Toggle element"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制元素",
+      "note": "复制参数、请求头或 Cookie 行（list_and_table_actions.duplicate_element）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制项"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "修改 URL",
+      "note": "编辑请求 URL（request_selected.change_url）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "URL"
+        },
+        "en": {
+          "action": "Edit URL",
+          "short": "URL",
+          "note": "Change request URL"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换方法",
+      "note": "切换 HTTP 方法（request_selected.change_method）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "方法"
+        },
+        "en": {
+          "action": "Method",
+          "short": "Method",
+          "note": "Change HTTP method"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "请求设置",
+      "note": "打开当前请求设置（request_selected.request_settings）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Request settings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换视图",
+      "note": "切换请求主视图（request_selected.next_view）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图"
+        },
+        "en": {
+          "action": "Next View",
+          "short": "View",
+          "note": "Switch to next view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "发送请求",
+      "note": "发送当前请求（request_selected.send_request）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send",
+          "short": "Send",
+          "note": "Send current request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "发送请求",
+      "note": "备选发送请求（request_selected.alt_send_request）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send Alt",
+          "short": "Send",
+          "note": "Alternate send request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出请求",
+      "note": "导出当前请求（request_selected.export_request）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "认证方式",
+      "note": "切换认证方式（param_tabs.change_auth_method）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "认证"
+        },
+        "en": {
+          "action": "Auth",
+          "short": "Auth",
+          "note": "Change auth method"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "请求体类型",
+      "note": "切换请求体内容类型（param_tabs.change_body_content_type）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "内容类型"
+        },
+        "en": {
+          "action": "Body Type",
+          "short": "Body Type",
+          "note": "Change body content type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "消息类型",
+      "note": "切换消息类型（param_tabs.change_message_type）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "消息类型"
+        },
+        "en": {
+          "action": "Msg Type",
+          "short": "Msg Type",
+          "note": "Change message type"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制响应",
+      "note": "复制当前响应片段（result_tabs.yank_response_part）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "复制响应"
+        },
+        "en": {
+          "action": "Yank",
+          "short": "Yank",
+          "note": "Yank response part"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "下一结果页",
+      "note": "切换至下一个结果标签（result_tabs.result_next_tab）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "结果页"
+        },
+        "en": {
+          "action": "Next Result",
+          "short": "Next Tab",
+          "note": "Next result tab"
         }
       }
     }
@@ -130,11 +842,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 atac 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from atac open-source docs.",
+    "sourceNote": "核对官方默认键位表（https://raw.githubusercontent.com/Julien-cpsn/ATAC/main/example_resources/key_bindings/default_key_bindings.toml）：剔除模板项 Ctrl+L/Ctrl+C，修正 Ctrl+C 为复制，保留 Ctrl+F、Esc 并补全核心键位。",
+    "sourceNoteEn": "Verified against official default_key_bindings.toml (https://raw.githubusercontent.com/Julien-cpsn/ATAC/main/example_resources/key_bindings/default_key_bindings.toml): dropped template entries, corrected Ctrl+C to Copy, completed core defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -32,6 +32,63 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyQ",
+      "action": "退出 Shotwell",
+      "note": "退出 Shotwell 程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Shotwell",
+          "short": "Quit",
+          "note": "Quit Shotwell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "切换搜索栏",
+      "note": "显示或隐藏搜索栏（亦可用 F8）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Toggle Search Bar",
+          "short": "Search",
+          "note": "Show or hide the search bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "新建保存搜索",
+      "note": "将当前搜索条件保存为新的已保存搜索",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存搜索"
+        },
+        "en": {
+          "action": "New Saved Search",
+          "short": "Save Search",
+          "note": "Create a new saved search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyZ",
       "action": "撤销",
       "note": "撤销当前操作",
@@ -49,20 +106,21 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或图像",
-      "category": "文件",
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or image"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
         }
       }
     },
@@ -70,18 +128,207 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前视图中的所有照片",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all photos in the current view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "从文件夹导入",
+      "note": "从本地文件夹导入照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import From Folder",
+          "short": "Import",
+          "note": "Import photos from a folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张照片",
+      "note": "单张照片视图中切换到上一张照片",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "上一张"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search layers or nodes"
+          "action": "Previous Photo",
+          "short": "Prev Photo",
+          "note": "Previous photo in single-photo view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张照片",
+      "note": "单张照片视图中切换到下一张照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Next Photo",
+          "short": "Next Photo",
+          "note": "Next photo in single-photo view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "光标上移",
+      "note": "缩略图网格中将光标上移一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Cursor Up",
+          "short": "Cursor Up",
+          "note": "Move cursor up in thumbnail grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "光标下移",
+      "note": "缩略图网格中将光标下移一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Cursor Down",
+          "short": "Cursor Down",
+          "note": "Move cursor down in thumbnail grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至首项",
+      "note": "跳转到缩略图网格中的第一个项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首项"
+        },
+        "en": {
+          "action": "Jump to First Item",
+          "short": "First Item",
+          "note": "Jump to the first item in the grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至末项",
+      "note": "跳转到缩略图网格中的最后一个项目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末项"
+        },
+        "en": {
+          "action": "Jump to Last Item",
+          "short": "Last Item",
+          "note": "Jump to the last item in the grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开选中照片",
+      "note": "在缩略图网格中打开当前选中的照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Selected Photo",
+          "short": "Open Photo",
+          "note": "Open the selected photo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换选中",
+      "note": "切换光标下项目的选中状态，按住 Shift 可扩展选区",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换选中"
+        },
+        "en": {
+          "action": "Toggle Selection",
+          "short": "Toggle Sel",
+          "note": "Toggle selection of item under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "进入或退出全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "开始幻灯片",
+      "note": "启动幻灯片放映",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "幻灯片"
+        },
+        "en": {
+          "action": "Start Slideshow",
+          "short": "Slideshow",
+          "note": "Start the slideshow"
         }
       }
     },
@@ -89,7 +336,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前工具或模式",
+      "note": "取消当前编辑操作、退出全屏或幻灯片、返回照片集合",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +345,508 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current tool or mode"
+          "note": "Cancel editing, leave fullscreen/slideshow, return to collection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换侧栏",
+      "note": "显示或隐藏侧栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide the sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F9",
+      "action": "切换工具栏",
+      "note": "显示或隐藏工具栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Toggle Toolbar",
+          "short": "Toolbar",
+          "note": "Show or hide the toolbar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "基本信息面板",
+      "note": "切换基本信息面板的显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "信息面板"
+        },
+        "en": {
+          "action": "Toggle Info Panel",
+          "short": "Info Panel",
+          "note": "Toggle basic information panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大照片或增大缩略图尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in or increase thumbnail size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小照片或减小缩略图尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out or decrease thumbnail size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适配页面",
+      "note": "单张照片视图缩放至适配页面；图库中显示全部照片",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配"
+        },
+        "en": {
+          "action": "Fit to Page",
+          "short": "Fit Page",
+          "note": "Fit photo to page or show all photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "100% 缩放",
+      "note": "单张照片视图缩放至 100%；图库中按一星筛选",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Zoom to 100%",
+          "short": "Zoom 100%",
+          "note": "Zoom to 100% or filter by one star"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "一星评分",
+      "note": "将选中照片设为 1 星",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "一星"
+        },
+        "en": {
+          "action": "Rate One Star",
+          "short": "Rate 1",
+          "note": "Set rating to one star"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "五星评分",
+      "note": "将选中照片设为 5 星",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "五星"
+        },
+        "en": {
+          "action": "Rate Five Stars",
+          "short": "Rate 5",
+          "note": "Set rating to five stars"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "清除评分",
+      "note": "清除选中照片的评分",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除评分"
+        },
+        "en": {
+          "action": "Clear Rating",
+          "short": "Clear Rate",
+          "note": "Clear rating of selected photos"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "标记拒绝",
+      "note": "将选中照片标记为拒绝",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Mark as Rejected",
+          "short": "Reject",
+          "note": "Mark selected photos as rejected"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "提升评分",
+      "note": "提高选中照片的评分（亦可用 >）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升评分"
+        },
+        "en": {
+          "action": "Increase Rating",
+          "short": "Rate Up",
+          "note": "Increase rating of selected photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "切换标记",
+      "note": "标记或取消标记选中的照片（亦可用 /）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Toggle Flag",
+          "short": "Flag",
+          "note": "Toggle flag on selected photos"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至废纸篓",
+      "note": "将选中照片移至废纸篓",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "废纸篓"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Trash",
+          "note": "Move selected photos to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "从库中移除",
+      "note": "将选中照片从 Shotwell 库中移除",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "移除"
+        },
+        "en": {
+          "action": "Remove From Library",
+          "short": "Remove",
+          "note": "Remove selected photos from library"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑标题",
+      "note": "编辑选中照片的标题",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑标题"
+        },
+        "en": {
+          "action": "Edit Title",
+          "short": "Edit Title",
+          "note": "Edit title of the selected photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "在文件管理器中显示",
+      "note": "在系统文件管理器中定位选中照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "显示文件"
+        },
+        "en": {
+          "action": "Show in File Manager",
+          "short": "Show File",
+          "note": "Reveal selected photos in file manager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出所选照片",
+      "note": "导出选中的照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export Selected",
+          "short": "Export",
+          "note": "Export selected photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "外部编辑器打开",
+      "note": "使用外部编辑器打开选中照片",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Open With External Editor",
+          "short": "Ext Editor",
+          "note": "Open selected photo in an external editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "顺时针旋转",
+      "note": "将选中照片顺时针旋转 90 度（亦可用 ]）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右旋"
+        },
+        "en": {
+          "action": "Rotate Clockwise",
+          "short": "Rotate Right",
+          "note": "Rotate selected photos clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "逆时针旋转",
+      "note": "将选中照片逆时针旋转 90 度（亦可用 [）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左旋"
+        },
+        "en": {
+          "action": "Rotate Counterclockwise",
+          "short": "Rotate Left",
+          "note": "Rotate selected photos counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "增强",
+      "note": "自动增强照片亮度与对比度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增强"
+        },
+        "en": {
+          "action": "Enhance",
+          "short": "Enhance",
+          "note": "Automatically enhance the photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "裁剪",
+      "note": "打开裁剪编辑工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop",
+          "short": "Crop",
+          "note": "Open the crop tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "红眼消除",
+      "note": "打开红眼消除工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "红眼"
+        },
+        "en": {
+          "action": "Red-Eye Reduction",
+          "short": "Red Eye",
+          "note": "Open the red-eye reduction tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "调整色彩",
+      "note": "打开色彩与色阶调整工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "调整"
+        },
+        "en": {
+          "action": "Adjust Colors",
+          "short": "Adjust",
+          "note": "Open color and levels adjustment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "添加标签",
+      "note": "为选中照片添加标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加标签"
+        },
+        "en": {
+          "action": "Add Tags",
+          "short": "Add Tags",
+          "note": "Add tags to selected photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建事件",
+      "note": "创建一个新的事件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建事件"
+        },
+        "en": {
+          "action": "New Event",
+          "short": "New Event",
+          "note": "Create a new event"
         }
       }
     }
@@ -131,11 +879,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Shotwell 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Shotwell docs.",
+    "sourceNote": "依据 Shotwell 官方快捷键文档核验：https://github.com/GNOME/shotwell/blob/master/help/C/keyboard-shortcuts.page（及 https://www.shotwell-project.org/doc/html/keyboard-shortcuts.html）。剔除模板凑数条目（如 Ctrl+S 原误标为保存工程），按官方默认键位重编 45 条。",
+    "sourceNoteEn": "Verified against official Shotwell shortcut docs: https://github.com/GNOME/shotwell/blob/master/help/C/keyboard-shortcuts.page. Removed template filler entries (e.g. Ctrl+S mislabeled as Save) and rebuilt 45 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

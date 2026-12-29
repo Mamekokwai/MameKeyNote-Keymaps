@@ -29,76 +29,597 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "mods": [],
+      "code": "KeyR",
+      "action": "添加矩形",
+      "note": "在画布中添加矩形图层",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "矩形"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Add Rectangle",
+          "short": "Rectangle",
+          "note": "Add a rectangle layer"
         }
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "mods": ["Alt"],
+      "code": "KeyR",
+      "action": "添加矩形子层",
+      "note": "将矩形添加为选中图层的子层",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "矩形子层"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Add Rectangle as child",
+          "short": "Rect Child",
+          "note": "Add rectangle as child layer"
         }
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "快速检索",
-      "category": "导航",
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加文本",
+      "note": "在画布中添加文本图层",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "文本"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find"
+          "action": "Add Text",
+          "short": "Text",
+          "note": "Add a text layer"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyT",
+      "action": "添加文本子层",
+      "note": "将文本添加为选中图层的子层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "文本子层"
+        },
+        "en": {
+          "action": "Add Text as child",
+          "short": "Text Child",
+          "note": "Add text as child layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加画板",
+      "note": "创建新的画板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "画板"
+        },
+        "en": {
+          "action": "Add Artboard",
+          "short": "Artboard",
+          "note": "Add a new artboard"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyG",
+      "action": "编组",
+      "note": "将选中图层编为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected layers"
+        }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散选中图层组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "BracketRight",
+      "action": "置于最前",
+      "note": "将图层移到最前面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置于最前"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "To Front",
+          "note": "Bring layer to front"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "BracketRight",
+      "action": "上移一层",
+      "note": "将图层向前移动一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移一层"
+        },
+        "en": {
+          "action": "Bring forward",
+          "short": "Forward",
+          "note": "Bring layer forward"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "BracketLeft",
+      "action": "下移一层",
+      "note": "将图层向后移动一层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移一层"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Backward",
+          "note": "Send layer backward"
+        }
+      }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "BracketLeft",
+      "action": "置于最后",
+      "note": "将图层移到最后面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "置于最后"
+        },
+        "en": {
+          "action": "Send to Back",
+          "short": "To Back",
+          "note": "Send layer to back"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上微调",
+      "note": "将选中图层向上微调",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Nudge Up",
+          "short": "Nudge Up",
+          "note": "Nudge selected layer up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下微调",
+      "note": "将选中图层向下微调",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Nudge Down",
+          "short": "Nudge Down",
+          "note": "Nudge selected layer down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左微调",
+      "note": "将选中图层向左微调",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Nudge Left",
+          "short": "Nudge Left",
+          "note": "Nudge selected layer left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右微调",
+      "note": "将选中图层向右微调",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Nudge Right",
+          "short": "Nudge Right",
+          "note": "Nudge selected layer right"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowUp",
+      "action": "向上大幅微调",
+      "note": "以较大步长向上移动选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大幅上移"
+        },
+        "en": {
+          "action": "Big Nudge Up",
+          "short": "Big Up",
+          "note": "Big nudge selected layer up"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowDown",
+      "action": "向下大幅微调",
+      "note": "以较大步长向下移动选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大幅下移"
+        },
+        "en": {
+          "action": "Big Nudge Down",
+          "short": "Big Down",
+          "note": "Big nudge selected layer down"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowLeft",
+      "action": "向左大幅微调",
+      "note": "以较大步长向左移动选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大幅左移"
+        },
+        "en": {
+          "action": "Big Nudge Left",
+          "short": "Big Left",
+          "note": "Big nudge selected layer left"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowRight",
+      "action": "向右大幅微调",
+      "note": "以较大步长向右移动选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大幅右移"
+        },
+        "en": {
+          "action": "Big Nudge Right",
+          "short": "Big Right",
+          "note": "Big nudge selected layer right"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "复制图层",
+      "note": "原地复制选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected layer"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyR",
+      "action": "重命名图层",
+      "note": "重命名选中图层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Layer",
+          "short": "Rename",
+          "note": "Rename selected layer"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板",
+      "action": "选择父级",
+      "note": "选中当前图层的父级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "父级"
+        },
+        "en": {
+          "action": "Select Parent",
+          "short": "Parent",
+          "note": "Select parent layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "选择子级",
+      "note": "选中当前图层的子级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "子级"
+        },
+        "en": {
+          "action": "Select Child",
+          "short": "Child",
+          "note": "Select child layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "选择下一个同级",
+      "note": "选中下一个同级图层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一同级"
+        },
+        "en": {
+          "action": "Select Next Sibling",
+          "short": "Next Sibling",
+          "note": "Select next sibling layer"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "选择上一个同级",
+      "note": "选中上一个同级图层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一同级"
+        },
+        "en": {
+          "action": "Select Previous Sibling",
+          "short": "Prev Sibling",
+          "note": "Select previous sibling layer"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyA",
+      "action": "选择所有同级",
+      "note": "选中全部同级图层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全选同级"
+        },
+        "en": {
+          "action": "Select all Siblings",
+          "short": "All Siblings",
+          "note": "Select all sibling layers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "倒回原型",
+      "note": "倒回并重新播放原型预览",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "倒回"
+        },
+        "en": {
+          "action": "Rewind Prototype",
+          "short": "Rewind",
+          "note": "Rewind prototype preview"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大画布视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in canvas"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小画布视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out canvas"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit1",
+      "action": "缩放全部",
+      "note": "缩放画布以显示全部画板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部缩放"
+        },
+        "en": {
+          "action": "Zoom All",
+          "short": "Zoom All",
+          "note": "Zoom to show all artboards"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit2",
+      "action": "缩放选中",
+      "note": "缩放画布至选中内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选中缩放"
+        },
+        "en": {
+          "action": "Zoom Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom to selection"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit3",
+      "action": "居中选中",
+      "note": "将选中内容置于视图中央",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中"
+        },
+        "en": {
+          "action": "Center Selection",
+          "short": "Center Sel",
+          "note": "Center selection in view"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit0",
+      "action": "实际大小",
+      "note": "按实际尺寸显示画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "实际大小"
+        },
+        "en": {
+          "action": "Actual Size",
+          "short": "Actual Size",
+          "note": "Zoom to actual size"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "开始录制视频",
+      "note": "录制原型演示视频",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "录制视频"
+        },
+        "en": {
+          "action": "Start recording video",
+          "short": "Record",
+          "note": "Start recording prototype video"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyV",
+      "action": "录制无光标视频",
+      "note": "录制不含光标的原型演示视频",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "无光标录制"
+        },
+        "en": {
+          "action": "Record video without cursor",
+          "short": "No Cursor",
+          "note": "Start recording video without cursor"
         }
       }
     }
@@ -129,11 +650,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Principle 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Principle docs.",
+    "sourceNote": "依据官方 https://principleformac.com/docs.html#shortcuts 逐条核对：剔除无法证实的模板条目 Cmd+S/Cmd+F/Cmd+Z 及误标的 Esc 取消（实为选择父级），按官方 Shortcuts 表补全 35 条纯键盘默认键位。",
+    "sourceNoteEn": "Verified against https://principleformac.com/docs.html#shortcuts ; removed unconfirmed template shortcuts and mislabeled Esc Cancel, filled 35 keyboard-only defaults from the official Shortcuts table.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

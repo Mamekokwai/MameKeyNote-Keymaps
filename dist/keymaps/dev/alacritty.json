@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "剪贴板与缩放": "#2563eb"
+    "剪贴板与缩放": "#2563eb",
+    "搜索与滚动": "#0891b2",
+    "视图与模式": "#7c3aed",
+    "Vi 模式": "#db2777"
   },
   "categoryLabels": {
     "剪贴板与缩放": {
       "zh": "剪贴板与缩放",
       "en": "Clipboard & Font"
+    },
+    "搜索与滚动": {
+      "zh": "搜索与滚动",
+      "en": "Search & Scroll"
+    },
+    "视图与模式": {
+      "zh": "视图与模式",
+      "en": "View & Mode"
+    },
+    "Vi 模式": {
+      "zh": "Vi 模式",
+      "en": "Vi Mode"
     }
   },
   "bindings": [
@@ -55,6 +70,25 @@
     },
     {
       "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "粘贴主选区",
+      "note": "PasteSelection：粘贴终端主选区内容",
+      "category": "剪贴板与缩放",
+      "i18n": {
+        "zh": {
+          "short": "粘贴选区"
+        },
+        "en": {
+          "action": "Paste Selection",
+          "short": "Paste Sel",
+          "note": "Paste primary selection into terminal"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "Equal",
@@ -88,6 +122,479 @@
           "action": "Decrease Font",
           "short": "Font -",
           "note": "Decrease font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置字号",
+      "note": "ResetFontSize：恢复默认字体大小",
+      "category": "剪贴板与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Font Reset",
+          "note": "Reset font size to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "向前搜索",
+      "note": "SearchForward：在当前缓冲区向前搜索",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search Forward",
+          "short": "Find",
+          "note": "Search forward in terminal buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "向后搜索",
+      "note": "SearchBackward：在当前缓冲区向后搜索",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "反向搜索"
+        },
+        "en": {
+          "action": "Search Backward",
+          "short": "Find Back",
+          "note": "Search backward in terminal buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "滚动到顶部",
+      "note": "ScrollToTop：滚至滚动记录顶部（非备用屏幕）",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "到顶"
+        },
+        "en": {
+          "action": "Scroll to Top",
+          "short": "Top",
+          "note": "Scroll to top of scrollback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "滚动到底部",
+      "note": "ScrollToBottom：滚至滚动记录底部（非备用屏幕）",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "到底"
+        },
+        "en": {
+          "action": "Scroll to Bottom",
+          "short": "Bottom",
+          "note": "Scroll to bottom of scrollback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "向上翻页",
+      "note": "ScrollPageUp：向上滚动一页（非备用屏幕）",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Scroll Page Up",
+          "short": "PgUp",
+          "note": "Scroll up one page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "向下翻页",
+      "note": "ScrollPageDown：向下滚动一页（非备用屏幕）",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "PgDn",
+          "note": "Scroll down one page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向制表符",
+      "note": "发送 Esc 序列 \\x1b[Z（Back Tab）",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "反制表"
+        },
+        "en": {
+          "action": "Back Tab",
+          "short": "Back Tab",
+          "note": "Send back tab escape sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "Alt 反向制表符",
+      "note": "发送 Esc 序列 \\x1b\\x1b[Z",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "Alt反制表"
+        },
+        "en": {
+          "action": "Alt Back Tab",
+          "short": "Alt Tab",
+          "note": "Send alt back tab escape sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "Alt 退格",
+      "note": "发送 Esc 序列 \\x1b\\x7f",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "Alt退格"
+        },
+        "en": {
+          "action": "Alt Backspace",
+          "short": "Alt Bksp",
+          "note": "Send alt backspace escape sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清除日志提示",
+      "note": "ClearLogNotice 并 ReceiveChar，向程序传递 Ctrl+L",
+      "category": "搜索与滚动",
+      "i18n": {
+        "zh": {
+          "short": "清提示"
+        },
+        "en": {
+          "action": "Clear Log Notice",
+          "short": "Clear Log",
+          "note": "Clear log notice and send Ctrl+L to app"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "切换全屏",
+      "note": "ToggleFullscreen：Windows 平台默认绑定",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换 Vi 模式",
+      "note": "ToggleViMode：在普通模式与 Vi 模式间切换",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi模式"
+        },
+        "en": {
+          "action": "Toggle Vi Mode",
+          "short": "Vi Mode",
+          "note": "Toggle Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "Vi 上滚一行",
+      "note": "Vi 模式下 ScrollLineUp",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "上滚行"
+        },
+        "en": {
+          "action": "Vi Scroll Line Up",
+          "short": "Line Up",
+          "note": "Scroll one line up in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "Vi 下滚一行",
+      "note": "Vi 模式下 ScrollLineDown",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "下滚行"
+        },
+        "en": {
+          "action": "Vi Scroll Line Down",
+          "short": "Line Down",
+          "note": "Scroll one line down in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "Vi 上翻页",
+      "note": "Vi 模式下 ScrollPageUp",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi上翻"
+        },
+        "en": {
+          "action": "Vi Page Up",
+          "short": "Vi PgUp",
+          "note": "Scroll page up in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "Vi 下翻页",
+      "note": "Vi 模式下 ScrollPageDown",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi下翻"
+        },
+        "en": {
+          "action": "Vi Page Down",
+          "short": "Vi PgDn",
+          "note": "Scroll page down in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "Vi 上滚半页",
+      "note": "Vi 模式下 ScrollHalfPageUp",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "上半页"
+        },
+        "en": {
+          "action": "Vi Half Page Up",
+          "short": "Half Up",
+          "note": "Scroll half page up in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "Vi 下滚半页",
+      "note": "Vi 模式下 ScrollHalfPageDown",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "下半页"
+        },
+        "en": {
+          "action": "Vi Half Page Down",
+          "short": "Half Down",
+          "note": "Scroll half page down in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "Vi 跳到顶部",
+      "note": "Vi 模式下 ScrollToTop",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi到顶"
+        },
+        "en": {
+          "action": "Vi Scroll to Top",
+          "short": "Vi Top",
+          "note": "Scroll to top in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "Vi 跳到底部",
+      "note": "Vi 模式下 ScrollToBottom",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi到底"
+        },
+        "en": {
+          "action": "Vi Scroll to Bottom",
+          "short": "Vi End",
+          "note": "Scroll to bottom in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "Vi 向前搜索",
+      "note": "Vi 模式下 SearchForward（/）",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi搜索"
+        },
+        "en": {
+          "action": "Vi Search Forward",
+          "short": "Vi Find",
+          "note": "Search forward in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "Vi 向后搜索",
+      "note": "Vi 模式下 SearchBackward（?）",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "Vi反搜"
+        },
+        "en": {
+          "action": "Vi Search Backward",
+          "short": "Vi RFind",
+          "note": "Search backward in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "Vi 下一匹配",
+      "note": "Vi 模式下 SearchNext",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "下一匹配"
+        },
+        "en": {
+          "action": "Vi Search Next",
+          "short": "Next",
+          "note": "Jump to next search match in Vi mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "Vi 上一匹配",
+      "note": "Vi 模式下 SearchPrevious",
+      "category": "Vi 模式",
+      "i18n": {
+        "zh": {
+          "short": "上一匹配"
+        },
+        "en": {
+          "action": "Vi Search Previous",
+          "short": "Prev",
+          "note": "Jump to previous search match in Vi mode"
         }
       }
     }
@@ -132,11 +639,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Alacritty 官方文档《Configuration / Bindings》（https://alacritty.org/）整理。",
-    "sourceNoteEn": "Compiled from official Alacritty docs 'Bindings' (https://alacritty.org/).",
+    "sourceNote": "依据 Alacritty 官方源码 alacritty/src/config/bindings.rs（https://github.com/alacritty/alacritty/blob/master/alacritty/src/config/bindings.rs）default_key_bindings、common_keybindings 及 Windows 平台绑定逐条核对；原 4 条均为真实默认键位，予以保留并补齐核心默认键位（含 Vi 模式）。",
+    "sourceNoteEn": "Verified against official source alacritty/src/config/bindings.rs (https://github.com/alacritty/alacritty/blob/master/alacritty/src/config/bindings.rs). All 4 original entries are genuine defaults; expanded with core Windows/Vi defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

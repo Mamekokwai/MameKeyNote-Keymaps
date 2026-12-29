@@ -32,18 +32,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开 USD 场景文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "打开"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a USD stage"
         }
       }
     },
@@ -51,18 +51,57 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或图像",
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 usdview",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "退出"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or image"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit usdview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重开场景",
+      "note": "使用当前状态重新打开场景",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重开场景"
+        },
+        "en": {
+          "action": "Reopen Stage",
+          "short": "Reopen",
+          "note": "Reopen stage with current state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载图层",
+      "note": "重新载入所有图层",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载图层"
+        },
+        "en": {
+          "action": "Reload Layers",
+          "short": "Reload",
+          "note": "Reload all layers"
         }
       }
     },
@@ -72,33 +111,627 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "note": "查找 prim（Find Prims）",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find Prims",
           "short": "Find",
-          "note": "Find layer or node"
+          "note": "Find prims"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "显示",
+      "note": "显示所选 prim（Make Visible）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "显示"
+        },
+        "en": {
+          "action": "Make Visible",
+          "short": "Show",
+          "note": "Make selected prims visible"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏",
+      "note": "隐藏所选 prim（Make Invisible）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Make Invisible",
+          "short": "Hide",
+          "note": "Make selected prims invisible"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "仅显示",
+      "note": "仅显示所选 prim（Vis Only）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "仅显示"
+        },
+        "en": {
+          "action": "Vis Only",
+          "short": "Vis Only",
+          "note": "Show only selected prims"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "移除可见性",
+      "note": "移除所选 prim 的会话可见性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移除可见性"
+        },
+        "en": {
+          "action": "Remove Session Visibility",
+          "short": "Remove Vis",
+          "note": "Remove session visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "重置可见性",
+      "note": "重置所有会话可见性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重置可见性"
+        },
+        "en": {
+          "action": "Reset All Session Visibility",
+          "short": "Reset Vis",
+          "note": "Reset all session visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "预览材质",
+      "note": "选择绑定的预览材质",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "预览材质"
+        },
+        "en": {
+          "action": "Select Bound Preview Material",
+          "short": "Preview Mat",
+          "note": "Select bound preview material"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "悬停信息",
+      "note": "显示悬停 prim 信息",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "悬停信息"
+        },
+        "en": {
+          "action": "Show Rollover Prim Info",
+          "short": "Rollover",
+          "note": "Show rollover prim info"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "Backslash",
+      "action": "所属模型",
+      "note": "选择外围模型（Select Enclosing Model）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "所属模型"
+        },
+        "en": {
+          "action": "Select Enclosing Model",
+          "short": "Model Root",
+          "note": "Select enclosing model"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "舞台根",
+      "note": "选择舞台根节点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "舞台根"
+        },
+        "en": {
+          "action": "Select Stage Root",
+          "short": "Stage Root",
+          "note": "Select stage root"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "自动裁剪",
+      "note": "自动计算相机裁剪平面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动裁剪"
+        },
+        "en": {
+          "action": "Auto Compute Clipping Planes",
+          "short": "Auto Clip",
+          "note": "Auto compute clipping planes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "框选",
+      "note": "框选当前选择（Frame Selected）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Frame Selected",
+          "short": "Frame",
+          "note": "Frame selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "切换框选",
+      "note": "在框选视图与上次帧视图间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换框选"
+        },
+        "en": {
+          "action": "Toggle Framed View",
+          "short": "Framed View",
+          "note": "Toggle framed view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "监视窗口",
+      "note": "打开监视窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "监视窗口"
+        },
+        "en": {
+          "action": "Watch Window",
+          "short": "Watch",
+          "note": "Toggle watch window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "层级 1",
+      "note": "Prim 视图展开至第 1 层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "层级 1"
+        },
+        "en": {
+          "action": "Level 1",
+          "short": "Level 1",
+          "note": "Prim view depth level 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "层级 3",
+      "note": "Prim 视图展开至第 3 层",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "层级 3"
+        },
+        "en": {
+          "action": "Level 3",
+          "short": "Level 3",
+          "note": "Prim view depth level 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "全部展开",
+      "note": "展开 Prim 视图全部节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全部展开"
+        },
+        "en": {
+          "action": "Expand All",
+          "short": "Expand All",
+          "note": "Expand all prims"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "全部折叠",
+      "note": "折叠 Prim 视图全部节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全部折叠"
+        },
+        "en": {
+          "action": "Collapse All",
+          "short": "Collapse All",
+          "note": "Collapse all prims"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "解释器",
+      "note": "显示 Python 解释器窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "解释器"
+        },
+        "en": {
+          "action": "Interpreter",
+          "short": "Interpreter",
+          "note": "Show Python interpreter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "纯净视图",
+      "note": "切换仅查看器模式",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "纯净视图"
+        },
+        "en": {
+          "action": "Toggle Viewer-Only Mode",
+          "short": "Viewer Only",
+          "note": "Toggle viewer-only mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放暂停",
+      "note": "播放/暂停时间轴动画",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "播放暂停"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Play/Pause",
+          "short": "Play Pause",
+          "note": "Play or pause animation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "线框",
+      "note": "以线框模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "线框"
+        },
+        "en": {
+          "action": "Wireframe",
+          "short": "Wireframe",
+          "note": "Display wireframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "表面线框",
+      "note": "以表面线框模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "表面线框"
+        },
+        "en": {
+          "action": "WireframeOnSurface",
+          "short": "Wire Surface",
+          "note": "Display wireframe on surface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "平滑着色",
+      "note": "以平滑着色模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平滑着色"
+        },
+        "en": {
+          "action": "Smooth Shaded",
+          "short": "Smooth",
+          "note": "Display smooth shaded"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "平面着色",
+      "note": "以平面着色模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平面着色"
+        },
+        "en": {
+          "action": "Flat Shaded",
+          "short": "Flat",
+          "note": "Display flat shaded"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "点模式",
+      "note": "以点模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "点模式"
+        },
+        "en": {
+          "action": "Points",
+          "short": "Points",
+          "note": "Display points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "仅几何",
+      "note": "仅显示几何体",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "仅几何"
+        },
+        "en": {
+          "action": "Geom Only",
+          "short": "Geom Only",
+          "note": "Display geometry only"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "隐藏线线框",
+      "note": "以隐藏线线框模式显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏线线框"
+        },
+        "en": {
+          "action": "Hidden Surface Wireframe",
+          "short": "Hidden Wire",
+          "note": "Display hidden surface wireframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增加细分",
+      "note": "提高网格细分复杂度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增加细分"
+        },
+        "en": {
+          "action": "Increment Complexity",
+          "short": "Refine",
+          "note": "Increase refinement complexity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "降低细分",
+      "note": "降低网格细分复杂度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "降低细分"
+        },
+        "en": {
+          "action": "Decrement Complexity",
+          "short": "Coarsen",
+          "note": "Decrease refinement complexity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "暂停渲染",
+      "note": "暂停渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "暂停渲染"
+        },
+        "en": {
+          "action": "Pause Render",
+          "short": "Pause Render",
+          "note": "Pause render"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "停止渲染",
+      "note": "停止渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "停止渲染"
+        },
+        "en": {
+          "action": "Stop Render",
+          "short": "Stop Render",
+          "note": "Stop render"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "显示 HUD",
+      "note": "切换抬头显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示 HUD"
+        },
+        "en": {
+          "action": "Show HUD",
+          "short": "HUD",
+          "note": "Toggle heads-up display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "包围盒",
+      "note": "显示包围盒",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "包围盒"
+        },
+        "en": {
+          "action": "Show Bounding Boxes",
+          "short": "Bounds",
+          "note": "Toggle bounding boxes"
         }
       }
     }
@@ -129,18 +762,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 usdview 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from usdview open-source docs.",
+    "sourceNote": "来源：OpenUSD 官方源码 github.com/PixarAnimationStudios/OpenUSD/blob/dev/pxr/usdImaging/usdviewq/mainWindowUI.ui 及 appController.py。核对结论：默认无 Ctrl+Z/Ctrl+S/Esc，已剔除模板条目；保留 Ctrl+F（Find Prims）并补全其余官方默认快捷键。",
+    "sourceNoteEn": "Verified against OpenUSD official source mainWindowUI.ui and appController.py (github.com/PixarAnimationStudios/OpenUSD/dev/pxr/usdImaging/usdviewq/). Removed template Ctrl+Z/Ctrl+S/Esc; kept Ctrl+F (Find Prims) and added official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

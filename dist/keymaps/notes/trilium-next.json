@@ -29,21 +29,597 @@
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移笔记",
+      "note": "在笔记列表中向上移动选择",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Go up in the list of notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移笔记",
+      "note": "在笔记列表中向下移动选择",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Go down in the list of notes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "折叠节点",
+      "note": "折叠笔记树中的当前节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "折叠"
+        },
+        "en": {
+          "action": "Collapse Node",
+          "short": "Collapse",
+          "note": "Collapse node in note tree"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "展开节点",
+      "note": "展开笔记树中的当前节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand Node",
+          "short": "Expand",
+          "note": "Expand node in note tree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "在浏览历史中返回上一笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Go back in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "在浏览历史中前进到下一笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Go forwards in history"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "code": "KeyJ",
+      "action": "跳转笔记",
+      "note": "显示 Jump to 对话框快速跳转任意笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Jump to Note",
+          "short": "Jump",
+          "note": "Show Jump to dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "定位当前笔记",
+      "note": "滚动到当前笔记并切回树状窗格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Scroll to Note",
+          "short": "Locate",
+          "note": "Scroll to current note"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "跳至父笔记",
+      "note": "跳转到当前笔记的父节点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "父笔记"
+        },
+        "en": {
+          "action": "Go to Parent",
+          "short": "Parent",
+          "note": "Jump to parent note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "折叠笔记树",
+      "note": "折叠整个笔记树",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全折叠"
+        },
+        "en": {
+          "action": "Collapse Tree",
+          "short": "Fold tree",
+          "note": "Collapse whole note tree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "打开空白标签页（仅桌面版）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New tab",
+          "note": "Open empty tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前活动标签页（仅桌面版）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close tab",
+          "note": "Close active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一标签页",
+      "note": "激活下一个标签页（仅桌面版）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next tab",
+          "note": "Activate next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一标签页",
+      "note": "激活上一个标签页（仅桌面版）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev tab",
+          "note": "Activate previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "新建同级笔记",
+      "note": "在当前笔记之后创建新笔记",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "新建"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
+          "action": "New Note",
+          "short": "New note",
+          "note": "Create note after current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "新建子笔记",
+      "note": "在当前笔记中创建新的子笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "子笔记"
+        },
+        "en": {
+          "action": "New Sub-note",
+          "short": "New child",
+          "note": "Create new sub-note"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑克隆前缀",
+      "note": "编辑当前克隆笔记的前缀",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "前缀"
+        },
+        "en": {
+          "action": "Edit Prefix",
+          "short": "Prefix",
+          "note": "Edit clone prefix"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制笔记",
+      "note": "复制当前笔记或所选笔记到剪贴板（用于克隆）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Note",
+          "short": "Copy note",
+          "note": "Copy note(s) for cloning"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切笔记",
+      "note": "剪切当前笔记或所选笔记到剪贴板（用于移动）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Note",
+          "short": "Cut note",
+          "note": "Cut note(s) for moving"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴子笔记",
+      "note": "将剪贴板笔记粘贴为当前笔记的子笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Note",
+          "short": "Paste note",
+          "note": "Paste note(s) as sub-note"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除笔记",
+      "note": "删除当前笔记或子树",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Note",
+          "short": "Delete note",
+          "note": "Delete note or subtree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上移笔记",
+      "note": "在笔记列表中将笔记上移",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上移位"
+        },
+        "en": {
+          "action": "Move Note Up",
+          "short": "Move up",
+          "note": "Move note up in list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下移笔记",
+      "note": "在笔记列表中将笔记下移",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下移位"
+        },
+        "en": {
+          "action": "Move Note Down",
+          "short": "Move down",
+          "note": "Move note down in list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "树中上移",
+      "note": "在笔记树中将笔记上移一层",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "树上移"
+        },
+        "en": {
+          "action": "Move Up in Tree",
+          "short": "Tree up",
+          "note": "Move note up in note tree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "树中下移",
+      "note": "在笔记树中将笔记下移一层",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "树下移"
+        },
+        "en": {
+          "action": "Move Down in Tree",
+          "short": "Tree down",
+          "note": "Move note down in note tree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上多选",
+      "note": "将上方笔记加入多选",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选上"
+        },
+        "en": {
+          "action": "Select Above",
+          "short": "Select up",
+          "note": "Multi-select note above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下多选",
+      "note": "将下方笔记加入多选",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选下"
+        },
+        "en": {
+          "action": "Select Below",
+          "short": "Select down",
+          "note": "Multi-select note below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选笔记",
+      "note": "选择当前层级的全部笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Notes",
+          "short": "Select all",
+          "note": "Select all notes in current level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "外部链接",
+      "note": "创建或编辑外部链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "外链"
+        },
+        "en": {
+          "action": "External Link",
+          "short": "Ext link",
+          "note": "Create or edit external link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "内部链接",
+      "note": "创建指向其他笔记的内部链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "内链"
+        },
+        "en": {
+          "action": "Internal Link",
+          "short": "Int link",
+          "note": "Create internal note link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "插入时间",
+      "note": "在光标处插入当前日期和时间",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "时间戳"
+        },
+        "en": {
+          "action": "Insert Timestamp",
+          "short": "Timestamp",
+          "note": "Insert current date and time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F10",
+      "action": "格式工具栏",
+      "note": "呼出行内或块级格式工具栏",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式栏"
+        },
+        "en": {
+          "action": "Format Toolbar",
+          "short": "Format bar",
+          "note": "Bring up inline or block formatting toolbar"
         }
       }
     },
@@ -52,17 +628,17 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "action": "搜索对话框",
+      "note": "显示搜索对话框（Electron 运行时快捷键）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "搜索"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Show Search",
+          "short": "Search",
+          "note": "Show search dialog"
         }
       }
     },
@@ -70,35 +646,148 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "KeyS",
+      "action": "切换搜索框",
+      "note": "切换树状窗格中的搜索表单（笔记自动保存）",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "树搜索"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Toggle Tree Search",
+          "short": "Tree search",
+          "note": "Toggle search form in tree pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "无干扰模式",
+      "note": "仅显示笔记编辑器并隐藏其余界面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注"
+        },
+        "en": {
+          "action": "Distraction-Free",
+          "short": "Focus mode",
+          "note": "Distraction-free mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "笔记属性",
+      "note": "显示笔记属性对话框",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Note Attributes",
+          "short": "Attributes",
+          "note": "Show note attributes dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "SQL 控制台",
+      "note": "显示 SQL 控制台",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "控制台"
+        },
+        "en": {
+          "action": "SQL Console",
+          "short": "SQL console",
+          "note": "Show SQL console"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "开发者工具",
+      "note": "显示 Electron 开发者工具",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "开发者"
+        },
+        "en": {
+          "action": "Developer Tools",
+          "short": "Dev tools",
+          "note": "Show developer tools"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "F5",
+      "action": "重载前端",
+      "note": "重新加载 Trilium 前端",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "重载"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload Trilium frontend"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载前端",
+      "note": "重新加载 Trilium 前端",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload Trilium frontend"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "切换全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen"
         }
       }
     }
@@ -130,17 +819,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 trilium-next 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from trilium-next open-source docs.",
+    "sourceNote": "核验官方 Docs 仓库 Wiki/keyboard-shortcuts.md（https://github.com/TriliumNext/Docs/blob/main/Wiki/keyboard-shortcuts.md）：原 Ctrl+S 保存、Ctrl+Z 撤销、Esc 关闭为模板项，已剔除或纠正；按官方默认表补全 41 条，Ctrl+F 保留为搜索对话框。",
+    "sourceNoteEn": "Verified via official TriliumNext Docs Wiki/keyboard-shortcuts.md (https://github.com/TriliumNext/Docs/blob/main/Wiki/keyboard-shortcuts.md); template entries removed, 41 official default bindings restored.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -28,36 +28,17 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "action": "进程搜索",
+      "note": "切换进程搜索子组件",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "搜索"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Search",
+          "short": "Search",
+          "note": "Toggle process search sub-widget"
         }
       }
     },
@@ -66,34 +47,704 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
+      "action": "退出",
+      "note": "无条件退出 bottom",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "退出"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit bottom unconditionally"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "action": "关闭",
+      "note": "关闭对话框、搜索或退出展开模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "关闭"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Close",
+          "short": "Close",
+          "note": "Close dialogs, search, or exit expanded mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "无活动搜索时退出 bottom",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit bottom when no search is active"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重置",
+      "note": "重置显示及已采集的数据",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset",
+          "short": "Reset",
+          "note": "Reset display and collected data"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "冻结",
+      "note": "冻结或解冻数据更新",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "冻结"
+        },
+        "en": {
+          "action": "Freeze",
+          "short": "Freeze",
+          "note": "Freeze or unfreeze data updates"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "帮助",
+      "note": "打开应用内帮助菜单（?）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open in-app help menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "展开",
+      "note": "切换展开当前选中的组件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand",
+          "short": "Expand",
+          "note": "Toggle expanding the selected widget"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上选组件",
+      "note": "选中上方的组件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上选"
+        },
+        "en": {
+          "action": "Widget Up",
+          "short": "Widget Up",
+          "note": "Select the widget above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下选组件",
+      "note": "选中下方的组件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下选"
+        },
+        "en": {
+          "action": "Widget Down",
+          "short": "Widget Down",
+          "note": "Select the widget below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "左选组件",
+      "note": "选中左侧的组件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左选"
+        },
+        "en": {
+          "action": "Widget Left",
+          "short": "Widget Left",
+          "note": "Select the widget on the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "右选组件",
+      "note": "选中右侧的组件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右选"
+        },
+        "en": {
+          "action": "Widget Right",
+          "short": "Widget Right",
+          "note": "Select the widget on the right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "在组件内向上移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move up within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "在组件内向下移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移",
+      "note": "在组件内向左移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move left within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移",
+      "note": "在组件内向右移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move right within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移",
+      "note": "在组件内向上移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move up within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移",
+      "note": "在组件内向下移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "左移",
+      "note": "在组件内向左移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move left within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "右移",
+      "note": "在组件内向右移动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move right within a widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首条",
+      "note": "跳转到第一个条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首条"
+        },
+        "en": {
+          "action": "First Entry",
+          "short": "First",
+          "note": "Jump to the first entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末条",
+      "note": "跳转到最后一个条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末条"
+        },
+        "en": {
+          "action": "Last Entry",
+          "short": "Last",
+          "note": "Jump to the last entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上页",
+      "note": "按页向上滚动表格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll a table up by a page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下页",
+      "note": "按页向下滚动表格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll a table down by a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "上半页",
+      "note": "向上滚动表格半页；搜索框中清空查询",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上半页"
+        },
+        "en": {
+          "action": "Half Page Up",
+          "short": "Half Up",
+          "note": "Scroll a table up by half a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "下半页",
+      "note": "向下滚动表格半页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下半页"
+        },
+        "en": {
+          "action": "Half Page Down",
+          "short": "Half Down",
+          "note": "Scroll a table down by half a page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "进程搜索",
+      "note": "切换进程搜索子组件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Toggle process search sub-widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "终止进程",
+      "note": "向选中进程发送终止信号",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "终止"
+        },
+        "en": {
+          "action": "Kill Process",
+          "short": "Kill",
+          "note": "Send a kill signal to the selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "CPU排序",
+      "note": "按 CPU 使用率排序，再按反转顺序",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "CPU"
+        },
+        "en": {
+          "action": "Sort CPU",
+          "short": "Sort CPU",
+          "note": "Sort by CPU usage"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "内存排序",
+      "note": "按内存使用率排序，再按反转顺序",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "内存"
+        },
+        "en": {
+          "action": "Sort Mem",
+          "short": "Sort Mem",
+          "note": "Sort by memory usage"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "PID排序",
+      "note": "按 PID 排序，再按反转顺序",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "PID"
+        },
+        "en": {
+          "action": "Sort PID",
+          "short": "Sort PID",
+          "note": "Sort by PID"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "名称排序",
+      "note": "按进程名称排序，再按反转顺序",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "名称"
+        },
+        "en": {
+          "action": "Sort Name",
+          "short": "Sort Name",
+          "note": "Sort by process name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "进程分组",
+      "note": "切换同名进程分组",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Toggle grouping processes with the same name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "树形模式",
+      "note": "切换进程树形模式",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "树形"
+        },
+        "en": {
+          "action": "Tree Mode",
+          "short": "Tree",
+          "note": "Toggle tree mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "排序菜单",
+      "note": "打开进程排序子组件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort Menu",
+          "short": "Sort Menu",
+          "note": "Toggle showing the sort sub-widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "排序菜单",
+      "note": "打开进程排序子组件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort Menu",
+          "short": "Sort Menu",
+          "note": "Toggle showing the sort sub-widget"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反转排序",
+      "note": "反转当前排序方向",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "反转"
+        },
+        "en": {
+          "action": "Invert Sort",
+          "short": "Invert",
+          "note": "Invert the current sort"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "内核线程",
+      "note": "切换隐藏内核线程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "线程"
+        },
+        "en": {
+          "action": "Kernel Threads",
+          "short": "Threads",
+          "note": "Toggle hiding of kernel threads"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "搜索起点",
+      "note": "跳到搜索查询开头",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "词首"
+        },
+        "en": {
+          "action": "Query Start",
+          "short": "Line Start",
+          "note": "Skip to the start of the search query"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "搜索终点",
+      "note": "跳到搜索查询末尾",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "词尾"
+        },
+        "en": {
+          "action": "Query End",
+          "short": "Line End",
+          "note": "Skip to the end of the search query"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "正则搜索",
+      "note": "搜索子组件中切换正则匹配",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "正则"
+        },
+        "en": {
+          "action": "Regex",
+          "short": "Regex",
+          "note": "Toggle using regex in search"
         }
       }
     }
@@ -130,11 +781,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 bottom 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from bottom open-source docs.",
+    "sourceNote": "核验官方默认键位表 https://github.com/ClementTsang/bottom/blob/main/docs/content/usage/（general-usage.md、widgets/processes.md）。剔除Ctrl+L清屏模板项，修正Ctrl+C为退出、Esc为关闭，补齐至41条。",
+    "sourceNoteEn": "Verified against official default keybinding tables in ClementTsang/bottom docs (usage/general-usage.md, usage/widgets/processes.md). Removed template-only Ctrl+L clear; corrected Ctrl+C to Quit and Esc to Close; expanded to 41 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

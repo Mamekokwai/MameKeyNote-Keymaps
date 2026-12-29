@@ -29,76 +29,155 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上滚动",
+      "note": "nb show 默认分页器 less：向上滚动一行",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "上滚"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "less pager: scroll one line up"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "ArrowDown",
+      "action": "向下滚动",
+      "note": "nb show 默认分页器 less：向下滚动一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下滚"
+        },
+        "en": {
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "less pager: scroll one line down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "向前翻屏",
+      "note": "less 分页器：向前跳转一屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前翻"
+        },
+        "en": {
+          "action": "Forward Page",
+          "short": "Forward",
+          "note": "Jump forward one window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "向后翻屏",
+      "note": "less 分页器：向后跳转一屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后翻"
+        },
+        "en": {
+          "action": "Back Page",
+          "short": "Back",
+          "note": "Jump back one window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "下翻半屏",
+      "note": "less 分页器：向下跳转半屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下半屏"
+        },
+        "en": {
+          "action": "Half Down",
+          "short": "Half Down",
+          "note": "Jump down one half window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "上翻半屏",
+      "note": "less 分页器：向上跳转半屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上半屏"
+        },
+        "en": {
+          "action": "Half Up",
+          "short": "Half Up",
+          "note": "Jump up one half window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索内容",
+      "note": "less 分页器：输入 /<query> 搜索文本",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Search for query with /<query>"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一匹配",
+      "note": "less 分页器：跳转至下一处搜索匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Next Match",
+          "short": "Next",
+          "note": "Jump to next query match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出分页器",
+      "note": "less 分页器：退出并返回命令行",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit less pager"
         }
       }
     }
@@ -129,18 +208,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nb-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nb-cli open-source docs.",
+    "sourceNote": "核验官方 README https://github.com/xwmx/nb/blob/master/README.md 及源码 nb（nb help show）键位表：nb show 默认 less 分页器仅公开 9 个键盘键位（↑↓、f/b/d/u、/、n、q；鼠标滚动非键盘键）；原 4 条模板项已剔除，其余为命令行别名，按宁缺毋滥保留 9 条。",
+    "sourceNoteEn": "Verified official README https://github.com/xwmx/nb/blob/master/README.md and source nb help show key table: nb show uses less pager with 9 documented keys (arrows, f/b/d/u, /, n, q); removed 4 template entries, other shortcuts are CLI aliases.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 5,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

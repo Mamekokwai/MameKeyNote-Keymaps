@@ -32,73 +32,364 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "code": "KeyC",
+      "action": "howm 命令前缀",
+      "note": "C-c , 为全局前缀（howm-vars.el:900）；如 C-c , , 菜单、C-c , a 全部笔记、C-c , c 新建",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "C-c 前缀"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "howm Prefix",
+          "short": "Prefix",
+          "note": "C-c , prefix: C-c , , menu, C-c , a all notes, C-c , c create"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "Enter",
+      "action": "执行菜单项",
+      "note": "RET: howm-menu-invoke（howm-menu.el:32）；列表/正文 RET 打开条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "执行"
+        },
+        "en": {
+          "action": "Invoke Menu Item",
+          "short": "Invoke",
+          "note": "RET: howm-menu-invoke; open entry in summary/contents view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "打开条目",
+      "note": "C-j: howm-view-summary-open / howm-view-contents-open（howm-view.el:300,314）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Entry",
+          "short": "Open",
+          "note": "C-j: howm-view-summary-open / howm-view-contents-open"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一链接或分区",
+      "note": "TAB: 菜单 action-lock-goto-next-link / 摘要 howm-view-summary-next-section（howm-menu.el:35, howm-view.el:306）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Link",
+          "short": "Next Link",
+          "note": "TAB: next link in menu, next section in summary"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "上一链接或分区",
+      "note": "M-C-i: 菜单 action-lock-goto-previous-link / 摘要 howm-view-summary-previous-section（howm-menu.el:36, howm-view.el:307）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous Link",
+          "short": "Prev Link",
+          "note": "M-C-i: previous link in menu, previous section in summary"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "向下翻页",
+      "note": "SPC: scroll-up（howm-menu.el:37）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "下翻"
         },
         "en": {
-          "action": "Close",
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "SPC: scroll-up in menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "向上翻页",
+      "note": "DEL/Backspace: scroll-down（howm-menu.el:38-39）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "DEL/Backspace: scroll-down in menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出菜单或列表",
+      "note": "q: 菜单 bury-buffer / 列表 howm-view-kill-buffer（howm-menu.el:40, howm-view.el:294）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit View",
           "short": "Close",
-          "note": "Close search"
+          "note": "q: bury menu buffer or kill view buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "模式说明",
+      "note": "?: describe-mode（howm-menu.el:41）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Describe Mode",
+          "short": "Help",
+          "note": "?: describe-mode in menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "过滤列表",
+      "note": "f: howm-view-filter（howm-view.el:288）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter List",
+          "short": "Filter",
+          "note": "f: howm-view-filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "按正文过滤",
+      "note": "F: howm-view-actually-filter-by-contents（howm-view.el:289）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正文过滤"
+        },
+        "en": {
+          "action": "Filter Contents",
+          "short": "Filter Text",
+          "note": "F: filter by contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "关键词过滤",
+      "note": "K: howm-view-actually-filter-by-keyword-in-contents（howm-view.el:290）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "词过滤"
+        },
+        "en": {
+          "action": "Filter Keyword",
+          "short": "Filter Key",
+          "note": "K: filter by keyword in contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "正文检索",
+      "note": "G: howm-view-grep-in-contents（howm-view.el:291）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "正文检索"
+        },
+        "en": {
+          "action": "Grep Contents",
+          "short": "Grep",
+          "note": "G: grep in contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "排序",
+      "note": "S: howm-view-sort（howm-view.el:292）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort",
+          "short": "Sort",
+          "note": "S: howm-view-sort"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "逆序排序",
+      "note": "R: howm-view-sort-reverse（howm-view.el:293）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "逆序"
+        },
+        "en": {
+          "action": "Reverse Sort",
+          "short": "Rev Sort",
+          "note": "R: howm-view-sort-reverse"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "Dired 打开",
+      "note": "X: howm-view-dired（howm-view.el:295）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "Dired"
+        },
+        "en": {
+          "action": "Open in Dired",
+          "short": "Dired",
+          "note": "X: howm-view-dired"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "去重过滤",
+      "note": "u: howm-view-filter-uniq（howm-view.el:301）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "去重"
+        },
+        "en": {
+          "action": "Unique Filter",
+          "short": "Unique",
+          "note": "u: howm-view-filter-uniq"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "执行 Shell 命令",
+      "note": "!: howm-view-summary-shell-command（howm-view.el:302）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Shell"
+        },
+        "en": {
+          "action": "Shell Command",
+          "short": "Shell Cmd",
+          "note": "!: howm-view-summary-shell-command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换标题显示",
+      "note": "T: howm-list-toggle-title（howm-view.el:303）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标题"
+        },
+        "en": {
+          "action": "Toggle Title",
+          "short": "Title",
+          "note": "T: howm-list-toggle-title"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "跳到今日",
+      "note": ".: howm-reminder-goto-today（howm-reminder.el:228）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日"
+        },
+        "en": {
+          "action": "Goto Today",
+          "short": "Today",
+          "note": ".: howm-reminder-goto-today"
         }
       }
     }
@@ -129,18 +420,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 howm-el 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from howm-el open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/kaorahi/howm（howm-mode.el:65、howm-menu.el:31、howm-view.el:285、howm-reminder.el:228）及 README：原 4 条均非默认，已剔除；按单键和弦收录菜单/列表真实默认键与 C-c , 前缀。",
+    "sourceNoteEn": "Verified against official source https://github.com/kaorahi/howm (howm-mode.el:65, howm-menu.el:31, howm-view.el:285, howm-reminder.el:228) and README. Removed 4 template entries; kept real menu/view defaults and C-c , prefix.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

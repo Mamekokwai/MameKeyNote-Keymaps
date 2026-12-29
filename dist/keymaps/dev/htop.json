@@ -24,21 +24,782 @@
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开帮助画面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Go to the help screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "设置",
+      "note": "打开设置画面，配置仪表、选项、配色与列",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Setup",
+          "short": "Setup",
+          "note": "Open setup screen for meters, options, colors and columns"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "搜索",
+      "note": "增量搜索进程的命令行，再按可循环匹配",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Incrementally search process command lines"
+        }
+      }
+    },
+    {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "code": "F3",
+      "action": "反向搜索",
+      "note": "在搜索模式下向上循环匹配项",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反搜"
+        },
+        "en": {
+          "action": "Search Backward",
+          "short": "Prev Match",
+          "note": "Cycle search matches backwards"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "过滤",
+      "note": "增量过滤进程命令行，再按 Esc 取消",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Incrementally filter process command lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "树形视图",
+      "note": "按父子关系切换树形视图与排序视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "树形"
+        },
+        "en": {
+          "action": "Tree View",
+          "short": "Tree",
+          "note": "Toggle tree view organized by parenthood"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "选择排序",
+      "note": "选择用于排序的字段",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Select Sort Field",
+          "short": "Sort",
+          "note": "Select a field for sorting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "提高优先级",
+      "note": "降低 nice 值以提高所选进程优先级，需超级用户",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "升优"
+        },
+        "en": {
+          "action": "Raise Priority",
+          "short": "Raise Nice",
+          "note": "Decrease nice value of selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "降低优先级",
+      "note": "增大 nice 值以降低所选进程优先级",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "降优"
+        },
+        "en": {
+          "action": "Lower Priority",
+          "short": "Lower Nice",
+          "note": "Increase nice value of selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "发送信号",
+      "note": "向所选或已标记进程发送选定信号",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号"
+        },
+        "en": {
+          "action": "Kill Process",
+          "short": "Kill",
+          "note": "Send a selected signal to process(es)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "退出",
+      "note": "退出 htop",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit htop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一个进程",
+      "note": "选中进程列表中的上一项，必要时滚动",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "上移"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Select Previous",
+          "short": "Up",
+          "note": "Select the previous process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一个进程",
+      "note": "选中进程列表中的下一项，必要时滚动",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Select Next",
+          "short": "Down",
+          "note": "Select the next process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左滚动",
+      "note": "向左滚动进程列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Scroll Left",
+          "short": "Left",
+          "note": "Scroll the process list left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右滚动",
+      "note": "向右滚动进程列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Scroll Right",
+          "short": "Right",
+          "note": "Scroll the process list right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻一页",
+      "note": "进程列表向上滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Scroll the process list up one window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻一页",
+      "note": "进程列表向下滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Scroll the process list down one window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳到顶部",
+      "note": "滚动到列表顶部并选中首个进程",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "顶部"
+        },
+        "en": {
+          "action": "Go to Top",
+          "short": "Top",
+          "note": "Scroll to top and select first process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到底部",
+      "note": "滚动到列表底部并选中末个进程",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "底部"
+        },
+        "en": {
+          "action": "Go to Bottom",
+          "short": "Bottom",
+          "note": "Scroll to bottom and select last process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一标签",
+      "note": "切换到下一个屏幕标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Select the next screen tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一标签",
+      "note": "切换到上一个屏幕标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Select the previous screen tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上平移视图",
+      "note": "向上平移进程列表视图（跟随模式下仍可用）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上平移"
+        },
+        "en": {
+          "action": "Pan View Up",
+          "short": "Pan Up",
+          "note": "Pan the process list view up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下平移视图",
+      "note": "向下平移进程列表视图（跟随模式下仍可用）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下平移"
+        },
+        "en": {
+          "action": "Pan View Down",
+          "short": "Pan Down",
+          "note": "Pan the process list view down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "跳到行首",
+      "note": "向左滚动到进程条目的开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Scroll left to beginning of process line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "跳到行尾",
+      "note": "向右滚动到进程条目的末尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Scroll right to end of process line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "标记进程",
+      "note": "标记或取消标记当前进程，批量命令作用于已标记进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Tag Process",
+          "short": "Tag",
+          "note": "Tag or untag a process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "标记子进程",
+      "note": "标记当前进程及其子进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "标子树"
+        },
+        "en": {
+          "action": "Tag Children",
+          "short": "Tag Child",
+          "note": "Tag the current process and its children"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "取消全部标记",
+      "note": "移除所有已标记进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清标记"
+        },
+        "en": {
+          "action": "Untag All",
+          "short": "Untag All",
+          "note": "Untag all processes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "追踪系统调用",
+      "note": "若已安装 strace，则附加到所选进程实时显示系统调用",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "追踪"
+        },
+        "en": {
+          "action": "Strace Process",
+          "short": "Strace",
+          "note": "Trace system calls via strace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "打开的文件",
+      "note": "若已安装 lsof，则显示所选进程打开的文件描述符",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "文件"
+        },
+        "en": {
+          "action": "Open Files",
+          "short": "Open Files",
+          "note": "Display open files via lsof"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "完整命令行",
+      "note": "在单独画面换行显示所选进程的完整命令行",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Show Command Line",
+          "short": "Cmdline",
+          "note": "Display wrapped command line in separate screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "活动文件锁",
+      "note": "在单独画面显示所选进程的活动文件锁",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "文件锁"
+        },
+        "en": {
+          "action": "Show File Locks",
+          "short": "File Locks",
+          "note": "Display active file locks in separate screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反转排序",
+      "note": "在升序与降序之间切换排序方向",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反序"
+        },
+        "en": {
+          "action": "Invert Sort",
+          "short": "Invert",
+          "note": "Invert the sort order"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "CPU 亲和性",
+      "note": "设置所选进程允许运行的 CPU 核心",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "亲和性"
+        },
+        "en": {
+          "action": "CPU Affinity",
+          "short": "CPU Affinity",
+          "note": "Set CPU affinity of selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "按用户筛选",
+      "note": "仅显示指定用户拥有的进程",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "用户"
+        },
+        "en": {
+          "action": "Show User Processes",
+          "short": "User",
+          "note": "Show only processes owned by a specified user"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "按 PID 排序",
+      "note": "依进程 PID 排序",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "PID 排序"
+        },
+        "en": {
+          "action": "Sort by PID",
+          "short": "Sort PID",
+          "note": "Sort processes by PID"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "按内存排序",
+      "note": "依内存占用排序（兼容 top）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "内存排序"
+        },
+        "en": {
+          "action": "Sort by Memory",
+          "short": "Sort Mem",
+          "note": "Sort processes by memory usage"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "按 CPU 排序",
+      "note": "依处理器占用排序（兼容 top）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "CPU 排序"
+        },
+        "en": {
+          "action": "Sort by CPU",
+          "short": "Sort CPU",
+          "note": "Sort processes by processor usage"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "按时间排序",
+      "note": "依累计运行时间排序（兼容 top）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "时间排序"
+        },
+        "en": {
+          "action": "Sort by Time",
+          "short": "Sort Time",
+          "note": "Sort processes by time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "跟随进程",
+      "note": "排序导致所选进程移动时保持选中跟随",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "跟随"
+        },
+        "en": {
+          "action": "Follow Process",
+          "short": "Follow",
+          "note": "Make selection bar follow the current process"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "隐藏内核线程",
+      "note": "切换是否显示属于内核的线程",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐内核"
+        },
+        "en": {
+          "action": "Hide Kernel Threads",
+          "short": "Hide Kern",
+          "note": "Toggle hiding kernel threads"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "隐藏用户线程",
+      "note": "切换是否显示用户态线程",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐线程"
+        },
+        "en": {
+          "action": "Hide User Threads",
+          "short": "Hide User",
+          "note": "Toggle hiding userspace threads"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "显示完整路径",
+      "note": "切换显示运行中程序的完整路径",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全路径"
+        },
+        "en": {
+          "action": "Show Full Paths",
+          "short": "Full Path",
+          "note": "Toggle showing full program paths"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "暂停更新",
+      "note": "暂停或恢复进程数据更新",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause Updates",
+          "short": "Pause",
+          "note": "Pause or resume process updates"
         }
       }
     },
@@ -47,53 +808,17 @@
         "Ctrl"
       ],
       "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "action": "刷新",
+      "note": "重绘画面并重新计算数值",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "刷新"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Redraw screen and recalculate values"
         }
       }
     }
@@ -124,17 +849,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 htop 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from htop open-source docs.",
+    "sourceNote": "核对 htop 官方手册 htop.1.in 的 INTERACTIVE COMMANDS：https://raw.githubusercontent.com/htop-dev/htop/main/htop.1.in；剔除 Ctrl+F、Ctrl+C、Escape 模板项，Ctrl+L 更正为刷新，补齐 45 条官方默认键位。",
+    "sourceNoteEn": "Verified against official htop man page htop.1.in INTERACTIVE COMMANDS: https://raw.githubusercontent.com/htop-dev/htop/main/htop.1.in ; removed template entries, corrected Ctrl+L to Refresh, added 45 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

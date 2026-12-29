@@ -24,40 +24,70 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "mods": [],
+      "code": "Escape",
+      "action": "主菜单",
+      "note": "打开或切换主菜单",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "主菜单"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Main Menu",
+          "short": "Menu",
+          "note": "Toggle main menu"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "显示帮助窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "选项",
+      "note": "显示选项菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选项"
+        },
+        "en": {
+          "action": "Options",
+          "short": "Options",
+          "note": "Show options menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 btop",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "退出"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit program"
         }
       }
     },
@@ -66,34 +96,713 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "退出",
+      "note": "退出 btop",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "退出"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit program"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载配置",
+      "note": "从磁盘重新加载配置文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload Config",
+          "short": "Reload",
+          "note": "Reload config file from disk"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "后台挂起",
+      "note": "挂起程序并放入后台",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend",
+          "short": "Suspend",
+          "note": "Sleep program and put in background"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "code": "KeyP",
+      "action": "下一预设",
+      "note": "向前循环切换视图预设",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "下预设"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Next Preset",
+          "short": "Next",
+          "note": "Cycle view presets forwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "上一预设",
+      "note": "向后循环切换视图预设",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上预设"
+        },
+        "en": {
+          "action": "Prev Preset",
+          "short": "Prev",
+          "note": "Cycle view presets backwards"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "CPU 面板",
+      "note": "显示或隐藏 CPU 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "CPU"
+        },
+        "en": {
+          "action": "CPU Box",
+          "short": "CPU",
+          "note": "Toggle CPU box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "内存面板",
+      "note": "显示或隐藏 MEM 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "MEM"
+        },
+        "en": {
+          "action": "MEM Box",
+          "short": "MEM",
+          "note": "Toggle MEM box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "网络面板",
+      "note": "显示或隐藏 NET 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "NET"
+        },
+        "en": {
+          "action": "NET Box",
+          "short": "NET",
+          "note": "Toggle NET box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "进程面板",
+      "note": "显示或隐藏 PROC 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "PROC"
+        },
+        "en": {
+          "action": "PROC Box",
+          "short": "PROC",
+          "note": "Toggle PROC box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "GPU 面板",
+      "note": "显示或隐藏 GPU 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "GPU"
+        },
+        "en": {
+          "action": "GPU Box",
+          "short": "GPU",
+          "note": "Toggle GPU box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "磁盘视图",
+      "note": "切换 MEM 面板的磁盘显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "磁盘"
+        },
+        "en": {
+          "action": "Disks",
+          "short": "Disks",
+          "note": "Toggle disks view in MEM box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "IO 模式",
+      "note": "切换磁盘大图 IO 模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "IO"
+        },
+        "en": {
+          "action": "IO Mode",
+          "short": "IO",
+          "note": "Toggle disks IO mode with big graphs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "加快刷新",
+      "note": "刷新计时器增加 100ms",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Faster",
+          "short": "Faster",
+          "note": "Add 100ms to update timer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减慢刷新",
+      "note": "刷新计时器减少 100ms",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Slower",
+          "short": "Slower",
+          "note": "Subtract 100ms from update timer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "在进程列表中向上选择",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Select up in process list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "在进程列表中向下选择",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Select down in process list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "进程列表向上翻一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "PgUp",
+          "note": "Jump one page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "进程列表向下翻一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "PgDn",
+          "note": "Jump one page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首项",
+      "note": "跳到进程列表第一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首项"
+        },
+        "en": {
+          "action": "First",
+          "short": "First",
+          "note": "Jump to first page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末项",
+      "note": "跳到进程列表最后一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末项"
+        },
+        "en": {
+          "action": "Last",
+          "short": "Last",
+          "note": "Jump to last page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一排序列",
+      "note": "选择上一个排序方式",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上排序"
+        },
+        "en": {
+          "action": "Sort Prev",
+          "short": "Sort-",
+          "note": "Select previous sorting column"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一排序列",
+      "note": "选择下一个排序方式",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下排序"
+        },
+        "en": {
+          "action": "Sort Next",
+          "short": "Sort+",
+          "note": "Select next sorting column"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "进程详情",
+      "note": "显示选中进程的详细信息",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Details",
+          "short": "Details",
+          "note": "Show detailed information for selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "展开折叠",
+      "note": "树视图中展开或折叠选中进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand",
+          "short": "Expand",
+          "note": "Expand/collapse selected process in tree view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "子进程",
+      "note": "展开或折叠选中进程的子进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "子进程"
+        },
+        "en": {
+          "action": "Children",
+          "short": "Children",
+          "note": "Expand/collapse selected process' children"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "进程筛选",
+      "note": "进入进程过滤（! 开头为正则）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Enter a process filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "跟随进程",
+      "note": "跟随选中的进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "跟随"
+        },
+        "en": {
+          "action": "Follow",
+          "short": "Follow",
+          "note": "Follow selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "暂停列表",
+      "note": "暂停进程列表更新",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause",
+          "short": "Pause",
+          "note": "Pause process list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "清除筛选",
+      "note": "清除已输入的过滤条件",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "清除"
+        },
+        "en": {
+          "action": "Clear Filter",
+          "short": "Clear",
+          "note": "Clear any entered filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "每核 CPU",
+      "note": "切换进程的每核 CPU 使用率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "每核"
+        },
+        "en": {
+          "action": "Per-core CPU",
+          "short": "Cores",
+          "note": "Toggle per-core cpu usage of processes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "反向排序",
+      "note": "反转进程排序顺序",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反序"
+        },
+        "en": {
+          "action": "Reverse",
+          "short": "Reverse",
+          "note": "Reverse sorting order in processes box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "进程树",
+      "note": "切换进程树视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "树视图"
+        },
+        "en": {
+          "action": "Tree View",
+          "short": "Tree",
+          "note": "Toggle processes tree view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "折叠全部",
+      "note": "折叠或展开树视图中的全部进程",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全折叠"
+        },
+        "en": {
+          "action": "Collapse All",
+          "short": "Collapse",
+          "note": "Collapse/expand all processes in tree view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "内存模式",
+      "note": "切换进程内存显示模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "内存%"
+        },
+        "en": {
+          "action": "Mem Mode",
+          "short": "Mem%",
+          "note": "Toggle memory display mode in processes box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "终止进程",
+      "note": "向选中进程发送 SIGTERM",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "终止"
+        },
+        "en": {
+          "action": "Terminate",
+          "short": "Term",
+          "note": "Terminate selected process with SIGTERM"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "杀死进程",
+      "note": "向选中进程发送 SIGKILL",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "杀死"
+        },
+        "en": {
+          "action": "Kill",
+          "short": "Kill",
+          "note": "Kill selected process with SIGKILL"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "发送信号",
+      "note": "选择信号发送给选中进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "信号"
+        },
+        "en": {
+          "action": "Signal",
+          "short": "Signal",
+          "note": "Select or enter signal to send to process"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "调整优先级",
+      "note": "修改选中进程的 nice 值",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "优先级"
+        },
+        "en": {
+          "action": "Renice",
+          "short": "Renice",
+          "note": "Select new nice value for selected process"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "上一网卡",
+      "note": "选择上一个网络设备",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上网卡"
+        },
+        "en": {
+          "action": "Prev Device",
+          "short": "Net-",
+          "note": "Select previous network device"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一网卡",
+      "note": "选择下一个网络设备",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下网卡"
+        },
+        "en": {
+          "action": "Next Device",
+          "short": "Net+",
+          "note": "Select next network device"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "重置流量",
+      "note": "切换当前网卡累计流量重置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset Totals",
+          "short": "Reset",
+          "note": "Toggle totals reset for current network device"
         }
       }
     }
@@ -124,17 +833,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 btop 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from btop open-source docs.",
+    "sourceNote": "核对 btop 官方源码帮助菜单 help_text（src/btop_menu.cpp）与输入处理（src/btop_input.cpp）：https://raw.githubusercontent.com/aristocratos/btop/main/src/btop_menu.cpp；剔除模板项，按官方默认键位补齐 45 条。",
+    "sourceNoteEn": "Verified against official btop source help_text (src/btop_menu.cpp) and input handling (src/btop_input.cpp): https://raw.githubusercontent.com/aristocratos/btop/main/src/btop_menu.cpp ; removed template entries and added 45 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

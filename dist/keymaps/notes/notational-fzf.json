@@ -33,36 +33,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "action": "水平分割打开",
+      "note": "默认 ctrl-s: split，水平分割打开选中结果（非保存）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "水平分割"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Split Open",
+          "short": "Split",
+          "note": "Open selected result in horizontal split (ctrl-s in plugin source)"
         }
       }
     },
@@ -72,7 +53,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销文本编辑",
+      "note": "宿主 Vim（mswin.vim）默认撤销，非插件自身绑定",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +62,419 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Host Vim (mswin.vim) default undo in editor buffer"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "action": "中止搜索",
+      "note": "fzf 默认 abort，退出搜索面板",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "中止"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Abort",
+          "short": "Abort",
+          "note": "fzf default abort to close the search panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "新建笔记",
+      "note": "g:nv_create_note_key 默认 ctrl-x，以查询词作文件名新建并垂直分割打开",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "Create Note",
+          "short": "Create",
+          "note": "Create note named after query and open in vertical split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "垂直分割打开",
+      "note": "默认 ctrl-v: vertical split",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "垂直分割"
+        },
+        "en": {
+          "action": "Vertical Split",
+          "short": "VSplit",
+          "note": "Open selected result in vertical split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新标签打开",
+      "note": "默认 ctrl-t: tabedit",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "Open Tab",
+          "short": "New Tab",
+          "note": "Open selected result in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "复制路径",
+      "note": "g:nv_yank_key 默认 ctrl-y，复制选中结果路径到寄存器",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Yank Path",
+          "short": "Yank",
+          "note": "Yank selected filenames to register"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开结果",
+      "note": "在当前缓冲区打开高亮搜索结果",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open highlighted search result in current buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "全选结果",
+      "note": "fzf --bind alt-a:select-all",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all search results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "取消全选",
+      "note": "fzf --bind alt-q:deselect-all",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all search results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "切换预览",
+      "note": "fzf --bind alt-p:toggle-preview",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换预览"
+        },
+        "en": {
+          "action": "Toggle Preview",
+          "short": "Preview",
+          "note": "Toggle preview window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "预览换行",
+      "note": "fzf --bind alt-w:toggle-preview-wrap",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览换行"
+        },
+        "en": {
+          "action": "Wrap Preview",
+          "short": "Wrap",
+          "note": "Toggle preview line wrapping"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "结果上翻页",
+      "note": "fzf --bind alt-u:page-up",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Page up in results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "结果下翻页",
+      "note": "fzf --bind alt-d:page-down",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Page down in results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除前一词",
+      "note": "fzf --bind ctrl-w:backward-kill-word",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删词"
+        },
+        "en": {
+          "action": "Kill Word",
+          "short": "Kill Word",
+          "note": "Delete word before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换预览位置",
+      "note": "fzf --bind ctrl-/:change-preview-window(down|hidden|)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览位置"
+        },
+        "en": {
+          "action": "Preview Pos",
+          "short": "Preview Pos",
+          "note": "Cycle preview window position (down/hidden/right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上移匹配项",
+      "note": "README 提及 c-p 滚动；fzf 默认 up-match: ctrl-p",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Up Match",
+          "short": "Up",
+          "note": "Move to previous matching item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下移匹配项",
+      "note": "README 提及 c-n 滚动；fzf 默认 down-match: ctrl-n",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Down Match",
+          "short": "Down",
+          "note": "Move to next matching item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "下一项",
+      "note": "fzf 默认 down: ctrl-j down",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next",
+          "note": "Move to next item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "上一项",
+      "note": "fzf 默认 up: ctrl-k up",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Prev Item",
+          "short": "Prev",
+          "note": "Move to previous item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "跳至行首",
+      "note": "fzf 默认 beginning-of-line: ctrl-a home",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Move cursor to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "跳至行尾",
+      "note": "fzf 默认 end-of-line: ctrl-e end",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Move cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "清空输入行",
+      "note": "fzf 默认 unix-line-discard: ctrl-u",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清空行"
+        },
+        "en": {
+          "action": "Clear Line",
+          "short": "Clear Line",
+          "note": "Delete from cursor to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换并下移",
+      "note": "fzf 默认 toggle+down: ctrl-i (tab)，插件启用 --multi",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换下移"
+        },
+        "en": {
+          "action": "Toggle Down",
+          "short": "Toggle",
+          "note": "Toggle selection and move down"
         }
       }
     }
@@ -136,11 +512,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 notational-fzf 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from notational-fzf open-source docs.",
+    "sourceNote": "核验官方源码 https://raw.githubusercontent.com/alok/notational-fzf-vim/master/plugin/notational_fzf.vim 及 README；fzf 默认键据 https://github.com/junegunn/fzf/blob/master/man/man1/fzf.1 。结论：剔除模板 Ctrl+F，Ctrl+S 实为水平分割、Escape 中止、Ctrl+Z 为宿主 Vim 撤销，共 24 条。",
+    "sourceNoteEn": "Verified against alok/notational-fzf-vim plugin/notational_fzf.vim and README plus fzf man1/fzf.1; removed Ctrl+F filler, corrected Ctrl+S to split, Escape to abort, Ctrl+Z as host Vim undo; 25 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -32,18 +32,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "code": "KeyE",
+      "action": "导出/发布调度器",
+      "note": "C-c C-e：org-export-dispatch，Org 导出与发布入口（org-keys.el:636）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "发布调度"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
+          "action": "Export/Publish Dispatcher",
+          "short": "Dispatch",
+          "note": "C-c C-e: org-export-dispatch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "选择项目发布",
+      "note": "C-c C-e P x：org-publish，提示选择项目并发布其全部文件（官方手册 Triggering Publication、ox.el:7511）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选项目发布"
+        },
+        "en": {
+          "action": "Publish Project",
+          "short": "Publish",
+          "note": "C-c C-e P x: org-publish"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "发布当前项目",
+      "note": "C-c C-e P p：org-publish-current-project，发布当前文件所属项目（官方手册 Triggering Publication）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "发布项目"
+        },
+        "en": {
+          "action": "Publish Current Project",
+          "short": "Cur Project",
+          "note": "C-c C-e P p: org-publish-current-project"
         }
       }
     },
@@ -52,17 +90,17 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "action": "发布当前文件",
+      "note": "C-c C-e P f：org-publish-current-file，仅发布当前文件（官方手册 Triggering Publication）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "发布文件"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Publish Current File",
+          "short": "Cur File",
+          "note": "C-c C-e P f: org-publish-current-file"
         }
       }
     },
@@ -70,35 +108,75 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "KeyA",
+      "action": "发布所有项目",
+      "note": "C-c C-e P a：org-publish-all，发布全部已配置项目（官方手册 Triggering Publication）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "发布全部"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Publish All",
+          "short": "All",
+          "note": "C-c C-e P a: org-publish-all"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "仅正文开关",
+      "note": "C-c C-e C-b：切换 Body only（orgcard.txt Exporting and Publishing、ox.el 调度器选项）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "仅正文"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Body Only",
+          "short": "Body Only",
+          "note": "C-c C-e C-b: toggle body-only export"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "仅可见开关",
+      "note": "C-c C-e C-v：切换 Visible only（orgcard.txt Exporting and Publishing、ox.el 调度器选项）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "仅可见"
+        },
+        "en": {
+          "action": "Visible Only",
+          "short": "Visible",
+          "note": "C-c C-e C-v: toggle visible-only export"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "子树范围开关",
+      "note": "C-c C-e C-s：切换 Buffer/Subtree 范围（orgcard.txt Exporting and Publishing、ox.el 调度器选项）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "子树范围"
+        },
+        "en": {
+          "action": "Subtree Scope",
+          "short": "Subtree",
+          "note": "C-c C-e C-s: toggle subtree scope"
         }
       }
     }
@@ -130,17 +208,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 org-publish 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from org-publish open-source docs.",
+    "sourceNote": "核验 GNU Emacs 官方源码 ox-publish.el（无直接键位）、org-keys.el:636、ox.el:7313/7511 及官方文档 https://orgmode.org/manual/Triggering-Publication.html、https://orgmode.org/orgcard.txt：原 4 条模板键位非默认已剔除；仅收录 C-c C-e 发布调度器及 P x/p/f/a 发布命令与调度选项。",
+    "sourceNoteEn": "Verified against GNU Emacs ox-publish.el (no direct bindings), org-keys.el:636, ox.el:7313/7511, https://orgmode.org/manual/Triggering-Publication.html and orgcard.txt. Removed 4 template keys; kept C-c C-e dispatcher and P x/p/f/a publish commands.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

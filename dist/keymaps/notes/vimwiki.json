@@ -29,40 +29,38 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "Enter",
+      "action": "跟随链接",
+      "note": "打开或创建光标下的维基链接 (<CR>)",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "跟随链接"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Follow Link",
+          "short": "Follow",
+          "note": "Follow or create wiki link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "分屏跟随",
+      "note": "水平分屏打开维基链接 (<S-CR>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "分屏跟随"
+        },
+        "en": {
+          "action": "Split Link",
+          "short": "Split",
+          "note": "Open link in horizontal split"
         }
       }
     },
@@ -70,35 +68,332 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "Enter",
+      "action": "垂直分屏",
+      "note": "垂直分屏打开维基链接 (<C-CR>)",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "垂直分屏"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "VSplit Link",
+          "short": "VSplit",
+          "note": "Open link in vertical split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "加入缓冲",
+      "note": "将链接加入缓冲列表而不加载 (<M-CR>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "加入缓冲"
+        },
+        "en": {
+          "action": "Badd Link",
+          "short": "Badd",
+          "note": "Add link to buffer list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "标签跟随",
+      "note": "在新标签页打开维基链接 (<C-S-CR>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签跟随"
+        },
+        "en": {
+          "action": "Tab Drop Link",
+          "short": "Tab Link",
+          "note": "Open link in new tab"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
-      "category": "视图",
+      "code": "Backspace",
+      "action": "返回上页",
+      "note": "返回上一个访问的维基页面 (<BS>)",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "返回上页"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Go Back",
+          "short": "Go Back",
+          "note": "Go back to previous wiki page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一链接",
+      "note": "跳到当前页面的下一个链接 (<TAB>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一链接"
+        },
+        "en": {
+          "action": "Next Link",
+          "short": "Next Link",
+          "note": "Jump to next link on page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一链接",
+      "note": "跳到当前页面的上一个链接 (<S-TAB>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一链接"
+        },
+        "en": {
+          "action": "Prev Link",
+          "short": "Prev Link",
+          "note": "Jump to previous link on page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "次日日记",
+      "note": "打开下一天的日记链接 (<C-Down>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "次日日记"
+        },
+        "en": {
+          "action": "Next Diary Day",
+          "short": "Next Day",
+          "note": "Open next day diary note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "前日日记",
+      "note": "打开前一天的日记链接 (<C-Up>)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前日日记"
+        },
+        "en": {
+          "action": "Prev Diary Day",
+          "short": "Prev Day",
+          "note": "Open previous day diary note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "切换任务",
+      "note": "切换列表项复选框状态 (<C-Space>)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换任务"
+        },
+        "en": {
+          "action": "Toggle Checkbox",
+          "short": "Toggle",
+          "note": "Toggle list checkbox"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "列左移",
+      "note": "将当前表格列向左移动 (<A-Left>)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "列左移"
+        },
+        "en": {
+          "action": "Move Column Left",
+          "short": "Col Left",
+          "note": "Move table column left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "列右移",
+      "note": "将当前表格列向右移动 (<A-Right>)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "列右移"
+        },
+        "en": {
+          "action": "Move Column Right",
+          "short": "Col Right",
+          "note": "Move table column right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "提升层级",
+      "note": "插入模式：提升当前列表项层级 (<C-T>)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提升层级"
+        },
+        "en": {
+          "action": "Increase Level",
+          "short": "Indent",
+          "note": "Increase list item level in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "降低层级",
+      "note": "插入模式：降低当前列表项层级 (<C-D>)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降低层级"
+        },
+        "en": {
+          "action": "Decrease Level",
+          "short": "Outdent",
+          "note": "Decrease list item level in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "规范化链接",
+      "note": "将单词或 URL 转为维基链接 (+)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "规范化链接"
+        },
+        "en": {
+          "action": "Normalize Link",
+          "short": "Normalize",
+          "note": "Create or normalize wikilink"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "增标题级",
+      "note": "提升当前标题层级 (=)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增标题级"
+        },
+        "en": {
+          "action": "Add Header Level",
+          "short": "Header +",
+          "note": "Add header level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减标题级",
+      "note": "降低当前标题层级 (-)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减标题级"
+        },
+        "en": {
+          "action": "Remove Header Level",
+          "short": "Header -",
+          "note": "Remove header level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "插入列表项",
+      "note": "在下方插入新列表项 (o)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入列表项"
+        },
+        "en": {
+          "action": "Insert List Below",
+          "short": "List Below",
+          "note": "Open new list item below"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "上方列表项",
+      "note": "在上方插入新列表项 (O)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上方列表项"
+        },
+        "en": {
+          "action": "Insert List Above",
+          "short": "List Above",
+          "note": "Open new list item above"
         }
       }
     }
@@ -129,18 +424,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 vimwiki 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from vimwiki open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/vimwiki/vimwiki (dev: ftplugin/vimwiki.vim、plugin/vimwiki.vim、autoload/vimwiki/vars.vim) 及 doc/vimwiki.txt：原4条非默认模板项已剔除；按默认 map_prefix=<Leader>w 收录单键官方默认映射，多键序列不适用本 schema。",
+    "sourceNoteEn": "Verified via https://github.com/vimwiki/vimwiki (dev ftplugin/vimwiki.vim, plugin/vimwiki.vim, vars.vim) and doc/vimwiki.txt. Removed 4 non-default template entries; kept single-key defaults only.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

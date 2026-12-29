@@ -29,76 +29,788 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "action": "保存全部",
+      "note": "s（或 C-x C-s）：保存所有 Org 缓冲区及 ID 位置",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Save All",
+          "short": "Save All",
+          "note": "s / C-x C-s: save all Org buffers"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyN",
+      "action": "下一行",
+      "note": "n：日程缓冲区下一行（同 DOWN、C-n）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一行"
+        },
+        "en": {
+          "action": "Next Line",
+          "short": "Next Line",
+          "note": "n: next agenda line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一行",
+      "note": "p：日程缓冲区上一行（同 UP、C-p）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一行"
+        },
+        "en": {
+          "action": "Prev Line",
+          "short": "Prev Line",
+          "note": "p: previous agenda line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "下一时段",
+      "note": "f：前进到下一个时间跨度（如下一周）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一时段"
+        },
+        "en": {
+          "action": "Later",
+          "short": "Later",
+          "note": "f: go forward one span"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "上一时段",
+      "note": "b：后退到上一个时间跨度",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一时段"
+        },
+        "en": {
+          "action": "Earlier",
+          "short": "Earlier",
+          "note": "b: go backward one span"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "回到今天",
+      "note": ".：跳转至今天",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Today",
+          "short": "Today",
+          "note": ".: go to today"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "跳转日期",
+      "note": "j：提示输入日期并跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳日期"
+        },
+        "en": {
+          "action": "Goto Date",
+          "short": "Goto Date",
+          "note": "j: prompt for date and go there"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "跳至计时",
+      "note": "J：跳转至当前正在计时的任务",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳计时"
+        },
+        "en": {
+          "action": "Clock Goto",
+          "short": "Clock Goto",
+          "note": "J: jump to running clock entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "打开日历",
+      "note": "c：打开 Emacs 日历并定位到当前条目日期",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "日历"
+        },
+        "en": {
+          "action": "Calendar",
+          "short": "Calendar",
+          "note": "c: open calendar at cursor date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "本周日程",
+      "note": "C-c a a：编译当前周的日程视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "周日程"
+        },
+        "en": {
+          "action": "Week Agenda",
+          "short": "Week Agenda",
+          "note": "C-c a a: compile current week agenda"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "日视图",
+      "note": "d（或 v d）：切换至日视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "日视图"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Day View",
+          "short": "Day View",
+          "note": "d / v d: switch to day view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "周视图",
+      "note": "w（或 v w）：切换至周视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "周视图"
+        },
+        "en": {
+          "action": "Week View",
+          "short": "Week View",
+          "note": "w / v w: switch to week view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "视图菜单",
+      "note": "v：打开视图模式调度菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "视图菜单"
+        },
+        "en": {
+          "action": "View Menu",
+          "short": "View Menu",
+          "note": "v: view mode dispatcher"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "隐藏他窗",
+      "note": "o：删除其他窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏他窗"
+        },
+        "en": {
+          "action": "Only Window",
+          "short": "Only Window",
+          "note": "o: delete other windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "显示原文",
+      "note": "SPC：在另一窗口显示条目原始位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示原文"
+        },
+        "en": {
+          "action": "Show Entry",
+          "short": "Show Entry",
+          "note": "SPC: show original location in other window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "跳转原文",
+      "note": "TAB：在另一窗口跳转至条目原始位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "跳转原文"
+        },
+        "en": {
+          "action": "Goto Entry",
+          "short": "Goto Entry",
+          "note": "TAB: goto original location in other window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开原文",
+      "note": "RET：跳转至原始位置并删除其他窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打开原文"
+        },
+        "en": {
+          "action": "Switch To",
+          "short": "Switch To",
+          "note": "RET: switch to original location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "居中原文",
+      "note": "L：显示原始位置并使该窗口居中",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中显示"
+        },
+        "en": {
+          "action": "Recenter",
+          "short": "Recenter",
+          "note": "L: show and recenter original location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "跟随模式",
+      "note": "F：开关跟随模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "跟随模式"
+        },
+        "en": {
+          "action": "Follow Mode",
+          "short": "Follow Mode",
+          "note": "F: toggle follow mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "日记开关",
+      "note": "D：开关日记条目显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "日记开关"
+        },
+        "en": {
+          "action": "Toggle Diary",
+          "short": "Toggle Diary",
+          "note": "D: toggle diary entries"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "时间网格",
+      "note": "G：开关时间网格显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "时间网格"
+        },
+        "en": {
+          "action": "Time Grid",
+          "short": "Time Grid",
+          "note": "G: toggle time grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "日志模式",
+      "note": "l（或 v l）：开关日志模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "日志模式"
+        },
+        "en": {
+          "action": "Log Mode",
+          "short": "Log Mode",
+          "note": "l: toggle logbook mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "条目正文",
+      "note": "E（或 v E）：开关条目正文显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "条目正文"
+        },
+        "en": {
+          "action": "Entry Text",
+          "short": "Entry Text",
+          "note": "E: toggle entry text mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "时钟报表",
+      "note": "R（或 v R）：开关时钟报表模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "时钟报表"
+        },
+        "en": {
+          "action": "Clock Report",
+          "short": "Clock Report",
+          "note": "R: toggle clockreport mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "刷新日程",
+      "note": "r（或 g）：依据更改重建日程缓冲区",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "r / g: recreate agenda buffer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "标签过滤",
+      "note": "/：按标签筛选日程条目",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标签过滤"
+        },
+        "en": {
+          "action": "Filter Tag",
+          "short": "Filter Tag",
+          "note": "/: filter agenda by tag"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出日程",
+      "note": "q：退出并移除当前日程缓冲区",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "q: quit agenda and remove buffer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "退出全部",
+      "note": "x：退出并移除所有日程缓冲区",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全退出"
+        },
+        "en": {
+          "action": "Exit All",
+          "short": "Exit All",
+          "note": "x: exit agenda and remove all agenda buffers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换待办",
+      "note": "t：切换当前条目的 TODO 状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待办"
+        },
+        "en": {
+          "action": "TODO State",
+          "short": "TODO State",
+          "note": "t: rotate TODO state of item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删除条目",
+      "note": "C-k：删除当前日程条目及源文件中的子树",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除条目"
+        },
+        "en": {
+          "action": "Kill Item",
+          "short": "Kill Item",
+          "note": "C-k: kill agenda item and source subtree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "安排日程",
+      "note": "C-c C-s：为当前条目设置 SCHEDULED 日期",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "安排日程"
+        },
+        "en": {
+          "action": "Schedule",
+          "short": "Schedule",
+          "note": "C-c C-s: schedule current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "设置截止",
+      "note": "C-c C-d：为当前条目设置 DEADLINE 日期",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "截止日期"
+        },
+        "en": {
+          "action": "Deadline",
+          "short": "Deadline",
+          "note": "C-c C-d: set deadline for current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "重定位",
+      "note": "C-c C-w：将当前条目重定位到指定位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重定位"
+        },
+        "en": {
+          "action": "Refile",
+          "short": "Refile",
+          "note": "C-c C-w: refile entry at point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "设置优先级",
+      "note": ",：设置当前条目的优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "优先级"
+        },
+        "en": {
+          "action": "Priority",
+          "short": "Priority",
+          "note": ",: set priority of current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "升优先级",
+      "note": "S-UP：提高当前条目优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升优先级"
+        },
+        "en": {
+          "action": "Prio Up",
+          "short": "Prio Up",
+          "note": "S-UP: raise priority"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "降优先级",
+      "note": "S-DOWN：降低当前条目优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降优先级"
+        },
+        "en": {
+          "action": "Prio Down",
+          "short": "Prio Down",
+          "note": "S-DOWN: lower priority"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "日期延后",
+      "note": "S-RIGHT：将当前条目时间戳后移一天",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "日期延后"
+        },
+        "en": {
+          "action": "Date Later",
+          "short": "Date Later",
+          "note": "S-RIGHT: change timestamp one day later"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "日期提前",
+      "note": "S-LEFT：将当前条目时间戳前移一天",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "日期提前"
+        },
+        "en": {
+          "action": "Date Earlier",
+          "short": "Date Earlier",
+          "note": "S-LEFT: change timestamp one day earlier"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "设置标签",
+      "note": ":：为当前标题设置标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设置标签"
+        },
+        "en": {
+          "action": "Set Tags",
+          "short": "Set Tags",
+          "note": ":: set tags for current headline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "工作量",
+      "note": "e：设置当前条目的工作量属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "工作量"
+        },
+        "en": {
+          "action": "Set Effort",
+          "short": "Set Effort",
+          "note": "e: set effort property"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入日记",
+      "note": "i：以当前日期插入新的日记条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入日记"
+        },
+        "en": {
+          "action": "Diary Entry",
+          "short": "Diary Entry",
+          "note": "i: insert new diary entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "开始计时",
+      "note": "I：开始对当前条目计时",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "开始计时"
+        },
+        "en": {
+          "action": "Clock In",
+          "short": "Clock In",
+          "note": "I: start clock on current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "停止计时",
+      "note": "O：停止当前计时",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "停止计时"
+        },
+        "en": {
+          "action": "Clock Out",
+          "short": "Clock Out",
+          "note": "O: stop running clock"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "捕获条目",
+      "note": "k：以当前日期为默认日期捕获新条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "捕获"
+        },
+        "en": {
+          "action": "Capture",
+          "short": "Capture",
+          "note": "k: capture entry using agenda date"
         }
       }
     }
@@ -130,17 +842,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 org-agenda 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from org-agenda open-source docs.",
+    "sourceNote": "核验来源：https://orgmode.org/orgcard.txt（Agenda Views 与 agenda buffer 命令）及 https://orgmode.org/manual/Agenda-Commands.html（§11.5）。原 4 条模板项均非 org-agenda 默认键位，已剔除；按官方速查卡与手册收录 44 条默认键，大写与 S- 用 Shift，C-c 前缀以末键呈现并在 note 标注完整序列。",
+    "sourceNoteEn": "Verified against https://orgmode.org/orgcard.txt and https://orgmode.org/manual/Agenda-Commands.html (§11.5). Removed 4 template entries; added 44 defaults. S-/uppercase use Shift; C-c prefixes shown by final chord with full sequence in note.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

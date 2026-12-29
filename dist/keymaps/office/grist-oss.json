@@ -32,28 +32,9 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save document"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +43,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last action"
         }
       }
     },
@@ -81,24 +82,788 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find content"
+          "note": "Find"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一处",
+      "note": "查找下一处匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一处",
+      "note": "查找上一处匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find previous occurrence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "快捷键面板",
+      "note": "显示快捷键面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Shortcuts",
+          "short": "Shortcuts",
+          "note": "Display shortcuts pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "助手",
+      "note": "切换助手",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "助手"
+        },
+        "en": {
+          "action": "Assistant",
+          "short": "Assistant",
+          "note": "Toggle the assistant"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下移动",
+      "note": "移到下一条记录或字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向下"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move downward to next record or field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上移动",
+      "note": "移到上一条记录或字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向上"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move upward to previous record or field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右移动",
+      "note": "移到右侧字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向右"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move right to the next field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左移动",
+      "note": "移到左侧字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "向左"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move left to the previous field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一字段",
+      "note": "移到下一字段，编辑时保存",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一格"
+        },
+        "en": {
+          "action": "Next Field",
+          "short": "Next Field",
+          "note": "Move to the next field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一字段",
+      "note": "移到上一字段，编辑时保存",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一格"
+        },
+        "en": {
+          "action": "Prev Field",
+          "short": "Prev Field",
+          "note": "Move to the previous field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻一页",
+      "note": "向下翻一页记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Move down one page of records"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻一页",
+      "note": "向上翻一页记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Move up one page of records"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "首条记录",
+      "note": "移到首条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首行"
+        },
+        "en": {
+          "action": "First Row",
+          "short": "First Row",
+          "note": "Move up to the first record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "末条记录",
+      "note": "移到末条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末行"
+        },
+        "en": {
+          "action": "Last Row",
+          "short": "Last Row",
+          "note": "Move down to the last record"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "移到首个字段或行首",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Home",
+          "short": "Home",
+          "note": "Move to first field or beginning of row"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "移到末个字段或行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "End",
+          "short": "End",
+          "note": "Move to last field or end of row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "删除列",
+      "note": "删除当前所选列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删列"
+        },
+        "en": {
+          "action": "Delete Columns",
+          "short": "Delete Column",
+          "note": "Delete the selected columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "隐藏列",
+      "note": "隐藏当前所选列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏列"
+        },
+        "en": {
+          "action": "Hide Columns",
+          "short": "Hide Column",
+          "note": "Hide the selected columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "下一面板",
+      "note": "聚焦下一页面面板或部件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下面板"
+        },
+        "en": {
+          "action": "Next Panel",
+          "short": "Next Panel",
+          "note": "Focus next page panel or widget"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "上一面板",
+      "note": "聚焦上一页面面板或部件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上面板"
+        },
+        "en": {
+          "action": "Prev Panel",
+          "short": "Prev Panel",
+          "note": "Focus previous page panel or widget"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "记录卡片",
+      "note": "显示所选记录的卡片部件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "记录卡"
+        },
+        "en": {
+          "action": "Record Card",
+          "short": "Record Card",
+          "note": "Show record card widget of selected record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "上下文菜单",
+      "note": "打开上下文菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Context Menu",
+          "note": "Open the context menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "列菜单",
+      "note": "打开当前列菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "列菜单"
+        },
+        "en": {
+          "action": "Column Menu",
+          "short": "Column Menu",
+          "note": "Open the current column menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下选区",
+      "note": "向下扩展所选范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下选"
+        },
+        "en": {
+          "action": "Select Down",
+          "short": "Select Down",
+          "note": "Add element below to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上选区",
+      "note": "向上扩展所选范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上选"
+        },
+        "en": {
+          "action": "Select Up",
+          "short": "Select Up",
+          "note": "Add element above to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选单元格",
+      "note": "全选当前显示的单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all currently displayed cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "复制链接",
+      "note": "复制锚点链接",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制链接"
+        },
+        "en": {
+          "action": "Copy Anchor Link",
+          "short": "Copy Link",
+          "note": "Copy anchor link"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑单元格",
+      "note": "开始或完成编辑当前单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑格"
+        },
+        "en": {
+          "action": "Edit Cell",
+          "short": "Edit Cell",
+          "note": "Start or finish editing the current cell"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
+      "action": "放弃修改",
+      "note": "放弃对单元格值的修改",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放弃"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Discard Changes",
+          "short": "Discard",
+          "note": "Discard changes to a cell value"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制当前所选内容到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy current selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切当前所选内容到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut current selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标处粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard contents at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下填充",
+      "note": "用选区首行内容填充选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "填充"
+        },
+        "en": {
+          "action": "Fill Down",
+          "short": "Fill Down",
+          "note": "Fill selection with contents of top row"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "清空单元格",
+      "note": "清空当前所选单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Cells",
+          "short": "Clear Cells",
+          "note": "Clear the currently selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "插入日期",
+      "note": "插入当前日期",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插日期"
+        },
+        "en": {
+          "action": "Insert Date",
+          "short": "Insert Date",
+          "note": "Insert the current date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "插入日期时间",
+      "note": "插入当前日期和时间",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插时间"
+        },
+        "en": {
+          "action": "Insert Timestamp",
+          "short": "Date Time",
+          "note": "Insert the current date and time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "打开评论",
+      "note": "打开评论讨论串",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "评论"
+        },
+        "en": {
+          "action": "Comment Thread",
+          "short": "Comment",
+          "note": "Open comment thread"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "上方插入记录",
+      "note": "在当前记录上方插入新记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插上行"
+        },
+        "en": {
+          "action": "Insert Row Above",
+          "short": "Insert Row",
+          "note": "Insert a new record before selected one"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制记录",
+      "note": "复制当前所选记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate Row",
+          "short": "Duplicate Row",
+          "note": "Duplicate the selected records"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除记录",
+      "note": "删除当前所选记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删记录"
+        },
+        "en": {
+          "action": "Delete Rows",
+          "short": "Delete Row",
+          "note": "Delete the selected records"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "插入列",
+      "note": "在所选列右侧插入新列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插列"
+        },
+        "en": {
+          "action": "Insert Column",
+          "short": "Add Column",
+          "note": "Insert a new column after selected one"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "重命名列",
+      "note": "重命名当前所选列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "改名列"
+        },
+        "en": {
+          "action": "Rename Column",
+          "short": "Rename Column",
+          "note": "Rename the selected column"
         }
       }
     }
@@ -130,17 +895,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyZ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 grist-oss 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from grist-oss open-source docs.",
+    "sourceNote": "核验官方帮助中心 https://support.getgrist.com/keyboard-shortcuts/ 默认键位表：剔除无官方依据的 Ctrl+S，修正 Escape 为放弃单元格修改，补齐 45 条 Windows 官方默认键位。",
+    "sourceNoteEn": "Verified against official Grist Help Center https://support.getgrist.com/keyboard-shortcuts/ : removed unsourced Ctrl+S, corrected Escape, added 45 official Windows default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

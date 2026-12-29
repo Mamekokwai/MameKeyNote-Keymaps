@@ -27,73 +27,145 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "中断扫描 (SIGINT)",
+      "note": "向运行中的 nmap 发送 SIGINT，清理终端并中止扫描",
       "category": "终端",
       "i18n": {
         "zh": {
           "short": "中断"
         },
         "en": {
-          "action": "Interrupt",
+          "action": "Interrupt Scan (SIGINT)",
           "short": "Stop",
-          "note": "Stop current task"
+          "note": "Abort running scan via SIGINT handler"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "code": "KeyV",
+      "action": "提高详细输出级别 (v)",
+      "note": "扫描运行时按小写 v 提高 verbosity（最高 10）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "详述增"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Increase Verbosity",
+          "short": "Verb Up",
+          "note": "Increase runtime verbosity level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "降低详细输出级别 (V)",
+      "note": "扫描运行时按大写 V 降低 verbosity（最低 0）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "详述减"
+        },
+        "en": {
+          "action": "Decrease Verbosity",
+          "short": "Verb Down",
+          "note": "Decrease runtime verbosity level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "提高调试级别 (d)",
+      "note": "扫描运行时按小写 d 提高 debugging（最高 10）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调试增"
+        },
+        "en": {
+          "action": "Increase Debugging",
+          "short": "Debug Up",
+          "note": "Increase runtime debugging level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "降低调试级别 (D)",
+      "note": "扫描运行时按大写 D 降低 debugging（最低 0）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调试减"
+        },
+        "en": {
+          "action": "Decrease Debugging",
+          "short": "Debug Down",
+          "note": "Decrease runtime debugging level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "开启数据包跟踪 (p)",
+      "note": "扫描运行时按小写 p 启用 packet tracing",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "跟踪开"
+        },
+        "en": {
+          "action": "Enable Packet Tracing",
+          "short": "Trace On",
+          "note": "Turn on packet tracing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "关闭数据包跟踪 (P)",
+      "note": "扫描运行时按大写 P 关闭 packet tracing",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "跟踪关"
+        },
+        "en": {
+          "action": "Disable Packet Tracing",
+          "short": "Trace Off",
+          "note": "Turn off packet tracing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示交互快捷键帮助 (?)",
+      "note": "扫描运行时按 ? 打印交互式键盘命令帮助",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "交互帮助"
+        },
+        "en": {
+          "action": "Interactive Help",
+          "short": "Help",
+          "note": "Print runtime interaction help screen"
         }
       }
     }
@@ -124,17 +196,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nmap 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nmap open-source docs.",
+    "sourceNote": "核验官方文档 https://nmap.org/book/man-runtime-interaction.html 与源码 https://github.com/nmap/nmap/blob/master/nmap_tty.cc：仅交互键 v/V、d/D、p/P、? 及 SIGINT(Ctrl+C) 有据；原 Ctrl+F/Ctrl+L/Esc 模板条目已剔除。",
+    "sourceNoteEn": "Verified via https://nmap.org/book/man-runtime-interaction.html and https://github.com/nmap/nmap/blob/master/nmap_tty.cc: only runtime keys v/V, d/D, p/P, ? and SIGINT (Ctrl+C) are documented; template Ctrl+F/Ctrl+L/Esc removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

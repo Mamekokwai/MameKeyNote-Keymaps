@@ -29,40 +29,19 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "Enter",
+      "action": "智能动作",
+      "note": "笔记内光标在链接/标签/复选框/标题时执行跟随、查看、切换或折叠；内置选择器中确认",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "智能动作"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Smart action",
+          "short": "Smart action",
+          "note": "Follow link, show tag notes, toggle checkbox or fold; confirm in picker"
         }
       }
     },
@@ -70,35 +49,304 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
+      "code": "KeyA",
+      "action": "增量",
+      "note": "笔记内上滚光标下的嵌入内容，否则等同 Vim <C-a> 递增数字",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "增量"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Increment",
+          "short": "Increment",
+          "note": "Scroll note embed up, otherwise Vim <C-a>"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "减量",
+      "note": "笔记内下滚嵌入内容，否则等同 Vim <C-x> 递减数字；选择器中新建笔记或标签笔记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减量"
+        },
+        "en": {
+          "action": "Decrement",
+          "short": "Decrement",
+          "note": "Scroll note embed down, else Vim <C-x>; new note in picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "插入链接",
+      "note": "内置选择器选中笔记时插入链接；标签选择器中插入标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "插入链接"
+        },
+        "en": {
+          "action": "Insert link",
+          "short": "Insert link",
+          "note": "Insert link or tag from picker selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "书签笔记",
+      "note": "内置选择器中为选中笔记添加书签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加书签"
+        },
+        "en": {
+          "action": "Bookmark note",
+          "short": "Bookmark",
+          "note": "Bookmark selected note in picker"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "action": "取消选择器",
+      "note": "退出内置选择器且不执行操作",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "取消"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Cancel picker",
+          "short": "Cancel",
+          "note": "Dismiss built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "取消选择器",
+      "note": "内置选择器中取消并关闭",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel picker",
+          "short": "Cancel",
+          "note": "Dismiss built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "内置选择器普通模式下取消；幻灯片演示中退出",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Cancel picker (normal mode) or quit slides"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一项",
+      "note": "内置选择器中向下移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Next item",
+          "note": "Move down in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下一项",
+      "note": "内置选择器中向下移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Next item",
+          "note": "Move down in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一项",
+      "note": "内置选择器中向下移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Next item",
+          "note": "Move down in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一项",
+      "note": "内置选择器普通模式下向下移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Next item",
+          "note": "Move down in picker (normal mode)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一项",
+      "note": "内置选择器中向上移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev item",
+          "note": "Move up in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上一项",
+      "note": "内置选择器中向上移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev item",
+          "note": "Move up in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一项",
+      "note": "内置选择器中向上移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev item",
+          "note": "Move up in built-in picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一项",
+      "note": "内置选择器普通模式下向上移动一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev item",
+          "note": "Move up in picker (normal mode)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一页幻灯片",
+      "note": "幻灯片演示模式中前进到下一页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next slide",
+          "short": "Next slide",
+          "note": "Advance slide in presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一页幻灯片",
+      "note": "幻灯片演示模式中返回上一页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous slide",
+          "short": "Prev slide",
+          "note": "Go back one slide in presentation mode"
         }
       }
     }
@@ -129,18 +377,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 obsidian-nvim 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from obsidian-nvim open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/obsidian-nvim/obsidian.nvim（autocmds.lua、config/default.lua、picker/ui.lua、slides/init.lua）及 docs/Keymaps.md：系 Neovim 插件，无 Ctrl+S/F/Z、Esc 关闭搜索等 GUI 模板键位，已剔除 4 条模板项，按源码默认绑定补全 18 条。",
+    "sourceNoteEn": "Verified from https://github.com/obsidian-nvim/obsidian.nvim (autocmds.lua, config/default.lua, picker/ui.lua, slides/init.lua) & docs/Keymaps.md: Neovim plugin; removed 4 GUI template items, added 18 source-verified defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

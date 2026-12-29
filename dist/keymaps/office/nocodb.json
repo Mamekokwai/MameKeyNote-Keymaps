@@ -30,39 +30,77 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Alt"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档",
+      "code": "KeyT",
+      "action": "新建数据表",
+      "note": "打开新建数据表弹窗",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "新表"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save document"
+          "action": "New Table",
+          "short": "New table",
+          "note": "Open new table modal"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Alt"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销修改",
+      "code": "KeyC",
+      "action": "新建字段",
+      "note": "打开新建字段弹窗",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新字段"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo changes"
+          "action": "New Field",
+          "short": "New field",
+          "note": "Open new field modal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "分享",
+      "note": "打开分享弹窗",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "分享"
+        },
+        "en": {
+          "action": "Share",
+          "short": "Share",
+          "note": "Open share button modal"
         }
       }
     },
@@ -70,35 +108,494 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "查找内容",
+      "code": "KeyK",
+      "action": "快捷操作",
+      "note": "打开快捷操作面板",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "快捷操作"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find content"
+          "action": "Quick Actions",
+          "short": "Quick actions",
+          "note": "Open Quick Actions modal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "最近视图",
+      "note": "打开最近浏览的视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "最近视图"
+        },
+        "en": {
+          "action": "Recent Views",
+          "short": "Recent views",
+          "note": "Open Recent Views modal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "搜索文档",
+      "note": "打开文档搜索弹窗",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "文档搜索"
+        },
+        "en": {
+          "action": "Search Docs",
+          "short": "Doc search",
+          "note": "Open Search in Docs modal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "快捷键列表",
+      "note": "打开快捷键说明弹窗",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Shortcuts",
+          "short": "Shortcuts",
+          "note": "Open Keyboard shortcut modal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "清空单元格",
+      "note": "清除当前单元格内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Clear Cell",
+          "short": "Clear cell",
+          "note": "Clear cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "展开当前记录",
+      "note": "展开当前行记录",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展开记录"
+        },
+        "en": {
+          "action": "Expand Record",
+          "short": "Expand row",
+          "note": "Expand current record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "展开当前单元格",
+      "note": "展开当前单元格编辑区",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展开单元格"
+        },
+        "en": {
+          "action": "Expand Cell",
+          "short": "Expand cell",
+          "note": "Expand current cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一单元格",
+      "note": "水平移动到下一单元格，行末跳至下一行开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一格"
+        },
+        "en": {
+          "action": "Next Cell",
+          "short": "Next cell",
+          "note": "Move to next cell horizontally"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
+      "action": "退出单元格编辑",
+      "note": "退出单元格编辑模式或关闭弹窗",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出编辑"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Exit Edit",
+          "short": "Exit edit",
+          "note": "Exit cell EDIT mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑单元格",
+      "note": "进入单元格编辑模式，或打开对应选择器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit Cell",
+          "short": "Edit cell",
+          "note": "Switch cell in focus to EDIT mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "跳至本字段首条记录",
+      "note": "跳转到当前字段本页第一条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首条"
+        },
+        "en": {
+          "action": "First Record",
+          "short": "First row",
+          "note": "Jump to first record in this field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "跳至本字段末条记录",
+      "note": "跳转到当前字段本页最后一条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末条"
+        },
+        "en": {
+          "action": "Last Record",
+          "short": "Last row",
+          "note": "Jump to last record in this field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳至本记录首个字段",
+      "note": "跳转到当前记录第一个字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首列"
+        },
+        "en": {
+          "action": "First Field",
+          "short": "First field",
+          "note": "Jump to first field in this record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "跳至本记录末个字段",
+      "note": "跳转到当前记录最后一个字段",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末列"
+        },
+        "en": {
+          "action": "Last Field",
+          "short": "Last field",
+          "note": "Jump to last field in this record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制单元格内容",
+      "note": "复制当前单元格内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Cell",
+          "short": "Copy cell",
+          "note": "Copy cell contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴单元格内容",
+      "note": "粘贴已复制的内容到单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Cell",
+          "short": "Paste cell",
+          "note": "Paste copied contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "插入新记录",
+      "note": "在网格视图中插入新记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新记录"
+        },
+        "en": {
+          "action": "Insert Record",
+          "short": "New record",
+          "note": "Insert new record in grid view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移单元格",
+      "note": "向左移动选中单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move left",
+          "note": "General cell navigation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移单元格",
+      "note": "向右移动选中单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move right",
+          "note": "General cell navigation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移单元格",
+      "note": "向上移动选中单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move up",
+          "note": "General cell navigation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移单元格",
+      "note": "向下移动选中单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move down",
+          "note": "General cell navigation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "填入当天日期",
+      "note": "在日期/时间类字段中选中当天日期",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Today",
+          "short": "Today",
+          "note": "Select today's date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "保存展开表单",
+      "note": "保存当前展开表单项",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Item",
+          "short": "Save item",
+          "note": "Save current expanded form item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "下一条记录",
+      "note": "切换到下一条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一条"
+        },
+        "en": {
+          "action": "Next Record",
+          "short": "Next record",
+          "note": "Switch to next record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一条记录",
+      "note": "切换到上一条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一条"
+        },
+        "en": {
+          "action": "Previous Record",
+          "short": "Prev record",
+          "note": "Switch to previous record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "保存展开记录",
+      "note": "保存当前展开表单记录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存记录"
+        },
+        "en": {
+          "action": "Save Record",
+          "short": "Save record",
+          "note": "Save current expanded form record"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建记录",
+      "note": "在展开表单中新建记录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建记录"
+        },
+        "en": {
+          "action": "Create Record",
+          "short": "New record",
+          "note": "Create a new record"
         }
       }
     }
@@ -129,18 +626,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nocodb 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nocodb open-source docs.",
+    "sourceNote": "核对官方文档 Keyboard Shortcuts（https://nocodb.com/docs/product/getting-started/keyboard-shortcuts）：剔除无据的 Ctrl+S/Z/F 模板项，按官方默认表补全 31 条，Windows 下以 Ctrl 代 ⌘。",
+    "sourceNoteEn": "Verified against official NocoDB Keyboard Shortcuts docs (https://nocodb.com/docs/product/getting-started/keyboard-shortcuts): removed unsubstantiated Ctrl+S/Z/F template entries and added 31 documented defaults (Ctrl for Cmd on Windows).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

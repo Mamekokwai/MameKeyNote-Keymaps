@@ -6,7 +6,8 @@
   "categoryColors": {
     "导航": "#2563eb",
     "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "编辑": "#0284c7"
   },
   "categoryLabels": {
     "导航": {
@@ -20,44 +21,464 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "mods": [],
+      "code": "KeyH",
+      "action": "左移字符",
+      "note": "普通模式 h：向左移动一个字符",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "左移"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Move Left",
+          "short": "Left",
+          "note": "Move one character left (h)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移一行",
+      "note": "普通模式 j：向下移动一个显示行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down one visual line (j)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移一行",
+      "note": "普通模式 k：向上移动一个显示行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move up one visual line (k)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "右移字符",
+      "note": "普通模式 l：向右移动一个字符",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Right",
+          "note": "Move one character right (l)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "下一词首",
+      "note": "普通模式 w：移到下一个单词开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下词"
+        },
+        "en": {
+          "action": "Next Word",
+          "short": "Next Word",
+          "note": "Move to next word start (w)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "上一词首",
+      "note": "普通模式 b：移到上一个单词开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上词"
+        },
+        "en": {
+          "action": "Prev Word",
+          "short": "Prev Word",
+          "note": "Move to previous word start (b)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "下一词尾",
+      "note": "普通模式 e：移到下一个单词结尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "词尾"
+        },
+        "en": {
+          "action": "Word End",
+          "short": "Word End",
+          "note": "Move to next word end (e)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳到行首",
+      "note": "普通模式 home：移到当前行行首",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Go to line start (home)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到行尾",
+      "note": "普通模式 end：移到当前行行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Go to line end (end)"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳到指定行",
+      "note": "普通模式 G：输入行号并跳转到该行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Goto Line",
+          "short": "Goto Line",
+          "note": "Prompt for a line number and jump (G)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "向前搜索",
+      "note": "普通模式 /：向下搜索文本",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Search forward (/)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一个匹配",
+      "note": "普通模式 n：跳到下一处搜索匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下匹配"
+        },
+        "en": {
+          "action": "Next Match",
+          "short": "Next Match",
+          "note": "Jump to next search match (n)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入模式",
+      "note": "普通模式 i：在光标前进入插入模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入"
+        },
+        "en": {
+          "action": "Insert",
+          "short": "Insert",
+          "note": "Enter insert mode before cursor (i)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "行首插入",
+      "note": "普通模式 I：在当前行首个非空白字符前插入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首插"
+        },
+        "en": {
+          "action": "Insert Start",
+          "short": "Insert Start",
+          "note": "Insert at line start (I)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "追加模式",
+      "note": "普通模式 a：在光标后进入插入模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "追加"
+        },
+        "en": {
+          "action": "Append",
+          "short": "Append",
+          "note": "Enter insert mode after cursor (a)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "行尾插入",
+      "note": "普通模式 A：在当前行行尾插入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾插"
+        },
+        "en": {
+          "action": "Insert End",
+          "short": "Insert End",
+          "note": "Insert at line end (A)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "下方新行",
+      "note": "普通模式 o：在下方新建一行并插入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下开行"
+        },
+        "en": {
+          "action": "Open Below",
+          "short": "Open Below",
+          "note": "Open a new line below and insert (o)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "上方新行",
+      "note": "普通模式 O：在上方新建一行并插入",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上开行"
+        },
+        "en": {
+          "action": "Open Above",
+          "short": "Open Above",
+          "note": "Open a new line above and insert (O)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除选区",
+      "note": "普通模式 d：删除当前选区并存入寄存器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection and yank to register (d)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "修改选区",
+      "note": "普通模式 c：删除选区并进入插入模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修改"
+        },
+        "en": {
+          "action": "Change",
+          "short": "Change",
+          "note": "Delete selection and enter insert mode (c)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制选区",
+      "note": "普通模式 y：复制当前选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Yank",
+          "short": "Yank",
+          "note": "Yank selection (y)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "之后粘贴",
+      "note": "普通模式 p：在选区之后粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后贴"
+        },
+        "en": {
+          "action": "Paste After",
+          "short": "Paste After",
+          "note": "Paste after selection (p)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
       ],
       "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
-      "category": "导航",
+      "action": "之前粘贴",
+      "note": "普通模式 P：在选区之前粘贴",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "前贴"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
+          "action": "Paste Before",
+          "short": "Paste Before",
+          "note": "Paste before selection (P)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销",
+      "note": "普通模式 u：撤销上一次更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last change (u)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "重做",
+      "note": "普通模式 U：重做已撤销的更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone change (U)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "格式化选区",
+      "note": "普通模式 =：通过 LSP 或缩进格式化选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式化"
+        },
+        "en": {
+          "action": "Format",
+          "short": "Format",
+          "note": "Format selections (=)"
         }
       }
     },
@@ -65,18 +486,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
-      "category": "终端",
+      "code": "KeyC",
+      "action": "切换注释",
+      "note": "普通模式 Ctrl+C：切换选区行注释",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "注释"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
+          "action": "Toggle Comment",
+          "short": "Comment",
+          "note": "Toggle comments on selection (C-c)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "全选",
+      "note": "普通模式 %：选中当前文件全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select entire file (%)"
         }
       }
     },
@@ -94,6 +534,211 @@
           "action": "Cancel",
           "short": "Cancel",
           "note": "Cancel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "选择模式",
+      "note": "普通模式 v：进入选择模式以扩展选区",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select Mode",
+          "short": "Select",
+          "note": "Enter select mode (v)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "上翻一页",
+      "note": "普通模式 Ctrl+B（或 PageUp）：向上翻页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll one page up (C-b)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "下翻一页",
+      "note": "普通模式 Ctrl+F（或 PageDown）：向下翻页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll one page down (C-f)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "上移半页",
+      "note": "普通模式 Ctrl+U：光标与视图上移半页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "半页上"
+        },
+        "en": {
+          "action": "Half Page Up",
+          "short": "Half Up",
+          "note": "Move cursor and view half a page up (C-u)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "下移半页",
+      "note": "普通模式 Ctrl+D：光标与视图下移半页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "半页下"
+        },
+        "en": {
+          "action": "Half Page Down",
+          "short": "Half Down",
+          "note": "Move cursor and view half a page down (C-d)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "前进跳转",
+      "note": "普通模式 Tab（等同 Ctrl+I）：跳到跳转列表较新位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "前跳"
+        },
+        "en": {
+          "action": "Jump Forward",
+          "short": "Jump Fwd",
+          "note": "Jump forward in jumplist (tab)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "后退跳转",
+      "note": "普通模式 Ctrl+O：跳到跳转列表较旧位置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "后跳"
+        },
+        "en": {
+          "action": "Jump Back",
+          "short": "Jump Back",
+          "note": "Jump backward in jumplist (C-o)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存选区",
+      "note": "普通模式 Ctrl+S：将当前选区存入寄存器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "存选区"
+        },
+        "en": {
+          "action": "Save Selection",
+          "short": "Save Sel",
+          "note": "Save selection to register (C-s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "命令模式",
+      "note": "普通模式 :：打开命令行输入 Ex 命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "命令"
+        },
+        "en": {
+          "action": "Command Mode",
+          "short": "Command",
+          "note": "Enter command mode (:)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "Shell 管道",
+      "note": "普通模式 |：将选区通过管道传给 shell 命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "管道"
+        },
+        "en": {
+          "action": "Shell Pipe",
+          "short": "Shell Pipe",
+          "note": "Pipe selection to shell command (|)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "挂起",
+      "note": "普通模式 Ctrl+Z：挂起 Helix 进程",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend",
+          "short": "Suspend",
+          "note": "Suspend the process (C-z)"
         }
       }
     }
@@ -126,11 +771,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Helix 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Helix docs.",
+    "sourceNote": "核对结论：原 Ctrl+K/Ctrl+P/Ctrl+L 非 Helix 默认键位，已剔除，仅 Esc 属实。依据官方源码 helix-term/src/keymap/default.rs（https://github.com/helix-editor/helix/blob/master/helix-term/src/keymap/default.rs）补齐普通模式默认键位。",
+    "sourceNoteEn": "Verified against official Helix source helix-term/src/keymap/default.rs (https://github.com/helix-editor/helix/blob/master/helix-term/src/keymap/default.rs). Removed non-default Ctrl+K/P/L; kept Esc and added Normal mode defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

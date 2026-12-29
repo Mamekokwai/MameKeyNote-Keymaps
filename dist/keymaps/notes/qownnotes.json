@@ -32,18 +32,96 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建笔记",
+      "note": "以当前日期时间命名新建笔记",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建笔记"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "New Note",
+          "short": "New Note",
+          "note": "Create a new note named with the current date and time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新标签新建",
+      "note": "在新标签页中新建笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新标签新建"
+        },
+        "en": {
+          "action": "New Note In Tab",
+          "short": "New Tab",
+          "note": "Create a new note in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "快速打开",
+      "note": "打开 Quick Open Note 面板检索最近笔记与标题",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "快速打开"
+        },
+        "en": {
+          "action": "Quick Open Note",
+          "short": "Quick Open",
+          "note": "Open Quick Open Note for recent notes and fuzzy search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "外部编辑",
+      "note": "在外部编辑器中打开当前笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Open In External Editor",
+          "short": "External Edit",
+          "note": "Open the current note in an external editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签",
+      "note": "关闭当前笔记标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭标签"
+        },
+        "en": {
+          "action": "Close Note Tab",
+          "short": "Close Tab",
+          "note": "Close the current note tab"
         }
       }
     },
@@ -52,8 +130,8 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存笔记",
+      "note": "手动保存已修改的笔记",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,41 +140,651 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Manually save modified notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印文本",
+      "note": "以纯文本形式打印当前笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印文本"
+        },
+        "en": {
+          "action": "Print As Text",
+          "short": "Print Text",
+          "note": "Print the current note as text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打印 Markdown",
+      "note": "以 Markdown 形式打印当前笔记",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印 MD"
+        },
+        "en": {
+          "action": "Print As Markdown",
+          "short": "Print MD",
+          "note": "Print the current note as markdown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开设置对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open the settings dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重载文件夹",
+      "note": "重新加载当前笔记文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载文件夹"
+        },
+        "en": {
+          "action": "Reload Note Folder",
+          "short": "Reload Folder",
+          "note": "Reload the current note folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在当前笔记中查找，Esc 关闭搜索栏",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Search in the current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "替换",
+      "note": "在当前笔记中查找并替换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Search and replace in the current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制行",
+      "note": "复制当前行或选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate Line",
+          "short": "Duplicate",
+          "note": "Duplicate the current line or selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "删除行",
+      "note": "删除当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Delete Line",
+          "note": "Delete the current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除词",
+      "note": "删除当前单词",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除词"
+        },
+        "en": {
+          "action": "Delete Word",
+          "short": "Delete Word",
+          "note": "Delete the current word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "添加链接",
+      "note": "打开添加文本链接对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加链接"
+        },
+        "en": {
+          "action": "Add Text Link",
+          "short": "Add Link",
+          "note": "Open the dialog to add a text link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "添加笔记链接",
+      "note": "打开添加笔记链接对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "笔记链接"
+        },
+        "en": {
+          "action": "Add Note Link",
+          "short": "Note Link",
+          "note": "Open the dialog to add a note link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "插入日期时间",
+      "note": "按自定义格式插入当前日期与时间",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入时间"
+        },
+        "en": {
+          "action": "Insert Date Time",
+          "short": "Insert Date",
+          "note": "Insert current date and time in user specific format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "插入图片",
+      "note": "插入图片并复制到当前笔记文件夹的 media 目录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入图片"
+        },
+        "en": {
+          "action": "Insert Image",
+          "short": "Insert Image",
+          "note": "Insert an image, copied into the media folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "插入附件",
+      "note": "插入附件并复制到 attachments 目录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入附件"
+        },
+        "en": {
+          "action": "Insert Attachment",
+          "short": "Insert File",
+          "note": "Insert an attachment, copied into the attachments folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "插入表格",
+      "note": "在当前光标处插入表格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入表格"
+        },
+        "en": {
+          "action": "Insert Table",
+          "short": "Insert Table",
+          "note": "Insert a table"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "将选中文本设为粗体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Format selected text bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "将选中文本设为斜体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Format selected text italic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文本添加下划线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Format selected text underline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "删除线",
+      "note": "为选中文本添加删除线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strikethrough",
+          "note": "Strike out the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "切换大小写",
+      "note": "循环切换选中文本的大小写",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大小写"
+        },
+        "en": {
+          "action": "Change Case",
+          "short": "Change Case",
+          "note": "Cycle through the cases of the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "计算补全",
+      "note": "求解光标前简单算式、自动补全文本或打开网址",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "计算补全"
+        },
+        "en": {
+          "action": "Auto Complete",
+          "short": "Auto Complete",
+          "note": "Solve simple equations, auto-complete text or open URLs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "插入引用",
+      "note": "在当前位置插入块引用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入引用"
+        },
+        "en": {
+          "action": "Insert Block Quote",
+          "short": "Block Quote",
+          "note": "Insert a block quote at the current position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "插入代码块",
+      "note": "在当前位置插入代码块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Insert Code Block",
+          "short": "Code Block",
+          "note": "Insert a code block at the current position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "取消缩进",
+      "note": "取消选中文本或列表项的缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消缩进"
+        },
+        "en": {
+          "action": "Unindent",
+          "short": "Unindent",
+          "note": "Un-indent the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索笔记",
+      "note": "按笔记名称与内容搜索笔记",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索笔记"
+        },
+        "en": {
+          "action": "Search Notes",
+          "short": "Search Notes",
+          "note": "Search for notes by name and content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "全域搜索",
+      "note": "在所有标签与子文件夹中搜索笔记",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全域搜索"
+        },
+        "en": {
+          "action": "Search All Tags",
+          "short": "Search All",
+          "note": "Search for notes in all tags and subfolders"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "专注模式",
+      "note": "切换无干扰专注模式，Esc 可关闭",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注模式"
+        },
+        "en": {
+          "action": "Distraction Free",
+          "short": "Focus Mode",
+          "note": "Toggle distraction free mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换播放",
-      "category": "播放",
+      "code": "F4",
+      "action": "编辑面板",
+      "note": "跳转到笔记编辑面板",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "编辑面板"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle"
+          "action": "Note Edit Panel",
+          "short": "Edit Panel",
+          "note": "Jump to the note edit panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "笔记列表",
+      "note": "跳转到笔记列表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔记列表"
+        },
+        "en": {
+          "action": "Note List",
+          "short": "Note List",
+          "note": "Jump to the note list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "子文件夹",
+      "note": "跳转到笔记子文件夹面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "子文件夹"
+        },
+        "en": {
+          "action": "Subfolder Panel",
+          "short": "Subfolders",
+          "note": "Jump to the note subfolder panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "标签面板",
+      "note": "跳转到标签面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标签面板"
+        },
+        "en": {
+          "action": "Tags Panel",
+          "short": "Tags Panel",
+          "note": "Jump to the tags panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "导航面板",
+      "note": "跳转到导航面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "导航面板"
+        },
+        "en": {
+          "action": "Navigation Panel",
+          "short": "Navigation",
+          "note": "Jump to the navigation panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏",
+      "note": "切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full-screen mode"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
+      "action": "关闭查找",
+      "note": "关闭笔记内查找搜索栏或退出专注模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "关闭查找"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Close Search",
+          "short": "Close Search",
+          "note": "Close the note search bar or distraction free mode"
         }
       }
     }
@@ -132,11 +820,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 QOwnNotes 官方文档整理。",
-    "sourceNoteEn": "Compiled from official QOwnNotes docs.",
+    "sourceNote": "核验来源：QOwnNotes 官方快捷键文档 https://www.qownnotes.org/getting-started/shortcuts.html（Linux/Windows 默认键位）；剔除模板项 Space 播放、未列入的 Ctrl+Z 与笼统 Esc 取消，仅保留可查证的官方默认键位。",
+    "sourceNoteEn": "Verified against the official QOwnNotes shortcuts page https://www.qownnotes.org/getting-started/shortcuts.html (Linux/Windows defaults). Template entries removed; all bindings are documented official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

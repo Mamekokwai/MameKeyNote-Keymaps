@@ -27,47 +27,9 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyC",
       "action": "中断",
-      "note": "终止当前进程",
+      "note": "停止运行中的追踪程序并打印已填充的 map",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -76,24 +38,7 @@
         "en": {
           "action": "Interrupt",
           "short": "Stop",
-          "note": "Stop current process"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "note": "Stop running trace program"
         }
       }
     }
@@ -124,17 +69,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 bpftrace 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from bpftrace open-source docs.",
+    "sourceNote": "核验官方手册 https://bpftrace.org/docs/0.21 与源码 https://github.com/bpftrace/bpftrace/blob/master/man/adoc/bpftrace.adoc：仅 Ctrl-C（停止追踪程序）有据；bpftrace 为 Linux CLI 工具无 GUI 默认键位表，原 Ctrl+F/Ctrl+L/Esc 模板条目已剔除。",
+    "sourceNoteEn": "Verified against https://bpftrace.org/docs/0.21 and man/adoc/bpftrace.adoc: only Ctrl-C to stop a running program is documented; bpftrace is a Linux CLI with no GUI keymap, so template entries Ctrl+F/Ctrl+L/Esc were removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

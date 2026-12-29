@@ -29,76 +29,36 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "Slash",
+      "action": "聚焦搜索框",
+      "note": "按 / 快速跳转到搜索输入框（enable_search_shortcuts 默认 True）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "搜索"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Focus search",
+          "short": "Search",
+          "note": "Jump to the search box with /"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "action": "清除高亮",
+      "note": "按 Esc 移除搜索词高亮标记（enable_search_shortcuts 默认 True）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "清高亮"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Clear highlight",
+          "short": "Clear",
+          "note": "Remove search highlighting with Esc"
         }
       }
     }
@@ -129,18 +89,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 sphinx-docs 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from sphinx-docs open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/sphinx-doc/sphinx（doctools.js、theme.toml）及 https://www.sphinx-doc.org/en/master/usage/theming.html ：enable_search_shortcuts 默认 True，仅 /、Esc 为默认键位；剔除 Ctrl+S/F/Z 模板项；方向键翻页需开启 navigation_with_keys（默认 False），不收录。",
+    "sourceNoteEn": "Verified against sphinx-doc/sphinx (doctools.js, sphinx_highlight.js, theme.toml) and https://www.sphinx-doc.org/en/master/usage/theming.html: only / and Esc are default (enable_search_shortcuts=True); removed Ctrl+S/F/Z; arrow nav is opt-in.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

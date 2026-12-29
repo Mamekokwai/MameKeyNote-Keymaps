@@ -25,20 +25,435 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "code": "KeyH",
+      "action": "AI 排查",
+      "note": "Ask HolmesGPT（ai-incident-investigation.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "AI排查"
+        },
+        "en": {
+          "action": "Ask HolmesGPT",
+          "short": "Ask AI",
+          "note": "Ask HolmesGPT about application issues"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "当前版本差异",
+      "note": "Diff with Current Revision（helm-diff.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "当前差异"
+        },
+        "en": {
+          "action": "Diff Current Revision",
+          "short": "Cur Diff",
+          "note": "Diff with current Helm revision"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "Argo 漂移",
+      "note": "Argo drift + app health（argocd.yaml）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "Argo漂移"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Argo Drift",
+          "short": "Argo Drift",
+          "note": "Argo drift and app health"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "Argo 健康",
+      "note": "Argo health, conditions + last sync error（argocd.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "Argo健康"
+        },
+        "en": {
+          "action": "Argo Health",
+          "short": "Argo Health",
+          "note": "Argo health, conditions and last sync error"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "Argo 刷新",
+      "note": "Argo refresh (re-compare against git)（argocd.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "Argo刷新"
+        },
+        "en": {
+          "action": "Argo Refresh",
+          "short": "Refresh",
+          "note": "Argo refresh against git"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "Argo 硬刷新",
+      "note": "Argo HARD refresh (drop manifest cache)（argocd.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "硬刷新"
+        },
+        "en": {
+          "action": "Argo Hard Refresh",
+          "short": "Hard Refresh",
+          "note": "Argo hard refresh dropping manifest cache"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "Argo 同步",
+      "note": "Argo SYNC (mutation)（argocd.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "Argo同步"
+        },
+        "en": {
+          "action": "Argo Sync",
+          "short": "Argo Sync",
+          "note": "Argo SYNC mutation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "资源建议",
+      "note": "Get krr（resource-recommendations.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "资源建议"
+        },
+        "en": {
+          "action": "KRR Recommendations",
+          "short": "KRR",
+          "note": "Get CPU/Memory recommendations"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "启用自动同步",
+      "note": "Argo enable auto-sync（argocd.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "自动同步"
+        },
+        "en": {
+          "action": "Enable Auto-Sync",
+          "short": "Sync On",
+          "note": "Argo enable auto-sync"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "查看工作流",
+      "note": "view（argo-workflows.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "看工作流"
+        },
+        "en": {
+          "action": "View Workflow",
+          "short": "View Flow",
+          "note": "View argo workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "监视工作流",
+      "note": "watch（argo-workflows.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "监视流程"
+        },
+        "en": {
+          "action": "Watch Workflow",
+          "short": "Watch Flow",
+          "note": "Watch argo workflow"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "终止工作流",
+      "note": "terminate（argo-workflows.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "终止流程"
+        },
+        "en": {
+          "action": "Terminate Workflow",
+          "short": "Terminate",
+          "note": "Terminate argo workflow"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "PVC 调试终端",
+      "note": "Shell on PVC（pvc-debug-container.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "PVC终端"
+        },
+        "en": {
+          "action": "PVC Shell",
+          "short": "PVC Shell",
+          "note": "Shell on PVC debug container"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "CNPG 备份",
+      "note": "Backup（cloudnative-pg.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "CNPG备份"
+        },
+        "en": {
+          "action": "CNPG Backup",
+          "short": "Backup",
+          "note": "CloudNative-PG backup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "Vector Top",
+      "note": "Execute vector top（vector-dev-top.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "向量监控"
+        },
+        "en": {
+          "action": "Vector Top",
+          "short": "Vector Top",
+          "note": "Run vector top in container"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "CNPG 日志",
+      "note": "Logs（cloudnative-pg.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "CNPG日志"
+        },
+        "en": {
+          "action": "CNPG Logs",
+          "short": "CNPG Logs",
+          "note": "CloudNative-PG logs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "PSQL Shell",
+      "note": "PSQL shell（cloudnative-pg.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "PSQL"
+        },
+        "en": {
+          "action": "PSQL Shell",
+          "short": "PSQL",
+          "note": "Open PSQL shell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "调整 PVC",
+      "note": "Resize PVC（pvc-resize.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调PVC"
+        },
+        "en": {
+          "action": "Resize PVC",
+          "short": "Resize PVC",
+          "note": "Resize a PVC using plugin inputs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "hl 日志",
+      "note": "Logs (hl)（log-hl.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "hl日志"
+        },
+        "en": {
+          "action": "Logs hl",
+          "short": "Logs hl",
+          "note": "View logs rendered by hl"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "Dive 镜像",
+      "note": "Dive image（dive.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Dive镜像"
+        },
+        "en": {
+          "action": "Dive Image",
+          "short": "Dive",
+          "note": "Dive image layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "复制并编辑",
+      "note": "Duplicate + Edit（dup.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制编辑"
+        },
+        "en": {
+          "action": "Duplicate and Edit",
+          "short": "Dup Edit",
+          "note": "Duplicate and edit resource"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "垂直分屏",
+      "note": "Split vertical <Tmux>（tmux.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "垂直分屏"
+        },
+        "en": {
+          "action": "Split Vertical",
+          "short": "Split Vert",
+          "note": "Split tmux pane vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "指标图表",
+      "note": "Metrics（kube-metrics.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "指标"
+        },
+        "en": {
+          "action": "Metrics",
+          "short": "Metrics",
+          "note": "Visualize live pod/node metrics"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "获取全部资源",
+      "note": "get-all（get-all.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全部资源"
+        },
+        "en": {
+          "action": "Get All",
+          "short": "Get All",
+          "note": "Get all resources in a namespace"
         }
       }
     },
@@ -46,18 +461,168 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
+      "code": "KeyS",
+      "action": "暂停定时任务",
+      "note": "Toggle suspend/resume cronjob（job-suspend.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "暂停任务"
+        },
+        "en": {
+          "action": "Suspend Job",
+          "short": "Suspend Job",
+          "note": "Suspend or resume a cronjob"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "DaemonSet 缩容",
+      "note": "Toggle DaemonSet scale to 0（scale-daemonsets.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "DS缩容"
+        },
+        "en": {
+          "action": "Scale DaemonSet",
+          "short": "Scale DS",
+          "note": "Toggle DaemonSet scale to 0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "Karpenter 节点",
+      "note": "View nodes（karpenter.yaml）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "Karp节点"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
+          "action": "Karpenter Nodes",
+          "short": "Karp Nodes",
+          "note": "View Karpenter nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "NodeClaims",
+      "note": "View nodeclaims（karpenter.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "节点声明"
+        },
+        "en": {
+          "action": "NodeClaims",
+          "short": "NodeClaims",
+          "note": "View Karpenter nodeclaims"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "NodePool",
+      "note": "View nodepool（karpenter.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "节点池"
+        },
+        "en": {
+          "action": "NodePool",
+          "short": "NodePool",
+          "note": "View Karpenter nodepool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "查看节点",
+      "note": "View node（karpenter.yaml）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "看节点"
+        },
+        "en": {
+          "action": "View Node",
+          "short": "View Node",
+          "note": "View Karpenter node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "KEDA 开关",
+      "note": "Toggle autoscaling on keda scaledobject（keda-toggle.yaml）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "KEDA开关"
+        },
+        "en": {
+          "action": "KEDA Toggle",
+          "short": "KEDA Toggle",
+          "note": "Toggle KEDA scaledobject autoscaling"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "Stern 日志",
+      "note": "Logs <Stern>（log-stern.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "Stern日志"
+        },
+        "en": {
+          "action": "Stern Logs",
+          "short": "Stern",
+          "note": "View resource logs using stern"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "jq 日志",
+      "note": "Logs (jq)（log-jq.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "jq日志"
+        },
+        "en": {
+          "action": "Logs jq",
+          "short": "Logs jq",
+          "note": "View resource logs using jq"
         }
       }
     },
@@ -66,34 +631,74 @@
         "Ctrl"
       ],
       "code": "KeyL",
-      "action": "清屏",
-      "note": "清空输出",
+      "action": "Bunyan 日志",
+      "note": "Logs (bunyan)（log-bunyan.yaml）",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "Bunyan日志"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear"
+          "action": "Bunyan Logs",
+          "short": "Bunyan",
+          "note": "View logs using bunyan"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "完整日志",
+      "note": "logs -f（log-full.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "完整日志"
+        },
+        "en": {
+          "action": "Full Logs",
+          "short": "Full Logs",
+          "note": "Get full logs from pod/container"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "全部扩容",
+      "note": "Scale all up（szero.yaml）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "全部扩容"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Scale All Up",
+          "short": "Scale Up",
+          "note": "Scale all workloads up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "启动 Alpine Pod",
+      "note": "Start an alpine:latest pod（start-alpine.yaml）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "Alpine Pod"
+        },
+        "en": {
+          "action": "Start Alpine Pod",
+          "short": "Alpine",
+          "note": "Start an alpine:latest pod in current namespace"
         }
       }
     }
@@ -126,11 +731,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 k9s Plugins 官方文档整理。",
-    "sourceNoteEn": "Compiled from official k9s Plugins docs.",
+    "sourceNote": "核验官方仓库 https://github.com/derailed/k9s/tree/master/plugins 的 README.md 与各插件 YAML 的 shortCut 定义（argocd.yaml、karpenter.yaml、log-*.yaml 等）。原有 Ctrl+K/Ctrl+P/Ctrl+L/Esc 四条模板条目均非插件默认快捷键，已剔除；据官方社区插件配置补齐 37 条可核验快捷键。",
+    "sourceNoteEn": "Verified shortCut definitions in official https://github.com/derailed/k9s/tree/master/plugins README.md and plugin YAMLs (argocd.yaml, karpenter.yaml, log-*.yaml). Removed 4 template keys (Ctrl+K/P/L, Esc) and added 37 verifiable plugin shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

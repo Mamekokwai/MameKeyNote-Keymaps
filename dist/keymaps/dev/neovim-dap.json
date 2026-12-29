@@ -29,76 +29,261 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo current action"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or document"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
+      "mods": [],
+      "code": "F5",
+      "action": "继续/启动调试",
+      "note": "官方示例映射：require('dap').continue()，继续执行或启动新调试会话",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "继续"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Continue",
+          "short": "Continue",
+          "note": "dap.continue(): continue or start a debug session"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "code": "F10",
+      "action": "单步跳过",
+      "note": "官方示例映射：require('dap').step_over()",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "单步跳过"
+        },
+        "en": {
+          "action": "Step Over",
+          "short": "Step Over",
+          "note": "dap.step_over()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "单步进入",
+      "note": "官方示例映射：require('dap').step_into()",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "单步进入"
+        },
+        "en": {
+          "action": "Step Into",
+          "short": "Step Into",
+          "note": "dap.step_into()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "单步跳出",
+      "note": "官方示例映射：require('dap').step_out()",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "单步跳出"
+        },
+        "en": {
+          "action": "Step Out",
+          "short": "Step Out",
+          "note": "dap.step_out()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "切换断点 (Leader b)",
+      "note": "普通模式依次按 Leader b（默认 Space b），调用 dap.toggle_breakpoint()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint (Leader b)",
+          "short": "Breakpoint",
+          "note": "Normal: Leader b -> dap.toggle_breakpoint()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "设置断点 (Leader B)",
+      "note": "普通模式依次按 Leader B（默认 Space Shift+B），调用 dap.set_breakpoint()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设置断点"
+        },
+        "en": {
+          "action": "Set Breakpoint (Leader B)",
+          "short": "Set Break",
+          "note": "Normal: Leader B -> dap.set_breakpoint()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "设置日志断点 (Leader lp)",
+      "note": "普通模式依次按 Leader l p，调用 dap.set_breakpoint 并提示输入日志点消息",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "日志断点"
+        },
+        "en": {
+          "action": "Set Log Point (Leader lp)",
+          "short": "Log Point",
+          "note": "Normal: Leader l p -> dap.set_breakpoint with log message"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "打开 REPL (Leader dr)",
+      "note": "普通模式依次按 Leader d r，调用 dap.repl.open() 打开调试控制台",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "打开 REPL"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Open REPL (Leader dr)",
+          "short": "Open REPL",
+          "note": "Normal: Leader d r -> dap.repl.open()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "重跑上次配置 (Leader dl)",
+      "note": "普通模式依次按 Leader d l，调用 dap.run_last() 重跑上次调试配置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重跑调试"
+        },
+        "en": {
+          "action": "Run Last (Leader dl)",
+          "short": "Run Last",
+          "note": "Normal: Leader d l -> dap.run_last()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "悬停求值 (Leader dh)",
+      "note": "普通/可视模式依次按 Leader d h，调用 dap.ui.widgets.hover()",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "悬停求值"
+        },
+        "en": {
+          "action": "Hover (Leader dh)",
+          "short": "Hover",
+          "note": "Normal/Visual: Leader d h -> dap.ui.widgets.hover()"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "栈帧窗口 (Leader df)",
+      "note": "普通模式依次按 Leader d f，以居中浮窗显示 widgets.frames",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "栈帧窗口"
+        },
+        "en": {
+          "action": "Frames (Leader df)",
+          "short": "Frames",
+          "note": "Normal: Leader d f -> centered_float(widgets.frames)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "作用域窗口 (Leader ds)",
+      "note": "普通模式依次按 Leader d s，以居中浮窗显示 widgets.scopes",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "作用域"
+        },
+        "en": {
+          "action": "Scopes (Leader ds)",
+          "short": "Scopes",
+          "note": "Normal: Leader d s -> centered_float(widgets.scopes)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "展开/折叠条目",
+      "note": "控件窗口内建映射：<CR> 展开或折叠条目",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "展开折叠"
+        },
+        "en": {
+          "action": "Expand/Collapse",
+          "short": "Expand",
+          "note": "Widget mapping: <CR> expands or collapses an entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "显示可用操作",
+      "note": "控件窗口内建映射：按 a 显示可用操作菜单",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "操作菜单"
+        },
+        "en": {
+          "action": "Show Actions",
+          "short": "Actions",
+          "note": "Widget mapping: a shows a menu with available actions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "REPL 补全 (Ctrl-X Ctrl-O)",
+      "note": "REPL 默认启用 omnifunc，依次按 Ctrl-X Ctrl-O 触发补全",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "REPL 补全"
+        },
+        "en": {
+          "action": "REPL Completion",
+          "short": "Completion",
+          "note": "REPL: Ctrl-X Ctrl-O triggers omnifunc completion"
         }
       }
     }
@@ -131,11 +316,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Neovim DAP 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Neovim DAP docs.",
+    "sourceNote": "核验来源：https://raw.githubusercontent.com/mfussenegger/nvim-dap/master/doc/dap.txt （*dap-mappings*、*dap-widgets*、*dap-completion*）。官方明确 nvim-dap 不设默认映射，故剔除 Ctrl+Z/S/F、Esc 模板项；收录官方示例、控件与 REPL 内建键位共 15 条，多键序列按末键记录并注明全称。",
+    "sourceNoteEn": "Verified: https://raw.githubusercontent.com/mfussenegger/nvim-dap/master/doc/dap.txt (*dap-mappings*, *dap-widgets*, *dap-completion*). No default maps exist; 4 template keys removed, 15 official documented example/widget/REPL keys recorded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -29,76 +29,354 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "action": "搜索任意关键词",
+      "note": "交互式提示符：搜索含任意关键词的记录（s keyword）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "任意搜索"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Search ANY keyword",
+          "short": "Any search",
+          "note": "Prompt key s: search records with ANY keyword"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "KeyS",
+      "action": "搜索全部关键词",
+      "note": "交互式提示符：搜索含全部关键词的记录（S keyword）",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "全部搜索"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Search ALL keywords",
+          "short": "All search",
+          "note": "Prompt key S: search records with ALL keywords"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyD",
+      "action": "深度搜索",
+      "note": "交互式提示符：切换子串匹配（d）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "深度搜索"
+        },
+        "en": {
+          "action": "Toggle deep search",
+          "short": "Deep search",
+          "note": "Prompt key d: toggle substring match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "标记搜索",
+      "note": "交互式提示符：按前缀标记分字段搜索（m）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标记搜索"
+        },
+        "en": {
+          "action": "Search with markers",
+          "short": "Marker search",
+          "note": "Prompt key m: split keywords by field prefix markers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "排序方式",
+      "note": "交互式提示符：更改排序字段，默认 +index（v fields）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Change sorting order",
+          "short": "Sort order",
+          "note": "Prompt key v: change sorting order (default +index)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "正则搜索",
+      "note": "交互式提示符：执行正则表达式搜索（r expression）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "正则搜索"
+        },
+        "en": {
+          "action": "Run regex search",
+          "short": "Regex search",
+          "note": "Prompt key r: run a regular expression search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "标签搜索",
+      "note": "交互式提示符：按标签搜索，无参数则列出全部标签（t）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签搜索"
+        },
+        "en": {
+          "action": "Search by tag",
+          "short": "Tag search",
+          "note": "Prompt key t: search by tag, or list all tags"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一页",
+      "note": "交互式提示符：显示下一页搜索结果（n）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next page",
+          "short": "Next page",
+          "note": "Prompt key n: display next page of results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "上一页",
+      "note": "交互式提示符：显示上一页搜索结果（N）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous page",
+          "short": "Prev page",
+          "note": "Prompt key N: display previous page of results"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "按索引浏览",
+      "note": "交互式提示符：按索引或范围浏览书签（o id|range）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "浏览索引"
+        },
+        "en": {
+          "action": "Browse by index",
+          "short": "Browse index",
+          "note": "Prompt key o: browse bookmarks by indices/ranges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "按索引打印",
+      "note": "交互式提示符：按索引或范围打印书签（p id|range）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打印索引"
+        },
+        "en": {
+          "action": "Print by index",
+          "short": "Print index",
+          "note": "Prompt key p: print bookmarks by indices/ranges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "标签管理",
+      "note": "交互式提示符：追加、设置或移除书签标签（g）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "管理标签"
+        },
+        "en": {
+          "action": "Manage tags",
+          "short": "Manage tags",
+          "note": "Prompt key g: append, set or remove tags"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "编辑书签",
+      "note": "交互式提示符：编辑并添加或更新书签（w）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编辑书签"
+        },
+        "en": {
+          "action": "Edit bookmark",
+          "short": "Edit",
+          "note": "Prompt key w: edit/add or update a bookmark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制网址",
+      "note": "交互式提示符：复制结果索引处的 URL 到剪贴板（c id）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制URL"
+        },
+        "en": {
+          "action": "Copy URL",
+          "short": "Copy URL",
+          "note": "Prompt key c: copy URL at result index to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "打开全部结果",
+      "note": "交互式提示符：在浏览器中打开全部搜索结果（a）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开全部"
+        },
+        "en": {
+          "action": "Open all results",
+          "short": "Open all",
+          "note": "Prompt key a: open all search results in browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "GUI浏览器打开",
+      "note": "交互式提示符：在 GUI 浏览器中打开结果或切换模式（O）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "GUI打开"
+        },
+        "en": {
+          "action": "Open in GUI browser",
+          "short": "GUI open",
+          "note": "Prompt key O: open results in GUI browser or toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "随机结果",
+      "note": "交互式提示符：打印 N 条随机搜索结果（R [N]）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "随机结果"
+        },
+        "en": {
+          "action": "Print random results",
+          "short": "Random",
+          "note": "Prompt key R: print N random search results"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "交互式提示符：退出 buku（q）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Quit buku",
+          "short": "Quit",
+          "note": "Prompt key q: exit buku"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "帮助",
+      "note": "交互式提示符：显示键位帮助（?）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Show prompt help",
+          "short": "Help",
+          "note": "Prompt key ?: show help on prompt keys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "退出",
+      "note": "交互式提示符：Ctrl+D 退出 buku（^D）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit buku",
+          "short": "Exit",
+          "note": "Prompt key ^D (Ctrl-D): exit buku"
         }
       }
     }
@@ -129,18 +407,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 buku 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from buku open-source docs.",
+    "sourceNote": "核验官方源码与手册 https://github.com/jarun/buku/blob/master/buku.py 及 buku.1：buku 为 CLI 书签管理器，无 Ctrl+S/F/Z、Esc 等 GUI 快捷键，已剔除 4 条模板项；依官方 PROMPT KEYS 补全 20 条默认键位。",
+    "sourceNoteEn": "Verified via official source https://github.com/jarun/buku/blob/master/buku.py and buku.1: CLI bookmark manager with no Ctrl+S/F/Z or Esc GUI shortcuts. Removed 4 template items; added 20 official PROMPT KEYS.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

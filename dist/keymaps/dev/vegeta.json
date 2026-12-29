@@ -27,73 +27,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "中断攻击 (SIGINT)",
+      "note": "attack 运行时按 Ctrl+C 发送 SIGINT 优雅停止攻击，再次收到信号立即退出",
       "category": "终端",
       "i18n": {
         "zh": {
           "short": "中断"
         },
         "en": {
-          "action": "Interrupt",
+          "action": "Interrupt Attack (SIGINT)",
           "short": "Stop",
-          "note": "Stop current task"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "note": "Gracefully stop attack on SIGINT; second signal exits immediately"
         }
       }
     }
@@ -124,17 +69,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 vegeta 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from vegeta open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/tsenart/vegeta/blob/master/attack.go 与 README：vegeta 为非交互 CLI 压测工具，无 TUI/默认快捷键；仅 SIGINT(Ctrl+C) 优雅停止攻击，再次信号立即退出。原 Ctrl+F、Ctrl+L、Esc 模板条目已剔除。",
+    "sourceNoteEn": "Verified via https://github.com/tsenart/vegeta/blob/master/attack.go: non-interactive CLI load tester with no TUI or default hotkeys; only SIGINT (Ctrl+C) stops an attack gracefully, second signal exits. Template Ctrl+F/Ctrl+L/Esc removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

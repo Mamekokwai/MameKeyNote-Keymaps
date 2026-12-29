@@ -29,74 +29,165 @@
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "后退30秒",
+      "note": "交互播放：将可定位音频向后跳转 30 秒",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "后退"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Seek Back",
+          "short": "Back",
+          "note": "Seek back 30 seconds"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "code": "Period",
+      "action": "前进30秒",
+      "note": "交互播放：将可定位音频向前跳转 30 秒",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Seek Forward",
+          "short": "Forward",
+          "note": "Seek forward 30 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一文件",
+      "note": "交互播放：跳过当前文件，进入下一个文件",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一首"
+        },
+        "en": {
+          "action": "Next Track",
+          "short": "Next",
+          "note": "Skip to next input file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "降低音量",
+      "note": "交互播放：降低 softvol 或硬件混音音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "降音量"
+        },
+        "en": {
+          "action": "Volume Down",
+          "short": "Vol Down",
+          "note": "Lower volume by 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "升高音量",
+      "note": "交互播放：提高 softvol 或硬件混音音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "升音量"
+        },
+        "en": {
+          "action": "Volume Up",
+          "short": "Vol Up",
+          "note": "Raise volume by 7"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "交互播放：立即中止处理并退出",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "退出"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Abort and quit"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
-      "category": "视图",
+      "action": "退出",
+      "note": "交互播放：立即中止处理并退出（等同 q）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Abort and quit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重启效果链",
+      "note": "交互播放：重新开始当前效果链（等同 :）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重启链"
+        },
+        "en": {
+          "action": "Restart Chain",
+          "short": "Restart",
+          "note": "Restart current effects chain"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "中断/跳过",
+      "note": "播放多文件时按一次跳过当前文件，连按两次退出；录音时中止",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "Interrupt",
+          "short": "Interrupt",
+          "note": "Skip file once, quit twice"
         }
       }
     }
@@ -127,18 +218,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 sox-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from sox-cli open-source docs.",
+    "sourceNote": "核验 sox_ng 官方手册与源码（https://codeberg.org/sox_ng/sox_ng）及 chirlu/sox 的 sox.1（https://github.com/chirlu/sox）：SoX CLI 仅 --interactive 模式有 v/V、</>、n、q/Esc、R、Ctrl-C 共 9 个默认交互键；原 4 条模板条目不适用已剔除。",
+    "sourceNoteEn": "Verified via sox_ng manual/src (https://codeberg.org/sox_ng/sox_ng) and chirlu/sox sox.1 (https://github.com/chirlu/sox): SoX CLI has only 9 default interactive keys; 4 template entries removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

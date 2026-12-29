@@ -29,19 +29,40 @@
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建工程",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "新建"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "New",
+          "short": "New",
+          "note": "New session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open session"
         }
       }
     },
@@ -51,7 +72,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存音频工程",
+      "note": "保存当前工程",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -66,37 +87,343 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
-      "category": "编辑",
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存工程为",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "另存"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save session as"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Carla-Rack",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Carla-Rack"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "F5",
+      "action": "启动引擎",
+      "note": "启动音频引擎",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "启动"
+        },
+        "en": {
+          "action": "Start Engine",
+          "short": "Start",
+          "note": "Start audio engine"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "停止引擎",
+      "note": "停止音频引擎",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop Engine",
+          "short": "Stop",
+          "note": "Stop audio engine"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "播放",
+      "note": "传输播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Transport Play",
+          "short": "Play",
+          "note": "Transport play"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "传输停止",
+      "note": "传输停止",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停传"
+        },
+        "en": {
+          "action": "Transport Stop",
+          "short": "Stop",
+          "note": "Transport stop"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "后退",
+      "note": "传输后退",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Backwards",
+          "short": "Backwards",
+          "note": "Transport backwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "前进",
+      "note": "传输前进",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forwards",
+          "short": "Forwards",
+          "note": "Transport forwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "添加插件",
+      "note": "打开添加插件对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加插件"
+        },
+        "en": {
+          "action": "Add Plugin",
+          "short": "Add Plugin",
+          "note": "Add a plugin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "整理画布",
+      "note": "自动整理画布",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "整理"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Arrange",
+          "short": "Arrange",
+          "note": "Arrange canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新画布",
+      "note": "刷新画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "自适应",
+      "note": "画布自动适应窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "自适应"
+        },
+        "en": {
+          "action": "Auto-Fit",
+          "short": "Auto-Fit",
+          "note": "Fit canvas to view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "画布放大",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "画布缩小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "原始大小",
+      "note": "画布缩放至 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原尺寸"
+        },
+        "en": {
+          "action": "Zoom 100%",
+          "short": "Zoom 100%",
+          "note": "Reset canvas zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "显示侧栏",
+      "note": "切换侧边栏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧栏"
+        },
+        "en": {
+          "action": "Show Side Panel",
+          "short": "Side Panel",
+          "note": "Toggle side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制画布图像",
+      "note": "复制画布图像到剪贴板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制图"
+        },
+        "en": {
+          "action": "Copy as Image",
+          "short": "Copy Image",
+          "note": "Copy canvas image to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清空日志",
+      "note": "清空日志窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清日志"
+        },
+        "en": {
+          "action": "Clear Logs",
+          "short": "Clear Logs",
+          "note": "Clear logs"
         }
       }
     }
@@ -128,17 +455,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 carla-rack 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from carla-rack open-source docs.",
+    "sourceNote": "核对官方源码 https://github.com/falkTX/Carla/blob/main/resources/ui/carla_host.ui 的默认快捷键；剔除 Space/Ctrl+Z/Esc 模板条目，按官方 action 表补全 21 条。",
+    "sourceNoteEn": "Verified against https://github.com/falkTX/Carla/blob/main/resources/ui/carla_host.ui; removed template entries and listed 21 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

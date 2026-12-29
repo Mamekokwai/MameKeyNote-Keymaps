@@ -29,19 +29,40 @@
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "添加文件夹",
+      "note": "将文件夹中的音频添加到 Picard",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "加目录"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Add folder",
+          "short": "Add folder",
+          "note": "Add folder to Picard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "添加文件",
+      "note": "将音频文件添加到 Picard",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加文件"
+        },
+        "en": {
+          "action": "Add files",
+          "short": "Add files",
+          "note": "Add files to Picard"
         }
       }
     },
@@ -50,17 +71,386 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "action": "保存选中文件",
+      "note": "保存选中的文件标签",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
+          "action": "Save selected files",
+          "short": "Save files",
+          "note": "Save selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 Picard",
+      "note": "关闭 Picard 主程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Picard",
+          "short": "Quit",
+          "note": "Quit Picard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新",
+      "note": "刷新当前视图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "查找 CD",
+      "note": "读取并查找音频 CD",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查CD"
+        },
+        "en": {
+          "action": "Lookup CD",
+          "short": "CD lookup",
+          "note": "Lookup CD in MusicBrainz"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "查找",
+      "note": "对选中项执行 MusicBrainz 查找",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Lookup",
+          "short": "Lookup",
+          "note": "Lookup selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "扫描",
+      "note": "扫描选中文件生成声纹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "扫描"
+        },
+        "en": {
+          "action": "Scan",
+          "short": "Scan",
+          "note": "Scan selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "聚类",
+      "note": "将选中文件按相似度聚类",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "聚类"
+        },
+        "en": {
+          "action": "Cluster",
+          "short": "Cluster",
+          "note": "Cluster selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "浏览器查找",
+      "note": "在浏览器中查找选中项",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "网页查"
+        },
+        "en": {
+          "action": "Lookup in browser",
+          "short": "Web lookup",
+          "note": "Lookup in browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "查找相似专辑或曲目",
+      "note": "搜索与选中项相似的专辑或曲目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "相似"
+        },
+        "en": {
+          "action": "Search for similar albums / tracks",
+          "short": "Similar",
+          "note": "Search similar albums or tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "显示其他专辑版本",
+      "note": "显示选中专辑的其他发行版本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "其他版"
+        },
+        "en": {
+          "action": "Show other album versions",
+          "short": "Other versions",
+          "note": "Show other album versions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "生成 AcoustID 指纹",
+      "note": "为选中文件生成 AcoustID 指纹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "声纹"
+        },
+        "en": {
+          "action": "Generate AcoustID fingerprints",
+          "short": "AcoustID",
+          "note": "Generate AcoustID fingerprints"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "从文件名获取标签",
+      "note": "依据文件名解析并填写标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "名转标签"
+        },
+        "en": {
+          "action": "Tags from file names",
+          "short": "Name tags",
+          "note": "Parse tags from file names"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中文件",
+      "note": "剪切选中的文件项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut selected files",
+          "short": "Cut files",
+          "note": "Cut selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴选中文件",
+      "note": "粘贴已剪切的文件项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste selected files",
+          "short": "Paste files",
+          "note": "Paste selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "显示选中项信息",
+      "note": "查看选中项的信息",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "项信息"
+        },
+        "en": {
+          "action": "Show info for selected item",
+          "short": "Item info",
+          "note": "Show info for selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加新标签",
+      "note": "元数据视图中新增标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加标签"
+        },
+        "en": {
+          "action": "Add new tag",
+          "short": "Add tag",
+          "note": "Add new tag in metadata view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "编辑选中标签",
+      "note": "元数据视图中编辑选中标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "改标签"
+        },
+        "en": {
+          "action": "Edit selected tag",
+          "short": "Edit tag",
+          "note": "Edit selected tag in metadata view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "移除选中标签",
+      "note": "元数据视图中删除选中标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删标签"
+        },
+        "en": {
+          "action": "Remove selected tag",
+          "short": "Remove tag",
+          "note": "Remove selected tag in metadata view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中标签值",
+      "note": "元数据视图中复制选中标签的值",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制值"
+        },
+        "en": {
+          "action": "Copy selected tag value",
+          "short": "Copy value",
+          "note": "Copy selected tag value"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "显示更多详情",
+      "note": "元数据视图中显示更多细节",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Show more details",
+          "short": "More details",
+          "note": "Show more details in metadata view"
         }
       }
     },
@@ -70,7 +460,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "文本编辑区标准撤销（脚本与标签输入）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +469,348 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo in text editors"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "播放选中文件",
+      "note": "播放选中的音频文件",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play selected files",
+          "short": "Play files",
+          "note": "Play selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "暂停切换",
+      "note": "暂停或继续播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Toggle pause",
+          "short": "Pause",
+          "note": "Toggle pause"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "增大音量",
+      "note": "提高播放器音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Increase volume",
+          "short": "Volume up",
+          "note": "Increase volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "减小音量",
+      "note": "降低播放器音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Decrease volume",
+          "short": "Volume down",
+          "note": "Decrease volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换文件浏览器",
+      "note": "显示或隐藏文件浏览器面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "Toggle file browser",
+          "short": "File browser",
+          "note": "Toggle file browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换元数据视图",
+      "note": "显示或隐藏元数据视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "元数据"
+        },
+        "en": {
+          "action": "Toggle metadata view",
+          "short": "Metadata view",
+          "note": "Toggle metadata view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "切换筛选视图",
+      "note": "显示或隐藏筛选视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Toggle filter view",
+          "short": "Filter view",
+          "note": "Toggle filter view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "打开文件命名脚本编辑器",
+      "note": "打开脚本编辑窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命名脚本"
+        },
+        "en": {
+          "action": "Open file naming script editor",
+          "short": "Naming script",
+          "note": "Open file naming script editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "聚焦搜索框",
+      "note": "将焦点移至搜索输入框",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Focus search",
+          "short": "Focus search",
+          "note": "Focus search box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "从当前列表移除选中项",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Remove selected item",
+          "short": "Remove item",
+          "note": "Remove selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开帮助文档",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查看活动历史",
+      "note": "打开活动历史记录窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "历史"
+        },
+        "en": {
+          "action": "View activity history",
+          "short": "History",
+          "note": "View activity history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查看错误与调试日志",
+      "note": "打开错误与调试日志窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "日志"
+        },
+        "en": {
+          "action": "View error/debug log",
+          "short": "Debug log",
+          "note": "View error/debug log"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "显示自动补全",
+      "note": "脚本编辑器中弹出自动补全",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Show auto completion",
+          "short": "Complete",
+          "note": "Show auto completion"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "采用选中补全",
+      "note": "脚本编辑器中应用选中的补全项",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "用补全"
+        },
+        "en": {
+          "action": "Use selected completion",
+          "short": "Use completion",
+          "note": "Use selected completion"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "action": "隐藏补全",
+      "note": "脚本编辑器中关闭补全列表",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "关补全"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Hide completions",
+          "short": "Hide list",
+          "note": "Hide completions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "编辑脚本元数据",
+      "note": "文件命名脚本编辑器中编辑脚本元数据",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本信息"
+        },
+        "en": {
+          "action": "Edit script metadata",
+          "short": "Script info",
+          "note": "Edit script metadata"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "自动换行开关",
+      "note": "文件命名脚本编辑器中切换自动换行",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Word wrap on/off",
+          "short": "Word wrap",
+          "note": "Toggle word wrap"
         }
       }
     }
@@ -134,11 +848,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 picard 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from picard open-source docs.",
+    "sourceNote": "依据 MusicBrainz Picard 官方文档附录 C（https://picard-docs.musicbrainz.org/appendices/keyboard_shortcuts.html）逐条核对：Space 播放、Esc 关闭浮层及 Ctrl+Z 撤销混音均无官方依据，已剔除或更正；其余为官方默认键位。",
+    "sourceNoteEn": "Verified against MusicBrainz Picard official docs Appendix C (https://picard-docs.musicbrainz.org/appendices/keyboard_shortcuts.html). Template entries for Space play and Esc overlay were removed/corrected; remaining bindings are official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

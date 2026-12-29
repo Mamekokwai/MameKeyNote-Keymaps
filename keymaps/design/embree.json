@@ -32,18 +32,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
+      "code": "ArrowUp",
+      "action": "调试参数增",
+      "note": "增大 debug_int0 参数（Ctrl+↑）",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "参数增"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "Debug Up",
+          "short": "Debug Up",
+          "note": "Increase debug_int0"
         }
       }
     },
@@ -51,18 +51,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或图像",
-      "category": "文件",
+      "code": "ArrowDown",
+      "action": "调试参数减",
+      "note": "减小 debug_int0 参数（Ctrl+↓）",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "参数减"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or image"
+          "action": "Debug Down",
+          "short": "Debug Down",
+          "note": "Decrease debug_int0"
         }
       }
     },
@@ -70,35 +70,496 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
+      "code": "ArrowLeft",
+      "action": "调试参数左",
+      "note": "减小 debug_int1 参数（Ctrl+←）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "参数左"
+        },
+        "en": {
+          "action": "Debug Left",
+          "short": "Debug Left",
+          "note": "Decrease debug_int1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "调试参数右",
+      "note": "增大 debug_int1 参数（Ctrl+→）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "参数右"
+        },
+        "en": {
+          "action": "Debug Right",
+          "short": "Debug Right",
+          "note": "Increase debug_int1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左转相机",
+      "note": "向左旋转相机视角",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "左转"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Rotate Left",
+          "short": "Rotate Left",
+          "note": "Rotate camera left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右转相机",
+      "note": "向右旋转相机视角",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右转"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rotate Right",
+          "note": "Rotate camera right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "相机前移",
+      "note": "沿 Z 轴前移相机（camera.move +speed）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前移"
+        },
+        "en": {
+          "action": "Camera Forward",
+          "short": "Forward",
+          "note": "Move camera forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "相机后移",
+      "note": "沿 Z 轴后移相机（camera.move -speed）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后移"
+        },
+        "en": {
+          "action": "Camera Backward",
+          "short": "Backward",
+          "note": "Move camera backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "加速移动",
+      "note": "提高相机移动速度（speed *= 1.2）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Speed Up",
+          "short": "Speed Up",
+          "note": "Increase move speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "减速移动",
+      "note": "降低相机移动速度（speed /= 1.2）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Slow Down",
+          "short": "Slow Down",
+          "note": "Decrease move speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "前进",
+      "note": "相机前进（moveDelta.z +1）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Move Forward",
+          "short": "Forward",
+          "note": "Move camera forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "后退",
+      "note": "相机后退（moveDelta.z -1）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Move Backward",
+          "short": "Backward",
+          "note": "Move camera backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "左移",
+      "note": "相机左移（moveDelta.x -1）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Strafe Left",
+          "short": "Strafe Left",
+          "note": "Strafe camera left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "右移",
+      "note": "相机右移（moveDelta.x +1）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Strafe Right",
+          "short": "Strafe Right",
+          "note": "Strafe camera right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "调试值增",
+      "note": "增大调试参数 g_debug",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "调试增"
+        },
+        "en": {
+          "action": "Debug Increase",
+          "short": "Debug +",
+          "note": "Increase g_debug"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "调试值减",
+      "note": "减小调试参数 g_debug",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "调试减"
+        },
+        "en": {
+          "action": "Debug Decrease",
+          "short": "Debug -",
+          "note": "Decrease g_debug"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "全屏切换",
+      "note": "切换全屏与窗口显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "打印相机",
+      "note": "在标准输出打印相机参数",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打印相机"
+        },
+        "en": {
+          "action": "Print Camera",
+          "short": "Print Cam",
+          "note": "Print camera to stdout"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "默认着色",
+      "note": "切换默认渲染着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "默认"
+        },
+        "en": {
+          "action": "Default Shader",
+          "short": "Default",
+          "note": "Use default shader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "眼神光着色",
+      "note": "切换 eyelight 着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "眼神光"
+        },
+        "en": {
+          "action": "Eyelight Shader",
+          "short": "Eyelight",
+          "note": "Use eyelight shader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "遮挡着色",
+      "note": "切换 occlusion 着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "遮挡"
+        },
+        "en": {
+          "action": "Occlusion Shader",
+          "short": "Occlusion",
+          "note": "Use occlusion shader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "UV 着色",
+      "note": "切换 UV 调试着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "UV"
+        },
+        "en": {
+          "action": "UV Shader",
+          "short": "UV",
+          "note": "Use UV debug shader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "法线着色",
+      "note": "切换法线 Ng 可视化着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "法线"
+        },
+        "en": {
+          "action": "Normal Shader",
+          "short": "Normal",
+          "note": "Visualize shading normal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "几何 ID",
+      "note": "切换几何 ID 可视化着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "几何 ID"
+        },
+        "en": {
+          "action": "Geometry ID",
+          "short": "Geom ID",
+          "note": "Visualize geometry ID"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "图元 ID",
+      "note": "切换几何与图元 ID 可视化着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图元 ID"
+        },
+        "en": {
+          "action": "Primitive ID",
+          "short": "Prim ID",
+          "note": "Visualize geometry and primitive ID"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "纹理坐标",
+      "note": "切换 texcoords 与 texcoords-grid 着色器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "纹理坐标"
+        },
+        "en": {
+          "action": "Texcoords",
+          "short": "Texcoords",
+          "note": "Toggle texcoords shader"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "周期着色加倍",
+      "note": "切换 cycles 着色器（scale *= 2）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "周期加倍"
+        },
+        "en": {
+          "action": "Cycles 2x",
+          "short": "Cycles 2x",
+          "note": "Cycles shader, double scale"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "周期着色减半",
+      "note": "切换 cycles 着色器（scale *= 0.5）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "周期减半"
+        },
+        "en": {
+          "action": "Cycles 0.5x",
+          "short": "Cycles 0.5x",
+          "note": "Cycles shader, half scale"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "保存截图",
+      "note": "保存当前画面为 screenshot.tga",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "截图"
+        },
+        "en": {
+          "action": "Screenshot",
+          "short": "Screenshot",
+          "note": "Save screenshot.tga"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
-      "category": "视图",
+      "action": "退出",
+      "note": "关闭教程查看器窗口",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Close tutorial window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "关闭教程查看器窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Close tutorial window"
         }
       }
     }
@@ -129,18 +590,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 embree 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from embree open-source docs.",
+    "sourceNote": "Embree 为光线追踪库，无独立 GUI；核对官方教程 viewer 源码 tutorials/common/tutorial/tutorial.cpp 与 tutorials/viewer/viewer.cpp（https://github.com/RenderKit/embree/tree/master/tutorials）默认键位，剔除 Ctrl+Z/S/F 模板条目。",
+    "sourceNoteEn": "Embree is a ray tracing library with no standalone GUI; verified defaults in official tutorial viewer sources: https://github.com/RenderKit/embree/tree/master/tutorials (tutorial.cpp, viewer.cpp); removed Ctrl+Z/S/F template keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

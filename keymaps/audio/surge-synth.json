@@ -30,18 +30,69 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "code": "KeyX",
+      "action": "八度降",
+      "note": "虚拟键盘八度降低",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "八度降"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "Virtual Keyboard Octave Down",
+          "short": "Oct Down",
+          "note": "Lower virtual keyboard octave"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "八度升",
+      "note": "虚拟键盘八度升高",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "八度升"
+        },
+        "en": {
+          "action": "Virtual Keyboard Octave Up",
+          "short": "Oct Up",
+          "note": "Raise virtual keyboard octave"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "力度降",
+      "note": "虚拟键盘力度降低 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "力度降"
+        },
+        "en": {
+          "action": "Virtual Keyboard Velocity Down 10%",
+          "short": "Vel -10%",
+          "note": "Lower virtual keyboard velocity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "力度升",
+      "note": "虚拟键盘力度升高 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "力度升"
+        },
+        "en": {
+          "action": "Virtual Keyboard Velocity Up 10%",
+          "short": "Vel +10%",
+          "note": "Raise virtual keyboard velocity"
         }
       }
     },
@@ -51,16 +102,130 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存音频工程",
+      "note": "打开保存补丁对话框",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Patch",
           "short": "Save",
-          "note": "Save session"
+          "note": "Open Save Patch dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "补丁搜索即时输入",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Patch",
+          "short": "Find",
+          "note": "Start patch search typeahead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "收藏",
+      "note": "标记当前补丁为收藏",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "收藏"
+        },
+        "en": {
+          "action": "Mark Patch as Favorite",
+          "short": "Favorite",
+          "note": "Toggle patch favorite"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一音色",
+      "note": "加载上一个补丁",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上一音色"
+        },
+        "en": {
+          "action": "Previous Patch",
+          "short": "Prev Patch",
+          "note": "Load previous patch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "下一音色",
+      "note": "加载下一个补丁",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下一音色"
+        },
+        "en": {
+          "action": "Next Patch",
+          "short": "Next Patch",
+          "note": "Load next patch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一分类",
+      "note": "切换到上一个补丁分类",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "上一分类"
+        },
+        "en": {
+          "action": "Previous Category",
+          "short": "Prev Cat",
+          "note": "Previous patch category"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "下一分类",
+      "note": "切换到下一个补丁分类",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下一分类"
+        },
+        "en": {
+          "action": "Next Category",
+          "short": "Next Cat",
+          "note": "Next patch category"
         }
       }
     },
@@ -70,7 +235,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,7 +244,457 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "振荡器1",
+      "note": "选择振荡器 1",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "振荡1"
+        },
+        "en": {
+          "action": "Select Oscillator 1",
+          "short": "Osc 1",
+          "note": "Select oscillator 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "振荡器2",
+      "note": "选择振荡器 2",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "振荡2"
+        },
+        "en": {
+          "action": "Select Oscillator 2",
+          "short": "Osc 2",
+          "note": "Select oscillator 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "振荡器3",
+      "note": "选择振荡器 3",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "振荡3"
+        },
+        "en": {
+          "action": "Select Oscillator 3",
+          "short": "Osc 3",
+          "note": "Select oscillator 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "切换场景",
+      "note": "在场景 A/B 间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "场景"
+        },
+        "en": {
+          "action": "Toggle Scene A/B",
+          "short": "Scene",
+          "note": "Switch focused scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "调制待命",
+      "note": "切换调制器待命状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待命"
+        },
+        "en": {
+          "action": "Toggle Modulator Armed State",
+          "short": "Arm Mod",
+          "note": "Toggle modulator arm"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "MIDI学习",
+      "note": "切换当前控件的 MIDI 学习",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "MIDI学"
+        },
+        "en": {
+          "action": "Toggle MIDI Learn",
+          "short": "MIDI Learn",
+          "note": "Toggle MIDI learn for control"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "快捷键编辑",
+      "note": "打开键盘快捷键编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "键位表"
+        },
+        "en": {
+          "action": "Keyboard Shortcut Editor",
+          "short": "Keybinds",
+          "note": "Open keyboard shortcut editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "LFO编辑器",
+      "note": "切换 LFO 编辑器浮层（MSEG 或 Formula）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "LFO编辑"
+        },
+        "en": {
+          "action": "LFO Editor (MSEG or Formula)",
+          "short": "LFO Edit",
+          "note": "Toggle LFO editor overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "波表脚本",
+      "note": "切换波表脚本编辑器浮层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "波表脚本"
+        },
+        "en": {
+          "action": "Wavetable Script Editor",
+          "short": "WTS Edit",
+          "note": "Toggle wavetable script editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "调制列表",
+      "note": "切换调制列表浮层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "调制表"
+        },
+        "en": {
+          "action": "Modulation List",
+          "short": "Mod List",
+          "note": "Toggle modulation list overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "调音编辑器",
+      "note": "切换调音编辑器浮层",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "调音器"
+        },
+        "en": {
+          "action": "Tuning Editor",
+          "short": "Tuning",
+          "note": "Toggle tuning editor overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "调试台",
+      "note": "切换调试控制台（Windows）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调试台"
+        },
+        "en": {
+          "action": "Debug Console",
+          "short": "Debug",
+          "note": "Toggle debug console (Windows)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "示波器",
+      "note": "切换示波器/频谱窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "示波器"
+        },
+        "en": {
+          "action": "Oscilloscope",
+          "short": "Scope",
+          "note": "Toggle oscilloscope window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "虚拟键盘",
+      "note": "显示或隐藏虚拟键盘",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "虚拟键"
+        },
+        "en": {
+          "action": "Virtual Keyboard",
+          "short": "VKB",
+          "note": "Toggle virtual keyboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "默认缩放",
+      "note": "重置界面缩放至默认值",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "默认缩放"
+        },
+        "en": {
+          "action": "Zoom to Default",
+          "short": "Zoom Def",
+          "note": "Reset UI zoom to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "下一控件组",
+      "note": "将焦点移至下一控件组",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下组"
+        },
+        "en": {
+          "action": "Move Focus to Next Control Group",
+          "short": "Focus Next",
+          "note": "Focus next control group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "上一控件组",
+      "note": "将焦点移至上一控件组",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上组"
+        },
+        "en": {
+          "action": "Move Focus to Previous Control Group",
+          "short": "Focus Prev",
+          "note": "Focus previous control group"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新皮肤",
+      "note": "重新加载当前皮肤",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷皮肤"
+        },
+        "en": {
+          "action": "Refresh Skin",
+          "short": "Refresh",
+          "note": "Reload current skin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "布局网格",
+      "note": "切换皮肤布局网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Toggle Layout Grid",
+          "short": "Grid",
+          "note": "Toggle skin layout grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开手册",
+      "note": "打开对应参数的手册页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "手册"
+        },
+        "en": {
+          "action": "Open Manual",
+          "short": "Manual",
+          "note": "Open manual for focused control"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "关于",
+      "note": "显示关于 Surge XT 窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关于"
+        },
+        "en": {
+          "action": "About Surge XT",
+          "short": "About",
+          "note": "Show About Surge XT"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "播报状态",
+      "note": "通过无障碍接口播报编辑器状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "播报"
+        },
+        "en": {
+          "action": "Announce Editor State",
+          "short": "Announce",
+          "note": "Announce editor state via accessibility API"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "右键菜单",
+      "note": "打开焦点控件的上下文菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "菜单"
+        },
+        "en": {
+          "action": "Open Context Menu",
+          "short": "Context",
+          "note": "Open focused control context menu"
         }
       }
     },
@@ -87,7 +702,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "关闭当前浮层",
+      "note": "关闭当前浮层或取消 MIDI 学习",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -96,7 +711,7 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Close overlay"
+          "note": "Close overlay or cancel MIDI learn"
         }
       }
     }
@@ -134,11 +749,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 surge-synth 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from surge-synth open-source docs.",
+    "sourceNote": "核验官方源码 github.com/surge-synthesizer/surge 的 setupKeymapManager() 默认键位表及 surge-synth-team.org/surge-xt/manual/accessibility、1.0.0 更新日志。剔除虚构的 Space 播放条目，保留 Ctrl+S/Ctrl+Z/Esc 并补齐官方默认键位（Windows 下 COMMAND 为 Ctrl）。",
+    "sourceNoteEn": "Verified via official defaults in github.com/surge-synthesizer/surge (setupKeymapManager) and surge-synth-team.org/surge-xt/manual/accessibility. Dropped fabricated Space, kept Ctrl+S/Ctrl+Z/Esc, added official defaults (COMMAND=Ctrl on Win).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

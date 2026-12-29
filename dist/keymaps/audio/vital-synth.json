@@ -32,28 +32,9 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存当前预设",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,41 +43,488 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save the current preset"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换播放",
-      "category": "播放",
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "导出预设到新文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "另存"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save preset to a new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开预设文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a preset"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
+      "action": "关闭浏览器",
+      "note": "关闭预设或弹出浏览器浮层",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "关闭"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Close Browser",
+          "short": "Close",
+          "note": "Close browser popup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一项",
+      "note": "浏览器中选中或加载上一预设",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Prev Item",
+          "short": "Prev Item",
+          "note": "Select or load previous preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一项",
+      "note": "浏览器中选中或加载上一预设",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Prev Item",
+          "short": "Prev Item",
+          "note": "Select or load previous preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一项",
+      "note": "浏览器中选中或加载下一预设",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next Item",
+          "note": "Select or load next preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一项",
+      "note": "浏览器中选中或加载下一预设",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next Item",
+          "note": "Select or load next preset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "复位",
+      "note": "将合成器播放时间复位为 0",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "复位"
+        },
+        "en": {
+          "action": "Reset Time",
+          "short": "Reset",
+          "note": "Reset synth time to 0"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "降八度",
+      "note": "电脑键盘演奏音域降一个八度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "降八度"
+        },
+        "en": {
+          "action": "Octave Down",
+          "short": "Oct Down",
+          "note": "Shift keyboard down an octave"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "升八度",
+      "note": "电脑键盘演奏音域升一个八度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "升八度"
+        },
+        "en": {
+          "action": "Octave Up",
+          "short": "Oct Up",
+          "note": "Shift keyboard up an octave"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "演奏 C3",
+      "note": "电脑键盘默认演奏键（MIDI 48）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "C3"
+        },
+        "en": {
+          "action": "Play C3",
+          "short": "C3",
+          "note": "Default chromatic key (MIDI 48)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "演奏 C#3",
+      "note": "电脑键盘默认演奏键（MIDI 49）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "C#3"
+        },
+        "en": {
+          "action": "Play C#3",
+          "short": "C#3",
+          "note": "Default chromatic key (MIDI 49)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "演奏 D3",
+      "note": "电脑键盘默认演奏键（MIDI 50）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "D3"
+        },
+        "en": {
+          "action": "Play D3",
+          "short": "D3",
+          "note": "Default chromatic key (MIDI 50)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "演奏 D#3",
+      "note": "电脑键盘默认演奏键（MIDI 51）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "D#3"
+        },
+        "en": {
+          "action": "Play D#3",
+          "short": "D#3",
+          "note": "Default chromatic key (MIDI 51)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "演奏 E3",
+      "note": "电脑键盘默认演奏键（MIDI 52）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "E3"
+        },
+        "en": {
+          "action": "Play E3",
+          "short": "E3",
+          "note": "Default chromatic key (MIDI 52)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "演奏 F3",
+      "note": "电脑键盘默认演奏键（MIDI 53）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "F3"
+        },
+        "en": {
+          "action": "Play F3",
+          "short": "F3",
+          "note": "Default chromatic key (MIDI 53)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "演奏 F#3",
+      "note": "电脑键盘默认演奏键（MIDI 54）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "F#3"
+        },
+        "en": {
+          "action": "Play F#3",
+          "short": "F#3",
+          "note": "Default chromatic key (MIDI 54)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "演奏 G3",
+      "note": "电脑键盘默认演奏键（MIDI 55）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "G3"
+        },
+        "en": {
+          "action": "Play G3",
+          "short": "G3",
+          "note": "Default chromatic key (MIDI 55)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "演奏 G#3",
+      "note": "电脑键盘默认演奏键（MIDI 56）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "G#3"
+        },
+        "en": {
+          "action": "Play G#3",
+          "short": "G#3",
+          "note": "Default chromatic key (MIDI 56)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "演奏 A3",
+      "note": "电脑键盘默认演奏键（MIDI 57）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "A3"
+        },
+        "en": {
+          "action": "Play A3",
+          "short": "A3",
+          "note": "Default chromatic key (MIDI 57)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "演奏 A#3",
+      "note": "电脑键盘默认演奏键（MIDI 58）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "A#3"
+        },
+        "en": {
+          "action": "Play A#3",
+          "short": "A#3",
+          "note": "Default chromatic key (MIDI 58)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "演奏 B3",
+      "note": "电脑键盘默认演奏键（MIDI 59）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "B3"
+        },
+        "en": {
+          "action": "Play B3",
+          "short": "B3",
+          "note": "Default chromatic key (MIDI 59)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "演奏 C4",
+      "note": "电脑键盘默认演奏键（MIDI 60）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "C4"
+        },
+        "en": {
+          "action": "Play C4",
+          "short": "C4",
+          "note": "Default chromatic key (MIDI 60)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "演奏 C#4",
+      "note": "电脑键盘默认演奏键（MIDI 61）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "C#4"
+        },
+        "en": {
+          "action": "Play C#4",
+          "short": "C#4",
+          "note": "Default chromatic key (MIDI 61)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "演奏 D4",
+      "note": "电脑键盘默认演奏键（MIDI 62）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "D4"
+        },
+        "en": {
+          "action": "Play D4",
+          "short": "D4",
+          "note": "Default chromatic key (MIDI 62)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "演奏 D#4",
+      "note": "电脑键盘默认演奏键（MIDI 63）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "D#4"
+        },
+        "en": {
+          "action": "Play D#4",
+          "short": "D#4",
+          "note": "Default chromatic key (MIDI 63)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "演奏 E4",
+      "note": "电脑键盘默认演奏键（MIDI 64）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "E4"
+        },
+        "en": {
+          "action": "Play E4",
+          "short": "E4",
+          "note": "Default chromatic key (MIDI 64)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Quote",
+      "action": "演奏 F4",
+      "note": "电脑键盘默认演奏键（MIDI 65）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "F4"
+        },
+        "en": {
+          "action": "Play F4",
+          "short": "F4",
+          "note": "Default chromatic key (MIDI 65)"
         }
       }
     }
@@ -126,17 +554,14 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Vital Synth 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Vital Synth docs.",
+    "sourceNote": "核验 mtytel/vital 官方源码 https://github.com/mtytel/vital：standalone/main.cpp（Ctrl+S 保存、Ctrl+Shift+S 另存、Ctrl+O 打开）、synth_computer_keyboard.cpp 与 synth_constants.h（awsedftgyhujkolp;' 演奏键、Z/X 八度、Space 复位）、preset_browser.cpp 等（Esc 关闭、方向键切换）；剔除无据 Ctrl+Z 撤销。",
+    "sourceNoteEn": "Verified https://github.com/mtytel/vital: standalone/main.cpp (Ctrl+S Save, Ctrl+Shift+S Save As, Ctrl+O Open), synth_computer_keyboard.cpp & synth_constants.h (layout, Z/X octave, Space reset), preset_browser.cpp (Esc, arrows). No Ctrl+Z.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -29,29 +29,44 @@
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建工程文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "新建"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "New",
+          "short": "New",
+          "note": "New file"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存音频工程",
+      "note": "保存当前工程",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -60,17 +75,66 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save file"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存为工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save As"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭",
+      "note": "关闭当前文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Rosegarden",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit application"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +143,619 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除当前所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyX",
+      "action": "剪切范围",
+      "note": "剪切所选时间范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切段"
+        },
+        "en": {
+          "action": "Cut Range",
+          "short": "Cut Range",
+          "note": "Cut range"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyC",
+      "action": "复制范围",
+      "note": "复制所选时间范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制段"
+        },
+        "en": {
+          "action": "Copy Range",
+          "short": "Copy Range",
+          "note": "Copy range"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "粘贴范围",
+      "note": "在时间线上粘贴范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴段"
+        },
+        "en": {
+          "action": "Paste Range",
+          "short": "Paste Range",
+          "note": "Paste range"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选段落",
+      "note": "选中所有段落",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Segments",
+          "short": "Select All",
+          "note": "Select all segments"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "action": "清除选区",
+      "note": "编辑器中清除当前选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清选区"
+        },
+        "en": {
+          "action": "Clear Selection",
+          "short": "Clear Sel",
+          "note": "Clear selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyJ",
+      "action": "合并段落",
+      "note": "合并所选段落",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Join",
+          "short": "Join",
+          "note": "Join segments"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "添加音轨",
+      "note": "新增一条音轨",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加音轨"
+        },
+        "en": {
+          "action": "Add Track",
+          "short": "Add Track",
+          "note": "Add track"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "删除音轨",
+      "note": "删除所选音轨",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删音轨"
+        },
+        "en": {
+          "action": "Delete Track",
+          "short": "Del Track",
+          "note": "Delete track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "音轨静音",
+      "note": "切换音轨静音状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute or Unmute Track",
+          "short": "Mute",
+          "note": "Toggle track mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "音轨录音待命",
+      "note": "切换音轨录音待命状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待命"
+        },
+        "en": {
+          "action": "Arm Track",
+          "short": "Arm",
+          "note": "Toggle record arm"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放",
+      "note": "开始或暂停播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play",
+          "short": "Play",
+          "note": "Play"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "停止",
+      "note": "停止播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop",
+          "short": "Stop",
+          "note": "Stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "后退",
+      "note": "播放指针后退一小节",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Rewind",
+          "short": "Rewind",
+          "note": "Rewind one bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "快进",
+      "note": "播放指针前进一小节",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Fast Forward",
+          "short": "Forward",
+          "note": "Forward one bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切入点录音",
+      "note": "从切入点开始录音",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "切入录音"
+        },
+        "en": {
+          "action": "Punch in Record",
+          "short": "Punch In",
+          "note": "Punch in record"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "回到开头",
+      "note": "播放指针回到乐曲开头",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "回开头"
+        },
+        "en": {
+          "action": "Rewind to Beginning",
+          "short": "To Start",
+          "note": "Rewind to start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到结尾",
+      "note": "播放指针跳到乐曲结尾",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到结尾"
+        },
+        "en": {
+          "action": "Fast Forward to End",
+          "short": "To End",
+          "note": "Go to end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Pause",
+      "action": "跟随播放",
+      "note": "视图随播放指针滚动",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "跟随"
+        },
+        "en": {
+          "action": "Scroll to Follow Playback",
+          "short": "Follow",
+          "note": "Follow playback"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyP",
+      "action": "紧急停止",
+      "note": "停止播放并发送 MIDI All Sound Off",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "急停"
+        },
+        "en": {
+          "action": "Panic",
+          "short": "Panic",
+          "note": "All sound off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "显示走带",
+      "note": "切换走带控制栏显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "走带栏"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Show Transport",
+          "short": "Transport",
+          "note": "Toggle transport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "显示特殊参数",
+      "note": "切换特殊参数面板显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "特殊参数"
+        },
+        "en": {
+          "action": "Show Special Parameters",
+          "short": "Parameters",
+          "note": "Toggle parameters"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "矩阵编辑器",
+      "note": "在矩阵编辑器中打开所选段落",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "矩阵"
+        },
+        "en": {
+          "action": "Open in Matrix Editor",
+          "short": "Matrix",
+          "note": "Matrix editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "打击乐编辑器",
+      "note": "在打击乐矩阵编辑器中打开所选段落",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打击乐"
+        },
+        "en": {
+          "action": "Open in Percussion Matrix Editor",
+          "short": "Percussion",
+          "note": "Percussion editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "乐谱编辑器",
+      "note": "在乐谱编辑器中打开所选段落",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "乐谱"
+        },
+        "en": {
+          "action": "Open in Notation Editor",
+          "short": "Notation",
+          "note": "Notation editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "事件列表编辑器",
+      "note": "在事件列表编辑器中打开所选段落",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "事件表"
+        },
+        "en": {
+          "action": "Open in Event List Editor",
+          "short": "Event List",
+          "note": "Event list editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "选择编辑工具",
+      "note": "切换到选择与编辑模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select and Edit",
+          "short": "Select",
+          "note": "Select tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "绘制工具",
+      "note": "切换到绘制模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "绘制"
+        },
+        "en": {
+          "action": "Draw",
+          "short": "Draw",
+          "note": "Draw tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "擦除工具",
+      "note": "切换到擦除模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "擦除"
+        },
+        "en": {
+          "action": "Erase",
+          "short": "Erase",
+          "note": "Erase tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "移动工具",
+      "note": "切换到移动模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "缩放工具",
+      "note": "切换到调整大小模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Resize",
+          "short": "Resize",
+          "note": "Resize tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "分割工具",
+      "note": "切换到分割模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split",
+          "short": "Split",
+          "note": "Split tool"
         }
       }
     }
@@ -134,11 +793,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 rosegarden 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from rosegarden open-source docs.",
+    "sourceNote": "核对 Rosegarden 官方 Wiki 提取自 data/rc/*.rc 的默认快捷键表 https://rosegardenmusic.com/wiki/keyboard_shortcuts_txt 及 https://rosegardenmusic.com/wiki/keyboard_shortcuts：剔除模板条目 Space=播放、Escape=取消，保留属实的 Ctrl+S/Ctrl+Z，补齐主窗口官方默认键位。",
+    "sourceNoteEn": "Verified against official Rosegarden Wiki dump of data/rc/*.rc shortcuts (https://rosegardenmusic.com/wiki/keyboard_shortcuts_txt): removed template Space=Play and Escape=Cancel; kept Ctrl+S/Ctrl+Z; added main-window defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

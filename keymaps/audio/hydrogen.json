@@ -29,19 +29,59 @@
   },
   "bindings": [
     {
-      "mods": [],
-      "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "新建工程",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "新建"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle audio"
+          "action": "New Project",
+          "short": "New",
+          "note": "New project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "打开示例",
+      "note": "打开示例歌曲",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "示例"
+        },
+        "en": {
+          "action": "Open Demo",
+          "short": "Demo",
+          "note": "Open demo"
         }
       }
     },
@@ -51,16 +91,131 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存音频工程",
+      "note": "保存歌曲",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Song",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将歌曲另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save Song as",
+          "short": "Save As",
+          "note": "Save song as"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "导出 Pattern",
+      "note": "导出 Pattern 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出Pattern"
+        },
+        "en": {
+          "action": "Export Pattern as",
+          "short": "Pattern",
+          "note": "Export pattern as"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "导出 MIDI",
+      "note": "导出 MIDI 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出MIDI"
+        },
+        "en": {
+          "action": "Export MIDI file",
+          "short": "Export MIDI",
+          "note": "Export MIDI file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出歌曲",
+      "note": "导出歌曲",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出歌曲"
+        },
+        "en": {
+          "action": "Export Song",
+          "short": "Export Song",
+          "note": "Export song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "导出 LilyPond",
+      "note": "导出 LilyPond 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "LilyPond"
+        },
+        "en": {
+          "action": "Export LilyPond file",
+          "short": "LilyPond",
+          "note": "Export LilyPond file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Hydrogen",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Hydrogen",
+          "short": "Quit",
+          "note": "Quit Hydrogen"
         }
       }
     },
@@ -70,7 +225,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +234,409 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo an action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo an action"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "Space",
+      "action": "播放",
+      "note": "播放/暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play",
+          "note": "Play or pause"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "光标处播放",
+      "note": "从光标位置开始播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "定位播放"
+        },
+        "en": {
+          "action": "Play from cursor",
+          "short": "Play Cursor",
+          "note": "Start playback at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "从头重播",
+      "note": "从开头重新开始歌曲或 Pattern",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "重播"
+        },
+        "en": {
+          "action": "Restart",
+          "short": "Restart",
+          "note": "Restart song or pattern from beginning"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "节拍计数",
+      "note": "使用节拍计数器",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "节拍计数"
+        },
+        "en": {
+          "action": "Beat Counter",
+          "short": "Beat Count",
+          "note": "Use beat counter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "点击定速",
+      "note": "使用 Tap Tempo 敲击定速",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "Tap Tempo"
+        },
+        "en": {
+          "action": "Tap Tempo",
+          "short": "Tap Tempo",
+          "note": "Use tap tempo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "微调加速",
+      "note": "速度增加 0.1 BPM",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Increase tempo",
+          "short": "Faster",
+          "note": "Increase tempo by 0.1 BPM"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "微调减速",
+      "note": "速度减少 0.1 BPM",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Decrease tempo",
+          "short": "Slower",
+          "note": "Decrease tempo by 0.1 BPM"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "上一首",
+      "note": "跳转到播放列表上一首歌曲",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一首"
+        },
+        "en": {
+          "action": "Previous song",
+          "short": "Prev Song",
+          "note": "Jump to previous playlist song"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "下一首",
+      "note": "跳转到播放列表下一首歌曲",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一首"
+        },
+        "en": {
+          "action": "Next song",
+          "short": "Next Song",
+          "note": "Jump to next playlist song"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "上一小节",
+      "note": "跳转到歌曲上一小节",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上小节"
+        },
+        "en": {
+          "action": "Previous bar",
+          "short": "Prev Bar",
+          "note": "Jump to previous bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "下一小节",
+      "note": "跳转到歌曲下一小节",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下小节"
+        },
+        "en": {
+          "action": "Next bar",
+          "short": "Next Bar",
+          "note": "Jump to next bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "紧急静音",
+      "note": "停止播放并静音所有发声",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "紧急静音"
+        },
+        "en": {
+          "action": "Panic",
+          "short": "Panic",
+          "note": "Stop song and mute all sounds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "显示 Director",
+      "note": "显示 Director 窗口",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "Director"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Show Director",
+          "short": "Director",
+          "note": "Show Director"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "显示混音器",
+      "note": "显示混音器窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "混音器"
+        },
+        "en": {
+          "action": "Show Mixer",
+          "short": "Mixer",
+          "note": "Show mixer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "显示乐器架",
+      "note": "显示乐器架窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "乐器架"
+        },
+        "en": {
+          "action": "Show Instrument Rack",
+          "short": "Instr Rack",
+          "note": "Show instrument rack"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "显示自动化",
+      "note": "显示自动化路径",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "自动化"
+        },
+        "en": {
+          "action": "Show Automation Path",
+          "short": "Automation",
+          "note": "Show automation path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "乐器输入模式",
+      "note": "将输入模式设为 Instrument",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "乐器输入"
+        },
+        "en": {
+          "action": "Input mode Instrument",
+          "short": "Input Instr",
+          "note": "Set input mode to Instrument"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "鼓组输入模式",
+      "note": "将输入模式设为 Drumkit",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "鼓组输入"
+        },
+        "en": {
+          "action": "Input mode Drumkit",
+          "short": "Input Drum",
+          "note": "Set input mode to Drumkit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "显示首选项",
+      "note": "打开首选项设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Show Preferences",
+          "short": "Prefs",
+          "note": "Show preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示手册",
+      "note": "打开官方使用手册",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "手册"
+        },
+        "en": {
+          "action": "Show Manual",
+          "short": "Manual",
+          "note": "Show manual"
         }
       }
     }
@@ -134,11 +674,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 hydrogen 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from hydrogen open-source docs.",
+    "sourceNote": "依据 Hydrogen 官方手册 1.2.7 第22章快捷键表 (https://hydrogen-music.org/documentation/manual/manual_en_chunked/ch22.html) 逐条核对：Space/Ctrl+S/Ctrl+Z 属实；剔除无官方依据的 Escape 条目，补齐 33 条官方默认键位。",
+    "sourceNoteEn": "Verified against Hydrogen 1.2.7 Official Manual Ch.22 Shortcut Lists (https://hydrogen-music.org/documentation/manual/manual_en_chunked/ch22.html). Space/Ctrl+S/Ctrl+Z confirmed, unverified Escape removed; 33 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

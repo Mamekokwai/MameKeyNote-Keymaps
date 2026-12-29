@@ -27,18 +27,71 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyO",
+      "action": "加载 G-Code",
+      "note": "载入 G-Code 文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "加载"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Load G-Code",
+          "short": "Load G-Code",
+          "note": "Load G-Code file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "载入状态",
+      "note": "载入打印状态",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "载入"
+        },
+        "en": {
+          "action": "Load State",
+          "short": "Load State",
+          "note": "Load saved printer state"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "保存状态",
+      "note": "保存打印状态",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save State",
+          "short": "Save State",
+          "note": "Save current printer state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "显示工作目录",
+      "note": "打开工作目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "工作目录"
+        },
+        "en": {
+          "action": "Show Workdirectory",
+          "short": "Work Dir",
+          "note": "Open work directory"
         }
       }
     },
@@ -46,52 +99,472 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
-      "category": "文件",
+      "code": "KeyA",
+      "action": "适配打印机",
+      "note": "缩放视图以适配整个打印区域",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "适配打印"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Fit Printer",
+          "short": "Fit Printer",
+          "note": "Zoom to fit complete printer area"
         }
       }
     },
     {
       "mods": [],
+      "code": "F5",
+      "action": "适配物体",
+      "note": "缩放视图以适配所有物体",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配物体"
+        },
+        "en": {
+          "action": "Fit Objects",
+          "short": "Fit Objects",
+          "note": "Zoom to fit all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "显示棱边",
+      "note": "切换显示物体三角形棱边",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "棱边"
+        },
+        "en": {
+          "action": "Show Edges",
+          "short": "Show Edges",
+          "note": "Toggle triangle edges"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "action": "显示面",
+      "note": "切换显示物体三角形面",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "面"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Show Faces",
+          "short": "Show Faces",
+          "note": "Toggle triangle faces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "显示坐标轴指针",
+      "note": "切换显示坐标轴指针",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "坐标轴"
+        },
+        "en": {
+          "action": "Show Compass",
+          "short": "Compass",
+          "note": "Toggle compass display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "切换打印机 ID 视图",
+      "note": "切换显示打印机名称与颜色",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打印机 ID"
+        },
+        "en": {
+          "action": "Toggle Printer Id View",
+          "short": "Printer ID",
+          "note": "Toggle printer ID view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "3D 视图配置",
+      "note": "打开 3D 视图配置窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D 配置"
+        },
+        "en": {
+          "action": "3D Viewer Configuration",
+          "short": "3D Config",
+          "note": "Open 3D viewer configuration"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "ArrowLeft",
+      "action": "左旋视图",
+      "note": "3D 视图向左旋转 5 度",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "左旋"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Rotate View Left",
+          "short": "Rotate Left",
+          "note": "Rotate 3D view left 5 degrees"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右旋视图",
+      "note": "3D 视图向右旋转 5 度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右旋"
+        },
+        "en": {
+          "action": "Rotate View Right",
+          "short": "Rotate Right",
+          "note": "Rotate 3D view right 5 degrees"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上旋视图",
+      "note": "3D 视图向上旋转 5 度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上旋"
+        },
+        "en": {
+          "action": "Rotate View Up",
+          "short": "Rotate Up",
+          "note": "Rotate 3D view up 5 degrees"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下旋视图",
+      "note": "3D 视图向下旋转 5 度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下旋"
+        },
+        "en": {
+          "action": "Rotate View Down",
+          "short": "Rotate Down",
+          "note": "Rotate 3D view down 5 degrees"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印机设置",
+      "note": "打开打印机设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "打印设置"
+        },
+        "en": {
+          "action": "Printer Settings",
+          "short": "Printer Setup",
+          "note": "Open printer settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "固件 EEPROM 配置",
+      "note": "打开固件非易失存储配置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "EEPROM"
+        },
+        "en": {
+          "action": "Firmware EEPROM Configuration",
+          "short": "EEPROM",
+          "note": "Open firmware EEPROM configuration"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "任务状态",
+      "note": "打开任务状态窗口",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "任务状态"
+        },
+        "en": {
+          "action": "Job Status",
+          "short": "Job Status",
+          "note": "Open job status window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "内部 Slic3r",
+      "note": "选择内置 Slic3r 切片器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Slic3r"
+        },
+        "en": {
+          "action": "Internal Slic3r",
+          "short": "Internal Slic3r",
+          "note": "Select internal Slic3r"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "外部 Slic3r",
+      "note": "选择外部 Slic3r 切片器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "外部 Slic3r"
+        },
+        "en": {
+          "action": "External Slic3r",
+          "short": "External Slic3r",
+          "note": "Select external Slic3r"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "Skeinforge",
+      "note": "选择 Skeinforge 切片器",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Skeinforge"
+        },
+        "en": {
+          "action": "Skeinforge",
+          "short": "Skeinforge",
+          "note": "Select Skeinforge slicer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "内部 Slic3r 配置",
+      "note": "打开内置 Slic3r 配置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "Slic3r 配置"
+        },
+        "en": {
+          "action": "Internal Slic3r Configuration",
+          "short": "Slic3r Config",
+          "note": "Configure internal Slic3r"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "外部 Slic3r 配置",
+      "note": "打开外部 Slic3r 配置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "外部配置"
+        },
+        "en": {
+          "action": "External Slic3r Configuration",
+          "short": "External Cfg",
+          "note": "Configure external Slic3r"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "Skeinforge 配置",
+      "note": "打开 Skeinforge 配置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "SF 配置"
+        },
+        "en": {
+          "action": "Skeinforge Configuration",
+          "short": "Skeinforge Cfg",
+          "note": "Configure Skeinforge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "发送脚本 1",
+      "note": "发送自定义脚本 1",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本 1"
+        },
+        "en": {
+          "action": "Send Script 1",
+          "short": "Script 1",
+          "note": "Send custom script 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "发送脚本 2",
+      "note": "发送自定义脚本 2",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本 2"
+        },
+        "en": {
+          "action": "Send Script 2",
+          "short": "Script 2",
+          "note": "Send custom script 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "发送脚本 3",
+      "note": "发送自定义脚本 3",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本 3"
+        },
+        "en": {
+          "action": "Send Script 3",
+          "short": "Script 3",
+          "note": "Send custom script 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "发送脚本 4",
+      "note": "发送自定义脚本 4",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本 4"
+        },
+        "en": {
+          "action": "Send Script 4",
+          "short": "Script 4",
+          "note": "Send custom script 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "发送脚本 5",
+      "note": "发送自定义脚本 5",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "脚本 5"
+        },
+        "en": {
+          "action": "Send Script 5",
+          "short": "Script 5",
+          "note": "Send custom script 5"
         }
       }
     }
@@ -122,18 +595,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 repetier-host 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from repetier-host open-source docs.",
+    "sourceNote": "核验来源：github.com/ethan42411/Repetier-Host 与 madamu/Repetier-Host 源码 Main.Designer.cs、ThreeDControl.cs 及 repetier.com/documentation/repetier-host/object-placement/；原 4 条模板项非默认键位已剔除。",
+    "sourceNoteEn": "Verified from Repetier-Host Main.Designer.cs and ThreeDControl.cs (github.com/ethan42411/Repetier-Host, madamu/Repetier-Host) and repetier.com/documentation/repetier-host/object-placement/; 4 template entries removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

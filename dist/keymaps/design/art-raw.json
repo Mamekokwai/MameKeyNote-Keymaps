@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销当前操作（编辑器或绘制蒙版）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +43,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo action"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作（亦可用 Ctrl+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
         }
       }
     },
@@ -53,7 +73,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或素材",
+      "note": "保存当前图像（Ctrl+Shift+S 快速导出）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +82,27 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or asset"
+          "note": "Save current image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "快速导出",
+      "note": "快速导出当前图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Fast Export",
+          "short": "Export",
+          "note": "Quick export current image"
         }
       }
     },
@@ -72,7 +112,7 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "检索图层或节点",
+      "note": "聚焦文件浏览器查找框，按文件名搜索",
       "category": "导航",
       "i18n": {
         "zh": {
@@ -81,24 +121,682 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find layer or node"
+          "note": "Focus the Find box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部缩略图或队列项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签",
+      "note": "关闭当前编辑器标签",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close",
+          "note": "Close current editor tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 ART",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit ART"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "F11",
+      "action": "全屏",
+      "note": "切换全屏显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "全屏"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F2",
+      "action": "文件浏览器",
+      "note": "切换到文件浏览器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "File Browser",
+          "short": "Browser",
+          "note": "Switch to file browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "处理队列",
+      "note": "切换到处理队列",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "队列"
+        },
+        "en": {
+          "action": "Queue",
+          "short": "Queue",
+          "note": "Switch to processing queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "编辑器",
+      "note": "切换到编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "编辑器"
+        },
+        "en": {
+          "action": "Editor",
+          "short": "Editor",
+          "note": "Switch to editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "侧栏",
+      "note": "显示/隐藏所有侧边面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧栏"
+        },
+        "en": {
+          "action": "Side Panels",
+          "short": "Panels",
+          "note": "Show/hide all side panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "左面板",
+      "note": "显示/隐藏左面板（含历史记录）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左面板"
+        },
+        "en": {
+          "action": "Left Panel",
+          "short": "Left Panel",
+          "note": "Show/hide left panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "右面板",
+      "note": "显示/隐藏右面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右面板"
+        },
+        "en": {
+          "action": "Right Panel",
+          "short": "Right Panel",
+          "note": "Show/hide right panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "图片信息",
+      "note": "显示图像的快速信息",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "Quick Info",
+          "short": "Info",
+          "note": "Show quick info on image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "前后对比",
+      "note": "切换处理前/后对比视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对比"
+        },
+        "en": {
+          "action": "Before/After",
+          "short": "Compare",
+          "note": "Toggle before/after view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "新建快照",
+      "note": "为当前图像创建新快照",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快照"
+        },
+        "en": {
+          "action": "New Snapshot",
+          "short": "Snapshot",
+          "note": "Create a new snapshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "网格",
+      "note": "显示/隐藏网格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Grid",
+          "short": "Grid",
+          "note": "Show/hide the grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加入队列",
+      "note": "将当前图像加入处理队列",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "入队"
+        },
+        "en": {
+          "action": "Queue Image",
+          "short": "Queue",
+          "note": "Add image to processing queue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "外部编辑",
+      "note": "在外部编辑器中打开当前图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "External Edit",
+          "short": "External",
+          "note": "Edit in an external editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "左旋",
+      "note": "向左旋转图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左旋"
+        },
+        "en": {
+          "action": "Rotate Left",
+          "short": "Rotate Left",
+          "note": "Rotate image left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "右旋",
+      "note": "向右旋转图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右旋"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rotate Right",
+          "note": "Rotate image right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "100% 缩放",
+      "note": "以 100% 比例显示图像",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原尺寸"
+        },
+        "en": {
+          "action": "Zoom 100%",
+          "short": "100%",
+          "note": "Zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "适应窗口",
+      "note": "将整幅图像（或裁剪框）适配到屏幕",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适应"
+        },
+        "en": {
+          "action": "Fit Image",
+          "short": "Fit",
+          "note": "Fit whole image to screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大图像（亦可用 +）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小图像（亦可用 _）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "曝光伪色",
+      "note": "切换假色曝光提示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "伪色"
+        },
+        "en": {
+          "action": "False Color",
+          "short": "False Color",
+          "note": "Toggle exposure false color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "切换到抓手工具",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand Tool",
+          "short": "Hand",
+          "note": "Switch to hand tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "裁剪",
+      "note": "切换到裁剪选择工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop",
+          "short": "Crop",
+          "note": "Activate crop selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "拉直",
+      "note": "拉直/微调旋转角度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拉直"
+        },
+        "en": {
+          "action": "Straighten",
+          "short": "Straighten",
+          "note": "Straighten / fine rotation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "透视校正",
+      "note": "切换到透视校正工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "透视"
+        },
+        "en": {
+          "action": "Perspective",
+          "short": "Perspective",
+          "note": "Perspective correction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "点白平衡",
+      "note": "使用点取样设置白平衡",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "点白平衡"
+        },
+        "en": {
+          "action": "Spot WB",
+          "short": "Spot WB",
+          "note": "Spot white balance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "快捷键帮助",
+      "note": "显示工具键盘快捷键帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Key Help",
+          "short": "Help",
+          "note": "Show tool shortcut help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "曝光面板",
+      "note": "切换到曝光工具标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "曝光"
+        },
+        "en": {
+          "action": "Exposure Tab",
+          "short": "Exposure",
+          "note": "Switch to Exposure tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "色彩面板",
+      "note": "切换到色彩工具标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "色彩"
+        },
+        "en": {
+          "action": "Color Tab",
+          "short": "Color",
+          "note": "Switch to Color tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "局部蒙版",
+      "note": "显示/隐藏所选区域的蒙版",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "蒙版"
+        },
+        "en": {
+          "action": "Show Mask",
+          "short": "Mask",
+          "note": "Show/hide selected region mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "启用区域",
+      "note": "启用/禁用所选局部调整区域",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "启停"
+        },
+        "en": {
+          "action": "Toggle Region",
+          "short": "Region",
+          "note": "Enable/disable selected region"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新",
+      "note": "刷新文件浏览器缩略图列表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh thumbnail list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "路径框",
+      "note": "聚焦文件浏览器路径输入框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "路径"
+        },
+        "en": {
+          "action": "Path Box",
+          "short": "Path",
+          "note": "Focus the path box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名",
+      "note": "重命名选中的文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至回收站",
+      "note": "将选中文件移至回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Trash",
+          "note": "Move selected files to trash"
         }
       }
     }
@@ -136,11 +834,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 art-raw 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from art-raw open-source docs.",
+    "sourceNote": "art-raw 对应 ART RAW 处理器（artraweditor/ART）。依据官方默认快捷键页 https://artraweditor.github.io/Shortcuts.html 逐条核对：原 Ctrl+Z/S/F 属实（F 改为查找文件名），Esc 取消无通用默认已剔除，补齐 42 条官方默认键位。",
+    "sourceNoteEn": "art-raw maps to the ART raw image processor (artraweditor/ART). Official defaults at https://artraweditor.github.io/Shortcuts.html verified: Ctrl+Z/S/F confirmed, unconfirmed Esc cancel removed, 42 defaults compiled.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

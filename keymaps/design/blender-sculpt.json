@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +43,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
         }
       }
     },
@@ -53,7 +73,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或图像",
+      "note": "保存当前 Blender 工程文件",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +82,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or image"
+          "note": "Save current blend file"
         }
       }
     },
@@ -70,18 +90,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开 Blender 工程文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "打开"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search layers or nodes"
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a blend file"
         }
       }
     },
@@ -89,7 +109,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前工具或模式",
+      "note": "取消当前操作或模态工具",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +118,734 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current tool or mode"
+          "note": "Cancel current operator"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "绘制笔刷",
+      "note": "激活 Draw 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "绘制笔刷"
+        },
+        "en": {
+          "action": "Draw",
+          "short": "Draw",
+          "note": "Activate Draw brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "平滑笔刷",
+      "note": "激活 Smooth 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "平滑笔刷"
+        },
+        "en": {
+          "action": "Smooth",
+          "short": "Smooth",
+          "note": "Activate Smooth brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "捏挤笔刷",
+      "note": "激活 Pinch/Magnify 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "捏挤笔刷"
+        },
+        "en": {
+          "action": "Pinch",
+          "short": "Pinch",
+          "note": "Activate Pinch/Magnify brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "膨胀笔刷",
+      "note": "激活 Inflate/Deflate 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "膨胀笔刷"
+        },
+        "en": {
+          "action": "Inflate",
+          "short": "Inflate",
+          "note": "Activate Inflate/Deflate brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "抓取笔刷",
+      "note": "激活 Grab 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "抓取笔刷"
+        },
+        "en": {
+          "action": "Grab",
+          "short": "Grab",
+          "note": "Activate Grab brush"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "刮擦笔刷",
+      "note": "激活 Scrape/Fill 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "刮擦笔刷"
+        },
+        "en": {
+          "action": "Scrape",
+          "short": "Scrape",
+          "note": "Activate Scrape/Fill brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "黏土笔刷",
+      "note": "激活 Clay Strips 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "黏土笔刷"
+        },
+        "en": {
+          "action": "Clay",
+          "short": "Clay",
+          "note": "Activate Clay Strips brush"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "折痕笔刷",
+      "note": "激活 Crease Polish 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "折痕笔刷"
+        },
+        "en": {
+          "action": "Crease",
+          "short": "Crease",
+          "note": "Activate Crease Polish brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "蛇钩笔刷",
+      "note": "激活 Snake Hook 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "蛇钩笔刷"
+        },
+        "en": {
+          "action": "Snake Hook",
+          "short": "Snake Hook",
+          "note": "Activate Snake Hook brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "遮罩笔刷",
+      "note": "切换 Mask 雕刻笔刷",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "遮罩笔刷"
+        },
+        "en": {
+          "action": "Mask Brush",
+          "short": "Mask Brush",
+          "note": "Toggle Mask brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "缩小笔刷",
+      "note": "缩小笔刷半径（0.9 倍）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小笔刷"
+        },
+        "en": {
+          "action": "Brush Smaller",
+          "short": "Brush Smaller",
+          "note": "Decrease brush radius"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷",
+      "note": "放大笔刷半径（1/0.9 倍）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增大笔刷"
+        },
+        "en": {
+          "action": "Brush Larger",
+          "short": "Brush Larger",
+          "note": "Increase brush radius"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "笔刷大小",
+      "note": "径向控件调节笔刷大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔刷大小"
+        },
+        "en": {
+          "action": "Brush Size",
+          "short": "Brush Size",
+          "note": "Radial control for brush size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "笔刷强度",
+      "note": "径向控件调节笔刷强度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔刷强度"
+        },
+        "en": {
+          "action": "Brush Strength",
+          "short": "Brush Strength",
+          "note": "Radial control for brush strength"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "纹理旋转",
+      "note": "径向控件旋转笔刷纹理",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "纹理旋转"
+        },
+        "en": {
+          "action": "Texture Angle",
+          "short": "Texture Angle",
+          "note": "Radial control for brush texture angle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "平滑笔触",
+      "note": "切换笔刷平滑笔触",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "平滑笔触"
+        },
+        "en": {
+          "action": "Smooth Stroke",
+          "short": "Smooth Stroke",
+          "note": "Toggle smooth stroke"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "笔触方式",
+      "note": "打开笔刷笔触方式菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "笔触方式"
+        },
+        "en": {
+          "action": "Stroke Method",
+          "short": "Stroke Method",
+          "note": "Open brush stroke method menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "清除遮罩",
+      "note": "清空全部遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除遮罩"
+        },
+        "en": {
+          "action": "Clear Mask",
+          "short": "Clear Mask",
+          "note": "Clear entire sculpt mask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反转遮罩",
+      "note": "反转当前遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反转遮罩"
+        },
+        "en": {
+          "action": "Invert Mask",
+          "short": "Invert Mask",
+          "note": "Invert sculpt mask"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选遮罩",
+      "note": "框选手势绘制遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "框选遮罩"
+        },
+        "en": {
+          "action": "Box Mask",
+          "short": "Box Mask",
+          "note": "Draw mask with box gesture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "扩展遮罩",
+      "note": "沿测地线扩展遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩展遮罩"
+        },
+        "en": {
+          "action": "Mask Expand",
+          "short": "Mask Expand",
+          "note": "Expand mask geodetically"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "法线扩展",
+      "note": "沿法线方向扩展遮罩",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "法线扩展"
+        },
+        "en": {
+          "action": "Normal Expand",
+          "short": "Normal Expand",
+          "note": "Expand mask by normals"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "遮罩饼菜单",
+      "note": "打开遮罩编辑饼菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "遮罩饼菜单"
+        },
+        "en": {
+          "action": "Mask Pie",
+          "short": "Mask Pie",
+          "note": "Open mask edit pie menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "自动遮罩饼菜单",
+      "note": "打开自动遮罩饼菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "自动遮罩饼菜单"
+        },
+        "en": {
+          "action": "Automask Pie",
+          "short": "Automask Pie",
+          "note": "Open automasking pie menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "扩展面集",
+      "note": "沿测地线扩展面集",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩展面集"
+        },
+        "en": {
+          "action": "Face Expand",
+          "short": "Face Expand",
+          "note": "Expand face sets geodetically"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "边界面集",
+      "note": "按边界扩展活动面集",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "边界面集"
+        },
+        "en": {
+          "action": "Boundary Expand",
+          "short": "Boundary Expand",
+          "note": "Expand active face set by boundary"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "增大面集",
+      "note": "增大面集范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增大面集"
+        },
+        "en": {
+          "action": "Face Grow",
+          "short": "Face Grow",
+          "note": "Grow face sets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "缩小面集",
+      "note": "缩小面集范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小面集"
+        },
+        "en": {
+          "action": "Face Shrink",
+          "short": "Face Shrink",
+          "note": "Shrink face sets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "面集饼菜单",
+      "note": "打开面集编辑饼菜单",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "面集饼菜单"
+        },
+        "en": {
+          "action": "Face Pie",
+          "short": "Face Pie",
+          "note": "Open face sets edit pie menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏活动面集",
+      "note": "隐藏活动面集的部分可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏活动面集"
+        },
+        "en": {
+          "action": "Hide Active",
+          "short": "Hide Active",
+          "note": "Hide active face set"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "切换隐藏",
+      "note": "切换面集显示与隐藏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换隐藏"
+        },
+        "en": {
+          "action": "Toggle Hide",
+          "short": "Toggle Hide",
+          "note": "Toggle face set visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示全部",
+      "note": "显示全部隐藏的几何体",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显示全部"
+        },
+        "en": {
+          "action": "Show All",
+          "short": "Show All",
+          "note": "Show all hidden geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "增大可见范围",
+      "note": "扩大部分可见性过滤范围",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增大可见范围"
+        },
+        "en": {
+          "action": "Visibility Grow",
+          "short": "Visibility Grow",
+          "note": "Grow partial visibility filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "减小可见范围",
+      "note": "缩小部分可见性过滤范围",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "减小可见范围"
+        },
+        "en": {
+          "action": "Visibility Shrink",
+          "short": "Visibility Shrink",
+          "note": "Shrink partial visibility filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "降低细分",
+      "note": "相对降低细分等级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降低细分"
+        },
+        "en": {
+          "action": "Subdiv Down",
+          "short": "Subdiv Down",
+          "note": "Decrease subdivision level relatively"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "提高细分",
+      "note": "相对提高细分等级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提高细分"
+        },
+        "en": {
+          "action": "Subdiv Up",
+          "short": "Subdiv Up",
+          "note": "Increase subdivision level relatively"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "细节尺寸",
+      "note": "调整 Dyntopo 细节尺寸或体素尺寸",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "细节尺寸"
+        },
+        "en": {
+          "action": "Detail Size",
+          "short": "Detail Size",
+          "note": "Edit Dyntopo or voxel size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重拓扑",
+      "note": "Dyntopo 细节填充或体素重网格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重拓扑"
+        },
+        "en": {
+          "action": "Remesh",
+          "short": "Remesh",
+          "note": "Detail flood fill or voxel remesh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "翻转颜色",
+      "note": "交换前景与背景笔刷颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "翻转颜色"
+        },
+        "en": {
+          "action": "Flip Colors",
+          "short": "Flip Colors",
+          "note": "Swap brush foreground/background color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "拾取颜色",
+      "note": "从表面采样笔刷颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拾取颜色"
+        },
+        "en": {
+          "action": "Sample Color",
+          "short": "Sample Color",
+          "note": "Sample color from surface"
         }
       }
     }
@@ -136,11 +883,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Blender Sculpt 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Blender Sculpt docs.",
+    "sourceNote": "核验来源：官方默认键位源码 https://raw.githubusercontent.com/blender/blender/main/scripts/presets/keyconfig/keymap_data/blender_default.py 及本机 Blender 4.5 同文件。原 Ctrl+Z/S、Esc 属实保留；Ctrl+F「查找/检索图层或节点」系模板误配（雕刻模式为纹理旋转），已剔除并按 km_sculpt/Window 补齐。",
+    "sourceNoteEn": "Verified via Blender official default keymap (https://raw.githubusercontent.com/blender/blender/main/scripts/presets/keyconfig/keymap_data/blender_default.py); checked on local Blender 4.5. Template Ctrl+F Find removed; Ctrl+Z/S & Esc confirmed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

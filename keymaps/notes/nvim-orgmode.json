@@ -29,76 +29,502 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开议程",
+      "note": "全局映射 oa：打开议程提示",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "议程"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Agenda",
+          "short": "Agenda",
+          "note": "Open agenda prompt (oa)"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyF",
+      "action": "下一时段",
+      "note": "议程 f：跳到下一议程跨度",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一时段"
+        },
+        "en": {
+          "action": "Later",
+          "short": "Next span",
+          "note": "Go to next agenda span (f)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "上一时段",
+      "note": "议程 b：跳到上一议程跨度",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一时段"
+        },
+        "en": {
+          "action": "Earlier",
+          "short": "Prev span",
+          "note": "Go to previous agenda span (b)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "回到今天",
+      "note": "议程 .：跳到今天的议程跨度",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Today",
+          "short": "Today",
+          "note": "Go to span with today (.)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "跳转到日期",
+      "note": "议程 J：打开日历选择要跳转的日期",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳日期"
+        },
+        "en": {
+          "action": "Goto date",
+          "short": "Goto date",
+          "note": "Open calendar to jump to date (J)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出议程",
+      "note": "议程 q：关闭议程窗口",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Close agenda (q)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "刷新议程",
+      "note": "议程 r：重新加载 Org 文件并刷新视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Reload org files and refresh agenda (r)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "议程切换 TODO",
+      "note": "议程 t：更改条目 TODO 状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "TODO"
+        },
+        "en": {
+          "action": "Agenda todo",
+          "short": "Todo",
+          "note": "Change TODO state of agenda item (t)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "议程日视图",
+      "note": "议程 vd：显示日视图（vd/vw/vm/vy）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "日视图"
+        },
+        "en": {
+          "action": "Day view",
+          "short": "Day view",
+          "note": "Show agenda day view (vd)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "筛选议程",
+      "note": "议程 /：按分类、标签与标题筛选",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Filter agenda by category, tags and title (/)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "预览条目",
+      "note": "议程 K：在浮动窗口预览条目",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Preview",
+          "short": "Preview",
+          "note": "Preview agenda item in floating window (K)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "开始计时",
+      "note": "议程 I：为光标下条目开始计时",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "计时开始"
+        },
+        "en": {
+          "action": "Clock in",
+          "short": "Clock in",
+          "note": "Clock in item under cursor (I)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "结束计时",
+      "note": "议程 O：结束当前正在计时的条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "计时结束"
+        },
+        "en": {
+          "action": "Clock out",
+          "short": "Clock out",
+          "note": "Clock out currently active clock item (O)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "取消计时",
+      "note": "议程 X：取消当前活动计时",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消计时"
+        },
+        "en": {
+          "action": "Clock cancel",
+          "short": "Clock cancel",
+          "note": "Cancel active clock (X)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "时钟报告",
+      "note": "议程 R：在议程末尾显示时钟报告",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "时钟报告"
+        },
+        "en": {
+          "action": "Clock report",
+          "short": "Clock report",
+          "note": "Show clock report at end of agenda (R)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "设置优先级",
+      "note": "议程 ,：选择标题条目优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "优先级"
+        },
+        "en": {
+          "action": "Priority",
+          "short": "Priority",
+          "note": "Choose priority of a headline (,)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "提高优先级",
+      "note": "议程 +：提高标题条目优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "升优先级"
+        },
+        "en": {
+          "action": "Priority up",
+          "short": "Prio up",
+          "note": "Increase priority of a headline (+)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "降低优先级",
+      "note": "议程 -：降低标题条目优先级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降优先级"
+        },
+        "en": {
+          "action": "Priority down",
+          "short": "Prio down",
+          "note": "Decrease priority of a headline (-)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "归档条目",
+      "note": "Org o$：归档当前标题到归档位置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Archive",
+          "short": "Archive",
+          "note": "Archive headline to archive location (o$)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "切换归档标签",
+      "note": "议程 A：切换 ARCHIVE 标签",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "归档标签"
+        },
+        "en": {
+          "action": "Archive tag",
+          "short": "Archive tag",
+          "note": "Toggle ARCHIVE tag of headline (A)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换 TODO 状态",
+      "note": "Org cit：向前切换 TODO 关键词（ciT 向后，cid 改日期）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "TODO 状态"
+        },
+        "en": {
+          "action": "Cycle todo",
+          "short": "Cycle todo",
+          "note": "Cycle TODO keyword forward (cit)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "切换标题",
+      "note": "Org o*：当前行在标题与普通行间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换标题"
+        },
+        "en": {
+          "action": "Toggle heading",
+          "short": "Heading",
+          "note": "Toggle current line to headline (o*)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "下一可见标题",
+      "note": "Org }：跳到下一可见标题（任意层级）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一标题"
+        },
+        "en": {
+          "action": "Next heading",
+          "short": "Next heading",
+          "note": "Go to next visible heading (})"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "上一可见标题",
+      "note": "Org {：跳到上一可见标题（任意层级）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一标题"
+        },
+        "en": {
+          "action": "Previous heading",
+          "short": "Prev heading",
+          "note": "Go to previous visible heading ({)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "同级下一标题",
+      "note": "Org ]]：跳到同级下一标题",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同级下一"
+        },
+        "en": {
+          "action": "Next same level",
+          "short": "Next sibling",
+          "note": "Go to next heading on same level (]])"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "同级上一标题",
+      "note": "Org [[：跳到同级上一标题",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同级上一"
+        },
+        "en": {
+          "action": "Previous same level",
+          "short": "Prev sibling",
+          "note": "Go to previous heading on same level ([[)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "显示帮助",
+      "note": "Org/议程 g?：显示键位帮助弹窗",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Show help",
+          "short": "Help",
+          "note": "Show help popup with mappings (g?)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Quote",
+      "action": "保存源码块",
+      "note": "Edit Src '：应用更改并关闭特殊编辑缓冲区",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存块"
+        },
+        "en": {
+          "action": "Save src block",
+          "short": "Save block",
+          "note": "Apply changes and close special buffer (')"
         }
       }
     }
@@ -129,18 +555,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nvim-orgmode 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nvim-orgmode open-source docs.",
+    "sourceNote": "核验官方仓库 github.com/nvim-orgmode/orgmode 中 lua/orgmode/config/defaults.lua 与 doc/orgmode.txt 默认映射表：原 Ctrl+S/F/Z、Esc 非本插件默认键位，已剔除并改录官方默认序列。",
+    "sourceNoteEn": "Verified against github.com/nvim-orgmode/orgmode (lua/orgmode/config/defaults.lua, doc/orgmode.txt). Removed template Ctrl+S/F/Z and Esc entries; recorded official default mappings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

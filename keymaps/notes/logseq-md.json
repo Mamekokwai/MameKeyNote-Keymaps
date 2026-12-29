@@ -33,17 +33,75 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "action": "保存图谱",
+      "note": "Logseq: :graph/db-save（mod+s，Electron）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "保存图谱"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
+          "action": "Save Graph",
+          "short": "Save Graph",
+          "note": "Save current DB graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "Logseq: :window/close（mod+w，Electron）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close Window",
+          "note": "Close current window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "全局搜索",
+      "note": "Logseq: :go/search（mod+k）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全局搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Search pages and blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "页内搜索",
+      "note": "Logseq: :go/search-in-page（mod+shift+k）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "页内搜索"
+        },
+        "en": {
+          "action": "Search in Page",
+          "short": "Page Search",
+          "note": "Search blocks in current page"
         }
       }
     },
@@ -52,17 +110,113 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "action": "页内查找",
+      "note": "Logseq: :go/electron-find-in-page（mod+f，Electron）",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find in Page",
           "short": "Find",
-          "note": "Search notes"
+          "note": "Find text in page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打开命令面板",
+      "note": "Logseq: :command-palette/toggle（mod+shift+p）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Commands",
+          "note": "Search and run commands"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "后退",
+      "note": "Logseq: :go/backward（mod+open-square-bracket）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Back",
+          "short": "Back",
+          "note": "Navigate backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "前进",
+      "note": "Logseq: :go/forward（mod+close-square-bracket）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Forward",
+          "note": "Navigate forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "选中上方块",
+      "note": "Logseq: :editor/select-block-up（alt+up）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选上块"
+        },
+        "en": {
+          "action": "Select Block Up",
+          "short": "Select Up",
+          "note": "Select block above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "选中下方块",
+      "note": "Logseq: :editor/select-block-down（alt+down）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选下块"
+        },
+        "en": {
+          "action": "Select Block Down",
+          "short": "Select Dn",
+          "note": "Select block below"
         }
       }
     },
@@ -72,7 +226,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销文本编辑",
+      "note": "Logseq: :editor/undo（mod+z）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +235,586 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "Logseq: :editor/redo（mod+shift+z / mod+y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "Logseq: :editor/copy（mod+c）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection or block reference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制为纯文本",
+      "note": "Logseq: :editor/copy-text（mod+shift+c）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制文本"
+        },
+        "en": {
+          "action": "Copy as Text",
+          "short": "Copy Text",
+          "note": "Copy selections as plain text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Logseq: :editor/cut（mod+x）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection or block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴到当前块",
+      "note": "Logseq: :editor/paste-text-in-one-block-at-point（mod+shift+v）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "原样粘贴"
+        },
+        "en": {
+          "action": "Paste Raw",
+          "short": "Paste Raw",
+          "note": "Paste text into one block at point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "Logseq: :editor/bold（mod+b）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Format selection as bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "Logseq: :editor/italics（mod+i）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italics",
+          "short": "Italic",
+          "note": "Format selection as italics"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "高亮",
+      "note": "Logseq: :editor/highlight（mod+shift+h）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight",
+          "short": "Highlight",
+          "note": "Highlight selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "删除线",
+      "note": "Logseq: :editor/strike-through（mod+shift+s）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Format selection as strikethrough"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "插入链接",
+      "note": "Logseq: :editor/insert-link（mod+l）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入链接"
+        },
+        "en": {
+          "action": "Insert Link",
+          "short": "Link",
+          "note": "Insert HTML link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "跟随链接",
+      "note": "Logseq: :editor/follow-link（mod+o）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "跟随链接"
+        },
+        "en": {
+          "action": "Follow Link",
+          "short": "Follow",
+          "note": "Follow link under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "在侧栏打开链接",
+      "note": "Logseq: :editor/open-link-in-sidebar（mod+shift+o）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "侧栏打开"
+        },
+        "en": {
+          "action": "Open Link in Sidebar",
+          "short": "Sidebar",
+          "note": "Open link in right sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "切换待办状态",
+      "note": "Logseq: :editor/cycle-todo（mod+enter）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换待办"
+        },
+        "en": {
+          "action": "Cycle TODO",
+          "short": "Cycle Todo",
+          "note": "Cycle block TODO state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "选中父块",
+      "note": "Logseq: :editor/select-parent（mod+a）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中父块"
+        },
+        "en": {
+          "action": "Select Parent",
+          "short": "Parent",
+          "note": "Select parent block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "全选块",
+      "note": "Logseq: :editor/select-all-blocks（mod+shift+a）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选块"
+        },
+        "en": {
+          "action": "Select All Blocks",
+          "short": "Select All",
+          "note": "Select all blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "移动所选块",
+      "note": "Logseq: :editor/move-blocks（mod+shift+m）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动块"
+        },
+        "en": {
+          "action": "Move Blocks",
+          "short": "Move Blocks",
+          "note": "Move selected blocks to"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "折叠子块",
+      "note": "Logseq: :editor/collapse-block-children（mod+up）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "折叠"
+        },
+        "en": {
+          "action": "Collapse",
+          "short": "Collapse",
+          "note": "Collapse block children"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "展开子块",
+      "note": "Logseq: :editor/expand-block-children（mod+down）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand",
+          "short": "Expand",
+          "note": "Expand block children"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "切换子块折叠",
+      "note": "Logseq: :editor/toggle-block-children（mod+;）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "折叠切换"
+        },
+        "en": {
+          "action": "Toggle Children",
+          "short": "Toggle Tree",
+          "note": "Toggle expand/collapse"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "Tab",
+      "action": "缩进块",
+      "note": "Logseq: :editor/indent（tab）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Indent current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "取消缩进",
+      "note": "Logseq: :editor/outdent（shift+tab）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消缩进"
+        },
+        "en": {
+          "action": "Outdent",
+          "short": "Outdent",
+          "note": "Outdent current block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "新建块",
+      "note": "Logseq: :editor/new-block（enter）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建块"
+        },
+        "en": {
+          "action": "New Block",
+          "short": "New Block",
+          "note": "Create a new block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "块内换行",
+      "note": "Logseq: :editor/new-line（shift+enter）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "New Line",
+          "short": "New Line",
+          "note": "Insert new line in current block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移块",
+      "note": "Logseq: :editor/move-block-up（Win/Linux: alt+shift+up）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move current block up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移块",
+      "note": "Logseq: :editor/move-block-down（Win/Linux: alt+shift+down）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Down",
+          "note": "Move current block down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "聚焦/前进",
+      "note": "Logseq: :editor/zoom-in（Win/Linux: alt+right）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "聚焦块"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in editing block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "退出聚焦/后退",
+      "note": "Logseq: :editor/zoom-out（Win/Linux: alt+left）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退出聚焦"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out editing block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "切换目录栏",
+      "note": "Logseq: :ui/toggle-contents（alt+shift+c）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "目录栏"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Toggle Contents",
+          "short": "Contents",
+          "note": "Toggle Contents in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "侧栏打开今日页",
+      "note": "Logseq: :sidebar/open-today-page（Win/Linux: alt+shift+j）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "今日侧栏"
+        },
+        "en": {
+          "action": "Today in Sidebar",
+          "short": "Today",
+          "note": "Open today's page in sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "快速添加",
+      "note": "Logseq: :editor/quick-add（Win/Linux: mod+alt+e）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快速添加"
+        },
+        "en": {
+          "action": "Quick Add",
+          "short": "Quick Add",
+          "note": "Quick add a block or page"
         }
       }
     }
@@ -136,11 +852,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 logseq-md 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from logseq-md open-source docs.",
+    "sourceNote": "核验 Logseq 官方源码 https://github.com/logseq/logseq/blob/master/src/main/frontend/modules/shortcut/config.cljs 与文档 https://docs.logseq.com/#/page/keyboard%20shortcuts：Win/Linux mod=Ctrl；Ctrl+Z、Ctrl+F 为真默认，Ctrl+S=:graph/db-save，Escape 无默认绑定已剔除，并补全核心键位。",
+    "sourceNoteEn": "Verified vs Logseq official source config.cljs (github.com/logseq/logseq) and docs.logseq.com/#/page/keyboard shortcuts. Win/Linux mod=Ctrl; Ctrl+Z/Ctrl+F confirmed; Ctrl+S=:graph/db-save; Escape had no default binding, removed; core defaults added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -29,59 +29,121 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
-      "category": "文件",
-      "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一章",
+      "note": "转到下一章（RTL 布局下为上一章）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "下一章"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "Next chapter",
+          "short": "Next",
+          "note": "Go to next chapter (previous in RTL)"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一章",
+      "note": "转到上一章（RTL 布局下为下一章）",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "上一章"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Previous chapter",
+          "short": "Prev",
+          "note": "Go to previous chapter (next in RTL)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "打开搜索",
+      "note": "按 S 打开书内搜索栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Open search",
+          "short": "Search",
+          "note": "Open the built-in search bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开搜索",
+      "note": "按 / 打开书内搜索栏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Open search",
+          "short": "Search",
+          "note": "Open the built-in search bar with /"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移结果",
+      "note": "搜索结果间下移或聚焦首条结果；主题弹窗中移至下一主题",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一结果"
+        },
+        "en": {
+          "action": "Next result",
+          "short": "Next",
+          "note": "Move down search results or theme list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移结果",
+      "note": "搜索结果间上移；主题弹窗中移至上一主题",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一结果"
+        },
+        "en": {
+          "action": "Previous result",
+          "short": "Prev",
+          "note": "Move up search results or theme list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开结果",
+      "note": "打开选中的搜索结果",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open result",
+          "short": "Open",
+          "note": "Open the highlighted search result"
         }
       }
     },
@@ -89,7 +151,7 @@
       "mods": [],
       "code": "Escape",
       "action": "关闭",
-      "note": "退出搜索面板",
+      "note": "关闭搜索栏、快捷键帮助或主题弹窗；缩放还原图片并清除搜索高亮",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +160,79 @@
         "en": {
           "action": "Close",
           "short": "Close",
-          "note": "Close search"
+          "note": "Close search/help/theme popup, zoom out images, clear highlight"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "按 ? 显示键盘快捷键帮助弹窗",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Keyboard help",
+          "short": "Help",
+          "note": "Show the keyboard shortcuts help popup (?)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "首个主题",
+      "note": "主题选择弹窗中聚焦首个主题",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "首主题"
+        },
+        "en": {
+          "action": "First theme",
+          "short": "First",
+          "note": "Focus the first theme in theme picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "末个主题",
+      "note": "主题选择弹窗中聚焦末个主题",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "末主题"
+        },
+        "en": {
+          "action": "Last theme",
+          "short": "Last",
+          "note": "Focus the last theme in theme picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "运行代码",
+      "note": "在可编辑 Rust 代码块中运行示例代码（Rust Playground）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "运行"
+        },
+        "en": {
+          "action": "Run code",
+          "short": "Run",
+          "note": "Run focused editable Rust sample in playground"
         }
       }
     }
@@ -129,18 +263,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mdbook 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from mdbook open-source docs.",
+    "sourceNote": "核验 rust-lang/mdBook 官方源码（crates/mdbook-html/front-end/js/book.js、front-end/searcher/searcher.js）与官方指南 https://rust-lang.github.io/mdBook/guide/reading.html：无 Ctrl+S/F/Z，剔除 4 条模板项，补全 12 条前端默认键位。",
+    "sourceNoteEn": "Verified against rust-lang/mdBook official source (book.js, searcher.js) and guide https://rust-lang.github.io/mdBook/guide/reading.html: no Ctrl+S/F/Z; removed 4 template items, added 12 official front-end shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

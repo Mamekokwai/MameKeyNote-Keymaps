@@ -29,76 +29,411 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存笔记页面",
+      "mods": [],
+      "code": "KeyN",
+      "action": "新建笔记",
+      "note": "<LocalLeader>nn：新建 .norg 笔记（core.keybinds 预设 all.n）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "新建"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save note page"
+          "action": "New Note",
+          "short": "New Note",
+          "note": "<LocalLeader>nn: create a new .norg note"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "code": "KeyO",
+      "action": "生成目录",
+      "note": "gO：创建目录（:Neorg toc，core.keybinds 预设 all.n）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "目录"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Table of Contents",
+          "short": "TOC",
+          "note": "gO: create table of contents"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyU",
+      "action": "标记未完成",
+      "note": "<LocalLeader>tu：将光标下任务标记为 undone",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "未完成"
+        },
+        "en": {
+          "action": "Mark Undone",
+          "short": "Undone",
+          "note": "<LocalLeader>tu: mark task as undone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "标记待定",
+      "note": "<LocalLeader>tp：将光标下任务标记为 pending",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待定"
+        },
+        "en": {
+          "action": "Mark Pending",
+          "short": "Pending",
+          "note": "<LocalLeader>tp: mark task as pending"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "标记完成",
+      "note": "<LocalLeader>td：将光标下任务标记为 done；<LocalLeader>id：插入日期链接（末键同为 d）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "完成"
+        },
+        "en": {
+          "action": "Mark Done",
+          "short": "Done",
+          "note": "<LocalLeader>td: mark task as done"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "标记搁置",
+      "note": "<LocalLeader>th：将光标下任务标记为 on hold",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "搁置"
+        },
+        "en": {
+          "action": "Mark On Hold",
+          "short": "On Hold",
+          "note": "<LocalLeader>th: mark task as on hold"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "标记取消",
+      "note": "<LocalLeader>tc：将光标下任务标记为 cancelled",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Mark Cancelled",
+          "short": "Cancelled",
+          "note": "<LocalLeader>tc: mark task as cancelled"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "标记重复",
+      "note": "<LocalLeader>tr：将光标下任务标记为 recurring",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Mark Recurring",
+          "short": "Recurring",
+          "note": "<LocalLeader>tr: mark task as recurring"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记重要",
+      "note": "<LocalLeader>ti：将光标下任务标记为 important；<LocalLeader>li：反转列表（末键同为 i）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重要"
+        },
+        "en": {
+          "action": "Mark Important",
+          "short": "Important",
+          "note": "<LocalLeader>ti: mark task as important"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "标记模糊",
+      "note": "<LocalLeader>ta：将光标下任务标记为 ambiguous",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "模糊"
+        },
+        "en": {
+          "action": "Mark Ambiguous",
+          "short": "Ambiguous",
+          "note": "<LocalLeader>ta: mark task as ambiguous"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "轮换任务",
+      "note": "<C-Space>：轮换光标下任务状态（undone → done → pending）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "轮换"
+        },
+        "en": {
+          "action": "Cycle Task",
+          "short": "Cycle",
+          "note": "<C-Space>: cycle task status under cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "跳转链接",
+      "note": "<CR>：跳转到光标下链接目标",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Jump to Link",
+          "short": "Jump",
+          "note": "<CR>: hop to link destination under cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "竖分屏链接",
+      "note": "<M-CR>：普通模式在垂直分屏打开链接；插入模式继续列表下一项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "竖分屏"
+        },
+        "en": {
+          "action": "Link Split",
+          "short": "V-Split",
+          "note": "<M-CR>: hop to link in vertical split; continue item in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "标签页链接",
+      "note": "<M-t>：在新标签页打开链接（已打开则跳转至该标签）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签链接"
+        },
+        "en": {
+          "action": "Link Tab",
+          "short": "Tab Link",
+          "note": "<M-t>: hop to link in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "非递归提升",
+      "note": ">.：非递归提升当前对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提升"
+        },
+        "en": {
+          "action": "Promote",
+          "short": "Promote",
+          "note": ">.: promote object non-recursively"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "非递归降级",
+      "note": "<,：非递归降级当前对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降级"
+        },
+        "en": {
+          "action": "Demote",
+          "short": "Demote",
+          "note": "<,: demote object non-recursively"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "递归提升",
+      "note": ">>：递归提升当前对象；可视模式 >：提升选区对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "递归提升"
+        },
+        "en": {
+          "action": "Promote All",
+          "short": "Promote+",
+          "note": ">>: promote recursively; > in visual mode promotes range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "递归降级",
+      "note": "<<：递归降级当前对象；可视模式 <：降级选区对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "递归降级"
+        },
+        "en": {
+          "action": "Demote All",
+          "short": "Demote+",
+          "note": "<<: demote recursively; < in visual mode demotes range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换列表",
+      "note": "<LocalLeader>lt：在有序与无序列表间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切列表"
+        },
+        "en": {
+          "action": "Toggle List",
+          "short": "List",
+          "note": "<LocalLeader>lt: toggle ordered/unordered list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "放大代码块",
+      "note": "<LocalLeader>cm：在独立缓冲区放大当前代码块",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "放大"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Magnify Code",
+          "short": "Magnify",
+          "note": "<LocalLeader>cm: magnify code block in separate buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "插入提升",
+      "note": "<C-t>：插入模式提升当前对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提升"
+        },
+        "en": {
+          "action": "Insert Promote",
+          "short": "Promote",
+          "note": "<C-t>: promote object in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "插入降级",
+      "note": "<C-d>：插入模式降级当前对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降级"
+        },
+        "en": {
+          "action": "Insert Demote",
+          "short": "Demote",
+          "note": "<C-d>: demote object in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "插入日期",
+      "note": "<M-d>：插入模式在当前光标处插入日期链接",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插日期"
+        },
+        "en": {
+          "action": "Insert Date",
+          "short": "Date",
+          "note": "<M-d>: insert date link in insert mode"
         }
       }
     }
@@ -129,18 +464,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 neorg 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from neorg open-source docs.",
+    "sourceNote": "核验来源：https://github.com/nvim-neorg/neorg/blob/main/lua/neorg/modules/core/keybinds/module.lua（core.keybinds 默认预设）及 https://github.com/nvim-neorg/neorg/wiki/Default-Keybinds。原 4 条为模板凑数，非 neorg 默认键位，已剔除；Vim 多键序列按末键收录 23 条并在 note 注明完整按键。",
+    "sourceNoteEn": "Verified against official nvim-neorg/neorg core.keybinds preset (lua/neorg/modules/core/keybinds/module.lua) and wiki/Default-Keybinds. Removed 4 template entries; 23 official defaults recorded by final key with full sequences in notes.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

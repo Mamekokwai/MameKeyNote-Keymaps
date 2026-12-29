@@ -32,9 +32,165 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "Comma",
+      "action": "打开菜单",
+      "note": "C-c , ,：打开 howm 菜单 (howm-menu)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "菜单"
+        },
+        "en": {
+          "action": "Menu",
+          "short": "Menu",
+          "note": "C-c , ,: open howm menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "菜单快捷键",
+      "note": "C-c , ;：打开菜单 (howm-menu，同 C-c , ,)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "菜单"
+        },
+        "en": {
+          "action": "Menu Alt",
+          "short": "Menu Alt",
+          "note": "C-c , ;: open menu (alias)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "新建笔记",
+      "note": "C-c , c：新建笔记 (howm-create)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Note",
+          "short": "New Note",
+          "note": "C-c , c: create new note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "快速速记",
+      "note": "C-c , e：快速速记 (howm-remember)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "速记"
+        },
+        "en": {
+          "action": "Quick Memo",
+          "short": "Quick Memo",
+          "note": "C-c , e: quick remember"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制笔记",
+      "note": "C-c , D：复制当前笔记 (howm-dup)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "C-c , D: duplicate current note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "追加条目",
+      "note": "C-c , C：在当前文件中追加笔记 (howm-create-here)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "追加"
+        },
+        "en": {
+          "action": "Add Here",
+          "short": "Add Here",
+          "note": "C-c , C: add entry to current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "交互新建",
+      "note": "C-c , I：交互式指定文件名新建 (howm-create-interactively)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "交互新建"
+        },
+        "en": {
+          "action": "Create File",
+          "short": "Create File",
+          "note": "C-c , I: create file interactively"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "打开指定文件",
+      "note": "C-c , M：打开指定文件 (howm-open-named-file)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open File",
+          "note": "C-c , M: open named file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存笔记页面",
+      "note": "C-x C-s：保存 howm 缓冲区 (howm-save-buffer)",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -43,7 +199,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save note page"
+          "note": "C-x C-s: save howm buffer"
         }
       }
     },
@@ -51,18 +207,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
+      "code": "KeyA",
+      "action": "全部列表",
+      "note": "C-c , a：列出全部笔记 (howm-list-all)",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "全部"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
+          "action": "All Notes",
+          "short": "All Notes",
+          "note": "C-c , a: list all notes"
         }
       }
     },
@@ -70,35 +226,627 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
+      "code": "KeyL",
+      "action": "最近列表",
+      "note": "C-c , l：列出最近笔记 (howm-list-recent)",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "最近"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Recent",
+          "short": "Recent",
+          "note": "C-c , l: list recent notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "前后列表",
+      "note": "C-c , A：按日期列出前后笔记 (howm-list-around)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前后"
+        },
+        "en": {
+          "action": "Around",
+          "short": "Around",
+          "note": "C-c , A: list notes around current"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "搜索历史",
+      "note": "C-c , h：查看搜索历史 (howm-history)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "历史"
+        },
+        "en": {
+          "action": "History",
+          "short": "History",
+          "note": "C-c , h: search history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "标记环",
+      "note": "C-c , x：列出缓冲区标记位置 (howm-list-mark-ring)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标记环"
+        },
+        "en": {
+          "action": "Mark Ring",
+          "short": "Mark Ring",
+          "note": "C-c , x: list mark ring"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "缓冲区搜索",
+      "note": "C-c , o：在当前缓冲区内正则搜索 (howm-occur)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "内搜索"
+        },
+        "en": {
+          "action": "Occur",
+          "short": "Occur",
+          "note": "C-c , o: regexp search in buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "正则搜索",
+      "note": "C-c , g：全文正则搜索 (howm-list-grep)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "正则"
+        },
+        "en": {
+          "action": "Regexp",
+          "short": "Regexp",
+          "note": "C-c , g: full-text regexp search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "罗马字搜索",
+      "note": "C-c , m：migemo 罗马字搜索 (howm-list-migemo)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "罗马字"
+        },
+        "en": {
+          "action": "Migemo",
+          "short": "Migemo",
+          "note": "C-c , m: migemo search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "今日笔记",
+      "note": "C-c , .：打开今日笔记 (howm-find-today)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日"
+        },
+        "en": {
+          "action": "Today",
+          "short": "Today",
+          "note": "C-c , .: jump to today's note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "昨日笔记",
+      "note": "C-c , :：打开昨日笔记 (howm-find-yesterday)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "昨日"
+        },
+        "en": {
+          "action": "Yesterday",
+          "short": "Yesterday",
+          "note": "C-c , :: jump to yesterday's note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下一链接",
+      "note": "C-c , n：跳到下一个链接 (action-lock-goto-next-link)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一链接"
+        },
+        "en": {
+          "action": "Next Link",
+          "short": "Next Link",
+          "note": "C-c , n: next link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "上一链接",
+      "note": "C-c , p：跳到上一个链接 (action-lock-goto-previous-link)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一链接"
+        },
+        "en": {
+          "action": "Prev Link",
+          "short": "Prev Link",
+          "note": "C-c , p: previous link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "下一笔记",
+      "note": "C-c , N：跳到下一条笔记 (howm-next-memo)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一笔记"
+        },
+        "en": {
+          "action": "Next Memo",
+          "short": "Next Memo",
+          "note": "C-c , N: next memo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "上一笔记",
+      "note": "C-c , P：跳到上一条笔记 (howm-previous-memo)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一笔记"
+        },
+        "en": {
+          "action": "Prev Memo",
+          "short": "Prev Memo",
+          "note": "C-c , P: previous memo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "首条笔记",
+      "note": "C-c , H：跳到首条笔记 (howm-first-memo)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首条"
+        },
+        "en": {
+          "action": "First Memo",
+          "short": "First Memo",
+          "note": "C-c , H: first memo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "末条笔记",
+      "note": "C-c , L：跳到末条笔记 (howm-last-memo)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末条"
+        },
+        "en": {
+          "action": "Last Memo",
+          "short": "Last Memo",
+          "note": "C-c , L: last memo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "随机漫游",
+      "note": "C-c , w：随机链接自动漫游 (howm-random-walk)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "漫游"
+        },
+        "en": {
+          "action": "Random Walk",
+          "short": "Random Walk",
+          "note": "C-c , w: random walk"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "Tab",
+      "action": "下一菜单项",
+      "note": "TAB：菜单中跳到下一链接 (action-lock-goto-next-link)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next Item",
+          "note": "TAB: next menu link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Tab",
+      "action": "上一菜单项",
+      "note": "M-TAB：菜单中跳到上一链接 (action-lock-goto-previous-link)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Prev Item",
+          "short": "Prev Item",
+          "note": "M-TAB: previous menu link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "插入关键词",
+      "note": "C-c , i：补全插入关键词 (howm-insert-keyword)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插关键词"
+        },
+        "en": {
+          "action": "Insert Keyword",
+          "short": "Insert Keyword",
+          "note": "C-c , i: insert keyword"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "插入日期",
+      "note": "C-c , d：插入今日日期 (howm-insert-date)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插日期"
+        },
+        "en": {
+          "action": "Insert Date",
+          "short": "Insert Date",
+          "note": "C-c , d: insert date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "插入日期时间",
+      "note": "C-c , T：插入日期与时间 (howm-insert-dtime)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插时间"
+        },
+        "en": {
+          "action": "Insert Time",
+          "short": "Insert Time",
+          "note": "C-c , T: insert date and time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "复制标题",
+      "note": "C-c , K：复制当前笔记标题 (howm-keyword-to-kill-ring)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制标题"
+        },
+        "en": {
+          "action": "Copy Title",
+          "short": "Copy Title",
+          "note": "C-c , K: copy title to kill ring"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新链接",
+      "note": "C-c , r：重新绘制下划线链接 (howm-refresh)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "C-c , r: refresh link underlines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "关闭全部",
+      "note": "C-c , Q：关闭所有 howm 缓冲区 (howm-kill-all)",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "全关闭"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Quit All",
+          "short": "Quit All",
+          "note": "C-c , Q: kill all howm buffers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "切换缓冲区",
+      "note": "C-c , SPC：切换 howm 与非 howm 缓冲区 (howm-toggle-buffer)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换缓冲"
+        },
+        "en": {
+          "action": "Toggle Buffer",
+          "short": "Toggle Buffer",
+          "note": "C-c , SPC: toggle howm buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "日程表",
+      "note": "C-c , y：显示日程表 (howm-list-schedule)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "日程"
+        },
+        "en": {
+          "action": "Schedule",
+          "short": "Schedule",
+          "note": "C-c , y: show schedule"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "Todo 列表",
+      "note": "C-c , t：显示 Todo 列表 (howm-list-todo)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "待办"
+        },
+        "en": {
+          "action": "Todo List",
+          "short": "Todo",
+          "note": "C-c , t: show todo list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "缓冲区列表",
+      "note": "C-c , b：显示缓冲区列表 (howm-list-buffers)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缓冲区"
+        },
+        "en": {
+          "action": "Buffers",
+          "short": "Buffers",
+          "note": "C-c , b: list buffers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出菜单",
+      "note": "q：退出 howm 菜单 (bury-buffer)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Menu",
+          "short": "Exit",
+          "note": "q: exit howm menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "过滤列表",
+      "note": "f：过滤列表视图 (howm-view-filter)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "f: filter list view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开条目",
+      "note": "RET：打开当前列表条目 (howm-view-summary-open)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "RET: open current entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "排序",
+      "note": "S：对列表排序 (howm-view-sort)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort",
+          "short": "Sort",
+          "note": "S: sort list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "逆序排序",
+      "note": "R：逆序排序列表 (howm-view-sort-reverse)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "逆序"
+        },
+        "en": {
+          "action": "Reverse",
+          "short": "Reverse",
+          "note": "R: reverse sort"
         }
       }
     }
@@ -130,17 +878,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 howm 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from howm open-source docs.",
+    "sourceNote": "核验来源：https://github.com/kaorahi/howm（howm-mode.el 默认键表、howm-vars.el 前缀 C-c ,、doc/README.ja.rd、howm-menu.el、howm-view.el）。剔除无依据模板 Ctrl+F/Ctrl+Z/Esc；Ctrl+S 核实为 C-x C-s 末键。前缀序列以末键呈现并于 note 标注完整序列。",
+    "sourceNoteEn": "Verified from official kaorahi/howm: howm-mode.el key table, howm-vars.el (prefix C-c ,), doc/README.ja.rd, howm-menu.el, howm-view.el. Removed unfounded Ctrl+F/Ctrl+Z/Esc; Ctrl+S = C-x C-s. Prefix chords use final key, full sequence in note.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

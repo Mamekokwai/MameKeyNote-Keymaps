@@ -24,21 +24,70 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "mods": [],
+      "code": "KeyJ",
+      "action": "向下滚动",
+      "note": "向下滚动主视图或列表",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "下滚"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "Scroll down main panel or list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上滚动",
+      "note": "向上滚动主视图或列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上滚"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "Scroll up main panel or list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "向左滚动",
+      "note": "主视图向左滚动，侧栏切换上一面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Scroll Left",
+          "short": "Scroll Left",
+          "note": "Scroll left or focus previous panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "向右滚动",
+      "note": "主视图向右滚动，侧栏切换下一面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Scroll Right",
+          "short": "Scroll Right",
+          "note": "Scroll right or focus next panel"
         }
       }
     },
@@ -46,18 +95,612 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "code": "KeyU",
+      "action": "向上滚动",
+      "note": "向上滚动主视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上滚"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "Scroll up main panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下滚动",
+      "note": "向下滚动主视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下滚"
+        },
+        "en": {
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "Scroll down main panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "主视图向上翻页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "Scroll up a page in main panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "主视图向下翻页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Down",
+          "note": "Scroll down a page in main panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一面板",
+      "note": "切换到下一个侧栏面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下面板"
+        },
+        "en": {
+          "action": "Next Panel",
+          "short": "Next Panel",
+          "note": "Focus next side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一面板",
+      "note": "切换到上一个侧栏面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上面板"
+        },
+        "en": {
+          "action": "Prev Panel",
+          "short": "Prev Panel",
+          "note": "Focus previous side panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一项",
+      "note": "列表向上移动一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上行"
+        },
+        "en": {
+          "action": "Prev Item",
+          "short": "Prev Item",
+          "note": "Move selection up one line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一项",
+      "note": "列表向下移动一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下行"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next Item",
+          "note": "Move selection down one line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "项目面板",
+      "note": "聚焦项目面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "项目"
+        },
+        "en": {
+          "action": "Projects",
+          "short": "Projects",
+          "note": "Focus projects panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "服务面板",
+      "note": "聚焦服务面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "服务"
+        },
+        "en": {
+          "action": "Services",
+          "short": "Services",
+          "note": "Focus services panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "容器面板",
+      "note": "聚焦容器面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "容器"
+        },
+        "en": {
+          "action": "Containers",
+          "short": "Containers",
+          "note": "Focus containers panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "镜像面板",
+      "note": "聚焦镜像面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "镜像"
+        },
+        "en": {
+          "action": "Images",
+          "short": "Images",
+          "note": "Focus images panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "数据卷面板",
+      "note": "聚焦数据卷面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "数据卷"
+        },
+        "en": {
+          "action": "Volumes",
+          "short": "Volumes",
+          "note": "Focus volumes panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "网络面板",
+      "note": "聚焦网络面板",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "网络"
+        },
+        "en": {
+          "action": "Networks",
+          "short": "Networks",
+          "note": "Focus networks panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "过滤列表",
+      "note": "打开当前列表的过滤输入框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "过滤"
+        },
+        "en": {
+          "action": "Filter",
+          "short": "Filter",
+          "note": "Open filter prompt for list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "上一标签",
+      "note": "切换到主视图上一个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Prev Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous main tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "下一标签",
+      "note": "切换到主视图下一个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next main tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "聚焦主视图",
+      "note": "从侧栏进入主视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "主视图"
+        },
+        "en": {
+          "action": "Focus Main",
+          "short": "Focus Main",
+          "note": "Focus main panel from side panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "查看日志",
+      "note": "查看容器或服务日志",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "日志"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "View Logs",
+          "short": "View Logs",
+          "note": "View container or service logs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "附着",
+      "note": "附着到容器或服务终端",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "附着"
+        },
+        "en": {
+          "action": "Attach",
+          "short": "Attach",
+          "note": "Attach to container or service"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "执行 Shell",
+      "note": "在容器或服务中执行 shell",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "Shell"
+        },
+        "en": {
+          "action": "Exec Shell",
+          "short": "Exec Shell",
+          "note": "Exec shell in container or service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重启",
+      "note": "重启容器或服务",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重启"
+        },
+        "en": {
+          "action": "Restart",
+          "short": "Restart",
+          "note": "Restart container or service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "停止",
+      "note": "停止容器或服务",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop",
+          "short": "Stop",
+          "note": "Stop container or service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停",
+      "note": "暂停容器或服务",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause",
+          "short": "Pause",
+          "note": "Pause container or service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除",
+      "note": "删除容器、镜像、数据卷或网络",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Remove",
+          "short": "Remove",
+          "note": "Remove container, image, volume or network"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "启动服务",
+      "note": "启动所选服务",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "起服务"
+        },
+        "en": {
+          "action": "Up Service",
+          "short": "Up Service",
+          "note": "Bring up selected service"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "启动项目",
+      "note": "启动整个 compose 项目",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "起项目"
+        },
+        "en": {
+          "action": "Up Project",
+          "short": "Up Project",
+          "note": "Bring up whole compose project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "停止项目",
+      "note": "停止并移除整个 compose 项目",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "停项目"
+        },
+        "en": {
+          "action": "Down Project",
+          "short": "Down Project",
+          "note": "Bring down whole compose project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "启动",
+      "note": "启动已停止的服务",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "启动"
+        },
+        "en": {
+          "action": "Start",
+          "short": "Start",
+          "note": "Start a stopped service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "预设命令",
+      "note": "运行预定义的自定义命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "预设"
+        },
+        "en": {
+          "action": "Preset Cmd",
+          "short": "Preset Cmd",
+          "note": "Run predefined custom command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "自定义命令",
+      "note": "打开自定义命令输入",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "自定义"
+        },
+        "en": {
+          "action": "Custom Cmd",
+          "short": "Custom Cmd",
+          "note": "Open custom command prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "批量命令",
+      "note": "查看并运行批量命令",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "批量"
+        },
+        "en": {
+          "action": "Bulk Cmds",
+          "short": "Bulk Cmds",
+          "note": "View and run bulk commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "浏览器打开",
+      "note": "用浏览器打开首个 HTTP 端口",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "Open Browser",
+          "short": "Open Browser",
+          "note": "Open first HTTP port in browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重启选项",
+      "note": "查看服务的重启选项",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "重启项"
+        },
+        "en": {
+          "action": "Restart Menu",
+          "short": "Restart Menu",
+          "note": "View restart options for service"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回",
+      "note": "退出主视图或关闭当前模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Return",
+          "short": "Return",
+          "note": "Exit main view or close current mode"
         }
       }
     },
@@ -66,34 +709,89 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
+      "action": "退出",
+      "note": "退出 lazydocker",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "中断"
+          "short": "退出"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit lazydocker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "下一布局",
+      "note": "切换下一个屏幕布局模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下布局"
+        },
+        "en": {
+          "action": "Next Mode",
+          "short": "Next Mode",
+          "note": "Switch to next screen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "上一布局",
+      "note": "切换上一个屏幕布局模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上布局"
+        },
+        "en": {
+          "action": "Prev Mode",
+          "short": "Prev Mode",
+          "note": "Switch to previous screen mode"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
+      "code": "KeyX",
+      "action": "选项菜单",
+      "note": "打开选项/帮助菜单",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "菜单"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Menu",
+          "short": "Menu",
+          "note": "Open options menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开配置",
+      "note": "在项目面板打开用户配置文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "配置"
+        },
+        "en": {
+          "action": "Open Config",
+          "short": "Open Config",
+          "note": "Open user config from project panel"
         }
       }
     }
@@ -124,17 +822,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 lazydocker-tui 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from lazydocker-tui open-source docs.",
+    "sourceNote": "核对官方源码 pkg/gui/keybindings.go 与文档 docs/keybindings/Keybindings_en.md（https://github.com/jesseduffield/lazydocker）。原 Ctrl+F、Ctrl+L 非默认键位已剔除；Ctrl+C 更正为退出、Escape 为返回，并补齐官方默认键位。",
+    "sourceNoteEn": "Verified against official pkg/gui/keybindings.go and docs/keybindings/Keybindings_en.md (https://github.com/jesseduffield/lazydocker). Removed non-default Ctrl+F/Ctrl+L; corrected Ctrl+C to Quit, Escape to Return; added official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

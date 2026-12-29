@@ -24,40 +24,91 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
+      "mods": [],
+      "code": "KeyW",
+      "action": "增加 1 个用户",
+      "note": "测试中按 w 增加 1 个并发用户",
+      "category": "终端",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "加1用户"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Spawn 1 user",
+          "short": "Spawn 1",
+          "note": "Add 1 concurrent user during a run (w)"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "code": "KeyW",
+      "action": "增加 10 个用户",
+      "note": "测试中按 W 增加 10 个并发用户",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "加10用户"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Spawn 10 users",
+          "short": "Spawn 10",
+          "note": "Add 10 concurrent users during a run (W)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "减少 1 个用户",
+      "note": "测试中按 s 停止 1 个并发用户",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "减1用户"
+        },
+        "en": {
+          "action": "Stop 1 user",
+          "short": "Stop 1",
+          "note": "Remove 1 concurrent user during a run (s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "减少 10 个用户",
+      "note": "测试中按 S 停止 10 个并发用户",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "减10用户"
+        },
+        "en": {
+          "action": "Stop 10 users",
+          "short": "Stop 10",
+          "note": "Remove 10 concurrent users during a run (S)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开 Web 界面",
+      "note": "按回车在浏览器中打开 Web UI",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打开界面"
+        },
+        "en": {
+          "action": "Open Web UI",
+          "short": "Open UI",
+          "note": "Open the Web UI in a new browser tab (Enter)"
         }
       }
     },
@@ -66,34 +117,17 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "中断运行",
+      "note": "按 Ctrl+C 中断并退出 Locust",
       "category": "终端",
       "i18n": {
         "zh": {
           "short": "中断"
         },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Interrupt run",
+          "short": "Interrupt",
+          "note": "Interrupt and shut down Locust (Ctrl+C)"
         }
       }
     }
@@ -124,17 +158,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 locust 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from locust open-source docs.",
+    "sourceNote": "核验官方源码 https://github.com/locustio/locust/blob/master/locust/main.py 及 https://docs.locust.io/en/stable/config-options.html：默认键位仅 w/W/s/S、Enter、Ctrl+C；原 Ctrl+F、Ctrl+L、Esc 属模板条目已剔除。",
+    "sourceNoteEn": "Verified via https://github.com/locustio/locust/blob/master/locust/main.py and https://docs.locust.io/en/stable/config-options.html: defaults are w/W/s/S, Enter, Ctrl+C; template entries Ctrl+F/Ctrl+L/Esc removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

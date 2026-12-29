@@ -24,40 +24,172 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
-      "category": "导航",
+      "mods": [],
+      "code": "Space",
+      "action": "状态",
+      "note": "报告当前扫描状态",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "状态"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Status",
+          "short": "Status",
+          "note": "Report current scan status"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
+      "mods": [],
+      "code": "KeyV",
+      "action": "详细输出",
+      "note": "切换详细模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "详细"
+        },
+        "en": {
+          "action": "Verbose",
+          "short": "Verbose",
+          "note": "Toggle verbose output"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "调试",
+      "note": "切换调试输出",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "调试"
+        },
+        "en": {
+          "action": "Debug",
+          "short": "Debug",
+          "note": "Toggle debug output"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "错误",
+      "note": "切换错误报告",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "错误"
+        },
+        "en": {
+          "action": "Errors",
+          "short": "Errors",
+          "note": "Toggle error reporting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "进度",
+      "note": "切换进度报告",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "进度"
+        },
+        "en": {
+          "action": "Progress",
+          "short": "Progress",
+          "note": "Toggle progress reporting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重定向",
+      "note": "切换 3xx 重定向显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重定向"
+        },
+        "en": {
+          "action": "Redirects",
+          "short": "Redirects",
+          "note": "Toggle redirect display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "Cookie",
+      "note": "切换 Cookie 显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Cookie"
+        },
+        "en": {
+          "action": "Cookies",
+          "short": "Cookies",
+          "note": "Toggle cookie display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "200 响应",
+      "note": "切换 200/OK 响应显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "200 响应"
+        },
+        "en": {
+          "action": "OK Responses",
+          "short": "OK 200",
+          "note": "Toggle 200/OK display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "认证",
+      "note": "切换需认证 URL 显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "认证"
+        },
+        "en": {
+          "action": "Auth URLs",
+          "short": "Auth",
+          "note": "Toggle auth display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "优雅退出并输出汇总",
       "category": "终端",
       "i18n": {
         "zh": {
-          "short": "清屏"
+          "short": "退出"
         },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit gracefully"
         }
       }
     },
@@ -67,7 +199,7 @@
       ],
       "code": "KeyC",
       "action": "中断",
-      "note": "终止当前任务",
+      "note": "中断并退出扫描",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -76,24 +208,45 @@
         "en": {
           "action": "Interrupt",
           "short": "Stop",
-          "note": "Stop current task"
+          "note": "Interrupt and quit scan"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "暂停",
+      "note": "暂停或恢复扫描",
+      "category": "终端",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "暂停"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
+          "action": "Pause",
+          "short": "Pause",
+          "note": "Pause or resume scan"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "下一主机",
+      "note": "终止当前主机扫描并转向下一目标",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一主机"
+        },
+        "en": {
+          "action": "Next Host",
+          "short": "Next Host",
+          "note": "Terminate host scan and move on"
         }
       }
     }
@@ -124,17 +277,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nikto 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from nikto open-source docs.",
+    "sourceNote": "核验官方交互键位文档 https://github.com/sullo/nikto/wiki/Interactive-Features 及源码 nikto_core.plugin：Nikto 为命令行扫描器，仅 POSIX 下支持 12 个交互按键及 Ctrl+C；剔除模板项 Ctrl+F/Ctrl+L/Esc，补至 13 条。",
+    "sourceNoteEn": "Verified via https://github.com/sullo/nikto/wiki/Interactive-Features and nikto_core.plugin source: Nikto is a CLI scanner with 12 POSIX interactive keys plus Ctrl+C. Removed templated Ctrl+F/Ctrl+L/Esc; 13 official bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

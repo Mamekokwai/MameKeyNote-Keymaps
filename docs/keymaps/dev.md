@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **199** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **201** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -192,6 +192,8 @@
 | [Warp 终端默认键位](../../keymaps/dev/warp.json) | 0.2025+ | [`keymaps/dev/warp.json`](../../keymaps/dev/warp.json) | 官方默认 |
 | [WebStorm 默认键位](../../keymaps/dev/webstorm.json) | 2024.x / 2025.x | [`keymaps/dev/webstorm.json`](../../keymaps/dev/webstorm.json) | 官方默认 |
 | [WezTerm 终端默认键位](../../keymaps/dev/wezterm.json) | 2024+ | [`keymaps/dev/wezterm.json`](../../keymaps/dev/wezterm.json) | 官方默认 |
+| [Windows 命令提示符 (CMD)](../../keymaps/dev/windows-command-prompt.json) | Windows 11 | [`keymaps/dev/windows-command-prompt.json`](../../keymaps/dev/windows-command-prompt.json) | 官方默认 |
+| [Windows PowerShell (PSReadLine)](../../keymaps/dev/windows-powershell.json) | Windows 11 | [`keymaps/dev/windows-powershell.json`](../../keymaps/dev/windows-powershell.json) | 官方默认 |
 | [Windows Terminal 默认键位](../../keymaps/dev/windows-terminal.json) | 1.21+ | [`keymaps/dev/windows-terminal.json`](../../keymaps/dev/windows-terminal.json) | 官方默认 |
 | [Windsurf AI 编辑器默认键位](../../keymaps/dev/windsurf.json) | 1.x | [`keymaps/dev/windsurf.json`](../../keymaps/dev/windsurf.json) | 官方默认 |
 | [Windsurf AI 键位](../../keymaps/dev/windsurf-cascade.json) | 1.x | [`keymaps/dev/windsurf-cascade.json`](../../keymaps/dev/windsurf-cascade.json) | 官方默认 |

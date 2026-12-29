@@ -1,6 +1,6 @@
 # 音频编曲与宿主 (audio)
 
-共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **160** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -160,6 +160,7 @@
 | [Steinberg WaveLab Pro 默认键位](../../keymaps/audio/wavelab.json) | 12.x | [`keymaps/audio/wavelab.json`](../../keymaps/audio/wavelab.json) | 官方默认 |
 | [Waves Clarity 键位](../../keymaps/audio/waves-clarity.json) | 15.x | [`keymaps/audio/waves-clarity.json`](../../keymaps/audio/waves-clarity.json) | 官方默认 |
 | [StudioRack 键位](../../keymaps/audio/waves-studiorack.json) | 14/15 | [`keymaps/audio/waves-studiorack.json`](../../keymaps/audio/waves-studiorack.json) | 官方默认 |
+| [Windows 录音机](../../keymaps/audio/windows-sound-recorder.json) | Windows 11 | [`keymaps/audio/windows-sound-recorder.json`](../../keymaps/audio/windows-sound-recorder.json) | 官方默认 |
 | [wireplumber 键位](../../keymaps/audio/wireplumber.json) | OSS | [`keymaps/audio/wireplumber.json`](../../keymaps/audio/wireplumber.json) | 官方默认 |
 | [yoshimi 键位](../../keymaps/audio/yoshimi.json) | OSS | [`keymaps/audio/yoshimi.json`](../../keymaps/audio/yoshimi.json) | 官方默认 |
 | [yoshimi-synth 键位](../../keymaps/audio/yoshimi-synth.json) | OSS | [`keymaps/audio/yoshimi-synth.json`](../../keymaps/audio/yoshimi-synth.json) | 官方默认 |

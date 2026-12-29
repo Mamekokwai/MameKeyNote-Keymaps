@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **200** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **208** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -190,13 +190,21 @@
 | [企业微信 默认键位](../../keymaps/other/wecom.json) | 4.x | [`keymaps/other/wecom.json`](../../keymaps/other/wecom.json) | 官方默认 |
 | [腾讯微云 默认键位](../../keymaps/other/weiyun.json) | 5.2.1581 | [`keymaps/other/weiyun.json`](../../keymaps/other/weiyun.json) | 官方默认 |
 | [Windows 11 系统快捷键](../../keymaps/other/windows-11.json) | 24H2 | [`keymaps/other/windows-11.json`](../../keymaps/other/windows-11.json) | 官方默认 |
+| [Windows 计算器](../../keymaps/other/windows-calculator.json) | Windows 11 | [`keymaps/other/windows-calculator.json`](../../keymaps/other/windows-calculator.json) | 官方默认 |
+| [Windows Click to Do](../../keymaps/other/windows-click-to-do.json) | Windows 11 | [`keymaps/other/windows-click-to-do.json`](../../keymaps/other/windows-click-to-do.json) | 官方默认 |
+| [Windows 文件资源管理器](../../keymaps/other/windows-file-explorer.json) | Windows 11 | [`keymaps/other/windows-file-explorer.json`](../../keymaps/other/windows-file-explorer.json) | 官方默认 |
+| [Windows 放大镜](../../keymaps/other/windows-magnifier.json) | Windows 11 | [`keymaps/other/windows-magnifier.json`](../../keymaps/other/windows-magnifier.json) | 官方默认 |
+| [Windows 讲述人](../../keymaps/other/windows-narrator.json) | Windows 11 | [`keymaps/other/windows-narrator.json`](../../keymaps/other/windows-narrator.json) | 官方默认 |
 | [Windows 照片 默认键位](../../keymaps/other/windows-photos.json) | Windows 11 | [`keymaps/other/windows-photos.json`](../../keymaps/other/windows-photos.json) | 官方默认 |
+| [Windows 回顾 (Recall)](../../keymaps/other/windows-recall.json) | Windows 11 | [`keymaps/other/windows-recall.json`](../../keymaps/other/windows-recall.json) | 官方默认 |
+| [Windows 截图工具](../../keymaps/other/windows-snipping-tool.json) | Windows 11 | [`keymaps/other/windows-snipping-tool.json`](../../keymaps/other/windows-snipping-tool.json) | 官方默认 |
 | [winget-cli 键位](../../keymaps/other/winget-cli.json) | OSS | [`keymaps/other/winget-cli.json`](../../keymaps/other/winget-cli.json) | 官方默认 |
 | [WinRAR 7.23 默认键位](../../keymaps/other/winrar.json) | 7.23 | [`keymaps/other/winrar.json`](../../keymaps/other/winrar.json) | 官方默认 |
 | [WinSCP SFTP/FTP 默认键位](../../keymaps/other/winscp.json) | 6.x | [`keymaps/other/winscp.json`](../../keymaps/other/winscp.json) | 官方默认 |
 | [WireGuard 默认键位](../../keymaps/other/wireguard.json) | 1.1.1 (Windows) | [`keymaps/other/wireguard.json`](../../keymaps/other/wireguard.json) | 官方默认 |
 | [WizTree v4.33 默认键位](../../keymaps/other/wiztree.json) | 4.33 | [`keymaps/other/wiztree.json`](../../keymaps/other/wiztree.json) | 官方默认 |
 | [xarchiver 键位](../../keymaps/other/xarchiver.json) | OSS | [`keymaps/other/xarchiver.json`](../../keymaps/other/xarchiver.json) | 官方默认 |
+| [Xbox Game Bar (游戏栏)](../../keymaps/other/xbox-game-bar.json) | Windows 11 | [`keymaps/other/xbox-game-bar.json`](../../keymaps/other/xbox-game-bar.json) | 官方默认 |
 | [星布终端 社区推荐键位](../../keymaps/other/xingbu-terminal.json) | 0.3.78 | [`keymaps/other/xingbu-terminal.json`](../../keymaps/other/xingbu-terminal.json) | 社区推荐 |
 | [迅雷 默认键位](../../keymaps/other/xunlei.json) | Windows 客户端（迅雷X / 5.9 官方键位） | [`keymaps/other/xunlei.json`](../../keymaps/other/xunlei.json) | 官方默认 |
 | [yadm 键位](../../keymaps/other/yadm.json) | OSS | [`keymaps/other/yadm.json`](../../keymaps/other/yadm.json) | 官方默认 |

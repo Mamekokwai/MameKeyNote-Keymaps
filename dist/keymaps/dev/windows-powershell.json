@@ -1,0 +1,603 @@
+{
+  "version": 1,
+  "app": "Windows PowerShell",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "补全与编辑": "#2563eb",
+    "历史与行编辑": "#7c3aed"
+  },
+  "categoryLabels": {
+    "补全与编辑": {
+      "zh": "补全与编辑",
+      "en": "Complete & Edit"
+    },
+    "历史与行编辑": {
+      "zh": "历史与行编辑",
+      "en": "History & Edit"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全",
+      "note": "按顺序补全命令、参数或文件路径",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "TabCompleteNext",
+          "short": "Complete",
+          "note": "Complete command, parameter, or path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向自动补全",
+      "note": "反向循环补全候选项",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "反补全"
+        },
+        "en": {
+          "action": "TabCompletePrevious",
+          "short": "Prev Comp",
+          "note": "Cycle completion candidates backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "菜单式补全",
+      "note": "以交互式菜单列出所有补全候选项",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "菜单补全"
+        },
+        "en": {
+          "action": "MenuComplete",
+          "short": "Menu",
+          "note": "Display interactive completion menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入换行继续编辑",
+      "note": "不执行命令并在多行缓冲区插入新行",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "多行换行"
+        },
+        "en": {
+          "action": "AddLine",
+          "short": "New Line",
+          "note": "Insert newline without executing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清屏",
+      "note": "清除控制台屏幕内容并保留当前输入行",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "清屏"
+        },
+        "en": {
+          "action": "ClearScreen",
+          "short": "Clear",
+          "note": "Clear screen while keeping input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "取消当前输入/中断",
+      "note": "中止正在运行的命令或放弃当前输入行",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "CancelLine / Copy",
+          "short": "Cancel",
+          "note": "Cancel current input or stop execution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销编辑",
+      "note": "撤销命令行中的上一步编辑操作",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last line edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做编辑",
+      "note": "重做已撤销的命令行编辑",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone line edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选输入行",
+      "note": "选中当前输入的全部命令文本",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "SelectAll",
+          "short": "All",
+          "note": "Select entire input buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选区",
+      "note": "剪切命令行中选中的文本",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴内容到命令行",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "选择命令参数",
+      "note": "交互式选中命令行中的下一个参数",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "选参数"
+        },
+        "en": {
+          "action": "SelectCommandArgument",
+          "short": "Sel Arg",
+          "note": "Select command arguments interactively"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "跳转匹配括号",
+      "note": "在成对圆括号、方括号或花括号间跳转",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "匹配括号"
+        },
+        "en": {
+          "action": "GotoBrace",
+          "short": "Brace",
+          "note": "Jump to matching brace or parenthesis"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左移动一词",
+      "note": "将光标移至前一个单词开头",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "左词"
+        },
+        "en": {
+          "action": "BackwardWord",
+          "short": "Prev Wd",
+          "note": "Move cursor backward one word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "向右移动一词",
+      "note": "将光标移至下一个单词结尾",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "右词"
+        },
+        "en": {
+          "action": "NextWord",
+          "short": "Next Wd",
+          "note": "Move cursor forward one word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除前一词",
+      "note": "删除光标前的一个单词",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "BackwardKillWord",
+          "short": "Del Prev",
+          "note": "Delete word before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "删除后一词",
+      "note": "删除光标后的一个单词",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "KillWord",
+          "short": "Del Next",
+          "note": "Delete word after cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "删除至行首",
+      "note": "删除光标前直至行首的全部字符",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至首"
+        },
+        "en": {
+          "action": "BackwardDeleteLine",
+          "short": "Del Start",
+          "note": "Delete from cursor to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "删除至行尾",
+      "note": "删除光标后直至行尾的全部字符",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至尾"
+        },
+        "en": {
+          "action": "ForwardDeleteLine",
+          "short": "Del End",
+          "note": "Delete from cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "移至行首",
+      "note": "将光标移到当前行开头",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "BeginningOfLine",
+          "short": "Home",
+          "note": "Move cursor to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "移至行尾",
+      "note": "将光标移到当前行末尾",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "EndOfLine",
+          "short": "End",
+          "note": "Move cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "放弃当前行",
+      "note": "清空整个当前命令行输入",
+      "category": "补全与编辑",
+      "i18n": {
+        "zh": {
+          "short": "清空行"
+        },
+        "en": {
+          "action": "RevertLine",
+          "short": "Revert",
+          "note": "Clear current input line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一条历史",
+      "note": "调出上一条历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "上历史"
+        },
+        "en": {
+          "action": "PreviousHistory",
+          "short": "Prev",
+          "note": "Recall previous command from history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一条历史",
+      "note": "调出下一条历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "下历史"
+        },
+        "en": {
+          "action": "NextHistory",
+          "short": "Next",
+          "note": "Recall next command from history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反向增量搜索历史",
+      "note": "按关键词反向检索历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "反搜历史"
+        },
+        "en": {
+          "action": "ReverseSearchHistory",
+          "short": "Rev Srch",
+          "note": "Search command history backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "正向增量搜索历史",
+      "note": "按关键词正向检索历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "正搜历史"
+        },
+        "en": {
+          "action": "ForwardSearchHistory",
+          "short": "Fwd Srch",
+          "note": "Search command history forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "按前缀搜索历史",
+      "note": "向后匹配以当前输入开头的历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "前缀搜"
+        },
+        "en": {
+          "action": "HistorySearchBackward",
+          "short": "Hist Back",
+          "note": "Search history backward by prefix"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F8",
+      "action": "正向按前缀搜索",
+      "note": "向前匹配以当前输入开头的历史命令",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "正前缀搜"
+        },
+        "en": {
+          "action": "HistorySearchForward",
+          "short": "Hist Fwd",
+          "note": "Search history forward by prefix"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "切换预测视图",
+      "note": "在行内预测与列表预测视图间切换",
+      "category": "历史与行编辑",
+      "i18n": {
+        "zh": {
+          "short": "预测视图"
+        },
+        "en": {
+          "action": "SwitchPredictionView",
+          "short": "Predict",
+          "note": "Toggle inline and list IntelliSense view"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "windows-powershell",
+    "appId": "windows-powershell",
+    "appVersion": "Windows 11",
+    "name": "Windows PowerShell (PSReadLine)",
+    "nameEn": "Windows PowerShell (PSReadLine)",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_line_editing",
+    "matchProcesses": [
+      "powershell.exe",
+      "pwsh.exe"
+    ],
+    "aliases": [
+      "powershell",
+      "pwsh",
+      "psreadline"
+    ],
+    "tags": [
+      "windows",
+      "powershell",
+      "终端"
+    ],
+    "tagsEn": [
+      "windows",
+      "powershell",
+      "shell"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Microsoft Learn 官方文档 about_Line_Editing、about_History 与 Using PSReadLine key handlers（默认 Windows 编辑模式）整理。",
+    "sourceNoteEn": "Verified against Microsoft Learn official docs: about_Line_Editing, about_History, and PSReadLine Windows edit mode.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T10:15:00Z",
+    "keyboardLayoutNote": "US ANSI (Windows)",
+    "license": "CC-BY-4.0"
+  }
+}

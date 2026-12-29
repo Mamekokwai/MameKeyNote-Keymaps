@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **161** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **162** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -155,6 +155,7 @@
 | [vnote 键位](../../keymaps/notes/vnote.json) | OSS | [`keymaps/notes/vnote.json`](../../keymaps/notes/vnote.json) | 官方默认 |
 | [wiki-vim 键位](../../keymaps/notes/wiki-vim.json) | OSS | [`keymaps/notes/wiki-vim.json`](../../keymaps/notes/wiki-vim.json) | 官方默认 |
 | [wikijs 键位](../../keymaps/notes/wikijs.json) | OSS | [`keymaps/notes/wikijs.json`](../../keymaps/notes/wikijs.json) | 官方默认 |
+| [Windows 便笺](../../keymaps/notes/windows-sticky-notes.json) | Windows 11 | [`keymaps/notes/windows-sticky-notes.json`](../../keymaps/notes/windows-sticky-notes.json) | 官方默认 |
 | [wolai 我来 默认键位](../../keymaps/notes/wolai.json) | Desktop / Web | [`keymaps/notes/wolai.json`](../../keymaps/notes/wolai.json) | 官方默认 |
 | [WorkFlowy 大纲笔记默认键位](../../keymaps/notes/workflowy.json) | Web / Desktop | [`keymaps/notes/workflowy.json`](../../keymaps/notes/workflowy.json) | 官方默认 |
 | [Xmind 默认键位](../../keymaps/notes/xmind.json) | 2024 / 2025 | [`keymaps/notes/xmind.json`](../../keymaps/notes/xmind.json) | 官方默认 |

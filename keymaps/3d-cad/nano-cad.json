@@ -29,7 +29,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步操作（官方 Undo，CTRL+Z）",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -38,7 +38,26 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作（官方 Redo，CTRL+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo cancelled actions"
         }
       }
     },
@@ -48,7 +67,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "按当前文件名保存文档（官方 Save，CTRL+S）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +76,314 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存文档（官方 Save As，CTRL+SHIFT+S）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save with another name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "新建空白图形（官方 New，Ctrl+N）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create new drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开图纸文件（官方 Open，CTRL+O）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "关闭",
+      "note": "关闭当前文档（官方 Close Document，Ctrl+F4）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印对话框（官方 Plot，CTRL+P）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Plot",
+          "short": "Plot",
+          "note": "Open plot dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象到剪贴板（官方 Copy，CTRL+C）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象到剪贴板（官方 Cut，CTRL+X）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴（官方 Paste，Ctrl+V）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "基点复制",
+      "note": "指定基点复制到剪贴板（官方 Copy With Base Point，CTRL+SHIFT+C）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "基点复制"
+        },
+        "en": {
+          "action": "Copy Base",
+          "short": "Copy Base",
+          "note": "Copy with base point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "基点剪切",
+      "note": "指定基点剪切到剪贴板（官方 Cut with Base Point，CTRL+SHIFT+X）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "基点剪切"
+        },
+        "en": {
+          "action": "Cut Base",
+          "short": "Cut Base",
+          "note": "Cut with base point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "移动",
+      "note": "移动选中对象（官方 Move，CTRL+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制对象",
+      "note": "复制选中对象（官方 Copy，CTRL+SHIFT+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制对象"
+        },
+        "en": {
+          "action": "Copy Obj",
+          "short": "Copy Obj",
+          "note": "Copy objects"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "居中显示",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中对象（官方 Erase，DEL）",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "删除"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
+          "action": "Erase",
+          "short": "Erase",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "查找字符串（官方 Find，Ctrl+F）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find string"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "定位",
+      "note": "跳转到指定行（官方 Go to，Ctrl+G）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Go To",
+          "short": "Go To",
+          "note": "Go to line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "绘制点",
+      "note": "创建点对象（官方 Point，CTRL+ALT+N）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "点"
+        },
+        "en": {
+          "action": "Point",
+          "short": "Point",
+          "note": "Create point object"
         }
       }
     },
@@ -82,7 +391,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前操作",
+      "note": "退出或取消当前命令（官方 ESC，如退出缩放/平移或 3D-Fly）",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -91,7 +400,253 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Cancel active command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开上下文帮助（官方 Help，F1）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Context help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "对象捕捉",
+      "note": "开关对象捕捉（官方 OSNAP，F3）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对象捕捉"
+        },
+        "en": {
+          "action": "OSNAP",
+          "short": "OSNAP",
+          "note": "Object snap on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "3D捕捉",
+      "note": "开关 3D 对象捕捉（官方 Object Snap 3D On，F4）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D捕捉"
+        },
+        "en": {
+          "action": "OSNAP 3D",
+          "short": "3D Snap",
+          "note": "3D object snap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "动态UCS",
+      "note": "开关动态 UCS（官方 Dynamic UCS，F6）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动态UCS"
+        },
+        "en": {
+          "action": "Dyn UCS",
+          "short": "Dyn UCS",
+          "note": "Dynamic UCS on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "栅格",
+      "note": "开关栅格显示（官方 Grid on，F7）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "栅格"
+        },
+        "en": {
+          "action": "Grid",
+          "short": "Grid",
+          "note": "Grid on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "正交",
+      "note": "开关正交模式（官方 ORTHO，F8）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "正交"
+        },
+        "en": {
+          "action": "Ortho",
+          "short": "Ortho",
+          "note": "Ortho mode on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "捕捉",
+      "note": "开关栅格捕捉（官方 Snap on，F9）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "捕捉"
+        },
+        "en": {
+          "action": "Snap",
+          "short": "Snap",
+          "note": "Snap mode on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "极轴追踪",
+      "note": "开关极轴追踪（官方 Polar Tracking on，F10）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "极轴"
+        },
+        "en": {
+          "action": "Polar",
+          "short": "Polar",
+          "note": "Polar tracking on/off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "对象追踪",
+      "note": "开关对象捕捉追踪（官方 OTRACK，F11）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对象追踪"
+        },
+        "en": {
+          "action": "OTRACK",
+          "short": "OTRACK",
+          "note": "Object snap tracking"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "动态输入",
+      "note": "开关动态输入（官方 Dynamic Input，F12）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动态输入"
+        },
+        "en": {
+          "action": "Dyn Input",
+          "short": "Dyn Input",
+          "note": "Dynamic input on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "全部缩放",
+      "note": "显示整个文档（官方 Zoom All，ALT+0）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全图"
+        },
+        "en": {
+          "action": "Zoom All",
+          "short": "Zoom All",
+          "note": "Display whole document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit8",
+      "action": "计算器",
+      "note": "快速计算器（官方 QCALC，Ctrl+8）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "计算器"
+        },
+        "en": {
+          "action": "Quick Calc",
+          "short": "Calc",
+          "note": "Quick calculator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit9",
+      "action": "选项",
+      "note": "打开选项对话框（官方 Options，CTRL+9）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "选项"
+        },
+        "en": {
+          "action": "Options",
+          "short": "Options",
+          "note": "Open options dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "重载功能区",
+      "note": "应用功能区改动（官方 RELOADRIBBON，Alt+R）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重载界面"
+        },
+        "en": {
+          "action": "Reload Ribbon",
+          "short": "Reload",
+          "note": "Reload ribbon"
         }
       }
     }
@@ -122,11 +677,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 nanoCAD 官方文档整理。",
-    "sourceNoteEn": "Compiled from official nanoCAD docs.",
+    "sourceNote": "依据 nanoCAD 官方帮助（nanocad.com/learning/online-help、nanocad.com/support/online-help 及 making-nanocad-your-own）核验：Ctrl+Z、Ctrl+S、Esc 属实；剔除无依据的单独 F「适配」（全图实为 Alt+0），并补齐官方默认加速键。",
+    "sourceNoteEn": "Verified via official nanoCAD online help (nanocad.com/learning/online-help, nanocad.com/support/online-help). Confirmed Ctrl+Z, Ctrl+S, Esc; removed unsupported F 'Fit' (Zoom All is Alt+0) and added documented hotkeys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

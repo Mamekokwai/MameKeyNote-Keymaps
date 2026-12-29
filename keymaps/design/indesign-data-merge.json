@@ -49,20 +49,21 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
-      "category": "文件",
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or document"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
         }
       }
     },
@@ -71,34 +72,735 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
-      "category": "导航",
+      "action": "查找/更改",
+      "note": "打开查找/更改对话框",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Find/Change",
+          "short": "Find/Chg",
+          "note": "Open the Find/Change dialog"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "action": "选择内容框架",
+      "note": "选择所选内容的容器框架",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择容器"
+        },
+        "en": {
+          "action": "Select container",
+          "short": "Sel Frame",
+          "note": "Select the container of selected content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "对所选文字应用粗体（限含粗体字形）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Apply bold to selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "对所选文字应用斜体（限含斜体字形）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Apply italic to selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "常规字形",
+      "note": "将所选文字恢复为常规字形",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "常规"
+        },
+        "en": {
+          "action": "Normal",
+          "short": "Normal",
+          "note": "Apply regular style to selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为所选文字添加或移除下划线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Underline selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "删除线",
+      "note": "为所选文字添加或移除删除线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Strike through selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "重置字距微调",
+      "note": "清除所有手动字距微调并将字距设为 0",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重置字距"
+        },
+        "en": {
+          "action": "Clear kerning",
+          "short": "Clear Kern",
+          "note": "Clear manual kerning and reset tracking to 0"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换填色与描边",
+      "note": "切换填色与描边的活动状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换填描"
+        },
+        "en": {
+          "action": "Toggle Fill and Stroke",
+          "short": "Fill/Stroke",
+          "note": "Toggle active fill and stroke"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "互换填色与描边",
+      "note": "交换填色与描边的颜色",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "互换填描"
+        },
+        "en": {
+          "action": "Swap Fill and Stroke",
+          "short": "Swap",
+          "note": "Swap fill and stroke colors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "应用无",
+      "note": "将所选对象设为无填色与无描边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用无"
+        },
+        "en": {
+          "action": "Apply None",
+          "short": "Apply None",
+          "note": "Apply no fill and no stroke"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "激活转到命令",
+      "note": "激活“转到”命令以跳转页面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "转到"
+        },
+        "en": {
+          "action": "Activate Go To",
+          "short": "Go To",
+          "note": "Activate the Go To command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "插入查找内容",
+      "note": "将所选文字插入“查找内容”框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入查找"
+        },
+        "en": {
+          "action": "Insert into Find What",
+          "short": "Find What",
+          "note": "Insert selected text into Find What box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "查找下一处",
+      "note": "查找“查找内容”文字的下一个匹配项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找下一处"
+        },
+        "en": {
+          "action": "Find Next Occurrence",
+          "short": "Find Next",
+          "note": "Find the next occurrence of Find What text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "替换所选文字",
+      "note": "用“更改为”文字替换所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace Selection",
+          "short": "Replace",
+          "note": "Replace selection with Change To text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建默认文档",
+      "note": "按默认设置打开新的文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建文档"
+        },
+        "en": {
+          "action": "New default document",
+          "short": "New Doc",
+          "note": "Open a new default document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存全部文档",
+      "note": "保存所有已打开的文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全部保存"
+        },
+        "en": {
+          "action": "Save all documents",
+          "short": "Save All",
+          "note": "Save all open documents"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "选择工具",
+      "note": "选取并移动框架与页面对象",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Selection tool",
+          "short": "Select",
+          "note": "Select and move frames and objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "直接选择工具",
+      "note": "选择路径锚点或框架内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "直接选择"
+        },
+        "en": {
+          "action": "Direct Selection tool",
+          "short": "Dir Sel",
+          "note": "Select anchor points or frame contents"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "文字工具",
+      "note": "创建文本框并编辑文字",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "文字工具"
+        },
+        "en": {
+          "action": "Type tool",
+          "short": "Type",
+          "note": "Create text frames and edit text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "钢笔工具",
+      "note": "绘制矢量路径与锚点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "钢笔工具"
+        },
+        "en": {
+          "action": "Pen tool",
+          "short": "Pen",
+          "note": "Draw vector paths and anchor points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "放大或缩小视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Zoom tool",
+          "short": "Zoom",
+          "note": "Zoom in or out of the view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "平移文档视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "抓手工具"
+        },
+        "en": {
+          "action": "Hand tool",
+          "short": "Hand",
+          "note": "Pan the document view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "矩形框架工具",
+      "note": "绘制用于放置图像或数据字段的矩形框架",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "矩形框架"
+        },
+        "en": {
+          "action": "Rectangle Frame tool",
+          "short": "Rect Frame",
+          "note": "Draw a rectangle frame for images or fields"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "自由变换工具",
+      "note": "自由缩放、旋转或倾斜所选对象",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "自由变换"
+        },
+        "en": {
+          "action": "Free Transform tool",
+          "short": "Free Xform",
+          "note": "Freely transform selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "切换选择与直接选择",
+      "note": "在选择工具与直接选择工具间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切换选择"
+        },
+        "en": {
+          "action": "Toggle Selection tools",
+          "short": "Toggle Sel",
+          "note": "Switch Selection and Direct Selection tools"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "页面工具",
+      "note": "调整页面大小与版面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "页面工具"
+        },
+        "en": {
+          "action": "Page tool",
+          "short": "Page",
+          "note": "Adjust page size and layout"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "间隙工具",
+      "note": "调整对象之间的间隙",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "间隙工具"
+        },
+        "en": {
+          "action": "Gap tool",
+          "short": "Gap",
+          "note": "Adjust gaps between objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "路径文字工具",
+      "note": "沿路径输入文字",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "路径文字"
+        },
+        "en": {
+          "action": "Type on a Path tool",
+          "short": "Type Path",
+          "note": "Type text along a path"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "正常/预览模式",
+      "note": "在正常与预览模式间切换",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "预览模式"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Normal/Preview mode",
+          "short": "Preview",
+          "note": "Switch between Normal and Preview mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示/隐藏全部面板",
+      "note": "无文字插入点时显示或隐藏所有面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全部面板"
+        },
+        "en": {
+          "action": "Show/hide all panels",
+          "short": "Panels",
+          "note": "Show or hide all panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "显示/隐藏其他面板",
+      "note": "显示或隐藏除工具与控制面板外的所有面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "其他面板"
+        },
+        "en": {
+          "action": "Show/hide other panels",
+          "short": "Other Pnl",
+          "note": "Show or hide panels except Tools and Control"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "色板面板",
+      "note": "显示或隐藏色板面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "色板面板"
+        },
+        "en": {
+          "action": "Swatches panel",
+          "short": "Swatches",
+          "note": "Show or hide the Swatches panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "图层面板",
+      "note": "显示或隐藏图层面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图层面板"
+        },
+        "en": {
+          "action": "Layers panel",
+          "short": "Layers",
+          "note": "Show or hide the Layers panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "段落样式面板",
+      "note": "显示或隐藏段落样式面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "段落样式"
+        },
+        "en": {
+          "action": "Paragraph Styles panel",
+          "short": "Para Styles",
+          "note": "Show or hide the Paragraph Styles panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F11",
+      "action": "字符样式面板",
+      "note": "显示或隐藏字符样式面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "字符样式"
+        },
+        "en": {
+          "action": "Character Styles panel",
+          "short": "Char Styles",
+          "note": "Show or hide the Character Styles panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "选区适合窗口",
+      "note": "缩放视图使所选内容适合窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适合选区"
+        },
+        "en": {
+          "action": "Fit selection in window",
+          "short": "Fit Sel",
+          "note": "Fit the selection in the window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "重绘屏幕",
+      "note": "强制重绘文档视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘屏幕"
+        },
+        "en": {
+          "action": "Redraw screen",
+          "short": "Redraw",
+          "note": "Force redraw of the screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "切换缩放级别",
+      "note": "在当前与先前的缩放级别间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切换缩放"
+        },
+        "en": {
+          "action": "Switch zoom levels",
+          "short": "Zoom Prev",
+          "note": "Switch current and previous zoom levels"
         }
       }
     }
@@ -134,11 +836,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 InDesign Data Merge 官方文档整理。",
-    "sourceNoteEn": "Compiled from official InDesign Data Merge docs.",
+    "sourceNote": "核验结论：Data Merge 为 InDesign 面板功能，无独立默认键位表；按 Adobe 官方 https://helpx.adobe.com/indesign/desktop/get-started/settings-and-preferences/keyboard-shortcuts.html 与撤销/重做帮助页补全 42 条默认键位，剔除无据 Esc 取消模板项。",
+    "sourceNoteEn": "Data Merge is an InDesign panel with no separate default set; verified 42 defaults from Adobe InDesign keyboard shortcuts and Undo/Redo help pages; removed unfounded Esc Cancel template entry.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

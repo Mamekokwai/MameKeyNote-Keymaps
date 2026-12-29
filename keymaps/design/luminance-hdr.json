@@ -32,18 +32,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建 HDR 图像",
+      "note": "从 JPEG/RAW/TIFF 序列新建 HDR 图像",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "New HDR Image",
+          "short": "New HDR",
+          "note": "Create a new HDR image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开 HDR 图像",
+      "note": "打开 OpenEXR/RGBE/PFS/RAW/TIFF 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open HDR Image",
+          "short": "Open HDR",
+          "note": "Load an existing HDR image file"
         }
       }
     },
@@ -52,17 +71,74 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或素材",
+      "action": "另存为",
+      "note": "保存当前 HDR 或 LDR 图像",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "另存为"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or asset"
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save image (HDR or LDR)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "移除标签页",
+      "note": "关闭当前图像标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Remove Tab",
+          "short": "Remove Tab",
+          "note": "Close current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Luminance HDR",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Exit application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "批量 HDR",
+      "note": "批量创建 HDR 图像",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "批量HDR"
+        },
+        "en": {
+          "action": "Batch HDR",
+          "short": "Batch HDR",
+          "note": "Batch HDR creation"
         }
       }
     },
@@ -71,34 +147,470 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "action": "FITS 导入",
+      "note": "导入四通道 FITS 文件（需 CFITSIO 支持）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "FITS"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "FITS Importer",
+          "short": "FITS Import",
+          "note": "Import four FITS channel files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "复制 Exif 数据",
+      "note": "在两组文件间复制 Exif 数据",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制Exif"
+        },
+        "en": {
+          "action": "Copy Exif Data",
+          "short": "Copy Exif",
+          "note": "Copy Exif data between file sets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "移除选区",
+      "note": "清除图像中的选区矩形",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "去选区"
+        },
+        "en": {
+          "action": "Remove Selection",
+          "short": "Remove Selection",
+          "note": "Remove selection rectangle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "裁剪至选区",
+      "note": "按选区裁剪为新 HDR 图像",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop to Selection",
+          "short": "Crop Selection",
+          "note": "Crop HDR to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "调整尺寸",
+      "note": "更改 HDR 图像尺寸",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩放尺寸"
+        },
+        "en": {
+          "action": "Resize",
+          "short": "Resize",
+          "note": "Change size of HDR image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "投影变换",
+      "note": "对当前 HDR 图像进行投影变换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "投影变换"
+        },
+        "en": {
+          "action": "Projective Transformation",
+          "short": "Projective",
+          "note": "Projective transformation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "批量色调映射",
+      "note": "用已有设置批量转换 HDR 为 LDR",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "批量映射"
+        },
+        "en": {
+          "action": "Batch Tone Mapping",
+          "short": "Tone Mapping",
+          "note": "Batch tone map HDR images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开 Luminance HDR 选项设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Set various options"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "显示预览面板",
+      "note": "显示或隐藏预览面板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "预览面板"
+        },
+        "en": {
+          "action": "Show Preview Panel",
+          "short": "Preview Panel",
+          "note": "Toggle preview panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "调整色阶",
+      "note": "调整当前 LDR 直方图色阶",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "色阶"
+        },
+        "en": {
+          "action": "Adjust Levels",
+          "short": "Adjust Levels",
+          "note": "Tune histogram levels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "更新预览",
+      "note": "重新计算色调映射预览",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "更新预览"
+        },
+        "en": {
+          "action": "Update Preview",
+          "short": "Update Preview",
+          "note": "Update tonemapping preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "逆时针旋转",
+      "note": "将 HDR 图像逆时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左旋转"
+        },
+        "en": {
+          "action": "Rotate Counter-Clockwise",
+          "short": "Rotate CCW",
+          "note": "Rotate 90 degrees counter-clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "顺时针旋转",
+      "note": "将 HDR 图像顺时针旋转 90 度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右旋转"
+        },
+        "en": {
+          "action": "Rotate Clockwise",
+          "short": "Rotate CW",
+          "note": "Rotate 90 degrees clockwise"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "Digit0",
+      "action": "降低曝光",
+      "note": "降低预览曝光",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减曝光"
+        },
+        "en": {
+          "action": "Decrease Exposure",
+          "short": "Exposure Down",
+          "note": "Decrease exposure"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "提高曝光",
+      "note": "提高预览曝光",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加曝光"
+        },
+        "en": {
+          "action": "Increase Exposure",
+          "short": "Exposure Up",
+          "note": "Increase exposure"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "收缩动态范围",
+      "note": "收缩显示动态范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩范围"
+        },
+        "en": {
+          "action": "Shrink Dynamic Range",
+          "short": "Shrink Range",
+          "note": "Shrink dynamic range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "扩展动态范围",
+      "note": "扩展显示动态范围",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩范围"
+        },
+        "en": {
+          "action": "Extend Dynamic Range",
+          "short": "Extend Range",
+          "note": "Extend dynamic range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助目录",
+      "note": "打开帮助文档目录",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "帮助"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Contents",
+          "short": "Contents",
+          "note": "Open help contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "这是什么",
+      "note": "查看控件帮助说明",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "这是什么"
+        },
+        "en": {
+          "action": "What's This",
+          "short": "What's This",
+          "note": "Context help"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "图像全屏",
+      "note": "全屏显示图像",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图全屏"
+        },
+        "en": {
+          "action": "Show Image Full Screen",
+          "short": "Image Fullscreen",
+          "note": "Show image full screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏显示",
+      "note": "切换窗口全屏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Show Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "原始大小",
+      "note": "以 1:1 原始尺寸显示图像",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原始大小"
+        },
+        "en": {
+          "action": "Normal Size",
+          "short": "Normal Size",
+          "note": "Show normal size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "适应窗口",
+      "note": "缩放以适配窗口大小",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适窗"
+        },
+        "en": {
+          "action": "Fit in Window",
+          "short": "Fit Window",
+          "note": "Fit image in window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "锁定视图",
+      "note": "锁定各查看器同步",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "锁定视图"
+        },
+        "en": {
+          "action": "Lock Viewers",
+          "short": "Lock Viewers",
+          "note": "Lock viewers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大图像视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小图像视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
         }
       }
     }
@@ -136,11 +648,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 luminance-hdr 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from luminance-hdr open-source docs.",
+    "sourceNote": "核验官方仓库 https://github.com/LuminanceHDR/LuminanceHDR（release/3.0.0）src/MainWindow/MainWindow.ui、TonemappingPanel.ui 及 help/en 文档；剔除模板项撤销与 Esc 取消，将 Ctrl+F 更正为 FITS 导入、Ctrl+Z 更正为移除选区，按官方默认补全。",
+    "sourceNoteEn": "Verified from official repo https://github.com/LuminanceHDR/LuminanceHDR (release/3.0.0) MainWindow.ui, TonemappingPanel.ui and help/en docs; removed template Undo/Escape entries, corrected Ctrl+F/Ctrl+Z, completed official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

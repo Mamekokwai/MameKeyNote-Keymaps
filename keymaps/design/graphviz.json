@@ -29,12 +29,10 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
+      "mods": [],
+      "code": "KeyU",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销上一次插入或删除操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,62 +41,342 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo action"
+          "note": "Undo last insert/delete"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "粘贴",
+      "note": "将剪贴子图合并到当前图并在当前位置居中",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Merge clipped subgraph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "重新布局",
+      "note": "通过 dot 生成新的图布局",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "布局"
+        },
+        "en": {
+          "action": "Do Layout",
+          "short": "Layout",
+          "note": "Generate new graph layout"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "取消布局",
+      "note": "中止当前异步布局操作",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "取消布局"
+        },
+        "en": {
+          "action": "Cancel Layout",
+          "short": "Cancel",
+          "note": "Abort current layout"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "重绘",
+      "note": "清空窗口并重绘图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw",
+          "short": "Redraw",
+          "note": "Clear and redraw graph"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
+      "code": "KeyL",
+      "action": "重新加载图",
+      "note": "从关联文件重新加载当前图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload Graph",
+          "short": "Reload",
+          "note": "Reload graph from file"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或素材",
+      "action": "保存图",
+      "note": "保存图到关联的 DOT 文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Graph",
           "short": "Save",
-          "note": "Save project or asset"
+          "note": "Save graph to DOT file"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyZ",
+      "action": "缓慢放大",
+      "note": "以较小步长缓慢放大图视图",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "放大"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Zoom In Slowly",
+          "short": "Zoom In",
+          "note": "Zoom in slowly"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "KeyZ",
+      "action": "缓慢缩小",
+      "note": "以较小步长缓慢缩小图视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "缩小"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Zoom Out Slowly",
+          "short": "Zoom Out",
+          "note": "Zoom out slowly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "水平滚动",
+      "note": "水平滚动图视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "横滚"
+        },
+        "en": {
+          "action": "Scroll Horizontally",
+          "short": "H Scroll",
+          "note": "Scroll view horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "垂直滚动",
+      "note": "垂直滚动图视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "纵滚"
+        },
+        "en": {
+          "action": "Scroll Vertically",
+          "short": "V Scroll",
+          "note": "Scroll view vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的节点或边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected node or edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "递归复制",
+      "note": "复制选中对象及递归相连的节点和边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全复制"
+        },
+        "en": {
+          "action": "Copy Recursively",
+          "short": "Copy All",
+          "note": "Copy selection and reachable set"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "合并节点",
+      "note": "按同名属性值合并选中的节点或边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group nodes by attribute"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "递归合并",
+      "note": "递归合并节点并替换相连边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全合并"
+        },
+        "en": {
+          "action": "Group Recursively",
+          "short": "Group All",
+          "note": "Group nodes recursively"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除",
+      "note": "删除选中的节点或边",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected node or edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "递归删除",
+      "note": "删除选中对象及递归相连的子图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全删除"
+        },
+        "en": {
+          "action": "Delete Recursively",
+          "short": "Del All",
+          "note": "Delete selection and subtree"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "移除",
+      "note": "按属性移除具有相同属性值的节点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移除"
+        },
+        "en": {
+          "action": "Remove",
+          "short": "Remove",
+          "note": "Remove nodes by attribute"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "递归移除",
+      "note": "递归移除选中对象及仅与之相连的对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全移除"
+        },
+        "en": {
+          "action": "Remove Recursively",
+          "short": "Rem All",
+          "note": "Remove selection recursively"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "设置属性",
+      "note": "为选中的节点或边设置属性",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Set Attribute",
+          "short": "Set Attr",
+          "note": "Set node or edge attribute"
         }
       }
     }
@@ -129,18 +407,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 graphviz 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from graphviz open-source docs.",
+    "sourceNote": "依据官方 dotty 用户指南 https://graphviz.org/pdf/dottyguide.pdf 及 Graphviz 2.42.3 源码 cmd/dotty/dotty_ui.lefty（https://gitlab.com/jpalus/graphviz/-/blob/2.42.3/cmd/dotty/dotty_ui.lefty）按键表核对：原 4 条模板键位均非 dotty 默认，已剔除并按官方默认键位补全 20 条。",
+    "sourceNoteEn": "Verified against official dotty guide https://graphviz.org/pdf/dottyguide.pdf and Graphviz 2.42.3 cmd/dotty/dotty_ui.lefty key table. Original 4 generic template entries removed; 20 official dotty default keys added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -32,18 +32,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "放弃当前工程并新建空白工程",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "New Project",
+          "short": "New",
+          "note": "Start a new empty project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开 hugin、PTGUI、PTAssembler 等工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project file"
         }
       }
     },
@@ -52,17 +71,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或素材",
+      "action": "保存工程",
+      "note": "将当前工程保存为 hugin .pto 文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Project",
           "short": "Save",
-          "note": "Save project or asset"
+          "note": "Save project as .pto file"
         }
       }
     },
@@ -70,35 +89,635 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 hugin",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "退出"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit hugin"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "Insert",
+      "action": "添加照片",
+      "note": "在照片选项卡中向工程添加照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "加图"
+        },
+        "en": {
+          "action": "Add Photos",
+          "short": "Add",
+          "note": "Add photos in Photos tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销对当前工程的最近一次更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重做",
+      "note": "重做已撤销的更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中照片选项卡全部照片或控制点表全部控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all photos or control points"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "在照片选项卡移除所选照片，在控制点表移除所选控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Remove selected photo or point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加控制点",
+      "note": "自动添加关闭时添加已在两图选中的控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加点"
+        },
+        "en": {
+          "action": "Add Point",
+          "short": "Add Point",
+          "note": "Add selected control point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "微调控制点",
+      "note": "微调当前选中的控制点对，等同 Fine Tune 按钮",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "微调"
+        },
+        "en": {
+          "action": "Fine Tune",
+          "short": "Fine Tune",
+          "note": "Fine tune selected point pair"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "生成控制点",
+      "note": "调用实验性控制点自动生成算法",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "生成点"
+        },
+        "en": {
+          "action": "Generate Points",
+          "short": "Generate",
+          "note": "Experimental point generation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移选点",
+      "note": "控制点选项卡中逐像素上移选点或控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Nudge Up",
+          "short": "Nudge Up",
+          "note": "Nudge selected point up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移选点",
+      "note": "控制点选项卡中逐像素下移选点或控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Nudge Down",
+          "short": "Nudge Down",
+          "note": "Nudge selected point down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移选点",
+      "note": "控制点选项卡中逐像素左移选点或控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Nudge Left",
+          "short": "Nudge Left",
+          "note": "Nudge selected point left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移选点",
+      "note": "控制点选项卡中逐像素右移选点或控制点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Nudge Right",
+          "short": "Nudge Right",
+          "note": "Nudge selected point right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一标签",
+      "note": "切换到主窗口右侧的下一个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Jump to next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一标签",
+      "note": "切换到主窗口左侧的上一个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Jump to previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "标签1",
+      "note": "切换到主窗口第 1 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签1"
+        },
+        "en": {
+          "action": "Tab 1",
+          "short": "Tab 1",
+          "note": "Switch to first tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "标签2",
+      "note": "切换到主窗口第 2 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签2"
+        },
+        "en": {
+          "action": "Tab 2",
+          "short": "Tab 2",
+          "note": "Switch to second tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "标签3",
+      "note": "切换到主窗口第 3 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签3"
+        },
+        "en": {
+          "action": "Tab 3",
+          "short": "Tab 3",
+          "note": "Switch to third tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "标签4",
+      "note": "切换到主窗口第 4 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签4"
+        },
+        "en": {
+          "action": "Tab 4",
+          "short": "Tab 4",
+          "note": "Switch to fourth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "标签5",
+      "note": "切换到主窗口第 5 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签5"
+        },
+        "en": {
+          "action": "Tab 5",
+          "short": "Tab 5",
+          "note": "Switch to fifth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F6",
+      "action": "标签6",
+      "note": "切换到主窗口第 6 个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "标签6"
+        },
+        "en": {
+          "action": "Tab 6",
+          "short": "Tab 6",
+          "note": "Switch to sixth tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一对照片",
+      "note": "控制点选项卡中切换到上一对照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上组图"
+        },
+        "en": {
+          "action": "Prev Photo Pair",
+          "short": "Prev Pair",
+          "note": "Switch to previous photo pair"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "下一对照片",
+      "note": "控制点选项卡中切换到下一对照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下组图"
+        },
+        "en": {
+          "action": "Next Photo Pair",
+          "short": "Next Pair",
+          "note": "Switch to next photo pair"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "同步左滚",
+      "note": "控制点选项卡中同时向左滚动两幅图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同左滚"
+        },
+        "en": {
+          "action": "Scroll Both Left",
+          "short": "Both Left",
+          "note": "Scroll both images left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "同步右滚",
+      "note": "控制点选项卡中同时向右滚动两幅图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同右滚"
+        },
+        "en": {
+          "action": "Scroll Both Right",
+          "short": "Both Right",
+          "note": "Scroll both images right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "同步上滚",
+      "note": "控制点选项卡中同时向上滚动两幅图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同上滚"
+        },
+        "en": {
+          "action": "Scroll Both Up",
+          "short": "Both Up",
+          "note": "Scroll both images up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "同步下滚",
+      "note": "控制点选项卡中同时向下滚动两幅图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "同下滚"
+        },
+        "en": {
+          "action": "Scroll Both Down",
+          "short": "Both Down",
+          "note": "Scroll both images down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "重新优化",
+      "note": "等同于优化器选项卡的 Optimize Now",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "优化"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Re-optimize",
+          "short": "Optimize",
+          "note": "Re-optimize current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "预览窗口",
+      "note": "显示 hugin 全景预览窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Preview",
+          "short": "Preview",
+          "note": "Show preview window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助手册",
+      "note": "打开 hugin 使用手册",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "手册"
+        },
+        "en": {
+          "action": "Manual",
+          "short": "Manual",
+          "note": "Open hugin manual"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "控制点表",
+      "note": "显示控制点表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "控制点"
+        },
+        "en": {
+          "action": "Control Points",
+          "short": "Points",
+          "note": "Show control points table"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏切换",
+      "note": "切换主窗口或快速预览窗口的全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "全图视图",
+      "note": "控制点选项卡中缩小至全图显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全图"
+        },
+        "en": {
+          "action": "Fit View",
+          "short": "Fit View",
+          "note": "Zoom out to full view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "100%视图",
+      "note": "控制点选项卡中切换至 100% 视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "100% View",
+          "short": "100% View",
+          "note": "Switch to 100% view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "200%视图",
+      "note": "控制点选项卡中切换至 200% 视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "200%"
+        },
+        "en": {
+          "action": "200% View",
+          "short": "200% View",
+          "note": "Switch to 200% view"
         }
       }
     }
@@ -136,11 +755,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 hugin 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from hugin open-source docs.",
+    "sourceNote": "核验官方 PanoTools Wiki：https://wiki.panotools.org/Hugin_Keyboard_shortcuts 与 https://wiki.panotools.org/Hugin_Control_Points_tab#Keyboard_shortcuts。剔除模板条目 Ctrl+F 查找、Esc 取消；Ctrl+Z/Ctrl+S 属实保留，补齐其余 36 条共 38 条。",
+    "sourceNoteEn": "Verified via official PanoTools Wiki: https://wiki.panotools.org/Hugin_Keyboard_shortcuts and https://wiki.panotools.org/Hugin_Control_Points_tab. Removed template Ctrl+F/Esc; 38 official defaults total.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

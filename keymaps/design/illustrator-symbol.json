@@ -7,7 +7,9 @@
     "编辑": "#2563eb",
     "文件": "#7c3aed",
     "导航": "#0d9488",
-    "视图": "#059669"
+    "视图": "#059669",
+    "工具": "#db2777",
+    "对象": "#d97706"
   },
   "categoryLabels": {
     "编辑": {
@@ -25,81 +27,477 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "对象": {
+      "zh": "对象",
+      "en": "Object"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "mods": ["Shift"],
+      "code": "KeyS",
+      "action": "符号喷枪工具",
+      "note": "选择符号喷枪工具（Symbol Sprayer tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "符号喷枪" },
+        "en": { "action": "Symbol Sprayer Tool", "short": "Symbol Sprayer", "note": "Symbol Sprayer tool" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "BracketRight",
+      "action": "增强符号强度",
+      "note": "使用符号工具时增强符号强度（Increase the intensity of symbols）",
       "category": "编辑",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
+        "zh": { "short": "增强强度" },
+        "en": { "action": "Increase Symbol Intensity", "short": "Intensity Up", "note": "Increase intensity of symbols with the Symbolism tool" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Shift"],
+      "code": "BracketLeft",
+      "action": "减弱符号强度",
+      "note": "使用符号工具时减弱符号强度（Decrease the intensity of symbols）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "减弱强度" },
+        "en": { "action": "Decrease Symbol Intensity", "short": "Intensity Down", "note": "Decrease intensity of symbols with the Symbolism tool" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销操作（Undo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做操作（Redo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选对象（Cut）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选对象（Copy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴对象（Paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "贴至最前",
+      "note": "将对象贴至最前（Paste in Front），非查找",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "贴至最前" },
+        "en": { "action": "Paste in Front", "short": "Paste Front", "note": "Paste in Front" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "贴至最后",
+      "note": "将对象贴至最后（Paste at Back）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "贴至最后" },
+        "en": { "action": "Paste at Back", "short": "Paste Back", "note": "Paste at Back" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新文档（Create a document）",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "Create a Document", "short": "New", "note": "Create a document" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "快速检索",
-      "category": "导航",
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "从模板新建",
+      "note": "从模板创建文档（Create a document from a template）",
+      "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find"
-        }
+        "zh": { "short": "模板新建" },
+        "en": { "action": "New from Template", "short": "From Template", "note": "Create a document from a template" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开文档（Open a document）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open a Document", "short": "Open", "note": "Open a document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存文档（Save the document）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save the document" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "打开另存为对话框（Save As）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "Open the Save As dialog box" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭文档",
+      "note": "关闭当前文档（Close the document）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close", "short": "Close", "note": "Close the document" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "选择工具",
+      "note": "选择工具（Selection tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "选择" },
+        "en": { "action": "Selection Tool", "short": "Select", "note": "Selection tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "直接选择工具",
+      "note": "直接选择工具（Direct Selection tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "直接选择" },
+        "en": { "action": "Direct Selection Tool", "short": "Direct", "note": "Direct Selection tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "钢笔工具",
+      "note": "钢笔工具（Pen tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "钢笔" },
+        "en": { "action": "Pen Tool", "short": "Pen", "note": "Pen tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "文字工具",
+      "note": "文字工具（Type tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "文字" },
+        "en": { "action": "Type Tool", "short": "Type", "note": "Type tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "矩形工具",
+      "note": "矩形工具（Rectangle tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "矩形" },
+        "en": { "action": "Rectangle Tool", "short": "Rectangle", "note": "Rectangle tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "椭圆工具",
+      "note": "椭圆工具（Ellipse tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "椭圆" },
+        "en": { "action": "Ellipse Tool", "short": "Ellipse", "note": "Ellipse tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "渐变工具",
+      "note": "渐变工具（Gradient tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "渐变" },
+        "en": { "action": "Gradient Tool", "short": "Gradient", "note": "Gradient tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "自由变换工具",
+      "note": "自由变换工具（Free Transform tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "自由变换" },
+        "en": { "action": "Free Transform Tool", "short": "Free Transform", "note": "Free Transform tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "抓手工具（Hand tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "抓手" },
+        "en": { "action": "Hand Tool", "short": "Hand", "note": "Hand tool" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "缩放工具（Zoom tool）",
+      "category": "工具",
+      "i18n": {
+        "zh": { "short": "缩放工具" },
+        "en": { "action": "Zoom Tool", "short": "Zoom", "note": "Zoom tool" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选择全部对象（Select all artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消选择全部对象（Deselect all artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "取消全选" },
+        "en": { "action": "Deselect All", "short": "Deselect All", "note": "Deselect all artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "编组",
+      "note": "编组所选对象（Group the selected artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "编组" },
+        "en": { "action": "Group", "short": "Group", "note": "Group the selected artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "取消编组所选对象（Ungroup the selected artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "取消编组" },
+        "en": { "action": "Ungroup", "short": "Ungroup", "note": "Ungroup the selected artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "锁定所选",
+      "note": "锁定所选对象（Lock the selected artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "锁定" },
+        "en": { "action": "Lock", "short": "Lock", "note": "Lock the selected artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "隐藏所选",
+      "note": "隐藏所选对象（Hide the selected artwork）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "隐藏" },
+        "en": { "action": "Hide", "short": "Hide", "note": "Hide the selected artwork" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "BracketRight",
+      "action": "前移一层",
+      "note": "将所选对象前移（Bring the selection forward）",
+      "category": "对象",
+      "i18n": {
+        "zh": { "short": "前移" },
+        "en": { "action": "Bring Forward", "short": "Forward", "note": "Bring the selection forward" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换屏幕模式",
+      "note": "切换屏幕模式（Switch screen modes）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "屏幕模式" },
+        "en": { "action": "Switch Screen Modes", "short": "Screen Mode", "note": "Switch screen modes" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "轮廓预览",
+      "note": "在轮廓与 GPU 预览间切换（Toggle between Outline and GPU Preview）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "轮廓预览" },
+        "en": { "action": "Outline Preview", "short": "Outline", "note": "Toggle between Outline and GPU Preview" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "显示标尺",
+      "note": "显示或隐藏标尺（Show or hide artboard rulers）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "标尺" },
+        "en": { "action": "Show/Hide Rulers", "short": "Rulers", "note": "Show or hide artboard rulers" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "智能参考线",
+      "note": "显示或隐藏智能参考线（Show or hide Smart Guides）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "智能参考线" },
+        "en": { "action": "Smart Guides", "short": "Smart Guides", "note": "Show or hide Smart Guides" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大视图（Zoom in）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "放大" },
+        "en": { "action": "Zoom In", "short": "Zoom In", "note": "Zoom in" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小视图（Zoom out）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩小" },
+        "en": { "action": "Zoom Out", "short": "Zoom Out", "note": "Zoom out" }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板",
+      "action": "退出全屏",
+      "note": "退出全屏模式（Exit Full Screen mode）",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
-        }
+        "zh": { "short": "退出全屏" },
+        "en": { "action": "Exit Full Screen", "short": "Exit Fullscreen", "note": "Exit Full Screen mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F6",
+      "action": "下一文档",
+      "note": "切换到下一文档（Go to the next document）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一文档" },
+        "en": { "action": "Next Document", "short": "Next Doc", "note": "Go to the next document" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "F6",
+      "action": "上一文档",
+      "note": "切换到上一文档（Go to the previous document）",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一文档" },
+        "en": { "action": "Previous Document", "short": "Prev Doc", "note": "Go to the previous document" }
       }
     }
   ],
@@ -134,11 +532,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 AI Symbols 官方文档整理。",
-    "sourceNoteEn": "Compiled from official AI Symbols docs.",
+    "sourceNote": "核验官方默认键位表 https://helpx.adobe.com/illustrator/using/default-keyboard-shortcuts.html ：AI Symbols 系 Illustrator 符号功能；剔除模板 Ctrl+F 查找（实为贴至最前）与泛化取消，补齐符号喷枪 Shift+S、强度 Shift+[ / Shift+] 等 42 条官方默认键位。",
+    "sourceNoteEn": "Verified against Adobe official default shortcuts (https://helpx.adobe.com/illustrator/using/default-keyboard-shortcuts.html): AI Symbols is an Illustrator feature; removed template Find/Cancel, completed 42 official Windows defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -32,18 +32,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyO",
+      "action": "打开图像",
+      "note": "从文件加载图像（Ctl+O）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "打开"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "Open",
+          "short": "Open",
+          "note": "Load an image from a file"
         }
       }
     },
@@ -53,7 +53,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或素材",
+      "note": "将图像保存到文件（Ctl-S）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +62,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or asset"
+          "note": "Save the image to a file"
         }
       }
     },
@@ -70,35 +70,767 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyP",
+      "action": "打印",
+      "note": "将图像打印到 PostScript 打印机（Ctl-P）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "打印"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Print",
+          "short": "Print",
+          "note": "Print the image to a PostScript printer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除文件",
+      "note": "删除图像文件（Ctl-D）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete an image file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建画布",
+      "note": "创建空白画布（Ctl-N）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create a blank canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "放弃全部图像并退出程序（Ctl-Q）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Discard all images and exit program"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "Space",
+      "action": "下一张",
+      "note": "显示序列中的下一张图像（space）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Next",
+          "short": "Next",
+          "note": "Display the next image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "上一张",
+      "note": "显示前一张图像（backspace）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Previous",
+          "short": "Previous",
+          "note": "Display the former image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一次图像变换（Ctl+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last image transformation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重做",
+      "note": "重做上一次图像变换（Ctl+R）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last image transformation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切图像中的一个区域（Ctl-X）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut a region of the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制图像中的一个区域（Ctl-C）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy a region of the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "将区域粘贴到图像（Ctl-V）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste a region to the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "应用选区",
+      "note": "对选区应用图像处理（Ctl-A）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用"
+        },
+        "en": {
+          "action": "Apply",
+          "short": "Apply",
+          "note": "Apply image processing to a region of interest"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "裁剪",
+      "note": "裁剪图像（C）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop",
+          "short": "Crop",
+          "note": "Crop the image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "修边",
+      "note": "修剪图像边缘（T）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修边"
+        },
+        "en": {
+          "action": "Trim",
+          "short": "Trim",
+          "note": "Trim the image edges"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "水平翻转",
+      "note": "沿水平方向镜像图像（H）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flop",
+          "short": "Flop",
+          "note": "Flop image in the horizontal direction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "垂直翻转",
+      "note": "沿垂直方向翻转图像（V）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip",
+          "short": "Flip",
+          "note": "Flip image in the vertical direction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "顺时针旋转",
+      "note": "将图像顺时针旋转 90 度（/）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右转"
+        },
+        "en": {
+          "action": "Rotate CW",
+          "short": "Rotate CW",
+          "note": "Rotate the image 90 degrees clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "逆时针旋转",
+      "note": "将图像逆时针旋转 90 度（\\）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左转"
+        },
+        "en": {
+          "action": "Rotate CCW",
+          "short": "Rotate CCW",
+          "note": "Rotate the image 90 degrees counter-clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "合成",
+      "note": "与另一图像合成（Alt-X）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合成"
+        },
+        "en": {
+          "action": "Composite",
+          "short": "Composite",
+          "note": "Composite the image with another"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "文字注释",
+      "note": "在图像上添加文字注释（Alt-A）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Annotate",
+          "short": "Annotate",
+          "note": "Annotate the image with text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "缩小一半",
+      "note": "将图像尺寸减半（<）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "缩小"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Halve",
+          "short": "Halve",
+          "note": "Halve the image size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "放大一倍",
+      "note": "将图像尺寸加倍（>）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Double",
+          "short": "Double",
+          "note": "Double the image size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "原始大小",
+      "note": "恢复图像原始尺寸（.）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原尺寸"
+        },
+        "en": {
+          "action": "Original",
+          "short": "Original",
+          "note": "Return to the original image size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "指定缩放",
+      "note": "按指定宽高缩放图像（%）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "指定缩放"
+        },
+        "en": {
+          "action": "Resize",
+          "short": "Resize",
+          "note": "Resize the image to a specified width and height"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "刷新窗口",
+      "note": "刷新图像窗口（@）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh the image window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "色相",
+      "note": "调整色相（Shft-H）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "色相"
+        },
+        "en": {
+          "action": "Hue",
+          "short": "Hue",
+          "note": "Vary the color hue"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "饱和度",
+      "note": "调整色彩饱和度（Shft-S）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "饱和度"
+        },
+        "en": {
+          "action": "Saturation",
+          "short": "Saturation",
+          "note": "Vary the color saturation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "亮度",
+      "note": "调整图像亮度（Shft-L）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "亮度"
+        },
+        "en": {
+          "action": "Brightness",
+          "short": "Brightness",
+          "note": "Vary the image brightness"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "伽马校正",
+      "note": "对图像进行伽马校正（Shft-G）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "伽马"
+        },
+        "en": {
+          "action": "Gamma",
+          "short": "Gamma",
+          "note": "Gamma correct the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "增强对比",
+      "note": "增强图像对比度（Shft-C）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增强对比"
+        },
+        "en": {
+          "action": "Contrast+",
+          "short": "Contrast+",
+          "note": "Spiff up the image contrast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "降低对比",
+      "note": "降低图像对比度（Shft-Z）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "降低对比"
+        },
+        "en": {
+          "action": "Contrast-",
+          "short": "Contrast-",
+          "note": "Dull the image contrast"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "直方图归一化",
+      "note": "对图像执行直方图归一化（Shft-N）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "归一化"
+        },
+        "en": {
+          "action": "Normalize",
+          "short": "Normalize",
+          "note": "Perform histogram normalization on the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backquote",
+      "action": "反色",
+      "note": "反转图像颜色（Shft-~）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反色"
+        },
+        "en": {
+          "action": "Negate",
+          "short": "Negate",
+          "note": "Negate the colors of the image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "显示 display 工具的帮助信息（F1）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Display helpful information about display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "添加噪声",
+      "note": "向图像添加噪声（F5）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "噪声"
+        },
+        "en": {
+          "action": "Noise",
+          "short": "Noise",
+          "note": "Add noise to an image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "锐化",
+      "note": "锐化图像（F6）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "锐化"
+        },
+        "en": {
+          "action": "Sharpen",
+          "short": "Sharpen",
+          "note": "Sharpen an image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "模糊",
+      "note": "模糊图像（F7）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "模糊"
+        },
+        "en": {
+          "action": "Blur",
+          "short": "Blur",
+          "note": "Blur an image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "阈值",
+      "note": "对图像执行阈值处理（F8）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "阈值"
+        },
+        "en": {
+          "action": "Threshold",
+          "short": "Threshold",
+          "note": "Threshold the image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "边缘检测",
+      "note": "检测图像边缘（F9）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "边缘"
+        },
+        "en": {
+          "action": "Edges",
+          "short": "Edges",
+          "note": "Detect edges within an image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "图像信息",
+      "note": "显示图像信息（Shft-?）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "Info",
+          "short": "Info",
+          "note": "Display information about the image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "缩放窗口",
+      "note": "映射放大/缩放图像窗口（Shft-+）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放窗口"
+        },
+        "en": {
+          "action": "Zoom win",
+          "short": "Zoom win",
+          "note": "Map the zoom image window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "预览效果",
+      "note": "预览图像增强、特效（Shft-P）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Preview",
+          "short": "Preview",
+          "note": "Preview an image enhancement or effect"
         }
       }
     }
@@ -136,11 +868,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 graphicsmagick 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from graphicsmagick open-source docs.",
+    "sourceNote": "核对官方 gm display 手册 KEYBOARD ACCELERATORS 表（https://www.graphicsmagick.org/1.3/display.html）：GraphicsMagick 为命令行套件，仅 X11 gm display 提供默认键位；原 Ctrl+F、Escape 模板条目已剔除，Ctrl+Z/Ctrl+S 属实并据官方表补全。",
+    "sourceNoteEn": "Verified against official gm display KEYBOARD ACCELERATORS (https://www.graphicsmagick.org/1.3/display.html). CLI image suite; only X11 gm display has default keys. Removed template Ctrl+F/Escape; confirmed Ctrl+Z/Ctrl+S; filled from official table.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -29,21 +29,19 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭窗口",
+      "note": "交互式查看器关闭窗口；G'MIC-Qt 中取消处理并清空搜索",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "关闭"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close interactive viewer; in G'MIC-Qt cancel processing and clear search"
         }
       }
     },
@@ -51,18 +49,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或图像",
-      "category": "文件",
+      "code": "KeyD",
+      "action": "放大窗口",
+      "note": "增大交互式查看器窗口尺寸",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "放大窗"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or image"
+          "action": "Increase Window Size",
+          "short": "Enlarge",
+          "note": "Increase interactive viewer window size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "缩小窗口",
+      "note": "减小交互式查看器窗口尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小窗"
+        },
+        "en": {
+          "action": "Decrease Window Size",
+          "short": "Shrink",
+          "note": "Decrease interactive viewer window size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重置窗口大小",
+      "note": "恢复交互式查看器窗口默认尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置窗"
+        },
+        "en": {
+          "action": "Reset Window Size",
+          "short": "Reset Size",
+          "note": "Reset interactive viewer window size"
         }
       }
     },
@@ -71,34 +107,607 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "action": "切换全屏",
+      "note": "交互式查看器切换全屏模式",
+      "category": "视图",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "全屏"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Toggle Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen mode in interactive viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存视图",
+      "note": "将当前查看器视图保存为编号文件 gmic_xxxx.ext",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save View",
+          "short": "Save View",
+          "note": "Save current view as numbered file gmic_xxxx.ext"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "保存副本",
+      "note": "将查看的数据另存为编号副本 gmic_xxxx.ext",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save Copy",
+          "short": "Save Copy",
+          "note": "Save copy of viewed data as numbered file gmic_xxxx.ext"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "ArrowLeft",
+      "action": "左移图像",
+      "note": "1D/2D 图像查看器向左平移图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Image Left",
+          "short": "Pan Left",
+          "note": "Move image left in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移图像",
+      "note": "1D/2D 图像查看器向右平移图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Image Right",
+          "short": "Pan Right",
+          "note": "Move image right in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移图像",
+      "note": "1D/2D 图像查看器向上平移图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Image Up",
+          "short": "Pan Up",
+          "note": "Move image up in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移图像",
+      "note": "1D/2D 图像查看器向下平移图像",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Image Down",
+          "short": "Pan Down",
+          "note": "Move image down in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "切换透明度",
+      "note": "1D/2D 查看器显示/隐藏 alpha 通道；3D 对象查看器切换坐标轴",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "透明度"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Toggle Transparency",
+          "short": "Alpha",
+          "note": "Enable/disable alpha transparency in 1D/2D viewer (3D axes in display3d)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "归一化模式",
+      "note": "切换 1D/2D 查看器归一化模式（none / normal / channel-by-channel）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "归一化"
+        },
+        "en": {
+          "action": "Change Normalization Mode",
+          "short": "Normalize",
+          "note": "Change normalization mode in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "重置视图",
+      "note": "重置 1D/2D 查看器视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置视图"
+        },
+        "en": {
+          "action": "Reset View",
+          "short": "Reset View",
+          "note": "Reset view in 1D/2D viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "切换坐标轴",
+      "note": "显示/隐藏查看器坐标轴",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "坐标轴"
+        },
+        "en": {
+          "action": "Toggle Axes",
+          "short": "Axes",
+          "note": "Show/hide axes in viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "锁定宽高比",
+      "note": "1D/2D 查看器保持/释放图像宽高比；3D 对象查看器切换 z 缓冲渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "宽高比"
+        },
+        "en": {
+          "action": "Hold Aspect Ratio",
+          "short": "Aspect",
+          "note": "Hold/release aspect ratio in 1D/2D viewer (z-buffer in display3d)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "切换 3D 视图",
+      "note": "3D 体积查看器显示/隐藏右下角 3D 视图；3D 对象查看器切换视频输出动画",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D 视图"
+        },
+        "en": {
+          "action": "Toggle 3D View",
+          "short": "3D View",
+          "note": "Show/hide 3D view in volumetric viewer (video output in display3d)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "重置缩放",
+      "note": "3D 体积查看器重置缩放比例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom Scale",
+          "short": "Reset Zoom",
+          "note": "Reset zoom scale in 3D volumetric viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换渲染模式",
+      "note": "3D 对象查看器（display3d）F1–F6 切换不同 3D 渲染模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染模式"
+        },
+        "en": {
+          "action": "3D Render Mode",
+          "short": "Render Mode",
+          "note": "F1–F6 toggle between 3D rendering modes in display3d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "减小焦距",
+      "note": "3D 对象查看器减小焦距",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "减焦距"
+        },
+        "en": {
+          "action": "Decrease Focale",
+          "short": "Focale -",
+          "note": "Decrease focale in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "增大焦距",
+      "note": "3D 对象查看器增大焦距",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增焦距"
+        },
+        "en": {
+          "action": "Increase Focale",
+          "short": "Focale +",
+          "note": "Increase focale in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "动画模式",
+      "note": "3D 对象查看器选择动画模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动画模式"
+        },
+        "en": {
+          "action": "Select Animation Mode",
+          "short": "Anim Mode",
+          "note": "Select animation mode in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "动画速度",
+      "note": "3D 对象查看器选择动画速度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "动画速度"
+        },
+        "en": {
+          "action": "Select Animation Speed",
+          "short": "Anim Speed",
+          "note": "Select animation speed in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "启停动画",
+      "note": "3D 对象查看器开始/停止动画",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Start/Stop Animation",
+          "short": "Play/Pause",
+          "note": "Start/stop animation in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换背景",
+      "note": "3D 对象查看器切换可用背景",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "背景"
+        },
+        "en": {
+          "action": "Switch Background",
+          "short": "Background",
+          "note": "Switch between available backgrounds in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "保存 3D 对象",
+      "note": "3D 对象查看器将对象保存为编号文件 gmic_xxxx.obj",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存 3D"
+        },
+        "en": {
+          "action": "Save 3D Object",
+          "short": "Save 3D",
+          "note": "Save 3D object as numbered file gmic_xxxx.obj"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "切换轮廓",
+      "note": "3D 对象查看器显示/隐藏轮廓",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "轮廓"
+        },
+        "en": {
+          "action": "Toggle Outline",
+          "short": "Outline",
+          "note": "Show/hide outline in 3D object viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "单双面模式",
+      "note": "3D 对象查看器切换单面/双面渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "单双面"
+        },
+        "en": {
+          "action": "Toggle Two-Sided Mode",
+          "short": "Two Sides",
+          "note": "Switch single/double-sided 3D mode in display3d"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "切换预览类型",
+      "note": "G'MIC-Qt 在保存的预览类型与全图预览间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "预览类型"
+        },
+        "en": {
+          "action": "Switch Preview Type",
+          "short": "Preview Type",
+          "note": "Switch G'MIC-Qt preview type between saved and full view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "聚焦搜索",
+      "note": "G'MIC-Qt 聚焦滤镜搜索框（等同 Ctrl+F）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Focus Search",
+          "short": "Find Filter",
+          "note": "Focus G'MIC-Qt filter search field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭主窗口",
+      "note": "G'MIC-Qt 关闭主窗口（QKeySequence::Close）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close MainWindow",
+          "short": "Close",
+          "note": "Close G'MIC-Qt main window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除收藏",
+      "note": "G'MIC-Qt 滤镜树删除收藏项；源列表中删除当前源",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Remove Fave",
+          "short": "Remove",
+          "note": "Remove selected fave in filters tree or current source in sources dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "选择滤镜",
+      "note": "G'MIC-Qt 在滤镜树中确认选中滤镜或展开/折叠文件夹",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select Filter",
+          "short": "Select",
+          "note": "Confirm selected filter or toggle folder in G'MIC-Qt filters tree"
         }
       }
     }
@@ -136,11 +745,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 gmic 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from gmic open-source docs.",
+    "sourceNote": "核验官方参考手册 https://gmic.eu/reference/image_and_data_viewers.html 与官方源码 https://github.com/c-koi/gmic-qt/blob/master/src/MainWindow.cpp（及 FiltersView/TreeView/SourcesWidget）：原 4 条模板项已按真实默认键位更正并补全，剔除虚构描述。",
+    "sourceNoteEn": "Verified against official reference https://gmic.eu/reference/image_and_data_viewers.html and https://github.com/c-koi/gmic-qt/blob/master/src/MainWindow.cpp. Template entries corrected to documented defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

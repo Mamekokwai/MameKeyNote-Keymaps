@@ -30,11 +30,50 @@
   "bindings": [
     {
       "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "重复上一扩展",
+      "note": "重新执行上一次运行的扩展",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复扩展"
+        },
+        "en": {
+          "action": "Previous Extension",
+          "short": "Prev Ext",
+          "note": "Repeat previous extension"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "上一扩展设置",
+      "note": "重新打开上一次扩展的参数设置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "扩展设置"
+        },
+        "en": {
+          "action": "Previous Extension Settings",
+          "short": "Ext Settings",
+          "note": "Reopen settings of previous extension"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +82,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
         }
       }
     },
@@ -51,18 +90,170 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo previously undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard contents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "原地粘贴",
+      "note": "在原坐标位置粘贴对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "原地粘贴"
+        },
+        "en": {
+          "action": "Paste in Place",
+          "short": "Paste Here",
+          "note": "Paste selection in original position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴样式",
+      "note": "将剪贴板样式应用到选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴样式"
+        },
+        "en": {
+          "action": "Paste Style",
+          "short": "Paste Style",
+          "note": "Paste style onto selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "原地副本",
+      "note": "在原位置创建选中对象的副本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "副本复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected objects in place"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选择当前图层所有对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects in current layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除选中的对象或节点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects or nodes"
         }
       }
     },
@@ -71,34 +262,591 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "快速检索",
-      "category": "导航",
+      "action": "查找替换",
+      "note": "打开查找与替换对话框",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "查找替换"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find"
+          "action": "Find/Replace",
+          "short": "Find/Replace",
+          "note": "Open Find and Replace dialog"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板",
-      "category": "视图",
+      "action": "取消选择",
+      "note": "取消选择或关闭当前对话框返回画布",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Deselect / Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Deselect or return to canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "对象转路径",
+      "note": "将选中对象转换为可编辑路径",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对象转径"
+        },
+        "en": {
+          "action": "Object to Path",
+          "short": "To Path",
+          "note": "Convert selected objects to paths"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "描边转路径",
+      "note": "将描边轮廓扩展为路径",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "描边转径"
+        },
+        "en": {
+          "action": "Stroke to Path",
+          "short": "Stroke Path",
+          "note": "Convert stroke to path"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "合并路径",
+      "note": "将多条路径合并为复合路径",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并路径"
+        },
+        "en": {
+          "action": "Combine",
+          "short": "Combine",
+          "note": "Combine selected paths"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "拆分路径",
+      "note": "将复合路径拆分为独立子路径",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拆分路径"
+        },
+        "en": {
+          "action": "Break Apart",
+          "short": "Break Apart",
+          "note": "Break combined path apart"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组对象",
+      "note": "将选中对象编为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散选中的对象编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新的 SVG 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建文档"
+        },
+        "en": {
+          "action": "New Document",
+          "short": "New",
+          "note": "Create a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开已有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开文档"
+        },
+        "en": {
+          "action": "Open Document",
+          "short": "Open",
+          "note": "Open an existing document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文档",
+      "note": "保存当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Document",
+          "short": "Save",
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save document under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "导入位图或矢量文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Import bitmap or vector file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出",
+      "note": "导出为 PNG 等图像格式",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export to image formats"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Inkscape",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Exit Inkscape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "拉近画布缩放比例",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in on canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "拉远画布缩放比例",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out on canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "缩放至页面",
+      "note": "适配显示当前页面边界",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "适配页面"
+        },
+        "en": {
+          "action": "Zoom to Page",
+          "short": "Zoom Page",
+          "note": "Zoom to fit entire page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "缩放至绘图",
+      "note": "适配显示全部绘图内容",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "适配图形"
+        },
+        "en": {
+          "action": "Zoom to Drawing",
+          "short": "Zoom Draw",
+          "note": "Zoom to fit all objects in drawing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "缩放至选中对象",
+      "note": "将选中对象放大充满视口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "缩放选中"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom view to selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "1:1 实际尺寸",
+      "note": "将画布缩放至 100%",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "100%缩放"
+        },
+        "en": {
+          "action": "Zoom 1:1",
+          "short": "Zoom 1:1",
+          "note": "Zoom canvas to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "1:2 缩放",
+      "note": "将画布缩放至 50%",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "50%缩放"
+        },
+        "en": {
+          "action": "Zoom 1:2",
+          "short": "Zoom 1:2",
+          "note": "Zoom canvas to 50%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "上一缩放",
+      "note": "返回上一个缩放视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一缩放"
+        },
+        "en": {
+          "action": "Previous Zoom",
+          "short": "Prev Zoom",
+          "note": "Return to previous zoom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "选择下一对象",
+      "note": "循环选择画布中的下一个对象",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一对象"
+        },
+        "en": {
+          "action": "Select Next Object",
+          "short": "Next Obj",
+          "note": "Select next object on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一文档窗口",
+      "note": "切换到下一个打开的文档窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一窗口"
+        },
+        "en": {
+          "action": "Next Document Window",
+          "short": "Next Win",
+          "note": "Switch to next document window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "显隐全部面板",
+      "note": "切换所有停靠面板的显示状态",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显隐面板"
+        },
+        "en": {
+          "action": "Toggle Dialogs",
+          "short": "Dialogs",
+          "note": "Show or hide all dialogs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "填充与描边面板",
+      "note": "打开 Fill and Stroke 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "填充描边"
+        },
+        "en": {
+          "action": "Fill and Stroke Dialog",
+          "short": "Fill/Stroke",
+          "note": "Open Fill and Stroke dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "图层与对象面板",
+      "note": "打开 Layers and Objects 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图层面板"
+        },
+        "en": {
+          "action": "Layers and Objects Dialog",
+          "short": "Layers",
+          "note": "Open Layers and Objects dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "对齐与分布面板",
+      "note": "打开 Align and Distribute 面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "对齐分布"
+        },
+        "en": {
+          "action": "Align and Distribute Dialog",
+          "short": "Align",
+          "note": "Open Align and Distribute dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "显示标尺",
+      "note": "切换画布标尺显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "标尺"
+        },
+        "en": {
+          "action": "Toggle Rulers",
+          "short": "Rulers",
+          "note": "Show or hide rulers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "主菜单",
+      "note": "打开主菜单栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "主菜单"
+        },
+        "en": {
+          "action": "Main Menu",
+          "short": "Main Menu",
+          "note": "Open the main menu"
         }
       }
     }
@@ -135,11 +883,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Inkscape Ext 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Inkscape Ext docs.",
+    "sourceNote": "核验：Inkscape Ext 无独立默认键位表，仅 Alt+Q、Shift+Alt+Q 两项扩展默认键；原有 Ctrl+Z/Ctrl+S/Ctrl+F/Esc 均属实，其余按 Inkscape 1.4 官方键位参考补齐核心默认键位。来源：https://inkscape.org/doc/keys.html",
+    "sourceNoteEn": "Verified: no standalone Extensions key table; only Alt+Q and Shift+Alt+Q are extension defaults. Original Ctrl+Z/Ctrl+S/Ctrl+F/Esc confirmed; core defaults completed from Inkscape 1.4 official reference https://inkscape.org/doc/keys.html",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

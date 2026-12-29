@@ -29,21 +29,78 @@
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "F12",
+      "action": "联机拍摄",
+      "note": "启动联机拍摄会话",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "联机拍摄"
+        },
+        "en": {
+          "action": "Tethered capture",
+          "short": "Tether",
+          "note": "Start tethered capture"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyT",
+      "action": "显示/隐藏联机拍摄栏",
+      "note": "切换联机拍摄栏的显示状态",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "拍摄栏"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo current action"
+          "action": "Hide/show tether capture bar",
+          "short": "Tether bar",
+          "note": "Hide or show the tether capture bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "新建子文件夹（分段联机拍摄）",
+      "note": "为分段联机拍摄创建新子文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "子文件夹"
+        },
+        "en": {
+          "action": "Create new subfolder (segmented tethered capture)",
+          "short": "New subfolder",
+          "note": "Create a new subfolder for segmented tethered capture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "从磁盘导入照片",
+      "note": "从磁盘导入照片到目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import photos from disk",
+          "short": "Import",
+          "note": "Import photos from disk"
         }
       }
     },
@@ -52,17 +109,440 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
+      "action": "将元数据保存到文件",
+      "note": "将所选照片的元数据写回文件",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "保存元数据"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or document"
+          "action": "Save metadata to file",
+          "short": "Save metadata",
+          "note": "Save metadata to file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出所选照片",
+      "note": "导出所选照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export selected photo(s)",
+          "short": "Export",
+          "note": "Export selected photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开目录",
+      "note": "打开现有的 Lightroom 目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开目录"
+        },
+        "en": {
+          "action": "Open catalog",
+          "short": "Open catalog",
+          "note": "Open an existing catalog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名照片",
+      "note": "重命名所选照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename photo",
+          "short": "Rename",
+          "note": "Rename the selected photo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选照片",
+      "note": "删除所选照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selected photo(s)",
+          "short": "Delete",
+          "note": "Delete selected photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印所选照片",
+      "note": "打印所选照片",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print selected photo",
+          "short": "Print",
+          "note": "Print the selected photo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "显示/隐藏侧边面板",
+      "note": "切换两侧面板显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧边面板"
+        },
+        "en": {
+          "action": "Show/hide side panels",
+          "short": "Side panels",
+          "note": "Show or hide side panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "显示/隐藏所有面板",
+      "note": "切换所有面板显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "所有面板"
+        },
+        "en": {
+          "action": "Show/hide all panels",
+          "short": "All panels",
+          "note": "Show or hide all panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "显示/隐藏工具栏",
+      "note": "切换工具栏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Show/hide toolbar",
+          "short": "Toolbar",
+          "note": "Show or hide the toolbar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "显示/隐藏模块选取器",
+      "note": "切换模块选取器显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "模块选取器"
+        },
+        "en": {
+          "action": "Show/hide Module Picker",
+          "short": "Module picker",
+          "note": "Show or hide the Module Picker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "显示/隐藏胶片显示窗格",
+      "note": "切换胶片显示窗格",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "胶片窗格"
+        },
+        "en": {
+          "action": "Show/hide Filmstrip",
+          "short": "Filmstrip",
+          "note": "Show or hide the Filmstrip"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "显示/隐藏左侧面板",
+      "note": "切换左侧面板显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左面板"
+        },
+        "en": {
+          "action": "Show/hide left panels",
+          "short": "Left panels",
+          "note": "Show or hide left panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "显示/隐藏右侧面板",
+      "note": "切换右侧面板显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右面板"
+        },
+        "en": {
+          "action": "Show/hide right panels",
+          "short": "Right panels",
+          "note": "Show or hide right panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "打开第二窗口",
+      "note": "打开用于审阅的第二窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "第二窗口"
+        },
+        "en": {
+          "action": "Open secondary window",
+          "short": "Second window",
+          "note": "Open a secondary window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换屏幕模式",
+      "note": "循环切换屏幕模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "屏幕模式"
+        },
+        "en": {
+          "action": "Cycle screen modes",
+          "short": "Screen mode",
+          "note": "Cycle through screen modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换熄灯模式",
+      "note": "向前循环熄灯模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "熄灯"
+        },
+        "en": {
+          "action": "Cycle forward through Lights Out modes",
+          "short": "Lights out",
+          "note": "Cycle forward through Lights Out modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "转到图库模块",
+      "note": "切换到图库模块",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "图库"
+        },
+        "en": {
+          "action": "Go to Library module",
+          "short": "Library",
+          "note": "Go to the Library module"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "转到修改照片模块",
+      "note": "切换到修改照片模块",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "修改照片"
+        },
+        "en": {
+          "action": "Go to Develop module",
+          "short": "Develop",
+          "note": "Go to the Develop module"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "进入放大视图",
+      "note": "切换到图库放大视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "放大视图"
+        },
+        "en": {
+          "action": "Enter Library Loupe view",
+          "short": "Loupe view",
+          "note": "Enter Library Loupe view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "进入格点视图",
+      "note": "切换到图库格点视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "格点视图"
+        },
+        "en": {
+          "action": "Enter Library Grid view",
+          "short": "Grid view",
+          "note": "Enter Library Grid view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "进入比较视图",
+      "note": "切换到图库比较视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "比较视图"
+        },
+        "en": {
+          "action": "Enter Library Compare view",
+          "short": "Compare view",
+          "note": "Enter Library Compare view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "进入筛选视图",
+      "note": "切换到图库筛选视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "筛选视图"
+        },
+        "en": {
+          "action": "Enter Library Survey view",
+          "short": "Survey view",
+          "note": "Enter Library Survey view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "在修改照片中打开",
+      "note": "在修改照片模块中打开所选照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开编辑"
+        },
+        "en": {
+          "action": "Open selected photo in Develop module",
+          "short": "Open Develop",
+          "note": "Open the selected photo in the Develop module"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张照片",
+      "note": "在胶片显示窗格中转到下一张照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Go to next photo in Filmstrip",
+          "short": "Next photo",
+          "note": "Go to the next photo in the Filmstrip"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张照片",
+      "note": "在胶片显示窗格中转到上一张照片",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Go to previous photo in Filmstrip",
+          "short": "Prev photo",
+          "note": "Go to the previous photo in the Filmstrip"
         }
       }
     },
@@ -71,34 +551,196 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
+      "action": "在库中查找照片",
+      "note": "在图库模块中查找照片",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "查找照片"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Find photo in the Library module",
+          "short": "Find photo",
+          "note": "Find a photo in the Library module"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone action"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
-      "category": "视图",
+      "code": "Digit1",
+      "action": "设为 1 星",
+      "note": "为所选照片设置 1 星评级",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "1 星"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Set 1-star rating",
+          "short": "1 star",
+          "note": "Set a 1-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "设为 5 星",
+      "note": "为所选照片设置 5 星评级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "5 星"
+        },
+        "en": {
+          "action": "Set 5-star rating",
+          "short": "5 stars",
+          "note": "Set a 5-star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "移除星级",
+      "note": "移除所选照片的星级评级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除星级"
+        },
+        "en": {
+          "action": "Remove star rating",
+          "short": "No rating",
+          "note": "Remove the star rating"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "标记为已挑选",
+      "note": "将所选照片标记为挑选",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "挑选"
+        },
+        "en": {
+          "action": "Flag photo as a pick",
+          "short": "Pick",
+          "note": "Flag the photo as a pick"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "标记为已拒绝",
+      "note": "将所选照片标记为拒绝",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拒绝"
+        },
+        "en": {
+          "action": "Flag photo as a reject",
+          "short": "Reject",
+          "note": "Flag the photo as a reject"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "取消旗标",
+      "note": "移除所选照片的旗标",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消旗标"
+        },
+        "en": {
+          "action": "Unflag photo",
+          "short": "Unflag",
+          "note": "Remove the flag from the photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "向右旋转照片",
+      "note": "顺时针旋转所选照片",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "右旋"
+        },
+        "en": {
+          "action": "Rotate photo right",
+          "short": "Rotate right",
+          "note": "Rotate the photo clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "向左旋转照片",
+      "note": "逆时针旋转所选照片",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "左旋"
+        },
+        "en": {
+          "action": "Rotate photo left",
+          "short": "Rotate left",
+          "note": "Rotate the photo counterclockwise"
         }
       }
     }
@@ -134,11 +776,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Lightroom Tethering 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Lightroom Tethering docs.",
+    "sourceNote": "核对 Adobe Lightroom Classic 官方快捷键表 https://helpx.adobe.com/en/lightroom-classic/help/keyboard-shortcuts.html：联机拍摄 F12/Ctrl+T/Ctrl+Shift+T 及面板、视图、照片管理默认键位属实；剔除模板「取消/Esc」，修正「保存工程/检索当前视图」为官方语义并补齐。",
+    "sourceNoteEn": "Verified against Adobe Lightroom Classic official shortcuts https://helpx.adobe.com/en/lightroom-classic/help/keyboard-shortcuts.html: tether capture F12/Ctrl+T/Ctrl+Shift+T verified; template Escape/Cancel dropped, Save/Find corrected.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

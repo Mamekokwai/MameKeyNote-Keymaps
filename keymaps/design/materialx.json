@@ -29,76 +29,312 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或图像",
+      "mods": [],
+      "code": "KeyR",
+      "action": "重新加载材质",
+      "note": "从文件重新加载当前材质",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重载材质"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or image"
+          "action": "Reload Material",
+          "short": "Reload",
+          "note": "Reload the current material from file"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyR",
+      "action": "重载标准库与材质",
+      "note": "重新加载全部标准库及当前材质",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "重载全部"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Reload All Libraries",
+          "short": "Reload All",
+          "note": "Reload all standard libraries and current material"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "KeyG",
+      "action": "保存 GLSL 着色器源码",
+      "note": "将当前 GLSL 着色器源码保存到文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存 GLSL"
+        },
+        "en": {
+          "action": "Save GLSL Source",
+          "short": "GLSL Save",
+          "note": "Save the current GLSL shader source to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "保存 OSL 着色器源码",
+      "note": "将当前 OSL 着色器源码保存到文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存 OSL"
+        },
+        "en": {
+          "action": "Save OSL Source",
+          "short": "OSL Save",
+          "note": "Save the current OSL shader source to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "保存 MDL 着色器源码",
+      "note": "将当前 MDL 着色器源码保存到文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存 MDL"
+        },
+        "en": {
+          "action": "Save MDL Source",
+          "short": "MDL Save",
+          "note": "Save the current MDL shader source to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "保存 ESSL 着色器源码",
+      "note": "将当前 ESSL 着色器源码保存到文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存 ESSL"
+        },
+        "en": {
+          "action": "Save ESSL Source",
+          "short": "ESSL Save",
+          "note": "Save the current ESSL shader source to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "加载 GLSL 着色器源码",
+      "note": "从文件加载 GLSL 着色器源码用于调试",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "载 GLSL"
+        },
+        "en": {
+          "action": "Load GLSL Source",
+          "short": "Load GLSL",
+          "note": "Load GLSL shader source from file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "导出节点图 DOT 文件",
+      "note": "将当前材质的每个节点图保存为 DOT 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出 DOT"
+        },
+        "en": {
+          "action": "Save DOT Files",
+          "short": "Export DOT",
+          "note": "Save each node graph as a DOT file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "捕获当前帧",
+      "note": "捕获当前画面并保存为图像文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "截帧"
+        },
+        "en": {
+          "action": "Capture Frame",
+          "short": "Capture",
+          "note": "Capture the current frame and save to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "渲染楔形图",
+      "note": "创建楔形渲染并保存为图像文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "楔形渲染"
+        },
+        "en": {
+          "action": "Wedge Rendering",
+          "short": "Wedge",
+          "note": "Create a wedge rendering and save to file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "转换材质模型",
+      "note": "将当前材质转换为其他着色模型并保存",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "转换"
+        },
+        "en": {
+          "action": "Translate Material",
+          "short": "Translate",
+          "note": "Translate the current material to another shading model"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "烘焙材质纹理",
+      "note": "将当前材质烘焙为纹理并保存",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "烘焙"
+        },
+        "en": {
+          "action": "Bake Material",
+          "short": "Bake",
+          "note": "Bake the current material to textures"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "选择上一个几何体",
+      "note": "切换到列表中的上一个几何体",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一几何"
+        },
+        "en": {
+          "action": "Previous Geometry",
+          "short": "Prev Geom",
+          "note": "Select the previous geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "选择下一个几何体",
+      "note": "切换到列表中的下一个几何体",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一几何"
+        },
+        "en": {
+          "action": "Next Geometry",
+          "short": "Next Geom",
+          "note": "Select the next geometry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "切换下一个材质",
+      "note": "切换到材质列表中的下一个材质",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一材质"
+        },
+        "en": {
+          "action": "Next Material",
+          "short": "Next Mat",
+          "note": "Switch to the next material"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "切换上一个材质",
+      "note": "切换到材质列表中的上一个材质",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一材质"
+        },
+        "en": {
+          "action": "Previous Material",
+          "short": "Prev Mat",
+          "note": "Switch to the previous material"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "切换选项窗口",
+      "note": "显示或隐藏选项窗口",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "选项窗"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Toggle Options",
+          "short": "Options",
+          "note": "Toggle options window visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "清空图像缓存",
+      "note": "清除加载的图像缓存",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清缓存"
+        },
+        "en": {
+          "action": "Clear Image Cache",
+          "short": "Clear Cache",
+          "note": "Clear the image cache"
         }
       }
     }
@@ -129,18 +365,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 materialx 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from materialx open-source docs.",
+    "sourceNote": "核验来源：https://github.com/AcademySoftwareFoundation/MaterialX/blob/main/documents/DeveloperGuide/Viewer.md 及 source/MaterialXView/Viewer.cpp。原4条模板项（Ctrl+Z/S/F、Esc）无官方依据已剔除，按官方源码与文档补齐MaterialXView默认键位。",
+    "sourceNoteEn": "Verified against official MaterialX DeveloperGuide/Viewer.md and source/MaterialXView/Viewer.cpp (AcademySoftwareFoundation/MaterialX). Removed 4 unverified template entries (Ctrl+Z/S/F, Esc); replaced with documented MaterialXView default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

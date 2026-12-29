@@ -4,46 +4,87 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
+    "工具": "#2563eb",
+    "文件": "#7c3aed",
     "编辑": "#0d9488",
-    "视图": "#059669"
+    "标注": "#059669",
+    "视图": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotate"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "PrintScreen",
+      "action": "区域截图",
+      "note": "捕获自定义屏幕区域",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "区域截"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library, items, or tasks"
+          "action": "Capture region",
+          "short": "Region",
+          "note": "Capture selected screen region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PrintScreen",
+      "action": "重截上次区域",
+      "note": "按上一次选区范围重新截图",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "重截"
+        },
+        "en": {
+          "action": "Capture last region",
+          "short": "Last Reg",
+          "note": "Recapture last region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "PrintScreen",
+      "action": "窗口截图",
+      "note": "捕获当前活动窗口",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "窗口截"
+        },
+        "en": {
+          "action": "Capture window",
+          "short": "Window",
+          "note": "Capture active window"
         }
       }
     },
@@ -51,18 +92,57 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
+      "code": "PrintScreen",
+      "action": "全屏截图",
+      "note": "捕获整个屏幕画面",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "全屏截"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
+          "action": "Capture fullscreen",
+          "short": "Full",
+          "note": "Capture entire screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "直接保存编辑后的截图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save edited screenshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "选择路径与格式保存截图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save as",
+          "short": "Save As",
+          "note": "Save screenshot with dialog"
         }
       }
     },
@@ -71,34 +151,261 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
+      "action": "复制图像",
+      "note": "将当前编辑图像复制到剪贴板",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Copy",
+          "action": "Copy image",
           "short": "Copy",
-          "note": "Copy to clipboard"
+          "note": "Copy image to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前截图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print screenshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步标注编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "绘制矩形",
+      "note": "选择矩形标注工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Draw rectangle",
+          "short": "Rect",
+          "note": "Select rectangle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "绘制椭圆",
+      "note": "选择椭圆标注工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "椭圆"
+        },
+        "en": {
+          "action": "Draw ellipse",
+          "short": "Ellipse",
+          "note": "Select ellipse tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "绘制直线",
+      "note": "选择直线标注工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "直线"
+        },
+        "en": {
+          "action": "Draw line",
+          "short": "Line",
+          "note": "Select line tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "绘制箭头",
+      "note": "选择箭头标注工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "箭头"
+        },
+        "en": {
+          "action": "Draw arrow",
+          "short": "Arrow",
+          "note": "Select arrow tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "自由绘制",
+      "note": "选择自由手绘笔工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "手绘"
+        },
+        "en": {
+          "action": "Freehand draw",
+          "short": "Draw",
+          "note": "Select freehand tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "添加文本",
+      "note": "选择文本框工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "文本"
+        },
+        "en": {
+          "action": "Add text",
+          "short": "Text",
+          "note": "Select text box tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "高亮区域",
+      "note": "选择荧光高亮工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight",
+          "short": "Highl",
+          "note": "Select highlight tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "模糊/马赛克",
+      "note": "选择遮挡模糊工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "模糊"
+        },
+        "en": {
+          "action": "Obfuscate",
+          "short": "Blur",
+          "note": "Select obfuscate/blur tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "裁剪图像",
+      "note": "选择裁剪选区工具",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "裁剪"
+        },
+        "en": {
+          "action": "Crop",
+          "short": "Crop",
+          "note": "Select crop tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除元素",
+      "note": "删除选中的标注对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete element",
+          "short": "Del",
+          "note": "Delete selected annotation"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "action": "取消选择",
+      "note": "取消当前工具或选区",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "取消"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Deselect/Cancel",
+          "short": "Cancel",
+          "note": "Cancel tool or deselect"
         }
       }
     }
@@ -131,11 +438,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Greenshot 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Greenshot docs.",
+    "sourceNote": "依据 Greenshot 官方帮助文档核验全局截图热键与图像编辑器标注快捷键。",
+    "sourceNoteEn": "Verified against Greenshot official help documentation for global capture hotkeys and image editor shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -5,43 +5,400 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "播放": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "剪辑": "#7c3aed",
+    "选区": "#0d9488",
+    "视图": "#059669",
+    "导航": "#d97706",
+    "工具": "#dc2626",
+    "文件": "#2563eb",
+    "编辑": "#7c3aed"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
     },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换播放暂停",
+      "action": "播放/暂停",
+      "note": "切换时间线回放",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播/停"
         },
         "en": {
-          "action": "Play",
+          "action": "Play/Pause",
           "short": "Play",
-          "note": "Toggle playback"
+          "note": "Toggle timeline playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "分割条带",
+      "note": "在播放头位置软切分选中条带",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split strip",
+          "short": "Split",
+          "note": "Soft split selected strips at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "硬分割条带",
+      "note": "在播放头位置硬切分条带",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "硬切"
+        },
+        "en": {
+          "action": "Hold split",
+          "short": "Hard Cut",
+          "note": "Hold split selected strips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "移动条带",
+      "note": "抓取并拖动选中条带",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Grab/Move strip",
+          "short": "Move",
+          "note": "Grab and move selected strips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除条带",
+      "note": "删除选中的视频或音频条带",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete strip",
+          "short": "Delete",
+          "note": "Delete selected strips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "静音/隐藏条带",
+      "note": "禁用选中条带输出",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Mute strip",
+          "short": "Mute",
+          "note": "Mute selected strips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "取消静音/隐藏",
+      "note": "恢复选中条带输出",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Unmute strip",
+          "short": "Unmute",
+          "note": "Unmute selected strips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制条带",
+      "note": "克隆选中条带并进入移动状态",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate strip",
+          "short": "Dup",
+          "note": "Duplicate selected strips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "创建元条带",
+      "note": "将多个选中条带合并为 Meta-Strip",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "合并组"
+        },
+        "en": {
+          "action": "Make meta-strip",
+          "short": "Meta",
+          "note": "Group strips into meta-strip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "解散元条带",
+      "note": "拆分选中的 Meta-Strip",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "解散组"
+        },
+        "en": {
+          "action": "Unmeta-strip",
+          "short": "Unmeta",
+          "note": "Ungroup meta-strip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加条带",
+      "note": "打开添加视频/音频/效果菜单",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "添加"
+        },
+        "en": {
+          "action": "Add strip",
+          "short": "Add",
+          "note": "Open Add Strip menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "全选条带",
+      "note": "选中时间线中所有条带",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all strips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消所有条带选中状态",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "去选"
+        },
+        "en": {
+          "action": "Deselect all",
+          "short": "None",
+          "note": "Deselect all strips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选",
+      "note": "使用矩形框选择多个条带",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Box select",
+          "short": "Box",
+          "note": "Box select strips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "适配全部视图",
+      "note": "缩放时间线以显示所有条带",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适全"
+        },
+        "en": {
+          "action": "View all",
+          "short": "Fit All",
+          "note": "Frame all strips in timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放头后退一帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上帧"
+        },
+        "en": {
+          "action": "Previous frame",
+          "short": "Frm-",
+          "note": "Step back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放头前进一帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下帧"
+        },
+        "en": {
+          "action": "Next frame",
+          "short": "Frm+",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "下一关键帧",
+      "note": "跳转至下一个关键帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下关键"
+        },
+        "en": {
+          "action": "Next keyframe",
+          "short": "Key+",
+          "note": "Jump to next keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "上一关键帧",
+      "note": "跳转至上一个关键帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上关键"
+        },
+        "en": {
+          "action": "Previous keyframe",
+          "short": "Key-",
+          "note": "Jump to previous keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加标记",
+      "note": "在当前帧添加时间线标记",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Add marker",
+          "short": "Marker",
+          "note": "Add timeline marker"
         }
       }
     },
@@ -50,17 +407,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存剪辑工程",
+      "action": "保存工程",
+      "note": "保存当前 .blend 工程文件",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save project"
+          "note": "Save .blend file"
         }
       }
     },
@@ -70,7 +427,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销时间线操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +436,7 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo timeline edit"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前模式",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit mode"
+          "note": "Undo last action"
         }
       }
     }
@@ -127,18 +467,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 blender-vse 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from blender-vse open-source docs.",
+    "sourceNote": "依据 Blender 4.x 官方手册 Video Sequence Editor (VSE) 默认快捷键整理。",
+    "sourceNoteEn": "Verified against Blender 4.x official manual Video Sequence Editor (VSE) default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

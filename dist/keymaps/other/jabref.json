@@ -4,27 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "检索": "#7c3aed",
+    "面板": "#0d9488",
+    "编辑": "#059669",
+    "工具": "#d97706",
+    "导航": "#dc2626"
   },
   "categoryLabels": {
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
     "检索": {
       "zh": "检索",
-      "en": "检索"
+      "en": "Search"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     }
   },
   "bindings": [
@@ -32,18 +42,38 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
-      "category": "检索",
+      "code": "KeyN",
+      "action": "新建条目",
+      "note": "打开新建文献条目对话框",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "新条目"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library, items, or tasks"
+          "action": "New entry",
+          "short": "New Entry",
+          "note": "Create a new BibTeX entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "按类型新建条目",
+      "note": "新建指定类型的文献条目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "按类建"
+        },
+        "en": {
+          "action": "New entry by type",
+          "short": "By Type",
+          "note": "Create entry of specific type"
         }
       }
     },
@@ -51,18 +81,152 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
+      "code": "KeyO",
+      "action": "打开文献库",
+      "note": "打开本地 .bib 文献库",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "打开库"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
+          "action": "Open library",
+          "short": "Open",
+          "note": "Open a .bib library"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文献库",
+      "note": "保存当前 .bib 文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save library",
+          "short": "Save",
+          "note": "Save current library"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭文献库",
+      "note": "关闭当前文献库标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close library",
+          "short": "Close",
+          "note": "Close current library tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "聚焦搜索栏",
+      "note": "聚焦顶部文献检索框",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Focus search",
+          "short": "Search",
+          "note": "Focus search bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "切换条目编辑器",
+      "note": "展开或收起底部条目编辑面板",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "编辑器"
+        },
+        "en": {
+          "action": "Toggle entry editor",
+          "short": "Editor",
+          "note": "Toggle bottom entry editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制 BibTeX 键",
+      "note": "复制选中条目的 Citation Key",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复键值"
+        },
+        "en": {
+          "action": "Copy BibTeX key",
+          "short": "Copy Key",
+          "note": "Copy citation key"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "复制引文命令",
+      "note": "复制 \\cite{key} 格式引文",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复引文"
+        },
+        "en": {
+          "action": "Copy citation",
+          "short": "Copy Cite",
+          "note": "Copy \\cite{} command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "生成引文键",
+      "note": "按规则自动生成 Citation Key",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "生键值"
+        },
+        "en": {
+          "action": "Generate citation key",
+          "short": "Gen Key",
+          "note": "Autogenerate citation key"
         }
       }
     },
@@ -72,7 +236,7 @@
       ],
       "code": "KeyC",
       "action": "复制",
-      "note": "复制到剪贴板",
+      "note": "复制选中条目或文本",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -81,24 +245,153 @@
         "en": {
           "action": "Copy",
           "short": "Copy",
-          "note": "Copy to clipboard"
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴条目或文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除条目",
+      "note": "从文献库删除选中条目",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "删除"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Delete entry",
+          "short": "Delete",
+          "note": "Delete selected entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "打开关联文件",
+      "note": "打开条目关联的 PDF 附件",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开PDF"
+        },
+        "en": {
+          "action": "Open linked file",
+          "short": "Open File",
+          "note": "Open linked PDF file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开链接/DOI",
+      "note": "在浏览器中打开条目的 URL 或 DOI",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开DOI"
+        },
+        "en": {
+          "action": "Open URL/DOI",
+          "short": "Open URL",
+          "note": "Open entry URL or DOI"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 JabRef",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit JabRef"
         }
       }
     }
@@ -129,18 +422,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF",
-      "Ctrl::KeyR"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 JabRef 官方文档整理。",
-    "sourceNoteEn": "Compiled from official JabRef docs.",
+    "sourceNote": "依据 JabRef 官方快捷键文档（docs.jabref.org）核验整理文献管理与编辑快捷键。",
+    "sourceNoteEn": "Verified against official JabRef documentation (docs.jabref.org) for reference management and editing shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

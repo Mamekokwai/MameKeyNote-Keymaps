@@ -4,27 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
+    "文件": "#2563eb",
+    "安全": "#7c3aed",
     "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#059669",
+    "检索": "#d97706",
+    "视图": "#dc2626"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "安全": {
+      "zh": "安全",
+      "en": "Security"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
@@ -32,18 +42,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
-      "category": "检索",
+      "code": "KeyN",
+      "action": "新建数据库",
+      "note": "创建新的密码数据库文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "新建库"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library, items, or tasks"
+          "action": "New database",
+          "short": "New DB",
+          "note": "Create a new password database"
         }
       }
     },
@@ -51,18 +61,147 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
+      "code": "KeyO",
+      "action": "打开数据库",
+      "note": "打开本地 .kdbx 数据库",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "打开库"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
+          "action": "Open database",
+          "short": "Open DB",
+          "note": "Open a .kdbx database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存数据库",
+      "note": "保存当前数据库更改",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save database",
+          "short": "Save",
+          "note": "Save database changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭数据库",
+      "note": "关闭当前数据库标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close database",
+          "short": "Close",
+          "note": "Close current database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定工作区",
+      "note": "立即锁定数据库保护凭据",
+      "category": "安全",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock workspace",
+          "short": "Lock",
+          "note": "Lock KeePass workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "添加条目",
+      "note": "在当前分组新建密码条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新条目"
+        },
+        "en": {
+          "action": "Add entry",
+          "short": "Add",
+          "note": "Add a new password entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑条目",
+      "note": "打开选中条目编辑对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit entry",
+          "short": "Edit",
+          "note": "Edit selected entry"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除条目",
+      "note": "删除选中的密码条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete entry",
+          "short": "Delete",
+          "note": "Delete selected entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "复制用户名",
+      "note": "将选中条目的用户名复制到剪贴板",
+      "category": "安全",
+      "i18n": {
+        "zh": {
+          "short": "复用户"
+        },
+        "en": {
+          "action": "Copy user name",
+          "short": "Copy User",
+          "note": "Copy entry user name"
         }
       }
     },
@@ -71,34 +210,188 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
+      "action": "复制密码",
+      "note": "将选中条目的密码复制到剪贴板",
+      "category": "安全",
+      "i18n": {
+        "zh": {
+          "short": "复密码"
+        },
+        "en": {
+          "action": "Copy password",
+          "short": "Copy Pass",
+          "note": "Copy entry password"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "打开网址",
+      "note": "在默认浏览器中打开条目 URL",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "开网址"
+        },
+        "en": {
+          "action": "Open URL",
+          "short": "Open URL",
+          "note": "Open entry URL in browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "复制网址",
+      "note": "将条目 URL 复制到剪贴板",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "复制"
+          "short": "复网址"
         },
         "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy to clipboard"
+          "action": "Copy URL",
+          "short": "Copy URL",
+          "note": "Copy entry URL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "执行自动输入",
+      "note": "向目标窗口自动输入账密",
+      "category": "安全",
+      "i18n": {
+        "zh": {
+          "short": "自动填"
+        },
+        "en": {
+          "action": "Perform Auto-Type",
+          "short": "Auto-Type",
+          "note": "Perform Auto-Type for entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "全局自动输入",
+      "note": "触发全局窗口匹配自动输入",
+      "category": "安全",
+      "i18n": {
+        "zh": {
+          "short": "全局填"
+        },
+        "en": {
+          "action": "Global Auto-Type",
+          "short": "Global AT",
+          "note": "Trigger global Auto-Type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找条目",
+      "note": "打开高级查找对话框",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open find dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "快速搜索",
+      "note": "聚焦工具栏快速搜索框",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "快搜"
+        },
+        "en": {
+          "action": "Quick search",
+          "short": "Quick",
+          "note": "Focus quick search box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "复制/克隆条目",
+      "note": "克隆选中的密码条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate entry",
+          "short": "Dup",
+          "note": "Duplicate selected entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏密码",
+      "note": "切换列表中的密码星号遮罩",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "显密码"
+        },
+        "en": {
+          "action": "Toggle hide password",
+          "short": "Show Pw",
+          "note": "Toggle password masking"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "code": "F5",
+      "action": "刷新视图",
+      "note": "刷新当前条目列表",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "刷新"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh entry list"
         }
       }
     }
@@ -129,18 +422,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF",
-      "Ctrl::KeyC"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 KeePass 官方文档整理。",
-    "sourceNoteEn": "Compiled from official KeePass docs.",
+    "sourceNote": "依据 KeePass 2.x 官方文档（keepass.info/help/base/keys.html）核验整理。",
+    "sourceNoteEn": "Verified against KeePass 2.x official documentation (keepass.info/help/base/keys.html).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

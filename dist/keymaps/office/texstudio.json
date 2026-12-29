@@ -4,37 +4,153 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb",
-    "编辑": "#7c3aed",
-    "导航": "#0d9488",
-    "视图": "#059669"
+    "编译": "#2563eb",
+    "文件": "#7c3aed",
+    "编辑": "#0d9488",
+    "检索": "#059669",
+    "导航": "#d97706",
+    "工具": "#dc2626"
   },
   "categoryLabels": {
+    "编译": {
+      "zh": "编译",
+      "en": "Build"
+    },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     },
     "导航": {
       "zh": "导航",
-      "en": "导航"
+      "en": "Navigation"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "构建并查看",
+      "note": "编译文档并打开内置 PDF 预览",
+      "category": "编译",
+      "i18n": {
+        "zh": {
+          "short": "构建查看"
+        },
+        "en": {
+          "action": "Build & View",
+          "short": "Build+View",
+          "note": "Compile and view PDF"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "编译",
+      "note": "运行默认 LaTeX 编译器",
+      "category": "编译",
+      "i18n": {
+        "zh": {
+          "short": "编译"
+        },
+        "en": {
+          "action": "Compile",
+          "short": "Compile",
+          "note": "Run default LaTeX compiler"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "查看 PDF",
+      "note": "打开或聚焦 PDF 预览器",
+      "category": "编译",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "View PDF",
+          "short": "View",
+          "note": "Open or focus PDF viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "运行参考文献",
+      "note": "运行 BibTeX/Biber 生成文献",
+      "category": "编译",
+      "i18n": {
+        "zh": {
+          "short": "文献"
+        },
+        "en": {
+          "action": "Bibliography",
+          "short": "Bib",
+          "note": "Run bibliography tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文件",
+      "note": "新建空白 LaTeX 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开现有 TeX 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing file"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存文档",
+      "note": "保存当前文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -43,7 +159,26 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save document"
+          "note": "Save current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签",
+      "note": "关闭当前编辑标签页",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close current tab"
         }
       }
     },
@@ -53,7 +188,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销上一步编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +197,26 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
         }
       }
     },
@@ -72,8 +226,8 @@
       ],
       "code": "KeyF",
       "action": "查找",
-      "note": "查找内容",
-      "category": "导航",
+      "note": "在当前文档查找文本",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
@@ -81,24 +235,218 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find content"
+          "note": "Find text in document"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "替换",
+      "note": "查找并替换文本",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "替换"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Find and replace text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳至行",
+      "note": "跳转到指定行号",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Go to line",
+          "short": "Line",
+          "note": "Jump to line number"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "注释选中行",
+      "note": "在行首添加 % 注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Comment",
+          "short": "Comment",
+          "note": "Comment selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "取消注释",
+      "note": "移除行首 % 注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "去注释"
+        },
+        "en": {
+          "action": "Uncomment",
+          "short": "Uncomment",
+          "note": "Uncomment selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "插入 \\textbf{} 粗体命令",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Insert \\textbf{}"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "插入 \\textit{} 斜体命令",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Insert \\textit{}"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "行内数学公式",
+      "note": "插入行内数学环境 $...$",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "数学"
+        },
+        "en": {
+          "action": "Inline math",
+          "short": "Math",
+          "note": "Insert inline math mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "新建环境",
+      "note": "插入 \\begin{}...\\end{} 环境",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "环境"
+        },
+        "en": {
+          "action": "New environment",
+          "short": "Env",
+          "note": "Insert LaTeX environment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "代码补全",
+      "note": "触发命令与标签自动补全",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Auto-complete",
+          "short": "Complete",
+          "note": "Trigger autocompletion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上一个错误",
+      "note": "跳转到上一处编译错误",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上个错误"
+        },
+        "en": {
+          "action": "Previous error",
+          "short": "Prev Err",
+          "note": "Jump to previous error"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下一个错误",
+      "note": "跳转到下一处编译错误",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个错误"
+        },
+        "en": {
+          "action": "Next error",
+          "short": "Next Err",
+          "note": "Jump to next error"
         }
       }
     }
@@ -129,18 +477,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 texstudio 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from texstudio open-source docs.",
+    "sourceNote": "依据 TeXstudio 官方用户手册默认快捷键整理，涵盖编译、预览、LaTeX 排版与编辑导航。",
+    "sourceNoteEn": "Verified against TeXstudio official user manual default shortcuts covering build, preview, LaTeX formatting, and editing.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

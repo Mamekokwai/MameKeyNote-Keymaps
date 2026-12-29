@@ -4,101 +4,374 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#2563eb",
+    "检索": "#7c3aed",
+    "面板": "#0d9488",
+    "工具": "#059669",
+    "视图": "#d97706",
+    "文件": "#dc2626",
+    "窗口": "#2563eb"
   },
   "categoryLabels": {
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
     "检索": {
       "zh": "检索",
-      "en": "检索"
+      "en": "Search"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一页",
+      "note": "向后翻阅一页",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "下页"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library, items, or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy to clipboard"
+          "action": "Next page",
+          "short": "Next",
+          "note": "Turn to next page"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "code": "ArrowLeft",
+      "action": "上一页",
+      "note": "向前翻阅一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Previous page",
+          "short": "Prev",
+          "note": "Turn to previous page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "向下滚动/翻页",
+      "note": "向下滚动或翻至下一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻"
+        },
+        "en": {
+          "action": "Scroll down / next",
+          "short": "Next Pg",
+          "note": "Scroll down or next page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "向上滚动/翻页",
+      "note": "向上滚动或翻至上一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上翻"
+        },
+        "en": {
+          "action": "Scroll up / prev",
+          "short": "Prev Pg",
+          "note": "Scroll up or previous page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "书中查找",
+      "note": "在当前电子书中全文检索",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in book",
+          "short": "Find",
+          "note": "Search text in book"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换侧边栏",
+      "note": "打开或关闭目录与书签侧栏",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "目录栏"
+        },
+        "en": {
+          "action": "Toggle sidebar",
+          "short": "Sidebar",
+          "note": "Toggle TOC and sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "添加书签",
+      "note": "将当前阅读位置加入书签",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "书签"
+        },
+        "en": {
+          "action": "Bookmark page",
+          "short": "Mark",
+          "note": "Bookmark current page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏阅读",
+      "note": "切换无干扰全屏模式",
       "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen reading"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大字号",
+      "note": "增大正文显示缩放",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Increase font/zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小字号",
+      "note": "减小正文显示缩放",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Decrease font/zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "恢复默认阅读字号",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset zoom",
+          "short": "Reset",
+          "note": "Reset zoom to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开电子书",
+      "note": "选择本地电子书文件打开",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open book",
+          "short": "Open",
+          "note": "Open eBook file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭当前阅读窗口",
+      "category": "窗口",
       "i18n": {
         "zh": {
           "short": "关闭"
         },
         "en": {
-          "action": "Close",
+          "action": "Close window",
           "short": "Close",
-          "note": "Close current window or preview"
+          "note": "Close reading window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Foliate",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Foliate"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "跳转位置",
+      "note": "按页码或百分比跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Go to location",
+          "short": "Go To",
+          "note": "Jump to page or location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "返回跳转前",
+      "note": "返回上一阅读历史位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate back",
+          "short": "Back",
+          "note": "Go back in reading history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进历史",
+      "note": "前进至下一阅读历史位置",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate forward",
+          "short": "Forward",
+          "note": "Go forward in reading history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "首选项",
+      "note": "打开阅读器设置窗口",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences"
         }
       }
     }
@@ -131,11 +404,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Foliate 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Foliate docs.",
+    "sourceNote": "依据 Foliate 官方文档与快捷键窗口整理电子书阅读与导航默认键位。",
+    "sourceNoteEn": "Verified against Foliate official documentation and shortcuts dialog for eBook reading and navigation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

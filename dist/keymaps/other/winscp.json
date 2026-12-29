@@ -4,76 +4,56 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "传输与编辑": "#2563eb"
+    "文件": "#2563eb",
+    "导航": "#7c3aed",
+    "窗口": "#0d9488",
+    "视图": "#059669",
+    "终端": "#d97706",
+    "同步": "#dc2626",
+    "编辑": "#2563eb",
+    "检索": "#7c3aed"
   },
   "categoryLabels": {
-    "传输与编辑": {
-      "zh": "传输与编辑",
-      "en": "Transfer & Edit"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "终端": {
+      "zh": "终端",
+      "en": "Terminal"
+    },
+    "同步": {
+      "zh": "同步",
+      "en": "Sync"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyU",
-      "action": "上传选中文件",
-      "note": "上传本地文件至远端",
-      "category": "传输与编辑",
-      "i18n": {
-        "zh": {
-          "short": "上传"
-        },
-        "en": {
-          "action": "Upload",
-          "short": "Upload",
-          "note": "Upload selected files"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyD",
-      "action": "下载选中文件",
-      "note": "下载远端文件至本地",
-      "category": "传输与编辑",
-      "i18n": {
-        "zh": {
-          "short": "下载"
-        },
-        "en": {
-          "action": "Download",
-          "short": "Download",
-          "note": "Download selected files"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "F5",
-      "action": "传输队列/复制",
-      "note": "复制或传输选中项",
-      "category": "传输与编辑",
-      "i18n": {
-        "zh": {
-          "short": "传输"
-        },
-        "en": {
-          "action": "Transfer",
-          "short": "Transfer",
-          "note": "Copy or transfer selection"
-        }
-      }
-    },
-    {
       "mods": [],
       "code": "F2",
       "action": "重命名",
-      "note": "重命名文件或目录",
-      "category": "传输与编辑",
+      "note": "重命名当前选中文件或目录",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "重命名"
@@ -81,7 +61,371 @@
         "en": {
           "action": "Rename",
           "short": "Rename",
-          "note": "Rename item"
+          "note": "Rename selected file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查看文件",
+      "note": "在内置查看器中打开文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查看"
+        },
+        "en": {
+          "action": "View file",
+          "short": "View",
+          "note": "Open file in viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "编辑文件",
+      "note": "在编辑器中打开远程或本地文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit file",
+          "short": "Edit",
+          "note": "Open file in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "新建文件",
+      "note": "在当前目录创建新文件并编辑",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新文件"
+        },
+        "en": {
+          "action": "New file",
+          "short": "New File",
+          "note": "Create and edit new file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "复制/上传/下载",
+      "note": "在本地与远程面板间传输文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "传输"
+        },
+        "en": {
+          "action": "Copy/Upload/Download",
+          "short": "Copy",
+          "note": "Transfer selection to opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "移动",
+      "note": "移动选中文件至另一面板或路径",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move selected files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "新建目录",
+      "note": "在当前面板新建文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "建目录"
+        },
+        "en": {
+          "action": "Create directory",
+          "short": "MkDir",
+          "note": "Create new directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "删除",
+      "note": "删除选中的文件或目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "属性/权限",
+      "note": "修改文件属性或 Unix 权限",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Open properties and permissions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "断开/退出",
+      "note": "退出 WinSCP 客户端",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit WinSCP"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换面板",
+      "note": "在本地与远程文件面板间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切栏"
+        },
+        "en": {
+          "action": "Switch panel",
+          "short": "Switch",
+          "note": "Switch between local and remote panels"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建会话",
+      "note": "打开登录对话框新建连接",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "新会话"
+        },
+        "en": {
+          "action": "New session",
+          "short": "New Sess",
+          "note": "Open new session dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "刷新面板",
+      "note": "重新读取当前目录列表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh active panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "打开终端",
+      "note": "在当前会话打开命令终端窗口",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "终端"
+        },
+        "en": {
+          "action": "Open terminal",
+          "short": "Term",
+          "note": "Open remote command terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "在 PuTTY 中打开",
+      "note": "使用 PuTTY 启动当前 SSH 会话",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "PuTTY"
+        },
+        "en": {
+          "action": "Open in PuTTY",
+          "short": "PuTTY",
+          "note": "Open session in PuTTY"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开目录/书签",
+      "note": "打开目录跳转与书签对话框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "书签"
+        },
+        "en": {
+          "action": "Open directory/bookmark",
+          "short": "Bookmark",
+          "note": "Open directory or bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "目录同步",
+      "note": "打开本地与远程目录同步工具",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "同步"
+        },
+        "en": {
+          "action": "Synchronize",
+          "short": "Sync",
+          "note": "Open directory synchronization"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "保持远程同步",
+      "note": "监视本地修改并自动上传同步",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "自动传"
+        },
+        "en": {
+          "action": "Keep remote up to date",
+          "short": "AutoSync",
+          "note": "Keep remote directory up to date"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示隐藏文件",
+      "note": "切换点文件与隐藏文件显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏项"
+        },
+        "en": {
+          "action": "Show hidden files",
+          "short": "Hidden",
+          "note": "Toggle hidden files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制文件路径",
+      "note": "将选中文件的完整路径复制到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复路径"
+        },
+        "en": {
+          "action": "Copy file names",
+          "short": "Copy Path",
+          "note": "Copy full file paths"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F7",
+      "action": "查找文件",
+      "note": "在远程或本地目录中查找文件",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "找文件"
+        },
+        "en": {
+          "action": "Find files",
+          "short": "Find",
+          "note": "Open find files dialog"
         }
       }
     }
@@ -120,11 +464,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 WinSCP 官方文档《Shortcuts》（https://winscp.net/）整理。",
-    "sourceNoteEn": "Compiled from official WinSCP docs 'Shortcuts' (https://winscp.net/).",
+    "sourceNote": "依据 WinSCP 官方快捷键文档（winscp.net/eng/docs/ui_commander_key）核验双栏 Commander 模式键位。",
+    "sourceNoteEn": "Verified against official WinSCP Commander interface shortcuts (winscp.net/eng/docs/ui_commander_key).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

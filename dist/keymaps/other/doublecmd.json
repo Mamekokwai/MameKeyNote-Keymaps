@@ -4,46 +4,280 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "导航": "#7c3aed",
+    "窗口": "#0d9488",
+    "视图": "#059669",
+    "检索": "#d97706",
+    "工具": "#dc2626",
+    "选区": "#2563eb",
+    "编辑": "#7c3aed"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "F3",
+      "action": "查看文件",
+      "note": "使用内置查看器预览选中文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查看"
+        },
+        "en": {
+          "action": "View file",
+          "short": "View",
+          "note": "Open file in internal viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "编辑文件",
+      "note": "使用内置或外部编辑器编辑文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit file",
+          "short": "Edit",
+          "note": "Open file in editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "复制",
+      "note": "复制选中项到另一侧面板",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "移动/重命名",
+      "note": "移动选中项到另一侧面板",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move/Rename",
+          "short": "Move",
+          "note": "Move selection to opposite panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "新建目录",
+      "note": "在当前面板创建新目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "建目录"
+        },
+        "en": {
+          "action": "Create directory",
+          "short": "MkDir",
+          "note": "Create a new directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "删除",
+      "note": "删除选中文件或目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "新建文件",
+      "note": "在当前目录创建新文件并编辑",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新文件"
+        },
+        "en": {
+          "action": "Create new file",
+          "short": "New File",
+          "note": "Create and edit a new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "同栏复制",
+      "note": "在当前目录内复制选中文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "同栏复"
+        },
+        "en": {
+          "action": "Copy in same panel",
+          "short": "Dup",
+          "note": "Copy within current panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F6",
+      "action": "就地重命名",
+      "note": "在当前面板内直接重命名",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename in place",
+          "short": "Rename",
+          "note": "Rename item in place"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F8",
+      "action": "永久删除",
+      "note": "跳过回收站直接删除",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "永删"
+        },
+        "en": {
+          "action": "Delete permanently",
+          "short": "Perm Del",
+          "note": "Permanently delete items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换面板",
+      "note": "在左右文件面板间切换焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切栏"
+        },
+        "en": {
+          "action": "Switch panel",
+          "short": "Switch",
+          "note": "Switch between left and right panels"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前面板新建目录标签",
+      "category": "窗口",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "新标签"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
+          "action": "New tab",
+          "short": "New Tab",
+          "note": "Open a new folder tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前目录标签页",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close Tab",
+          "note": "Close current tab"
         }
       }
     },
@@ -52,9 +286,9 @@
         "Ctrl"
       ],
       "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "action": "刷新面板",
+      "note": "重新读取当前目录列表",
+      "category": "视图",
       "i18n": {
         "zh": {
           "short": "刷新"
@@ -62,7 +296,172 @@
         "en": {
           "action": "Refresh",
           "short": "Refresh",
-          "note": "Resync state"
+          "note": "Reload current directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示隐藏文件",
+      "note": "切换隐藏和系统文件显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏项"
+        },
+        "en": {
+          "action": "Show hidden files",
+          "short": "Hidden",
+          "note": "Toggle hidden files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "目录收藏夹",
+      "note": "打开常用目录热列表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "收藏夹"
+        },
+        "en": {
+          "action": "Directory hotlist",
+          "short": "Hotlist",
+          "note": "Open directory hotlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F7",
+      "action": "搜索文件",
+      "note": "打开跨目录文件搜索窗口",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "搜文件"
+        },
+        "en": {
+          "action": "Search files",
+          "short": "Search",
+          "note": "Open file search dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F5",
+      "action": "打包压缩",
+      "note": "将选中文件打包为压缩包",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "压缩"
+        },
+        "en": {
+          "action": "Pack files",
+          "short": "Pack",
+          "note": "Pack selected files into archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F9",
+      "action": "解压文件",
+      "note": "解压选中的压缩归档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "解压"
+        },
+        "en": {
+          "action": "Extract files",
+          "short": "Extract",
+          "note": "Extract selected archive"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "选中并算大小",
+      "note": "切换选中状态并计算目录大小",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选中"
+        },
+        "en": {
+          "action": "Select & calc size",
+          "short": "Select",
+          "note": "Toggle selection and calculate size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "选中并下移",
+      "note": "选中当前条目并移至下一行",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选并下"
+        },
+        "en": {
+          "action": "Select & move down",
+          "short": "Sel Dn",
+          "note": "Select item and move down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "上级目录",
+      "note": "返回父级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent directory",
+          "short": "Parent",
+          "note": "Go to parent directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前面板所有条目",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items"
         }
       }
     },
@@ -71,34 +470,55 @@
         "Ctrl"
       ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
+      "action": "复制到剪贴板",
+      "note": "复制选中文件到系统剪贴板",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Copy",
+          "action": "Copy to clipboard",
           "short": "Copy",
-          "note": "Copy selection"
+          "note": "Copy selection to clipboard"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切到剪贴板",
+      "note": "剪切选中文件到系统剪贴板",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "剪切"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Cut to clipboard",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
         }
       }
     }
@@ -129,17 +549,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 doublecmd 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from doublecmd open-source docs.",
+    "sourceNote": "依据 Double Commander 官方快捷键文档整理，保留经典双栏 F3–F8 操作体系。",
+    "sourceNoteEn": "Verified against Double Commander official shortcuts documentation covering classic twin-panel F3-F8 operations.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

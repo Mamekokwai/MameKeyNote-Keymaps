@@ -14,6 +14,28 @@ const MAC_EQ_RE = /^[^:]+::[A-Za-z0-9]+$/;
 const HEX_RE = /^#[0-9a-fA-F]{6}$/;
 const KEBAB_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ISO_RE = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/;
+const CJK_RE = /[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]/;
+const SELF_MODIFIER_CODES = {
+  Ctrl: new Set(["ControlLeft", "ControlRight"]),
+  Shift: new Set(["ShiftLeft", "ShiftRight"]),
+  Alt: new Set(["AltLeft", "AltRight"]),
+  Meta: new Set(["MetaLeft", "MetaRight"]),
+};
+const TEMPLATE_STUB_SIGS = new Set([
+  "::Escape|::Space|Ctrl::KeyS|Ctrl::KeyZ",
+  "::Escape|Ctrl::KeyF|Ctrl::KeyS|Ctrl::KeyZ",
+  "::Escape|Ctrl::KeyC|Ctrl::KeyF|Ctrl::KeyR",
+  "::Escape|Ctrl::KeyC|Ctrl::KeyF|Ctrl::KeyL",
+  "::Escape|::KeyF|Ctrl::KeyS|Ctrl::KeyZ",
+  "::Escape|Ctrl::KeyK|Ctrl::KeyL|Ctrl::KeyP",
+  "::Escape|Meta::KeyF|Meta::KeyS|Meta::KeyZ",
+]);
+const GENERIC_SOURCE_RE = /^依据.{1,60}开源项目文档整理[。.]?$/;
+const GENERIC_SOURCE_EN_RE = /^Compiled from\s+.{1,60}\s+open-source docs\.?$/i;
+const PLACEHOLDER_TEXT_RE = /(lorem ipsum|\bTBD\b|\bFIXME\b|\bXXX\b|待补充|待完善|待核对|待填写)/i;
+const BINDING_PLACEHOLDER_RE = /(lorem ipsum|\bTBD\b|\bFIXME\b|\bXXX\b|待补充|待完善|待核对|待填写|模板凑数)/i;
+const PLACEHOLDER_HOMEPAGE_RE = /^https?:\/\/(?:www\.)?(?:example\.(?:com|org|net)|localhost|127\.0\.0\.1)(?:[:/]|$)/i;
+const TINY_GENERIC_ACTION_RE = /^(保存|撤销|播放|取消|关闭|搜索|查找|Save|Undo|Play|Cancel|Close|Search|Find)$/i;
 
 const ROOT_KEYS = new Set([
   "version", "app", "layout", "defaultLocale", "categoryLabels",
@@ -109,6 +131,9 @@ export function validateSingleFile(filePath) {
         checkAllowedKeys(v, I18N_LOCS, `categoryLabels["${k}"]`);
         if (v.zh !== undefined && typeof v.zh !== "string") issues.push(`categoryLabels["${k}"].zh must be string`);
         if (v.en !== undefined && typeof v.en !== "string") issues.push(`categoryLabels["${k}"].en must be string`);
+        else if (typeof v.en === "string" && CJK_RE.test(v.en)) {
+          issues.push(`categoryLabels["${k}"].en must not contain Chinese/CJK characters: "${v.en}"`);
+        }
         checkMaxLen(v.zh, 40, `categoryLabels["${k}"].zh`);
         checkMaxLen(v.en, 60, `categoryLabels["${k}"].en`);
       }
@@ -150,9 +175,16 @@ export function validateSingleFile(filePath) {
       if (typeof b.code !== "string" || !b.code.trim()) { issues.push(`bindings[${i}].code required`); return; }
       if (!CODE_RE.test(b.code)) issues.push(`bindings[${i}].code invalid pattern: ${b.code}`);
       if (data.layout === "ansi-87" && !ANSI_87_CODES.has(b.code)) issues.push(`bindings[${i}].code "${b.code}" not in ANSI-87`);
+      for (const mod of b.mods) {
+        if (SELF_MODIFIER_CODES[mod]?.has(b.code)) {
+          issues.push(`bindings[${i}] self-modifier combination not allowed: ${mod}+${b.code}`);
+        }
+      }
       if (typeof b.action !== "string" || !b.action.trim()) issues.push(`bindings[${i}].action required`);
+      else if (BINDING_PLACEHOLDER_RE.test(b.action)) issues.push(`bindings[${i}].action contains placeholder text: "${b.action}"`);
       checkMaxLen(b.action, 120, `bindings[${i}].action`);
       if (typeof b.note !== "string") issues.push(`bindings[${i}].note must be string`);
+      else if (BINDING_PLACEHOLDER_RE.test(b.note)) issues.push(`bindings[${i}].note contains placeholder text: "${b.note}"`);
       checkMaxLen(b.note, 300, `bindings[${i}].note`);
       if (typeof b.category !== "string") issues.push(`bindings[${i}].category must be string`);
       checkMaxLen(b.category, 40, `bindings[${i}].category`);
@@ -172,6 +204,8 @@ export function validateSingleFile(filePath) {
             for (const f of ["action", "short", "note"]) {
               if (entry[f] !== undefined && typeof entry[f] !== "string") {
                 issues.push(`bindings[${i}].i18n.${loc}.${f} must be string`);
+              } else if (typeof entry[f] === "string" && BINDING_PLACEHOLDER_RE.test(entry[f])) {
+                issues.push(`bindings[${i}].i18n.${loc}.${f} contains placeholder text: "${entry[f]}"`);
               }
             }
             checkMaxLen(entry.action, 120, `bindings[${i}].i18n.${loc}.action`);
@@ -193,6 +227,17 @@ export function validateSingleFile(filePath) {
       if (bMap.has(id)) issues.push(`Duplicate binding: ${id}`);
       else bMap.set(id, b);
     });
+    if (bMap.size === 4) {
+      const sig = Array.from(bMap.keys()).sort().join("|");
+      if (TEMPLATE_STUB_SIGS.has(sig)) {
+        issues.push(`Template placeholder stub detected (generic 4-binding set): ${sig}`);
+      }
+    } else if (data.bindings.length === 1) {
+      const onlyAction = typeof data.bindings[0]?.action === "string" ? data.bindings[0].action.trim() : "";
+      if (TINY_GENERIC_ACTION_RE.test(onlyAction)) {
+        issues.push(`Template placeholder stub detected (single generic binding): "${onlyAction}"`);
+      }
+    }
   }
 
   const m = data.meta;
@@ -220,6 +265,8 @@ export function validateSingleFile(filePath) {
     if (m.homepage !== undefined) {
       if (typeof m.homepage !== "string" || !/^https:\/\/[^/\s]+/i.test(m.homepage.trim())) {
         issues.push(`Invalid meta.homepage: ${String(m.homepage)}`);
+      } else if (PLACEHOLDER_HOMEPAGE_RE.test(m.homepage.trim())) {
+        issues.push(`meta.homepage cannot be a placeholder URL: ${m.homepage.trim()}`);
       }
       checkMaxLen(m.homepage, 200, "meta.homepage");
     }
@@ -268,9 +315,25 @@ export function validateSingleFile(filePath) {
     if (!SOURCES.has(m.sourceType)) issues.push(`Invalid meta.sourceType: ${m.sourceType}`);
     if (!MAINT.has(m.maintainerType)) issues.push(`Invalid meta.maintainerType: ${m.maintainerType}`);
     if (typeof m.sourceNote !== "string" || !m.sourceNote.trim()) issues.push("meta.sourceNote required");
+    else {
+      if (GENERIC_SOURCE_RE.test(m.sourceNote.trim())) {
+        issues.push(`meta.sourceNote uses generic template boilerplate: "${m.sourceNote.trim()}"`);
+      }
+      if (PLACEHOLDER_TEXT_RE.test(m.sourceNote)) {
+        issues.push(`meta.sourceNote contains placeholder text: "${m.sourceNote.trim()}"`);
+      }
+    }
     checkMaxLen(m.sourceNote, 300, "meta.sourceNote");
     if (m.sourceNoteEn !== undefined) {
       if (typeof m.sourceNoteEn !== "string" || !m.sourceNoteEn.trim()) issues.push("meta.sourceNoteEn must be non-empty string");
+      else {
+        if (GENERIC_SOURCE_EN_RE.test(m.sourceNoteEn.trim())) {
+          issues.push(`meta.sourceNoteEn uses generic template boilerplate: "${m.sourceNoteEn.trim()}"`);
+        }
+        if (PLACEHOLDER_TEXT_RE.test(m.sourceNoteEn)) {
+          issues.push(`meta.sourceNoteEn contains placeholder text: "${m.sourceNoteEn.trim()}"`);
+        }
+      }
       checkMaxLen(m.sourceNoteEn, 300, "meta.sourceNoteEn");
     }
     if (typeof m.author !== "string" || !m.author.trim()) issues.push("meta.author required");

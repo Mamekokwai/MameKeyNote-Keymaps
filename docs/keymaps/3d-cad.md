@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -15,6 +15,7 @@
 | [Altium Designer 24 默认键位](../../keymaps/3d-cad/altium-designer.json) | 24 | [`keymaps/3d-cad/altium-designer.json`](../../keymaps/3d-cad/altium-designer.json) | 官方默认 |
 | [angelcad 键位](../../keymaps/3d-cad/angelcad.json) | OSS | [`keymaps/3d-cad/angelcad.json`](../../keymaps/3d-cad/angelcad.json) | 官方默认 |
 | [anim8or 键位](../../keymaps/3d-cad/anim8or.json) | OSS | [`keymaps/3d-cad/anim8or.json`](../../keymaps/3d-cad/anim8or.json) | 官方默认 |
+| [Ansys HFSS 默认键位](../../keymaps/3d-cad/ansys-hfss.json) | 2025 R2 / 2026 R1 | [`keymaps/3d-cad/ansys-hfss.json`](../../keymaps/3d-cad/ansys-hfss.json) | 官方默认 |
 | [appleseed 键位](../../keymaps/3d-cad/appleseed.json) | OSS | [`keymaps/3d-cad/appleseed.json`](../../keymaps/3d-cad/appleseed.json) | 官方默认 |
 | [Archicad BIM 默认键位](../../keymaps/3d-cad/archicad.json) | 27 / 28 | [`keymaps/3d-cad/archicad.json`](../../keymaps/3d-cad/archicad.json) | 官方默认 |
 | [AutoCAD 默认键位](../../keymaps/3d-cad/autocad.json) | 2024 / 2025 | [`keymaps/3d-cad/autocad.json`](../../keymaps/3d-cad/autocad.json) | 官方默认 |

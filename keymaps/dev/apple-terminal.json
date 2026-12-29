@@ -1,0 +1,630 @@
+{
+  "version": 1,
+  "app": "Terminal",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "窗口与标签": "#2563eb",
+    "命令行编辑": "#7c3aed",
+    "清屏与查找": "#0d9488"
+  },
+  "categoryLabels": {
+    "窗口与标签": {
+      "zh": "窗口与标签",
+      "en": "Windows & Tabs"
+    },
+    "命令行编辑": {
+      "zh": "命令行编辑",
+      "en": "Command Line"
+    },
+    "清屏与查找": {
+      "zh": "清屏与查找",
+      "en": "Clear & Find"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "使用默认描述文件打开新终端窗口",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New window",
+          "short": "New Win",
+          "note": "Open a new Terminal window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前窗口新建终端标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New tab",
+          "short": "New Tab",
+          "note": "Open a new Terminal tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建同命令标签页",
+      "note": "使用相同命令打开新标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "同命标签"
+        },
+        "en": {
+          "action": "New tab same command",
+          "short": "Same Tab",
+          "note": "Open new tab with same command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "显示/隐藏标签栏",
+      "note": "切换终端窗口顶部的标签栏显示",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "标签栏"
+        },
+        "en": {
+          "action": "Toggle tab bar",
+          "short": "Tab Bar",
+          "note": "Show or hide the tab bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "显示全部标签页",
+      "note": "以网格概览显示当前窗口全部标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "全部标签"
+        },
+        "en": {
+          "action": "Show all tabs",
+          "short": "All Tabs",
+          "note": "Show overview of all tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一个标签页",
+      "note": "切换到右侧下一个终端标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next tab",
+          "short": "Next Tab",
+          "note": "Switch to the next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个标签页",
+      "note": "切换到左侧上一个终端标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous tab",
+          "short": "Prev Tab",
+          "note": "Switch to the previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "拆分当前窗格",
+      "note": "将当前终端视图水平拆分为两个窗格",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "拆分窗格"
+        },
+        "en": {
+          "action": "Split pane",
+          "short": "Split",
+          "note": "Split the current pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "关闭拆分窗格",
+      "note": "关闭当前活动的拆分终端窗格",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "关拆分"
+        },
+        "en": {
+          "action": "Close split pane",
+          "short": "Unsplit",
+          "note": "Close the split pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前终端标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close Tab",
+          "note": "Close the active tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭当前整个终端窗口",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close window",
+          "short": "Close Win",
+          "note": "Close the active window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "打开检查器",
+      "note": "查看并修改当前窗口描述文件与状态",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "检查器"
+        },
+        "en": {
+          "action": "Show Inspector",
+          "short": "Inspector",
+          "note": "Open Terminal Inspector"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "增大字体",
+      "note": "放大当前终端文本字号",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "放大字"
+        },
+        "en": {
+          "action": "Bigger font",
+          "short": "Font+",
+          "note": "Increase Terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Minus",
+      "action": "减小字体",
+      "note": "缩小当前终端文本字号",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "缩小字"
+        },
+        "en": {
+          "action": "Smaller font",
+          "short": "Font-",
+          "note": "Decrease Terminal font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit0",
+      "action": "恢复默认字体",
+      "note": "将终端字号重置为默认大小",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "默认字"
+        },
+        "en": {
+          "action": "Default font size",
+          "short": "Reset",
+          "note": "Reset font size to default"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "将命令行光标移动到当前行开头",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Move to start of line",
+          "short": "Line Start",
+          "note": "Move insertion point to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "移至行尾",
+      "note": "将命令行光标移动到当前行末尾",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Move to end of line",
+          "short": "Line End",
+          "note": "Move insertion point to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "删除至行首",
+      "note": "删除光标前直至行首的全部字符",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至首"
+        },
+        "en": {
+          "action": "Delete to start of line",
+          "short": "Del Start",
+          "note": "Delete from cursor to start of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删除至行尾",
+      "note": "删除光标后直至行尾的全部字符",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "删至尾"
+        },
+        "en": {
+          "action": "Delete to end of line",
+          "short": "Del End",
+          "note": "Delete from cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "删除前一词",
+      "note": "向左删除光标前的一个单词",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete previous word",
+          "short": "Del Prev",
+          "note": "Delete word before cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "删除后一词",
+      "note": "向右删除光标后的一个单词",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "Delete next word",
+          "short": "Del Next",
+          "note": "Delete forward to end of word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "交换相邻字符",
+      "note": "互换光标前后的两个字符",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "换字符"
+        },
+        "en": {
+          "action": "Transpose characters",
+          "short": "Swap Chr",
+          "note": "Transpose two characters around cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "中断当前进程",
+      "note": "向正在运行的命令行程序发送 SIGINT",
+      "category": "命令行编辑",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "Interrupt process",
+          "short": "Interrupt",
+          "note": "Stop running command (SIGINT)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清屏",
+      "note": "滚动清除可见屏幕内容（保留滚动缓冲）",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "清屏"
+        },
+        "en": {
+          "action": "Clear screen",
+          "short": "Clear",
+          "note": "Clear visible terminal screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "清空至开头",
+      "note": "彻底清除终端屏幕与全部历史滚动缓冲",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "清缓冲"
+        },
+        "en": {
+          "action": "Clear to start",
+          "short": "Clr All",
+          "note": "Clear screen and scrollback buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyL",
+      "action": "清除至上一标记",
+      "note": "清除自上一个提示符标记以来的输出",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "清上段"
+        },
+        "en": {
+          "action": "Clear to previous mark",
+          "short": "Clr Mark",
+          "note": "Clear output to previous mark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "查找输出文本",
+      "note": "在终端缓冲区内搜索文本",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in Terminal",
+          "short": "Find",
+          "note": "Open Find bar in Terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳转到下一个搜索匹配位置",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "下个"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Next",
+          "note": "Jump to next search match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "跳转到上一个搜索匹配位置",
+      "category": "清屏与查找",
+      "i18n": {
+        "zh": {
+          "short": "上个"
+        },
+        "en": {
+          "action": "Find previous",
+          "short": "Prev",
+          "note": "Jump to previous search match"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "apple-terminal",
+    "appId": "apple-terminal",
+    "appVersion": "macOS",
+    "name": "macOS 终端 (Terminal)",
+    "nameEn": "macOS Terminal",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://support.apple.com/guide/terminal/keyboard-shortcuts-trmlshtcts/mac",
+    "matchProcesses": [
+      "Terminal"
+    ],
+    "aliases": [
+      "terminal",
+      "终端",
+      "macos-terminal"
+    ],
+    "tags": [
+      "macos",
+      "终端",
+      "命令行"
+    ],
+    "tagsEn": [
+      "macos",
+      "terminal",
+      "shell"
+    ],
+    "platforms": [
+      "mac"
+    ],
+    "basePlatform": "mac",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Apple Support 官方文档《Keyboard shortcuts in Terminal on Mac》(trmlshtcts) 核验整理窗口、标签、命令行编辑与清屏快捷键。",
+    "sourceNoteEn": "Verified against Apple Support 'Keyboard shortcuts in Terminal on Mac' (trmlshtcts) covering windows, tabs, line editing, and clearing.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T13:00:00Z",
+    "keyboardLayoutNote": "US ANSI (macOS Command = Meta, Option = Alt)",
+    "license": "CC-BY-4.0"
+  }
+}

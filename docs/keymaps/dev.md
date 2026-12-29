@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **137** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **138** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -10,6 +10,7 @@
 | [Alacritty 终端默认键位](../../keymaps/dev/alacritty.json) | 0.13+ | [`keymaps/dev/alacritty.json`](../../keymaps/dev/alacritty.json) | 官方默认 |
 | [Android Studio 默认键位](../../keymaps/dev/android-studio.json) | 2024.x / 2025.x | [`keymaps/dev/android-studio.json`](../../keymaps/dev/android-studio.json) | 官方默认 |
 | [Antigravity 默认键位](../../keymaps/dev/antigravity.json) | 2.42.0 | [`keymaps/dev/antigravity.json`](../../keymaps/dev/antigravity.json) | 官方默认 |
+| [macOS 终端 (Terminal)](../../keymaps/dev/apple-terminal.json) | macOS | [`keymaps/dev/apple-terminal.json`](../../keymaps/dev/apple-terminal.json) | 官方默认 |
 | [Arduino IDE 2.3.8 默认键位](../../keymaps/dev/arduino-ide.json) | 2.3.8 | [`keymaps/dev/arduino-ide.json`](../../keymaps/dev/arduino-ide.json) | 官方默认 |
 | [atac 键位](../../keymaps/dev/atac.json) | OSS | [`keymaps/dev/atac.json`](../../keymaps/dev/atac.json) | 官方默认 |
 | [Atuin 键位](../../keymaps/dev/atuin-shell.json) | OSS | [`keymaps/dev/atuin-shell.json`](../../keymaps/dev/atuin-shell.json) | 官方默认 |

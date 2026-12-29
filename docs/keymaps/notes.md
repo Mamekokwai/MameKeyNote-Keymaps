@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **138** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **139** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -12,6 +12,7 @@
 | [Anytype 本地优先笔记默认键位](../../keymaps/notes/anytype.json) | 0.43+ | [`keymaps/notes/anytype.json`](../../keymaps/notes/anytype.json) | 官方默认 |
 | [Anytype Relations 键位](../../keymaps/notes/anytype-relations.json) | 0.44+ | [`keymaps/notes/anytype-relations.json`](../../keymaps/notes/anytype-relations.json) | 官方默认 |
 | [Anytype Sets 键位](../../keymaps/notes/anytype-sets.json) | 0.44+ | [`keymaps/notes/anytype-sets.json`](../../keymaps/notes/anytype-sets.json) | 官方默认 |
+| [macOS 图书 (Books)](../../keymaps/notes/apple-books.json) | macOS | [`keymaps/notes/apple-books.json`](../../keymaps/notes/apple-books.json) | 官方默认 |
 | [Apple Freeform 键位](../../keymaps/notes/apple-freeform.json) | 2.x | [`keymaps/notes/apple-freeform.json`](../../keymaps/notes/apple-freeform.json) | 官方默认 |
 | [Apple 备忘录默认键位](../../keymaps/notes/apple-notes.json) | macOS 15+ | [`keymaps/notes/apple-notes.json`](../../keymaps/notes/apple-notes.json) | 官方默认 |
 | [basket 键位](../../keymaps/notes/basket.json) | OSS | [`keymaps/notes/basket.json`](../../keymaps/notes/basket.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -25,6 +25,7 @@
 | [Affinity AI 键位](../../keymaps/design/affinity-photo-ai.json) | 2.x | [`keymaps/design/affinity-photo-ai.json`](../../keymaps/design/affinity-photo-ai.json) | 官方默认 |
 | [Affinity Photo Macros 键位](../../keymaps/design/affinity-photo-macros.json) | 2.x | [`keymaps/design/affinity-photo-macros.json`](../../keymaps/design/affinity-photo-macros.json) | 官方默认 |
 | [Affinity Publisher 默认键位](../../keymaps/design/affinity-publisher.json) | 2.x | [`keymaps/design/affinity-publisher.json`](../../keymaps/design/affinity-publisher.json) | 官方默认 |
+| [macOS 照片 (Photos)](../../keymaps/design/apple-photos.json) | macOS | [`keymaps/design/apple-photos.json`](../../keymaps/design/apple-photos.json) | 官方默认 |
 | [art-raw 键位](../../keymaps/design/art-raw.json) | OSS | [`keymaps/design/art-raw.json`](../../keymaps/design/art-raw.json) | 官方默认 |
 | [Aseprite](../../keymaps/design/aseprite.json) | 1.3 | [`keymaps/design/aseprite.json`](../../keymaps/design/aseprite.json) | 官方默认 |
 | [Avocode 键位](../../keymaps/design/avocode.json) | 4.x | [`keymaps/design/avocode.json`](../../keymaps/design/avocode.json) | 官方默认 |

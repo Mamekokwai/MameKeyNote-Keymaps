@@ -1,0 +1,932 @@
+{
+  "version": 1,
+  "app": "Finder",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与操作": "#2563eb",
+    "视图与栏位": "#7c3aed",
+    "文件夹跳转": "#0d9488",
+    "窗口与标签": "#059669"
+  },
+  "categoryLabels": {
+    "文件与操作": {
+      "zh": "文件与操作",
+      "en": "Files & Actions"
+    },
+    "视图与栏位": {
+      "zh": "视图与栏位",
+      "en": "Views & Bars"
+    },
+    "文件夹跳转": {
+      "zh": "文件夹跳转",
+      "en": "Go to Folder"
+    },
+    "窗口与标签": {
+      "zh": "窗口与标签",
+      "en": "Windows & Tabs"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "复制所选文件",
+      "note": "原地创建所选文件或文件夹的副本",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "创建副本"
+        },
+        "en": {
+          "action": "Duplicate selected files",
+          "short": "Duplicate",
+          "note": "Duplicate the selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyE",
+      "action": "推出磁盘/宗卷",
+      "note": "安全推出所选外部磁盘或映像",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "推出磁盘"
+        },
+        "en": {
+          "action": "Eject disk or volume",
+          "short": "Eject",
+          "note": "Eject the selected disk or volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "访达内搜索",
+      "note": "在当前访达窗口启动 Spotlight 搜索",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "访达搜索"
+        },
+        "en": {
+          "action": "Find in Finder",
+          "short": "Find",
+          "note": "Start a Spotlight search in Finder window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "显示简介",
+      "note": "打开所选文件的“显示简介”信息窗口",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "显示简介"
+        },
+        "en": {
+          "action": "Get Info",
+          "short": "Get Info",
+          "note": "Show the Get Info window for selected file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝文件",
+      "note": "将所选文件或文件夹拷贝到剪贴板",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy files",
+          "short": "Copy",
+          "note": "Copy selected files to Clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴文件",
+      "note": "将剪贴板中的文件拷贝到当前位置",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste files",
+          "short": "Paste",
+          "note": "Paste files from Clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "移动文件",
+      "note": "将剪贴板中的文件从原位置移动到当前目录",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "移动文件"
+        },
+        "en": {
+          "action": "Move files here",
+          "short": "Move",
+          "note": "Move copied files from original location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Backspace",
+      "action": "移到废纸篓",
+      "note": "将所选项目移动到废纸篓",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "废纸篓"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Trash",
+          "note": "Move the selected item to the Trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "清倒废纸篓",
+      "note": "弹出确认对话框并清空废纸篓",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "清废纸篓"
+        },
+        "en": {
+          "action": "Empty Trash",
+          "short": "Empty Bin",
+          "note": "Empty the Trash with confirmation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "直接清倒废纸篓",
+      "note": "不经确认直接清空废纸篓",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "直清纸篓"
+        },
+        "en": {
+          "action": "Empty Trash immediately",
+          "short": "Force Emp",
+          "note": "Empty Trash without confirmation dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建文件夹",
+      "note": "在当前目录创建空白文件夹",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "新建目录"
+        },
+        "en": {
+          "action": "New folder",
+          "short": "New Dir",
+          "note": "Create a new empty folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "用所选项目新建文件夹",
+      "note": "创建新文件夹并自动移入当前所选项目",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "选区建夹"
+        },
+        "en": {
+          "action": "New folder with selection",
+          "short": "Sel Dir",
+          "note": "Create folder containing selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建智能文件夹",
+      "note": "创建基于动态条件的智能文件夹",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "智能目录"
+        },
+        "en": {
+          "action": "New Smart Folder",
+          "short": "Smart Dir",
+          "note": "Create a new Smart Folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "制作替身",
+      "note": "为所选文件或文件夹创建替身（Alias）",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "制作替身"
+        },
+        "en": {
+          "action": "Make Alias",
+          "short": "Alias",
+          "note": "Make an alias of the selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "显示原身",
+      "note": "在访达中定位所选替身的原始文件",
+      "category": "文件与操作",
+      "i18n": {
+        "zh": {
+          "short": "显示原身"
+        },
+        "en": {
+          "action": "Show Original",
+          "short": "Original",
+          "note": "Show original file for selected alias"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "快速查看 (Quick Look)",
+      "note": "无需打开应用直接预览所选文件",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "快速查看"
+        },
+        "en": {
+          "action": "Quick Look",
+          "short": "QuickLook",
+          "note": "Preview selected item with Quick Look"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyY",
+      "action": "快速查看文件",
+      "note": "使用快速查看预览所选文件",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "快看预览"
+        },
+        "en": {
+          "action": "Quick Look selected",
+          "short": "Preview",
+          "note": "Use Quick Look to preview selected files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "快速查看幻灯片",
+      "note": "以全屏幻灯片方式快速查看所选文件",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "幻灯快看"
+        },
+        "en": {
+          "action": "Quick Look slideshow",
+          "short": "Slideshow",
+          "note": "View a Quick Look slideshow of files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "图标视图",
+      "note": "以图标方式显示访达窗口中的项目",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "图标视图"
+        },
+        "en": {
+          "action": "Icons view",
+          "short": "Icons",
+          "note": "View items in Finder as icons"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit2",
+      "action": "列表视图",
+      "note": "以列表方式显示访达窗口中的项目",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "列表视图"
+        },
+        "en": {
+          "action": "List view",
+          "short": "List",
+          "note": "View items in Finder as a list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit3",
+      "action": "分栏视图",
+      "note": "以多级分栏方式显示项目",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "分栏视图"
+        },
+        "en": {
+          "action": "Columns view",
+          "short": "Columns",
+          "note": "View items in Finder in columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit4",
+      "action": "画廊视图",
+      "note": "以画廊大图预览方式显示项目",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "画廊视图"
+        },
+        "en": {
+          "action": "Gallery view",
+          "short": "Gallery",
+          "note": "View items in Finder in a gallery"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "显示查看选项",
+      "note": "打开当前文件夹的视图显示选项面板",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "查看选项"
+        },
+        "en": {
+          "action": "Show View Options",
+          "short": "View Opts",
+          "note": "Show Finder View Options"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "显示/隐藏路径栏",
+      "note": "在访达窗口底部切换路径栏显示",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "路径栏"
+        },
+        "en": {
+          "action": "Toggle Path Bar",
+          "short": "Path Bar",
+          "note": "Hide or show the path bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "显示/隐藏边栏",
+      "note": "切换访达左侧边栏可见性",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "边栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Hide or show the Finder sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Slash",
+      "action": "显示/隐藏状态栏",
+      "note": "切换底部项目数与可用空间状态栏",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "状态栏"
+        },
+        "en": {
+          "action": "Toggle Status Bar",
+          "short": "Status",
+          "note": "Hide or show the status bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "显示/隐藏隐藏文件",
+      "note": "切换以点号开头的隐藏文件可见性",
+      "category": "视图与栏位",
+      "i18n": {
+        "zh": {
+          "short": "隐藏文件"
+        },
+        "en": {
+          "action": "Toggle hidden files",
+          "short": "Hidden",
+          "note": "Show or hide hidden files in Finder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "前往上一文件夹",
+      "note": "后退到上一个浏览的文件夹",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Previous folder",
+          "short": "Back",
+          "note": "Go to the previous folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "前往下一文件夹",
+      "note": "前进到下一个历史文件夹",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Next folder",
+          "short": "Forward",
+          "note": "Go to the next folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "打开上级文件夹",
+      "note": "进入包含当前文件夹的父级目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "上级目录"
+        },
+        "en": {
+          "action": "Enclosing folder",
+          "short": "Parent",
+          "note": "Open the folder containing current folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "打开所选项目",
+      "note": "打开当前高亮选中的文件或文件夹",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "打开项目"
+        },
+        "en": {
+          "action": "Open selected item",
+          "short": "Open",
+          "note": "Open the selected file or folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "前往文件夹...",
+      "note": "打开路径输入框直接跳转任意目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "前往路径"
+        },
+        "en": {
+          "action": "Go to Folder",
+          "short": "Go Folder",
+          "note": "Open a Go to Folder dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "打开“电脑”",
+      "note": "跳转到根级“电脑”设备视图",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "电脑"
+        },
+        "en": {
+          "action": "Open Computer",
+          "short": "Computer",
+          "note": "Open the Computer window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "打开“桌面”",
+      "note": "跳转到当前用户的桌面文件夹",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "桌面"
+        },
+        "en": {
+          "action": "Open Desktop",
+          "short": "Desktop",
+          "note": "Open the Desktop folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "打开“最近使用”",
+      "note": "查看最近访问或修改的文件列表",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "最近使用"
+        },
+        "en": {
+          "action": "Open Recents",
+          "short": "Recents",
+          "note": "Open the Recents window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "打开个人主目录",
+      "note": "跳转到当前 macOS 账户的 Home 目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "个人目录"
+        },
+        "en": {
+          "action": "Open Home folder",
+          "short": "Home",
+          "note": "Open the Home folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "打开 iCloud 云盘",
+      "note": "跳转到 iCloud Drive 目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "iCloud"
+        },
+        "en": {
+          "action": "Open iCloud Drive",
+          "short": "iCloud",
+          "note": "Open iCloud Drive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "打开“网络”",
+      "note": "查看局域网共享与网络宗卷",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "网络"
+        },
+        "en": {
+          "action": "Open Network",
+          "short": "Network",
+          "note": "Open the Network window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "打开“下载”",
+      "note": "跳转到当前用户的 Downloads 目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "下载"
+        },
+        "en": {
+          "action": "Open Downloads",
+          "short": "Downloads",
+          "note": "Open the Downloads folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "打开“文稿”",
+      "note": "跳转到当前用户的 Documents 目录",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "文稿"
+        },
+        "en": {
+          "action": "Open Documents",
+          "short": "Documents",
+          "note": "Open the Documents folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "连接服务器",
+      "note": "打开“连接服务器”对话框挂载 SMB/AFP",
+      "category": "文件夹跳转",
+      "i18n": {
+        "zh": {
+          "short": "连服务器"
+        },
+        "en": {
+          "action": "Connect to Server",
+          "short": "Server",
+          "note": "Open Connect to Server window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建访达窗口",
+      "note": "打开一个新的访达窗口",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New Finder window",
+          "short": "New Win",
+          "note": "Open a new Finder window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前访达窗口打开新标签页",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New tab",
+          "short": "New Tab",
+          "note": "Open a new Finder tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页/窗口",
+      "note": "关闭当前访达标签页或窗口",
+      "category": "窗口与标签",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close tab / window",
+          "short": "Close",
+          "note": "Close active tab or window"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "apple-finder",
+    "appId": "apple-finder",
+    "appVersion": "macOS",
+    "name": "macOS 访达 (Finder)",
+    "nameEn": "macOS Finder",
+    "category": "other",
+    "categoryTags": [
+      "other"
+    ],
+    "homepage": "https://support.apple.com/en-us/102650",
+    "matchProcesses": [
+      "Finder"
+    ],
+    "aliases": [
+      "finder",
+      "访达",
+      "apple-finder"
+    ],
+    "tags": [
+      "macos",
+      "文件管理",
+      "系统自带"
+    ],
+    "tagsEn": [
+      "macos",
+      "file-manager",
+      "built-in"
+    ],
+    "platforms": [
+      "mac"
+    ],
+    "basePlatform": "mac",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Apple Support 官方文档《Mac keyboard shortcuts》(HT201236 / 102650) Finder and system shortcuts 章节完整整理。",
+    "sourceNoteEn": "Verified against Apple Support 'Mac keyboard shortcuts' (102650) Finder and system shortcuts section.",
+    "author": "Hunyuan Hy",
+    "revision": 1,
+    "updatedAt": "2026-12-29T13:00:00Z",
+    "keyboardLayoutNote": "US ANSI (macOS Command = Meta, Option = Alt)",
+    "license": "CC-BY-4.0"
+  }
+}

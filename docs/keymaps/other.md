@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **129** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **134** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -12,6 +12,11 @@
 | [Alfred 5 默认键位](../../keymaps/other/alfred.json) | 5.x | [`keymaps/other/alfred.json`](../../keymaps/other/alfred.json) | 官方默认 |
 | [Alfred AI 键位](../../keymaps/other/alfred-ai.json) | 5.x | [`keymaps/other/alfred-ai.json`](../../keymaps/other/alfred-ai.json) | 官方默认 |
 | [Alfred Workflows 键位](../../keymaps/other/alfred-workflows.json) | 5.x | [`keymaps/other/alfred-workflows.json`](../../keymaps/other/alfred-workflows.json) | 官方默认 |
+| [macOS 访达 (Finder)](../../keymaps/other/apple-finder.json) | macOS | [`keymaps/other/apple-finder.json`](../../keymaps/other/apple-finder.json) | 官方默认 |
+| [macOS 地图 (Maps)](../../keymaps/other/apple-maps.json) | macOS | [`keymaps/other/apple-maps.json`](../../keymaps/other/apple-maps.json) | 官方默认 |
+| [macOS 信息 (Messages)](../../keymaps/other/apple-messages.json) | macOS | [`keymaps/other/apple-messages.json`](../../keymaps/other/apple-messages.json) | 官方默认 |
+| [macOS 截屏 (Screenshot)](../../keymaps/other/apple-screenshot.json) | macOS | [`keymaps/other/apple-screenshot.json`](../../keymaps/other/apple-screenshot.json) | 官方默认 |
+| [macOS 聚焦搜索 (Spotlight)](../../keymaps/other/apple-spotlight.json) | macOS | [`keymaps/other/apple-spotlight.json`](../../keymaps/other/apple-spotlight.json) | 官方默认 |
 | [Arc 浏览器默认键位](../../keymaps/other/arc-browser.json) | 1.x | [`keymaps/other/arc-browser.json`](../../keymaps/other/arc-browser.json) | 官方默认 |
 | [ark 键位](../../keymaps/other/ark.json) | OSS | [`keymaps/other/ark.json`](../../keymaps/other/ark.json) | 官方默认 |
 | [atuin 键位](../../keymaps/other/atuin.json) | OSS | [`keymaps/other/atuin.json`](../../keymaps/other/atuin.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 视频剪辑与后期 (video)
 
-共收录 **93** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **94** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -23,6 +23,7 @@
 | [AE 25 键位](../../keymaps/video/after-effects-25.json) | 25.x | [`keymaps/video/after-effects-25.json`](../../keymaps/video/after-effects-25.json) | 官方默认 |
 | [AE Mocha 键位](../../keymaps/video/after-effects-mocha.json) | 24/25 | [`keymaps/video/after-effects-mocha.json`](../../keymaps/video/after-effects-mocha.json) | 官方默认 |
 | [Apple Motion 默认键位](../../keymaps/video/apple-motion.json) | 5.8+ | [`keymaps/video/apple-motion.json`](../../keymaps/video/apple-motion.json) | 官方默认 |
+| [QuickTime Player](../../keymaps/video/apple-quicktime-player.json) | macOS | [`keymaps/video/apple-quicktime-player.json`](../../keymaps/video/apple-quicktime-player.json) | 官方默认 |
 | [Avid Media Composer 默认键位](../../keymaps/video/avid-media-composer.json) | 2024.x | [`keymaps/video/avid-media-composer.json`](../../keymaps/video/avid-media-composer.json) | 官方默认 |
 | [Avid Sync 键位](../../keymaps/video/avid-pro-tools-sync.json) | 2024+ | [`keymaps/video/avid-pro-tools-sync.json`](../../keymaps/video/avid-pro-tools-sync.json) | 官方默认 |
 | [avidemux 键位](../../keymaps/video/avidemux.json) | OSS | [`keymaps/video/avidemux.json`](../../keymaps/video/avidemux.json) | 官方默认 |

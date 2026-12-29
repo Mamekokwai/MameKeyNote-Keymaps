@@ -6,7 +6,8 @@
   "categoryColors": {
     "导航": "#2563eb",
     "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "调试": "#059669"
   },
   "categoryLabels": {
     "导航": {
@@ -20,80 +21,520 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "调试": {
+      "zh": "调试",
+      "en": "Debug"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "TUI 命令前缀 (C-x)",
+      "note": "C-x 双键前缀：C-x C-a/C-x a/C-x A 进出 TUI 模式，C-x 1 单窗口，C-x 2 双窗口，C-x o 切换活动窗口，C-x s 进入 SingleKey 模式",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "C-x 前缀"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前进程",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current process"
+          "action": "TUI Command Prefix",
+          "short": "C-x Pfx",
+          "note": "Prefix: C-x a toggle TUI, C-x 1/2 layout, C-x o window, C-x s SingleKey"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
-      "category": "视图",
+      "code": "PageUp",
+      "action": "活动窗口上翻一页",
+      "note": "TUI 模式下将活动窗口内容向上滚动一页",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "上翻页"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "action": "Scroll Page Up",
+          "short": "PgUp",
+          "note": "Scroll the active window one page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "活动窗口下翻一页",
+      "note": "TUI 模式下将活动窗口内容向下滚动一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "PgDn",
+          "note": "Scroll the active window one page down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "活动窗口上滚一行",
+      "note": "TUI 模式下将活动窗口内容向上滚动一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上滚行"
+        },
+        "en": {
+          "action": "Scroll Line Up",
+          "short": "Scroll Up",
+          "note": "Scroll the active window one line up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "活动窗口下滚一行",
+      "note": "TUI 模式下将活动窗口内容向下滚动一行",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下滚行"
+        },
+        "en": {
+          "action": "Scroll Line Down",
+          "short": "Scroll Down",
+          "note": "Scroll the active window one line down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "活动窗口左移一列",
+      "note": "TUI 模式下将活动窗口内容向左滚动一列",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移列"
+        },
+        "en": {
+          "action": "Scroll Column Left",
+          "short": "Col Left",
+          "note": "Scroll the active window one column left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "活动窗口右移一列",
+      "note": "TUI 模式下将活动窗口内容向右滚动一列",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移列"
+        },
+        "en": {
+          "action": "Scroll Column Right",
+          "short": "Col Right",
+          "note": "Scroll the active window one column right"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "刷新屏幕",
+      "note": "C-L：刷新 TUI 屏幕，命令窗口对应 readline clear-screen",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "刷新屏"
+        },
+        "en": {
+          "action": "Refresh Screen",
+          "short": "Refresh",
+          "note": "Refresh the screen (C-L)"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "上一条历史命令",
+      "note": "命令窗口获焦时 readline previous-history（C-p）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "上一命令"
+        },
+        "en": {
+          "action": "Previous History",
+          "short": "Prev Cmd",
+          "note": "Fetch previous command from history"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "下一条历史命令",
+      "note": "命令窗口获焦时 readline next-history（C-n）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "下一命令"
+        },
+        "en": {
+          "action": "Next History",
+          "short": "Next Cmd",
+          "note": "Fetch next command from history"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "光标后移一字符",
+      "note": "命令窗口获焦时 readline backward-char（C-b）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "后移字符"
+        },
+        "en": {
+          "action": "Backward Char",
+          "short": "Char Left",
+          "note": "Move cursor back one character"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "光标前移一字符",
+      "note": "命令窗口获焦时 readline forward-char（C-f）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "前移字符"
+        },
+        "en": {
+          "action": "Forward Char",
+          "short": "Char Right",
+          "note": "Move cursor forward one character"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "继续执行",
+      "note": "SingleKey 模式（C-x s）下 c：continue",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "继续"
+        },
+        "en": {
+          "action": "Continue",
+          "short": "Continue",
+          "note": "Continue execution in SingleKey mode"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyC",
+      "action": "反向继续执行",
+      "note": "SingleKey 模式下 C：reverse-continue",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向继续"
+        },
+        "en": {
+          "action": "Reverse Continue",
+          "short": "Rev Cont",
+          "note": "Reverse-continue in SingleKey mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "下移栈帧",
+      "note": "SingleKey 模式下 d：down",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "下栈帧"
+        },
+        "en": {
+          "action": "Down Frame",
+          "short": "Frame Down",
+          "note": "Select down stack frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "运行至函数返回",
+      "note": "SingleKey 模式下 f：finish",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "完成函数"
+        },
+        "en": {
+          "action": "Finish",
+          "short": "Finish",
+          "note": "Run until current function returns"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyF",
+      "action": "反向运行至函数返回",
+      "note": "SingleKey 模式下 F：reverse-finish",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向完成"
+        },
+        "en": {
+          "action": "Reverse Finish",
+          "short": "Rev Fin",
+          "note": "Reverse-finish current function"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "单步跳过下一行",
+      "note": "SingleKey 模式下 n：next",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "单步跳过"
+        },
+        "en": {
+          "action": "Next",
+          "short": "Next",
+          "note": "Next line, stepping over calls"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyN",
+      "action": "反向单步跳过",
+      "note": "SingleKey 模式下 N：reverse-next",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向跳过"
+        },
+        "en": {
+          "action": "Reverse Next",
+          "short": "Rev Next",
+          "note": "Reverse-next line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "单步跳过一条指令",
+      "note": "SingleKey 模式下 o：nexti（step Over）",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "下条指令"
+        },
+        "en": {
+          "action": "Next Instruction",
+          "short": "Next Insn",
+          "note": "Step one instruction over calls"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyO",
+      "action": "反向单步跳过指令",
+      "note": "SingleKey 模式下 O：reverse-nexti",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向指令"
+        },
+        "en": {
+          "action": "Reverse Nexti",
+          "short": "Rev Insn",
+          "note": "Reverse-nexti"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出 SingleKey 模式",
+      "note": "SingleKey 模式下 q：退出单键模式返回 TUI 命令行",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "退出单键"
+        },
+        "en": {
+          "action": "Exit SingleKey",
+          "short": "Exit SK",
+          "note": "Exit TUI SingleKey mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "运行程序",
+      "note": "SingleKey 模式下 r：run",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "运行"
+        },
+        "en": {
+          "action": "Run",
+          "short": "Run",
+          "note": "Run program from start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "单步进入下一行",
+      "note": "SingleKey 模式下 s：step",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "单步进入"
+        },
+        "en": {
+          "action": "Step",
+          "short": "Step",
+          "note": "Step one line, stepping into calls"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyS",
+      "action": "反向单步进入",
+      "note": "SingleKey 模式下 S：reverse-step",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向进入"
+        },
+        "en": {
+          "action": "Reverse Step",
+          "short": "Rev Step",
+          "note": "Reverse-step one line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "单步进入一条指令",
+      "note": "SingleKey 模式下 i：stepi（step Into）",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "进入指令"
+        },
+        "en": {
+          "action": "Step Instruction",
+          "short": "Step Insn",
+          "note": "Step one instruction into calls"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyI",
+      "action": "反向单步进入指令",
+      "note": "SingleKey 模式下 I：reverse-stepi",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "反向入指令"
+        },
+        "en": {
+          "action": "Reverse Stepi",
+          "short": "Rev StepI",
+          "note": "Reverse-stepi"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "上移栈帧",
+      "note": "SingleKey 模式下 u：up",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "上栈帧"
+        },
+        "en": {
+          "action": "Up Frame",
+          "short": "Frame Up",
+          "note": "Select up stack frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "查看局部变量",
+      "note": "SingleKey 模式下 v：info locals",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "局部变量"
+        },
+        "en": {
+          "action": "Info Locals",
+          "short": "Locals",
+          "note": "Show local variables of selected frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "查看调用栈",
+      "note": "SingleKey 模式下 w：where",
+      "category": "调试",
+      "i18n": {
+        "zh": {
+          "short": "调用栈"
+        },
+        "en": {
+          "action": "Where",
+          "short": "Backtrace",
+          "note": "Show stack backtrace"
         }
       }
     }
@@ -130,11 +571,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 gdb-tui 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from gdb-tui open-source docs.",
+    "sourceNote": "依据 GNU GDB 官方手册 25.2/25.3（https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI-Keys.html、https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI-Single-Key-Mode.html）及 Readline 手册核对；剔除查找/取消等模板项，C-x 双键序列以前缀收录。",
+    "sourceNoteEn": "Verified GNU GDB manual 25.2/25.3 (https://sourceware.org/gdb/current/onlinedocs/gdb.html/TUI-Keys.html) and Readline defaults; removed template entries, kept C-x prefix.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

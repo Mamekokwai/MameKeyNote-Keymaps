@@ -24,59 +24,437 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "mods": ["Shift"],
+      "code": "PageUp",
+      "action": "上翻页",
+      "note": "向上滚动一页回滚缓冲",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "查找"
-        },
+        "zh": { "short": "上翻页" },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
+          "action": "Scroll Up Page",
+          "short": "PgUp",
+          "note": "Scroll up one page in scrollback"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
+      "mods": ["Shift"],
+      "code": "PageDown",
+      "action": "下翻页",
+      "note": "向下滚动一页回滚缓冲",
+      "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
+        "zh": { "short": "下翻页" },
         "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
+          "action": "Scroll Down Page",
+          "short": "PgDn",
+          "note": "Scroll down one page in scrollback"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyR",
+      "action": "开始搜索",
+      "note": "启动回滚内容搜索",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": {
+          "action": "Start Search",
+          "short": "Search",
+          "note": "Start scrollback search"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "上一匹配",
+      "note": "搜索框跳至上一匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": {
+          "action": "Find Previous",
+          "short": "Prev",
+          "note": "Find previous search match"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "下一匹配",
+      "note": "搜索框跳至下一匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一项" },
+        "en": {
+          "action": "Find Next",
+          "short": "Next",
+          "note": "Find next search match"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "光标左移",
+      "note": "搜索框光标左移一字符",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "左移" },
+        "en": {
+          "action": "Cursor Left",
+          "short": "Left",
+          "note": "Move search cursor left"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "光标左移",
+      "note": "搜索框光标左移一字符",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "左移" },
+        "en": {
+          "action": "Cursor Left",
+          "short": "Left",
+          "note": "Move search cursor left"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowLeft",
+      "action": "左移一词",
+      "note": "搜索框光标左移一词",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "左移词" },
+        "en": {
+          "action": "Word Left",
+          "short": "Prev Word",
+          "note": "Move cursor left one word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "光标右移",
+      "note": "搜索框光标右移一字符",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "右移" },
+        "en": {
+          "action": "Cursor Right",
+          "short": "Right",
+          "note": "Move search cursor right"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "光标右移",
+      "note": "搜索框光标右移一字符",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "右移" },
+        "en": {
+          "action": "Cursor Right",
+          "short": "Right",
+          "note": "Move search cursor right"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowRight",
+      "action": "右移一词",
+      "note": "搜索框光标右移一词",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "右移词" },
+        "en": {
+          "action": "Word Right",
+          "short": "Next Word",
+          "note": "Move cursor right one word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "移至行首",
+      "note": "搜索框光标移至行首",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行首" },
+        "en": {
+          "action": "Cursor Home",
+          "short": "Home",
+          "note": "Move cursor to start of line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "移至行首",
+      "note": "搜索框光标移至行首",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行首" },
+        "en": {
+          "action": "Cursor Home",
+          "short": "Home",
+          "note": "Move cursor to start of line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "移至行尾",
+      "note": "搜索框光标移至行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行尾" },
+        "en": {
+          "action": "Cursor End",
+          "short": "End",
+          "note": "Move cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "移至行尾",
+      "note": "搜索框光标移至行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行尾" },
+        "en": {
+          "action": "Cursor End",
+          "short": "End",
+          "note": "Move cursor to end of line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "上条提示",
+      "note": "跳至上一条命令行提示",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上提示" },
+        "en": {
+          "action": "Previous Prompt",
+          "short": "Prompt",
+          "note": "Jump to previous shell prompt"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyX",
+      "action": "下条提示",
+      "note": "跳至下一条命令行提示",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下提示" },
+        "en": {
+          "action": "Next Prompt",
+          "short": "Prompt",
+          "note": "Jump to next shell prompt"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
       "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
+      "action": "复制",
+      "note": "复制选中内容到剪贴板",
       "category": "终端",
       "i18n": {
-        "zh": {
-          "short": "中断"
-        },
+        "zh": { "short": "复制" },
         "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容到终端",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard into terminal"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Insert",
+      "action": "主选粘贴",
+      "note": "粘贴主选择区内容",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "主粘贴" },
+        "en": {
+          "action": "Primary Paste",
+          "short": "Paste",
+          "note": "Paste primary selection"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "新终端",
+      "note": "打开新的 foot 终端窗口",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "新终端" },
+        "en": {
+          "action": "Spawn Terminal",
+          "short": "New",
+          "note": "Spawn a new terminal"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyU",
+      "action": "Unicode 输入",
+      "note": "输入 Unicode 码点",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "码点" },
+        "en": {
+          "action": "Unicode Input",
+          "short": "Unicode",
+          "note": "Enter a Unicode codepoint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "退格",
+      "note": "搜索框删除前一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "退格" },
+        "en": {
+          "action": "Delete Prev",
+          "short": "Backspace",
+          "note": "Delete previous character"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Backspace",
+      "action": "删除前词",
+      "note": "搜索框删除前一单词",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删前词" },
+        "en": {
+          "action": "Delete Prev Word",
+          "short": "Del Word",
+          "note": "Delete previous word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除后字符",
+      "note": "搜索框删除后一字符",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": {
+          "action": "Delete Next",
+          "short": "Delete",
+          "note": "Delete next character"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Delete",
+      "action": "删除后词",
+      "note": "搜索框删除后一单词",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删后词" },
+        "en": {
+          "action": "Delete Next Word",
+          "short": "Del Word",
+          "note": "Delete next word"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "删至行首",
+      "note": "搜索框删除至行首",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删行首" },
+        "en": {
+          "action": "Delete to Start",
+          "short": "Del Start",
+          "note": "Delete to start of line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "删至行尾",
+      "note": "搜索框删除至行尾",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "删行尾" },
+        "en": {
+          "action": "Delete to End",
+          "short": "Del End",
+          "note": "Delete to end of line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "搜索框粘贴",
+      "note": "在搜索框内粘贴剪贴板",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": {
+          "action": "Search Paste",
+          "short": "Paste",
+          "note": "Paste into search box"
         }
       }
     },
@@ -84,16 +462,209 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前模式",
+      "note": "取消搜索或 URL 提示模式",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
+        "zh": { "short": "取消" },
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current mode"
+          "note": "Cancel search or URL mode"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "取消",
+      "note": "取消搜索或 URL 提示模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel search or URL mode"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "取消",
+      "note": "取消搜索或 URL 提示模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel search or URL mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认",
+      "note": "确认当前搜索匹配",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "确认" },
+        "en": {
+          "action": "Commit",
+          "short": "Commit",
+          "note": "Confirm current search match"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "放大字体",
+      "note": "增大终端字体",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "放大" },
+        "en": {
+          "action": "Font Increase",
+          "short": "Zoom In",
+          "note": "Increase font size"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "缩小字体",
+      "note": "减小终端字体",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩小" },
+        "en": {
+          "action": "Font Decrease",
+          "short": "Zoom Out",
+          "note": "Decrease font size"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "重置字体",
+      "note": "重置终端字体大小",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "重置" },
+        "en": {
+          "action": "Font Reset",
+          "short": "Reset",
+          "note": "Reset font size"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyO",
+      "action": "打开链接",
+      "note": "显示并启动 URL 提示",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "开链接" },
+        "en": {
+          "action": "Launch URL",
+          "short": "URL",
+          "note": "Show and launch URL hints"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "显示链接",
+      "note": "切换 URL 提示可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "链接" },
+        "en": {
+          "action": "Toggle URL",
+          "short": "URLs",
+          "note": "Toggle URL hint visibility"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowRight",
+      "action": "扩选向右",
+      "note": "选区向右扩展一字符",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "右扩选" },
+        "en": {
+          "action": "Extend Right",
+          "short": "Extend",
+          "note": "Extend selection right"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowLeft",
+      "action": "扩选向左",
+      "note": "选区向左扩展一字符",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "左扩选" },
+        "en": {
+          "action": "Extend Left",
+          "short": "Extend",
+          "note": "Extend selection left"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowDown",
+      "action": "扩选下行",
+      "note": "选区向下扩展一行",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "下扩选" },
+        "en": {
+          "action": "Extend Down",
+          "short": "Extend",
+          "note": "Extend selection down"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowUp",
+      "action": "扩选上行",
+      "note": "选区向上扩展一行",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "上扩选" },
+        "en": {
+          "action": "Extend Up",
+          "short": "Extend",
+          "note": "Extend selection up"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "扩选至词",
+      "note": "选区扩展至词边界",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "扩词" },
+        "en": {
+          "action": "Extend Word",
+          "short": "Extend",
+          "note": "Extend selection to word boundary"
         }
       }
     }
@@ -130,11 +701,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 foot 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from foot open-source docs.",
+    "sourceNote": "核验官方 foot.ini 与 foot.ini(5)：https://codeberg.org/dnkl/foot/raw/branch/master/foot.ini。剔除 Ctrl+F/L/C 非默认模板项，Escape 实为搜索/URL 取消；其余按官方 key/search/url-bindings 默认表补全。",
+    "sourceNoteEn": "Verified against official foot.ini and foot.ini(5) defaults at https://codeberg.org/dnkl/foot/raw/branch/master/foot.ini. Removed template entries and rebuilt from documented key, search and URL bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

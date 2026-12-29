@@ -28,72 +28,145 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索日志或符号",
+      "action": "在输出中查找",
+      "note": "打开输出窗口的查找对话框",
       "category": "导航",
       "i18n": {
         "zh": {
           "short": "查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find in Output",
           "short": "Find",
-          "note": "Search logs or symbols"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前进程",
-      "category": "终端",
-      "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current process"
+          "note": "Open find dialog for the output pane"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前视图",
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "在输出中跳到下一处匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Jump to next match in output"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "查找上一个",
+      "note": "在输出中跳到上一处匹配",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一个"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Jump to previous match in output"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "Windows 备用绑定（Qt 标准键 FindNext）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Alternate Windows binding for Find Next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个",
+      "note": "Windows 备用绑定（Qt 标准键 FindPrevious）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一个"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Alternate Windows binding for Find Previous"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "下一处错误",
+      "note": "定位输出中的下一处错误（仿 Visual Studio）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一错误"
+        },
+        "en": {
+          "action": "Goto Next Error",
+          "short": "Next Error",
+          "note": "Go to next error in output (Visual Studio style)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "下一处错误",
+      "note": "定位输出中的下一处错误（仿 Eclipse）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一错误"
+        },
+        "en": {
+          "action": "Goto Next Error",
+          "short": "Next Error",
+          "note": "Go to next error in output (Eclipse style)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开 CMake 帮助文档",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "帮助"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current view"
+          "action": "Help",
+          "short": "Help",
+          "note": "Open CMake help contents"
         }
       }
     }
@@ -130,11 +203,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 cmake-gui 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from cmake-gui open-source docs.",
+    "sourceNote": "核验 Kitware 源码 github.com/Kitware/CMake/blob/master/Source/QtDialog/CMakeSetupDialog.cxx 与 Qt 标准键表 github.com/qt/qtbase/blob/dev/src/gui/kernel/qplatformtheme.cpp：仅保留输出查找、下一处错误与帮助；剔除清屏/中断/取消模板条目。",
+    "sourceNoteEn": "Verified against Kitware's CMakeSetupDialog.cxx and Qt qplatformtheme.cpp standard key bindings. Removed template entries (clear/interrupt/cancel); kept only source-confirmed shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

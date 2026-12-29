@@ -5,21 +5,41 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "导航": "#2563eb",
+    "编辑": "#0284c7",
+    "搜索": "#db2777",
+    "视图": "#0d9488",
     "终端": "#7c3aed",
-    "视图": "#0d9488"
+    "运行": "#059669",
+    "重构": "#7c3aed"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
     },
-    "终端": {
-      "zh": "终端",
-      "en": "终端"
+    "编辑": {
+      "zh": "编辑",
+      "en": "编辑"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "搜索"
     },
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "终端": {
+      "zh": "终端",
+      "en": "终端"
+    },
+    "运行": {
+      "zh": "运行",
+      "en": "运行"
+    },
+    "重构": {
+      "zh": "重构",
+      "en": "重构"
     }
   },
   "bindings": [
@@ -28,17 +48,56 @@
         "Ctrl"
       ],
       "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "action": "转到",
+      "note": "转到弹出窗",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "转到"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Goto Popup",
+          "short": "Goto",
+          "note": "Goto"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "转到操作",
+      "note": "搜索所有操作",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "操作"
+        },
+        "en": {
+          "action": "Go to Action",
+          "short": "Action",
+          "note": "Action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "转到工具",
+      "note": "打开工具弹出窗",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "工具"
+        },
+        "en": {
+          "action": "Go to Tool",
+          "short": "Tool",
+          "note": "Tool"
         }
       }
     },
@@ -47,17 +106,597 @@
         "Ctrl"
       ],
       "code": "KeyP",
-      "action": "跳转",
-      "note": "快速跳转",
+      "action": "转到文件",
+      "note": "按名称打开文件",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "跳转"
+          "short": "文件"
         },
         "en": {
-          "action": "Quick Open",
-          "short": "Jump",
-          "note": "Jump"
+          "action": "Go to File",
+          "short": "File",
+          "note": "File"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "转到定义",
+      "note": "跳转到符号定义",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定义"
+        },
+        "en": {
+          "action": "Go to Definition",
+          "short": "Def",
+          "note": "Def"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "文件符号",
+      "note": "转到当前文件符号",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "符号"
+        },
+        "en": {
+          "action": "Go to File Symbol",
+          "short": "Symbol",
+          "note": "Symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "查找用法",
+      "note": "查找符号引用",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "用法"
+        },
+        "en": {
+          "action": "Find Usages",
+          "short": "Usages",
+          "note": "Usages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "下一错误",
+      "note": "转到下一处错误",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "错误"
+        },
+        "en": {
+          "action": "Go to Next Error",
+          "short": "Error",
+          "note": "Error"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "匹配括号",
+      "note": "移至匹配括号",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "括号"
+        },
+        "en": {
+          "action": "Matching Brace",
+          "short": "Brace",
+          "note": "Brace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "导航历史后退",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Back",
+          "short": "Back",
+          "note": "Back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "导航历史前进",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Fwd",
+          "note": "Fwd"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "当前文件查找",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局查找",
+      "note": "在文件中查找",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全查"
+        },
+        "en": {
+          "action": "Find in Files",
+          "short": "Find All",
+          "note": "Find All"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "下一匹配",
+      "note": "跳转到下一个查找结果",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Next",
+          "note": "Next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "替换",
+      "note": "当前文件替换",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Replace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "全局替换",
+      "note": "在文件中替换",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "全替"
+        },
+        "en": {
+          "action": "Replace in Files",
+          "short": "Repl All",
+          "note": "Repl All"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "快速修复",
+      "note": "显示快速修复与意图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修复"
+        },
+        "en": {
+          "action": "Show Quick Fixes",
+          "short": "Fix",
+          "note": "Fix"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "格式化",
+      "note": "重新格式化代码",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "格式"
+        },
+        "en": {
+          "action": "Reformat Code",
+          "short": "Format",
+          "note": "Format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "行注释",
+      "note": "切换行注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行注"
+        },
+        "en": {
+          "action": "Toggle Line Comment",
+          "short": "Comment",
+          "note": "Comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "块注释",
+      "note": "切换块注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "块注"
+        },
+        "en": {
+          "action": "Toggle Block Comment",
+          "short": "Block",
+          "note": "Block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "代码补全",
+      "note": "唤起代码补全",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Completion",
+          "short": "Complete",
+          "note": "Complete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "补全语句",
+      "note": "完成当前语句",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "语句"
+        },
+        "en": {
+          "action": "Complete Statement",
+          "short": "Stmt",
+          "note": "Stmt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "删除行",
+      "note": "删除光标所在行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Del Line",
+          "note": "Del Line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制行",
+      "note": "复制当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate Line",
+          "short": "Dup",
+          "note": "Dup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "下一选区",
+      "note": "添加下一匹配到选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区"
+        },
+        "en": {
+          "action": "Add Next Occurrence",
+          "short": "Occur",
+          "note": "Occur"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "设置",
+      "note": "打开常规设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "General Settings",
+          "short": "Settings",
+          "note": "Settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文件",
+      "note": "创建新文件",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New File",
+          "short": "New",
+          "note": "New"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开文件或文件夹",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "左面板",
+      "note": "切换左侧面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左栏"
+        },
+        "en": {
+          "action": "Left Panel",
+          "short": "Left",
+          "note": "Left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "下面板",
+      "note": "切换底部面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下栏"
+        },
+        "en": {
+          "action": "Bottom Panel",
+          "short": "Bottom",
+          "note": "Bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "右面板",
+      "note": "切换右侧面板",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右栏"
+        },
+        "en": {
+          "action": "Right Panel",
+          "short": "Right",
+          "note": "Right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "全屏",
+      "note": "切换全屏模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full",
+          "note": "Full"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "向右分屏",
+      "note": "向右拆分编辑器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "分屏"
+        },
+        "en": {
+          "action": "Split Right",
+          "short": "Split",
+          "note": "Split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签",
+      "note": "关闭当前编辑器标签",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close",
+          "note": "Close"
         }
       }
     },
@@ -67,33 +706,108 @@
       ],
       "code": "KeyL",
       "action": "清屏",
-      "note": "清空输出",
+      "note": "清空终端",
       "category": "终端",
       "i18n": {
         "zh": {
           "short": "清屏"
         },
         "en": {
-          "action": "Clear",
+          "action": "Clear Terminal",
           "short": "Clear",
           "note": "Clear"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭浮层",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "切换终端",
+      "note": "开关终端工具",
+      "category": "终端",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "终端"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel"
+          "action": "Toggle Terminal Tool",
+          "short": "Term",
+          "note": "Term"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backquote",
+      "action": "新建终端",
+      "note": "打开新的终端工具",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "新终端"
+        },
+        "en": {
+          "action": "New Terminal Tool",
+          "short": "New Term",
+          "note": "New Term"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换断点",
+      "note": "设置或取消断点",
+      "category": "运行",
+      "i18n": {
+        "zh": {
+          "short": "断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint",
+          "short": "Break",
+          "note": "Break"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "运行调试",
+      "note": "启动运行与调试",
+      "category": "运行",
+      "i18n": {
+        "zh": {
+          "short": "运行"
+        },
+        "en": {
+          "action": "Run & Debug",
+          "short": "Run",
+          "note": "Run"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名",
+      "note": "重构重命名符号",
+      "category": "重构",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename"
         }
       }
     }
@@ -129,11 +843,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 JetBrains Fleet 官方文档整理。",
-    "sourceNoteEn": "Compiled from official JetBrains Fleet docs.",
+    "sourceNote": "依据 JetBrains 官方默认键位表 resources.jetbrains.com/storage/products/fleet/docs/JetBrains_Fleet_Keymap.pdf（Windows/Linux 页）逐条核对；剔除无依据的 Escape，修正 Ctrl+K/Ctrl+P 动作名。",
+    "sourceNoteEn": "Verified against official JetBrains Fleet Keymap PDF (resources.jetbrains.com/storage/products/fleet/docs/JetBrains_Fleet_Keymap.pdf, Windows/Linux page); dropped unsourced Escape and corrected Ctrl+K/Ctrl+P labels.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

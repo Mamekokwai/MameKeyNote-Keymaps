@@ -4,31 +4,193 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "对话": "#7c3aed",
+    "窗格": "#0284c7"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "对话": {
+      "zh": "对话",
+      "en": "Chat"
+    },
+    "窗格": {
+      "zh": "窗格",
+      "en": "Pane"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Alt"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyC",
+      "action": "打开或聚焦 Copilot 窗格",
+      "note": "聚焦画布中的 Copilot 动态操作按钮；若窗格已打开则移至提示编辑框",
+      "category": "窗格",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "Copilot"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Open Copilot Pane",
+          "short": "Copilot",
+          "note": "Focus Copilot Dynamic Action Button or chat edit box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F8",
+      "action": "调用 Copilot 重写文本",
+      "note": "为所选文本框调用 Copilot 重写选项",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "重写"
+        },
+        "en": {
+          "action": "Rewrite Text",
+          "short": "Rewrite",
+          "note": "Invoke Copilot options to rewrite selected textbox"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "聚焦 Copilot 按钮",
+      "note": "将焦点移至画布中的 Copilot 动态操作按钮；亦用于焦点循环至幻灯片",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "切焦点"
+        },
+        "en": {
+          "action": "Focus Button",
+          "short": "Focus",
+          "note": "Move focus to Copilot Dynamic Action Button"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送提示",
+      "note": "在 Copilot 窗格中发送提示或选择建议提示与消息",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send Prompt",
+          "short": "Send",
+          "note": "Send prompt or select suggested prompt/message"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出消息",
+      "note": "从 Copilot 聊天消息中退出并返回消息列表",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Message",
+          "short": "Exit",
+          "note": "Navigate out of message back to list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换窗格焦点",
+      "note": "移至建议提示列表或浏览消息中的交互元素",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Item",
+          "short": "Next",
+          "note": "Move to suggested prompts or message elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向切换焦点",
+      "note": "反向浏览消息中的交互元素或移至聊天消息列表",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous Item",
+          "short": "Prev",
+          "note": "Browse message elements backward or go to chat list"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上浏览提示",
+      "note": "在建议提示或聊天消息列表中向上移动",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "Move up in suggested prompts or messages"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下浏览提示",
+      "note": "在建议提示或聊天消息列表中向下移动",
+      "category": "窗格",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down in suggested prompts or messages"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开文件菜单",
+      "note": "在 Copilot 提示框中键入 / 打开文件选择菜单",
+      "category": "对话",
+      "i18n": {
+        "zh": {
+          "short": "文件菜单"
+        },
+        "en": {
+          "action": "File Menu",
+          "short": "Files",
+          "note": "Type / to open file menu in Copilot prompt box"
         }
       }
     }
@@ -57,17 +219,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 PPT Copilot 官方文档整理。",
-    "sourceNoteEn": "Compiled from official PPT Copilot docs.",
+    "sourceNote": "核验 Microsoft 官方《PowerPoint 键盘快捷方式》Copilot 重写表（https://support.microsoft.com/article/099f235b-135f-44d6-b38e-3697801627cd）、《Copilot 动态操作按钮》（https://support.microsoft.com/topic/40db4cef-3d59-474d-9dec-f649b5bfab8e）及屏幕阅读器文档（https://support.microsoft.com/kb/5034967）；剔除模板 Ctrl+S，按实际收录 10 条。",
+    "sourceNoteEn": "Verified against Microsoft official PowerPoint keyboard shortcuts Copilot section, Copilot Dynamic Action Button doc, and Copilot screen reader doc; removed template Ctrl+S, kept 10 documented Copilot shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,32 +4,386 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "选择": "#7c3aed",
+    "操作": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
-      "en": "导航"
+      "en": "Navigation"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "Selection"
+    },
+    "操作": {
+      "zh": "操作",
+      "en": "Actions"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "mods": [],
+      "code": "Tab",
+      "action": "移到下一个区域或项目",
+      "note": "如左侧窗格下一个计划、下一个任务存储桶或存储桶内下一个元素",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "命令"
-        },
-        "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
-        }
+        "zh": { "short": "下一项" },
+        "en": { "action": "Next Item", "short": "Next", "note": "Move forward to next area or item" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "移到上一个区域或项目",
+      "note": "向后移动到上一个区域或项目",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": { "action": "Previous Item", "short": "Prev", "note": "Move back to previous area or item" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "激活或打开项目",
+      "note": "如打开计划的看板、激活「新建计划」按钮或折叠/展开计划列表",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "激活" },
+        "en": { "action": "Activate Item", "short": "Open", "note": "Activate or open an item" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出菜单、对话框或模式",
+      "note": "如退出「新建计划」对话框或任务详细信息对话框",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Exit Dialog", "short": "Exit", "note": "Exit a menu, dialog box, or mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下滚动或移动焦点",
+      "note": "左侧导航窗格有滚动条时向下滚动，对话框中向下移动，网格中将焦点下移",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向下" },
+        "en": { "action": "Move Down", "short": "Down", "note": "Scroll or move focus down" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上滚动或移动焦点",
+      "note": "左侧导航窗格有滚动条时向上滚动，对话框中向上移动，网格中将焦点上移",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向上" },
+        "en": { "action": "Move Up", "short": "Up", "note": "Scroll or move focus up" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左移动焦点",
+      "note": "网格中焦点左移一格；打开的任务中在清单项的两个选项间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向左" },
+        "en": { "action": "Move Left", "short": "Left", "note": "Move focus left or toggle checklist options" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右移动焦点",
+      "note": "网格中焦点右移一格；打开的任务中在清单项的两个选项间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向右" },
+        "en": { "action": "Move Right", "short": "Right", "note": "Move focus right or toggle checklist options" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowLeft",
+      "action": "浏览器返回上一页",
+      "note": "在 Web 浏览器中返回一页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "后退" },
+        "en": { "action": "Go Back", "short": "Back", "note": "Go back one page in the browser" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowRight",
+      "action": "浏览器前进下一页",
+      "note": "在 Web 浏览器中前进一页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "前进" },
+        "en": { "action": "Go Forward", "short": "Forward", "note": "Go forward one page in the browser" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "浏览器返回上一页",
+      "note": "Alt+向左箭头键的等效返回操作",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "后退" },
+        "en": { "action": "Go Back", "short": "Back", "note": "Alternative browser back shortcut" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F6",
+      "action": "跳入或跳出命令",
+      "note": "Web 版用 Ctrl+F6 代替 F6 在命令间跳转",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切命令" },
+        "en": { "action": "Jump Commands", "short": "Jump Cmd", "note": "Jump in and out of commands" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift", "Alt"],
+      "code": "Comma",
+      "action": "看板中左移存储桶",
+      "note": "官方文档 Ctrl+Alt+<（US ANSI 中 < 为 Shift+Comma），焦点在存储桶上时左移",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "桶左移" },
+        "en": { "action": "Move Bucket Left", "short": "Bucket Left", "note": "Board view: move focused bucket left" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift", "Alt"],
+      "code": "Period",
+      "action": "看板中右移存储桶",
+      "note": "官方文档 Ctrl+Alt+>（US ANSI 中 > 为 Shift+Period），焦点在存储桶上时右移",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "桶右移" },
+        "en": { "action": "Move Bucket Right", "short": "Bucket Right", "note": "Board view: move focused bucket right" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "选择当前单元格的列",
+      "note": "网格视图及目标下任务网格中选中整列",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "选列" },
+        "en": { "action": "Select Column", "short": "Col", "note": "Select the column of the current cell" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Space",
+      "action": "选择当前单元格的行",
+      "note": "网格视图及目标下任务网格中选中整行",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "选行" },
+        "en": { "action": "Select Row", "short": "Row", "note": "Select the row of the current cell" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "网格视图中选择全部单元格",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all cells in the grid" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowRight",
+      "action": "向右扩展选择",
+      "note": "将所选内容向右扩展一个单元格",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "扩右" },
+        "en": { "action": "Extend Right", "short": "Ext Right", "note": "Extend selection one cell right" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowLeft",
+      "action": "向左扩展选择",
+      "note": "将所选内容向左扩展一个单元格",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "扩左" },
+        "en": { "action": "Extend Left", "short": "Ext Left", "note": "Extend selection one cell left" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowDown",
+      "action": "向下扩展选择",
+      "note": "将所选内容向下扩展一个单元格",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "扩下" },
+        "en": { "action": "Extend Down", "short": "Ext Down", "note": "Extend selection one cell down" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowUp",
+      "action": "向上扩展选择",
+      "note": "将所选内容向上扩展一个单元格",
+      "category": "选择",
+      "i18n": {
+        "zh": { "short": "扩上" },
+        "en": { "action": "Extend Up", "short": "Ext Up", "note": "Extend selection one cell up" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "移至行首单元格",
+      "note": "将焦点移至当前行第一个单元格，目标卡片中移至行首",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行首" },
+        "en": { "action": "Row Start", "short": "Home", "note": "Move to first cell in the row" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "移至行尾单元格",
+      "note": "将焦点移至当前行最后一个单元格，目标卡片中移至行尾",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "行尾" },
+        "en": { "action": "Row End", "short": "End", "note": "Move to last cell in the row" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Home",
+      "action": "移至首行首单元格",
+      "note": "将焦点移至第一行中的第一个单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "首格" },
+        "en": { "action": "First Cell", "short": "First Cell", "note": "Move to first cell in first row" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "End",
+      "action": "移至末行末单元格",
+      "note": "将焦点移至最后一行中的最后一个单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "末格" },
+        "en": { "action": "Last Cell", "short": "Last Cell", "note": "Move to last cell in last row" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "滚动显示底部行",
+      "note": "网格视图与目标任务网格中向下翻页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下页" },
+        "en": { "action": "Page Down", "short": "PgDn", "note": "Scroll to display the bottom row" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "滚动显示顶部行",
+      "note": "网格视图与目标任务网格中向上翻页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上页" },
+        "en": { "action": "Page Up", "short": "PgUp", "note": "Scroll to display the top row" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyM",
+      "action": "打开上下文菜单",
+      "note": "快速操作中打开任务或单元格的上下文菜单",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "菜单" },
+        "en": { "action": "Context Menu", "short": "Menu", "note": "Open the context menu" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyI",
+      "action": "显示任务详细信息",
+      "note": "快速操作中按 Tab 选中任务后显示任务详细信息",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "详情" },
+        "en": { "action": "Task Details", "short": "Task Info", "note": "Display task details" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销上一个操作",
+      "note": "快速操作中的撤销",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo the last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做上一个操作",
+      "note": "快速操作中的恢复/重做",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo the last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Comma",
+      "action": "网格中向左重排列",
+      "note": "官方 Planner Blog 2025-03：Ctrl+Shift+< 向左重排网格列",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "列左移" },
+        "en": { "action": "Reorder Col Left", "short": "Col Left", "note": "Reorder grid column left" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Period",
+      "action": "网格中向右重排列",
+      "note": "官方 Planner Blog 2025-03：Ctrl+Shift+> 向右重排网格列",
+      "category": "操作",
+      "i18n": {
+        "zh": { "short": "列右移" },
+        "en": { "action": "Reorder Col Right", "short": "Col Right", "note": "Reorder grid column right" }
       }
     }
   ],
@@ -58,16 +412,22 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::KeyA",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::Home",
+      "Ctrl::End",
+      "Ctrl::Space",
+      "Ctrl::F6"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 MS Planner 官方文档整理。",
-    "sourceNoteEn": "Compiled from official MS Planner docs.",
+    "sourceNote": "核验微软官方《Keyboard shortcuts in Microsoft Planner》(https://support.microsoft.com/en-us/article/3a982db6-f8c2-41cb-9eb6-a7ee8a055e4d) 及官方 Planner Blog 2025-03 列重排说明；原 Ctrl+K 命令面板非官方默认键位已剔除，按官方文档补齐 33 条唯一键位。",
+    "sourceNoteEn": "Verified against Microsoft's official 'Keyboard shortcuts in Microsoft Planner' (https://support.microsoft.com/en-us/article/3a982db6-f8c2-41cb-9eb6-a7ee8a055e4d) and the official Planner Blog (March 2025); removed undocumented Ctrl+K and added 33 documented shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

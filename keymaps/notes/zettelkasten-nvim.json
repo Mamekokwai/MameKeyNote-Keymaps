@@ -15,18 +15,198 @@
   "bindings": [
     {
       "mods": [],
-      "code": "Space",
-      "action": "搜索",
-      "note": "检索笔记",
+      "code": "F2",
+      "action": "标签侧栏",
+      "note": "浏览器窗口打开标签侧栏；标签侧栏内按 F2 关闭（官方 README Key Bindings、ftplugin/zkbrowser.lua、ftplugin/zktagstree.lua）",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "标签栏"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search"
+          "action": "Tags Sidebar",
+          "short": "Tag Tree",
+          "note": "Toggle tags sidebar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开笔记",
+      "note": "浏览器窗口打开光标下笔记（0gf）；标签侧栏按标签筛选浏览器；picker 默认动作（官方 README、ftplugin/*.lua）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Note",
+          "short": "Open",
+          "note": "Open note under cursor or filter by tag"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清除筛选",
+      "note": "浏览器窗口 <C-l>：清除标签筛选并重新加载全部笔记（:ZkBrowse）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "清除"
+        },
+        "en": {
+          "action": "Clear Filter",
+          "short": "Clear",
+          "note": "Clear tag filter and reload notes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "跳转预览",
+      "note": "浏览器窗口 Ctrl-]：预览笔记（:ZkHover -preview）；笔记缓冲区按 tagfunc 跳转到 [[note-id]] 引用",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Jump Preview",
+          "short": "Jump",
+          "note": "Preview or jump to note reference"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "悬停信息",
+      "note": "K：通过 keywordprg（:ZkHover）查看笔记标题等信息；浏览器窗口带 -preview 预览",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "悬停"
+        },
+        "en": {
+          "action": "Hover Note",
+          "short": "Hover",
+          "note": "Show note info via keywordprg"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "关闭窗口",
+      "note": "q：关闭笔记浏览器窗口或标签侧栏（ftplugin/zkbrowser.lua、ftplugin/zktagstree.lua）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close browser or tags sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "插入笔记ID",
+      "note": "picker.nvim 笔记源 <C-y>：将所选笔记 ID 插入光标处（lua/picker/sources/zettelkasten.lua）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "插ID"
+        },
+        "en": {
+          "action": "Insert Note ID",
+          "short": "Insert ID",
+          "note": "Insert selected note ID at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反向引用",
+      "note": "[I：在 quickfix 窗口列出引用光标下笔记 ID 的所有笔记（doc/zettelkasten.txt、ftplugin/*.lua）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "反链"
+        },
+        "en": {
+          "action": "Back References",
+          "short": "Backlinks",
+          "note": "List back references in quickfix"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "打开引用",
+      "note": "gf：打开光标下笔记或 [[note-id]] 引用（官方 README、doc/zettelkasten.txt）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "goto"
+        },
+        "en": {
+          "action": "Go to File",
+          "short": "Go To",
+          "note": "Open note under cursor (gf)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "补全ID标签",
+      "note": "插入模式 Ctrl-x Ctrl-u：补全笔记 ID 或标签（官方 README Key Bindings）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Complete ID or Tag",
+          "short": "Complete",
+          "note": "Complete note ID or tags in insert mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "粘贴图片",
+      "note": "笔记缓冲区默认 <Leader>p：将剪贴板图片粘贴到笔记（ftplugin/markdown.lua）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "贴图"
+        },
+        "en": {
+          "action": "Paste Image",
+          "short": "Paste Img",
+          "note": "Paste clipboard image into note"
         }
       }
     }
@@ -59,11 +239,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zettelkasten Nvim 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Zettelkasten Nvim docs.",
+    "sourceNote": "核对结论：原「Space 搜索」为模板凑数条目，非本插件默认键位，已剔除。依据官方仓库 https://github.com/wsdjeg/zettelkasten.nvim 的 README Key Bindings、doc/zettelkasten.txt、ftplugin/*.lua 及 lua/picker/sources/zettelkasten.lua 核验，收录 11 条官方默认键位（Vim 多键序列按末键记录并在 note 注明原序列）。",
+    "sourceNoteEn": "Verified against official repo https://github.com/wsdjeg/zettelkasten.nvim (README Key Bindings, doc/zettelkasten.txt, ftplugin/*.lua, picker sources). Removed template 'Space Search' entry; 11 official default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

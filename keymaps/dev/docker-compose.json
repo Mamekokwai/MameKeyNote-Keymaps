@@ -19,7 +19,7 @@
       ],
       "code": "KeyC",
       "action": "停止",
-      "note": "停止服务",
+      "note": "发送 SIGINT 优雅停止服务并退出；再次按下强制停止（官方文档：Ctrl+C 中断时容器停止，退出码 0）",
       "category": "终端",
       "i18n": {
         "zh": {
@@ -28,7 +28,128 @@
         "en": {
           "action": "Stop",
           "short": "Stop",
-          "note": "Stop"
+          "note": "Gracefully stop stack via SIGINT"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "挂起",
+      "note": "向进程发送 SIGSTOP 暂停（Unix；源码 shortcut_unix.go handleCtrlZ，Windows 为 no-op）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "挂起"
+        },
+        "en": {
+          "action": "Suspend",
+          "short": "Suspend",
+          "note": "Suspend process via SIGSTOP (Unix)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "换行",
+      "note": "换行并重新绘制交互快捷键菜单（源码 shortcut.go handleKeyEvent KeyEnter）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "New Line",
+          "short": "Newline",
+          "note": "Print newline and refresh menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "分离",
+      "note": "脱离附加模式返回终端，容器继续后台运行（交互菜单 d Detach）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "分离"
+        },
+        "en": {
+          "action": "Detach",
+          "short": "Detach",
+          "note": "Detach while containers keep running"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换监视",
+      "note": "启用或禁用 Watch 自动重建；未配置时显示 Watch 文档提示（交互菜单 w Enable/Disable Watch）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "切换监视"
+        },
+        "en": {
+          "action": "Toggle Watch",
+          "short": "Toggle Watch",
+          "note": "Enable or disable file watch"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "桌面查看",
+      "note": "在 Docker Desktop 查看当前应用（需启用 Docker Desktop 集成；交互菜单 v View in Docker Desktop）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "桌面查看"
+        },
+        "en": {
+          "action": "View in Docker Desktop",
+          "short": "View App",
+          "note": "Open project in Docker Desktop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "查看配置",
+      "note": "在 Docker Desktop Compose UI 查看配置（需 Docker Desktop 集成；交互菜单 o View Config）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "查看配置"
+        },
+        "en": {
+          "action": "View Config",
+          "short": "View Config",
+          "note": "Open Compose config in Docker Desktop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "查看日志",
+      "note": "在 Docker Desktop 打开日志视图（需启用 Logs View；交互菜单 l View Logs）",
+      "category": "终端",
+      "i18n": {
+        "zh": {
+          "short": "查看日志"
+        },
+        "en": {
+          "action": "View Logs",
+          "short": "View Logs",
+          "note": "Open logs view in Docker Desktop"
         }
       }
     }
@@ -61,11 +182,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Compose CLI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Compose CLI docs.",
+    "sourceNote": "核验来源：https://github.com/docker/compose/blob/main/cmd/formatter/shortcut.go 、https://docs.docker.com/reference/cli/docker/compose/up/ 。确认 --menu 交互菜单默认启用，含 d/w/v/o/l 及 Ctrl+C/Ctrl+Z/Enter；原 Ctrl+C 停止属真实默认键位，保留并补全至 8 条。",
+    "sourceNoteEn": "Verified against docker/compose cmd/formatter/shortcut.go and docs.docker.com/reference/cli/docker/compose/up/: interactive --menu is enabled by default with d/w/v/o/l, Ctrl+C, Ctrl+Z, Enter; original Ctrl+C Stop is genuine, kept and completed to 8 keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

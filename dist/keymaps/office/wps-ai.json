@@ -4,12 +4,12 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "AI 助手": "#2563eb"
   },
   "categoryLabels": {
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "AI 助手": {
+      "zh": "AI 助手",
+      "en": "AI Assistant"
     }
   },
   "bindings": [
@@ -17,18 +17,54 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "ControlLeft",
+      "action": "唤起 WPS AI",
+      "note": "连续按两次 Ctrl 键唤起 WPS AI 面板（Mac 为双击 Command）",
+      "category": "AI 助手",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "唤起AI"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Summon WPS AI",
+          "short": "Summon AI",
+          "note": "Double-tap Ctrl to open WPS AI panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "采纳续写建议",
+      "note": "AI 伴写以浅灰色文字提示下一句时，按 Tab 采纳建议",
+      "category": "AI 助手",
+      "i18n": {
+        "zh": {
+          "short": "采纳"
+        },
+        "en": {
+          "action": "Accept Suggestion",
+          "short": "Accept",
+          "note": "Accept AI companion continuation suggestion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "查看更多建议",
+      "note": "AI 伴写续写建议不满意时，按 Alt+↓ 查看更多备选建议",
+      "category": "AI 助手",
+      "i18n": {
+        "zh": {
+          "short": "更多建议"
+        },
+        "en": {
+          "action": "More Suggestions",
+          "short": "More",
+          "note": "Show more AI companion suggestions"
         }
       }
     }
@@ -58,17 +94,15 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 WPS AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official WPS AI docs.",
+    "sourceNote": "核验 WPS 365 官方博客 https://plus.wps.cn/blog/p137927.html 与 https://plus.wps.cn/blog/p109332.html：WPS AI 无独立默认键位表，仅公开双击 Ctrl 唤起、Tab 采纳续写、Alt+↓ 更多建议；原 Ctrl+S 属 WPS Office 通用模板条目已剔除，双击 Ctrl 依仓库惯例记为 Ctrl+ControlLeft。",
+    "sourceNoteEn": "Verified against official WPS 365 blog https://plus.wps.cn/blog/p137927.html and https://plus.wps.cn/blog/p109332.html: WPS AI has no separate default shortcut table; only double-Ctrl summon, Tab accept, and Alt+ArrowDown are documented. Template Ctrl+S removed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

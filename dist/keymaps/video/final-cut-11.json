@@ -4,31 +4,794 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "工具": "#0284c7",
+    "播放": "#0d9488",
+    "标记": "#d97706",
+    "剪辑": "#db2777",
+    "效果": "#7c3aed",
+    "应用程序": "#475569"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "标记": {
+      "zh": "标记",
+      "en": "Marking"
+    },
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
+    },
+    "效果": {
+      "zh": "效果",
+      "en": "Effects"
+    },
+    "应用程序": {
+      "zh": "应用程序",
+      "en": "Application"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "KeyA",
+      "action": "选择工具",
+      "note": "Select Tool，时间线默认选择指针",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "Activate Select tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "切割工具",
+      "note": "Blade Tool，点击切分片段",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "切割工具"
+        },
+        "en": {
+          "action": "Blade Tool",
+          "short": "Blade",
+          "note": "Activate Blade tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "修剪工具",
+      "note": "Trim Tool，执行波纹/卷动/滑移修剪",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "修剪工具"
+        },
+        "en": {
+          "action": "Trim Tool",
+          "short": "Trim",
+          "note": "Activate Trim tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "位置工具",
+      "note": "Position Tool，自由移动片段",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "位置工具"
+        },
+        "en": {
+          "action": "Position Tool",
+          "short": "Position",
+          "note": "Activate Position tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "范围选择工具",
+      "note": "Range Selection Tool，选择片段局部范围",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "范围选择"
+        },
+        "en": {
+          "action": "Range Selection Tool",
+          "short": "Range",
+          "note": "Activate Range Selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "Zoom Tool，放大时间线视图",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Zoom Tool",
+          "short": "Zoom",
+          "note": "Activate Zoom tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "手形工具",
+      "note": "Hand Tool，拖移滚动时间线",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "手形工具"
+        },
+        "en": {
+          "action": "Hand Tool",
+          "short": "Hand",
+          "note": "Activate Hand tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "从播放头或浏览条位置播放或停止",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Start or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放/加速倒退",
+      "note": "以 1x 反向播放，连按加倍至 32x",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Play Reverse / Faster",
+          "short": "Reverse",
+          "note": "Play backward, press again to accelerate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停播放",
+      "note": "配合 J/L 控制穿梭播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause Playback",
+          "short": "Pause",
+          "note": "Pause while shuttling"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正放/加速前进",
+      "note": "以 1x 正向播放，连按加倍至 32x",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "正放"
+        },
+        "en": {
+          "action": "Play Forward / Faster",
+          "short": "Forward",
+          "note": "Play forward, press again to accelerate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放头以一帧为增量后移",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Move playhead back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放头以一帧为增量前移",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Move playhead forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "跳到下一个编辑点",
+      "note": "时间线跳转至下一剪接点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下个切点"
+        },
+        "en": {
+          "action": "Next Edit Point",
+          "short": "Next Edit",
+          "note": "Jump to next edit point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设定范围起点",
+      "note": "Set Range Start，标记选择起始点",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "设入点"
+        },
+        "en": {
+          "action": "Set Range Start",
+          "short": "Mark In",
+          "note": "Set range start point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设定范围终点",
+      "note": "Set Range End，标记选择结束点",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "设出点"
+        },
+        "en": {
+          "action": "Set Range End",
+          "short": "Mark Out",
+          "note": "Set range end point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加标记",
+      "note": "Add Marker，在播放头处添加标记",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Marker",
+          "note": "Add marker at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "追加到故事情节",
+      "note": "Append to Storyline，将所选添加至结尾",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "追加片段"
+        },
+        "en": {
+          "action": "Append to Storyline",
+          "short": "Append",
+          "note": "Append selection to storyline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "连接到主要故事情节",
+      "note": "Connect to Primary Storyline",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "连接片段"
+        },
+        "en": {
+          "action": "Connect to Primary Storyline",
+          "short": "Connect",
+          "note": "Connect selection to primary storyline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "插入",
+      "note": "Insert，在浏览条或播放头位置插入",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "插入片段"
+        },
+        "en": {
+          "action": "Insert",
+          "short": "Insert",
+          "note": "Insert selection at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "覆盖",
+      "note": "Overwrite，在浏览条或播放头位置覆盖",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "覆盖片段"
+        },
+        "en": {
+          "action": "Overwrite",
+          "short": "Overwrite",
+          "note": "Overwrite at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "启用/停用片段",
+      "note": "Enable/Disable Clip，临时停用播放",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "启停片段"
+        },
+        "en": {
+          "action": "Enable/Disable Clip",
+          "short": "Toggle",
+          "note": "Enable or disable playback for selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "开关吸附",
+      "note": "Snapping，打开或关闭时间线吸附",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "开关吸附"
+        },
+        "en": {
+          "action": "Toggle Snapping",
+          "short": "Snapping",
+          "note": "Turn snapping on or off"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "切换故事情节模式",
+      "note": "Toggle Storyline Mode，拖移时构建故事情节",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "情节模式"
+        },
+        "en": {
+          "action": "Toggle Storyline Mode",
+          "short": "Storyline",
+          "note": "Toggle creating storylines when dragging"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除时间线所选、拒绝浏览器所选或移除直通编辑",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "替换",
+      "note": "Replace，用浏览器所选替换时间线片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "替换片段"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Replace timeline clip with browser selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "新建复合片段",
+      "note": "New Compound Clip，Option+G",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "复合片段"
+        },
+        "en": {
+          "action": "New Compound Clip",
+          "short": "Compound",
+          "note": "Create new compound clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "修剪开始处",
+      "note": "Trim Start，将开始点修剪至播放头（Option+[）",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "修剪起点"
+        },
+        "en": {
+          "action": "Trim Start",
+          "short": "Trim Start",
+          "note": "Trim clip start to playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "修剪结束处",
+      "note": "Trim End，将结束点修剪至播放头（Option+]）",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "修剪终点"
+        },
+        "en": {
+          "action": "Trim End",
+          "short": "Trim End",
+          "note": "Trim clip end to playhead"
+        }
+      }
+    },
+    {
       "mods": [
         "Meta"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Undo Change，撤销上一个命令",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "Redo Change，重做上一个命令",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝",
+      "note": "Copy，拷贝所选部分",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "Cut，剪切所选部分",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "在播放头粘贴插入",
+      "note": "Paste Insert at Playhead",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴插入"
+        },
+        "en": {
+          "action": "Paste Insert at Playhead",
+          "short": "Paste",
+          "note": "Paste clipboard at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyB",
+      "action": "切割",
+      "note": "Blade，在浏览条或播放头处切割主故事情节",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "快速切割"
+        },
+        "en": {
+          "action": "Blade",
+          "short": "Blade",
+          "note": "Blade at skimmer or playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyB",
+      "action": "全部切割",
+      "note": "Blade All，在浏览条或播放头处切割全部片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨切割"
+        },
+        "en": {
+          "action": "Blade All",
+          "short": "Blade All",
+          "note": "Blade all clips at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "Select All，选择所有片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all clips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "添加默认转场",
+      "note": "Add Default Transition，应用默认转场效果",
+      "category": "效果",
+      "i18n": {
+        "zh": {
+          "short": "默认转场"
+        },
+        "en": {
+          "action": "Add Default Transition",
+          "short": "Transition",
+          "note": "Add default transition to selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "重新定时编辑器",
+      "note": "Retime Editor，显示或隐藏重新定时编辑器",
+      "category": "效果",
+      "i18n": {
+        "zh": {
+          "short": "变速编辑"
+        },
+        "en": {
+          "action": "Retime Editor",
+          "short": "Retime",
+          "note": "Show or hide Retime Editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴属性",
+      "note": "Paste Attributes，粘贴所选属性及设置",
+      "category": "效果",
+      "i18n": {
+        "zh": {
+          "short": "粘贴属性"
+        },
+        "en": {
+          "action": "Paste Attributes",
+          "short": "Paste Attr",
+          "note": "Paste attributes and settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "导入媒体",
+      "note": "Import Media，从设备、相机或归档导入",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "导入媒体"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Import Media",
+          "short": "Import",
+          "note": "Import media from device or archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "键盘自定",
+      "note": "Keyboard Customization，打开命令编辑器",
+      "category": "应用程序",
+      "i18n": {
+        "zh": {
+          "short": "键盘自定"
+        },
+        "en": {
+          "action": "Keyboard Customization",
+          "short": "Customize Keys",
+          "note": "Open Command Editor"
         }
       }
     }
@@ -59,11 +822,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Final Cut 11 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Final Cut 11 docs.",
+    "sourceNote": "核对 Apple 官方《Mac 版 Final Cut Pro 中的键盘快捷键》https://support.apple.com/guide/final-cut-pro/keyboard-shortcuts-ver90ba5929/mac 及播放/导航、标记、工具官方帮助页，按 Command=Meta、Option=Alt、Control=Ctrl 映射；原 Cmd+S 保存为模板条目，FCP 自动保存无此默认键位，已剔除。",
+    "sourceNoteEn": "Verified against Apple's official Final Cut Pro keyboard shortcuts (support.apple.com/guide/final-cut-pro/keyboard-shortcuts-ver90ba5929/mac) and official playback/marking/tool guides; removed non-existent Cmd+S Save (FCP auto-saves).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

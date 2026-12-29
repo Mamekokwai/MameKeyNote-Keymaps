@@ -4,22 +4,116 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "工作表与导航": "#0d9488",
+    "编辑单元格": "#0284c7",
+    "格式": "#7c3aed",
+    "工具与图表": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "工作表与导航": {
+      "zh": "工作表与导航",
+      "en": "Sheets & Nav"
+    },
+    "编辑单元格": {
+      "zh": "编辑单元格",
+      "en": "Cell Editing"
+    },
+    "格式": {
+      "zh": "格式",
+      "en": "Formatting"
+    },
+    "工具与图表": {
+      "zh": "工具与图表",
+      "en": "Tools & Charts"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开 WPS 表格帮助文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open WPS Spreadsheets help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F1",
+      "action": "任务窗格",
+      "note": "显示或隐藏任务窗格",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "任务窗格"
+        },
+        "en": {
+          "action": "Task Pane",
+          "short": "Task Pane",
+          "note": "Toggle task pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建空白文档",
+      "note": "新建空白工作簿",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Workbook",
+          "short": "New",
+          "note": "Create blank workbook"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开已有工作簿",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open existing workbook"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存为",
+      "note": "保存当前工作簿",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +122,723 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current workbook"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "另存为",
+      "note": "将工作簿另存为新文件或路径",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save workbook under new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印设置与预览",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open print settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭表格窗口",
+      "note": "关闭当前工作簿窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close current workbook window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "上一个工作表",
+      "note": "切换到活动工作表的前一个工作表",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "上个工作表"
+        },
+        "en": {
+          "action": "Previous Sheet",
+          "short": "Prev Sheet",
+          "note": "Switch to previous worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "下一个工作表",
+      "note": "切换到活动工作表的下一个工作表",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "下个工作表"
+        },
+        "en": {
+          "action": "Next Sheet",
+          "short": "Next Sheet",
+          "note": "Switch to next worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "工作表开头",
+      "note": "移动到工作表 A1 起始位置",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "表开头"
+        },
+        "en": {
+          "action": "Go to Sheet Start",
+          "short": "Sheet Start",
+          "note": "Move to beginning of worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "工作表末尾",
+      "note": "移动到数据占用区域右下角最后一个单元格",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "表末尾"
+        },
+        "en": {
+          "action": "Go to Sheet End",
+          "short": "Sheet End",
+          "note": "Move to last used cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "选至工作表开头",
+      "note": "将选定区域扩展到工作表开始处",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "选至表首"
+        },
+        "en": {
+          "action": "Select to Sheet Start",
+          "short": "Sel Start",
+          "note": "Extend selection to sheet start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "End",
+      "action": "选至最后使用单元格",
+      "note": "将选定区域扩展到工作表右下角最后使用的单元格",
+      "category": "工作表与导航",
+      "i18n": {
+        "zh": {
+          "short": "选至表尾"
+        },
+        "en": {
+          "action": "Select to Last Cell",
+          "short": "Sel End",
+          "note": "Extend selection to last used cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤退（撤销）",
+      "note": "撤销上一步编辑操作",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "恢复（重做）",
+      "note": "恢复被撤销的操作",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中单元格或内容",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中单元格或内容",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Insert",
+      "action": "粘贴（替代键）",
+      "note": "官方列出的粘贴替代快捷键",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Alt",
+          "short": "Paste",
+          "note": "Alternative paste shortcut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选定整张工作表",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select entire worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "多单元格键入相同数据",
+      "note": "将同样的数据一次性填入选中的多个单元格",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "批量输入"
+        },
+        "en": {
+          "action": "Fill Selection",
+          "short": "Fill Cells",
+          "note": "Enter same data in all selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "单元格内换行",
+      "note": "在当前单元格内强制换行",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "单元格换行"
+        },
+        "en": {
+          "action": "Cell Line Break",
+          "short": "Line Break",
+          "note": "Insert line break inside cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "键入当前日期",
+      "note": "在单元格中插入系统当前日期",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "当前日期"
+        },
+        "en": {
+          "action": "Insert Current Date",
+          "short": "Date",
+          "note": "Insert current date into cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "键入当前时间",
+      "note": "在单元格中插入系统当前时间",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "当前时间"
+        },
+        "en": {
+          "action": "Insert Current Time",
+          "short": "Time",
+          "note": "Insert current time into cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "往下填充",
+      "note": "将上方单元格内容向下填充",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "向下填充"
+        },
+        "en": {
+          "action": "Fill Down",
+          "short": "Fill Down",
+          "note": "Fill selected cells downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "往右填充",
+      "note": "将左侧单元格内容向右填充",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "向右填充"
+        },
+        "en": {
+          "action": "Fill Right",
+          "short": "Fill Right",
+          "note": "Fill selected cells rightward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "打开查找面板",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open find panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找（替换）",
+      "note": "打开查找与替换对话框",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Open find and replace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找（定位）",
+      "note": "打开定位条件对话框",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Go To",
+          "short": "Go To",
+          "note": "Open Go To dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "弹出右键菜单",
+      "note": "打开当前单元格的上下文菜单",
+      "category": "编辑单元格",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Context",
+          "note": "Open context menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "切换选中内容粗体样式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "切换选中内容斜体样式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "切换选中内容下划线样式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "单元格格式",
+      "note": "打开单元格格式设置对话框",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "单元格格式"
+        },
+        "en": {
+          "action": "Format Cells",
+          "short": "Fmt Cells",
+          "note": "Open Format Cells dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "插入单元格对话框",
+      "note": "打开插入单元格对话框",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "插入单元格"
+        },
+        "en": {
+          "action": "Insert Cells",
+          "short": "Insert Cells",
+          "note": "Open Insert Cells dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "插入超链接",
+      "note": "为选中单元格插入超链接",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "超链接"
+        },
+        "en": {
+          "action": "Insert Hyperlink",
+          "short": "Link",
+          "note": "Insert hyperlink"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "重复上一次操作",
+      "note": "重复上一次添加或删除整行整列的操作",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat Last Action",
+          "short": "Repeat",
+          "note": "Repeat last row/column action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "拼写检查",
+      "note": "检查工作簿中的拼写",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "拼写检查"
+        },
+        "en": {
+          "action": "Spell Check",
+          "short": "Spell Chk",
+          "note": "Check spelling in workbook"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "重新计算工作簿",
+      "note": "重新计算所有工作表公式",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "重新计算"
+        },
+        "en": {
+          "action": "Recalculate Workbook",
+          "short": "Recalc",
+          "note": "Recalculate all formulas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F8",
+      "action": "宏",
+      "note": "打开宏对话框",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "宏"
+        },
+        "en": {
+          "action": "Macro",
+          "short": "Macro",
+          "note": "Open macro dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F11",
+      "action": "Visual Basic 编辑器",
+      "note": "打开 Microsoft Visual Basic 编辑器",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "VBA编辑器"
+        },
+        "en": {
+          "action": "VBA Editor",
+          "short": "VBA Editor",
+          "note": "Open Visual Basic editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "图表",
+      "note": "插入或创建图表",
+      "category": "工具与图表",
+      "i18n": {
+        "zh": {
+          "short": "图表"
+        },
+        "en": {
+          "action": "Chart",
+          "short": "Chart",
+          "note": "Create chart from selection"
         }
       }
     }
@@ -64,11 +874,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 WPS 表格专项 官方文档整理。",
-    "sourceNoteEn": "Compiled from official WPS 表格专项 docs.",
+    "sourceNote": "依据 WPS 官方学堂《常用快捷键》(https://www.wps.cn/learning/room/d/323220，WPS 表格/WPS Office 2019) 及 https://wps.cn/learning/question/detail/id/12308 逐条核对补齐；确认 Ctrl+S 为真实默认键位并修正模板备注，其余按官方表补全。",
+    "sourceNoteEn": "Verified against official WPS Academy spreadsheet shortcut table (https://www.wps.cn/learning/room/d/323220) and https://wps.cn/learning/question/detail/id/12308; templated filler removed and official defaults completed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

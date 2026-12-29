@@ -4,12 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb"
+    "导航": "#2563eb",
+    "数据库": "#7c3aed",
+    "编辑": "#0284c7",
+    "格式": "#db2777",
+    "块类型": "#0d9488",
+    "视图": "#059669"
   },
   "categoryLabels": {
     "导航": {
       "zh": "导航",
       "en": "导航"
+    },
+    "数据库": {
+      "zh": "数据库",
+      "en": "Database"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "格式": {
+      "zh": "格式",
+      "en": "Formatting"
+    },
+    "块类型": {
+      "zh": "块类型",
+      "en": "Block Types"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View & Workspace"
     }
   },
   "bindings": [
@@ -17,18 +42,853 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "code": "KeyP",
+      "action": "快速查找/跳转",
+      "note": "打开快速查找或跳转至最近查看的页面",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "快速查找"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Quick Find",
+          "short": "Quick Find",
+          "note": "Search or jump to recent pages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "快速查找/添加链接",
+      "note": "打开快速查找；选中文本时添加链接；Windows 数据库预览视图中跳到上一条记录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "查找链接"
+        },
+        "en": {
+          "action": "Quick Find / Add Link",
+          "short": "Find/Link",
+          "note": "Quick find or add link; prev DB page in peek view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "页内查找",
+      "note": "在当前页面中搜索关键词",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "页内查找"
+        },
+        "en": {
+          "action": "Find in Page",
+          "short": "Find",
+          "note": "Search text within current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "复制页面链接",
+      "note": "复制当前页面 URL",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "复制链接"
+        },
+        "en": {
+          "action": "Copy Page Link",
+          "short": "Copy Link",
+          "note": "Copy URL of current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "返回上一页",
+      "note": "按浏览历史后退一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Navigate back a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "前进下一页",
+      "note": "按浏览历史前进一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Navigate forward a page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "前往上级页面",
+      "note": "在页面层级中向上跳转一级",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级页面"
+        },
+        "en": {
+          "action": "Go Up a Level",
+          "short": "Parent Pg",
+          "note": "Go up one level in page hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建页面",
+      "note": "在工作区创建新页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建页面"
+        },
+        "en": {
+          "action": "New Page",
+          "short": "New Page",
+          "note": "Create a new page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "打开新窗口",
+      "note": "桌面端打开新的 Notion 窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Win",
+          "note": "Open a new Notion window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "桌面端创建新的 Notion 标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Create a new Notion tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "重开最近关闭的标签页",
+      "note": "重新打开上一次关闭的标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "重开标签"
+        },
+        "en": {
+          "action": "Reopen Closed Tab",
+          "short": "Reopen Tab",
+          "note": "Reopen last closed tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换深浅模式",
+      "note": "在深色与浅色外观之间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "深浅模式"
+        },
+        "en": {
+          "action": "Toggle Dark Mode",
+          "short": "Dark Mode",
+          "note": "Switch dark and light mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "数据库预览：下一页",
+      "note": "Windows 数据库预览视图中跳到下一条记录",
+      "category": "数据库",
+      "i18n": {
+        "zh": {
+          "short": "预览下页"
+        },
+        "en": {
+          "action": "Next Database Page",
+          "short": "Next Page",
+          "note": "Next record in database peek view (Win)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "表格向右填充",
+      "note": "表格中选中多个单元格后向右填充",
+      "category": "数据库",
+      "i18n": {
+        "zh": {
+          "short": "向右填充"
+        },
+        "en": {
+          "action": "Fill Cells Right",
+          "short": "Fill Right",
+          "note": "Fill selected table cells right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制块/向下填充",
+      "note": "复制选中块；表格中选中多个单元格时向下填充",
+      "category": "数据库",
+      "i18n": {
+        "zh": {
+          "short": "复制填充"
+        },
+        "en": {
+          "action": "Duplicate / Fill Down",
+          "short": "Duplicate",
+          "note": "Duplicate blocks or fill table cells down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "编辑/转换选中块或行",
+      "note": "打开块操作菜单；数据库中可批量编辑选中行",
+      "category": "数据库",
+      "i18n": {
+        "zh": {
+          "short": "块操作"
+        },
+        "en": {
+          "action": "Edit Block / Rows",
+          "short": "Edit Block",
+          "note": "Edit or convert selected blocks / DB rows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移选中块",
+      "note": "将选中内容块向上移动一个位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move selected block up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移选中块",
+      "note": "将选中内容块向下移动一个位置",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Down",
+          "note": "Move selected block down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "修改当前块",
+      "note": "打开页面、勾选待办、展开折叠或全屏图片",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "修改块"
+        },
+        "en": {
+          "action": "Modify Block",
+          "short": "Open/Check",
+          "note": "Open page, check to-do or toggle block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "展开/折叠所有折叠列表",
+      "note": "一键展开或收起页面内所有折叠块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全展折叠"
+        },
+        "en": {
+          "action": "Expand/Close All Toggles",
+          "short": "All Tgl",
+          "note": "Expand or close all toggles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "缩进/嵌套内容",
+      "note": "将当前块嵌套到上一块之内",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Block",
+          "short": "Indent",
+          "note": "Nest current block deeper"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "取消嵌套",
+      "note": "将当前块向外提升一级",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减少缩进"
+        },
+        "en": {
+          "action": "Outdent Block",
+          "short": "Outdent",
+          "note": "Un-nest current block one level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "选中当前块/清除选择",
+      "note": "选中光标所在块或清除已选块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选中块"
+        },
+        "en": {
+          "action": "Select / Clear Block",
+          "short": "Sel Block",
+          "note": "Select current block or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "添加评论",
+      "note": "对选中文本或当前块发起评论",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加评论"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Comment",
+          "note": "Add a comment to selection or block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗文本",
+      "note": "切换选中文本粗体样式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体文本",
+      "note": "切换选中文本斜体样式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文本添加或取消下划线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "删除线",
+      "note": "为选中文本添加或取消删除线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Toggle strikethrough formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "行内代码",
+      "note": "将选中文本设为等宽行内代码",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Inline Code",
+          "short": "Inline Code",
+          "note": "Format text as inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "应用上次文字/高亮色",
+      "note": "快速复用上一次使用的颜色或高亮",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "上次颜色"
+        },
+        "en": {
+          "action": "Last Text/Highlight Color",
+          "short": "Last Color",
+          "note": "Reuse last text or highlight color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "转为正文文本",
+      "note": "创建或转换为普通文本块",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "正文"
+        },
+        "en": {
+          "action": "Turn into Text",
+          "short": "Text",
+          "note": "Create or turn into plain text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "转为一级标题",
+      "note": "创建或转换为 Heading 1",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H1"
+        },
+        "en": {
+          "action": "Turn into Heading 1",
+          "short": "Heading 1",
+          "note": "Create or turn into H1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "转为二级标题",
+      "note": "创建或转换为 Heading 2",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H2"
+        },
+        "en": {
+          "action": "Turn into Heading 2",
+          "short": "Heading 2",
+          "note": "Create or turn into H2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "转为三级标题",
+      "note": "创建或转换为 Heading 3",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "标题 H3"
+        },
+        "en": {
+          "action": "Turn into Heading 3",
+          "short": "Heading 3",
+          "note": "Create or turn into H3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "转为待办清单",
+      "note": "创建或转换为带复选框的 To-do",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "待办"
+        },
+        "en": {
+          "action": "Turn into To-do List",
+          "short": "To-do",
+          "note": "Create or turn into to-do checkbox"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "转为无序列表",
+      "note": "创建或转换为项目符号列表",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Turn into Bulleted List",
+          "short": "Bullets",
+          "note": "Create or turn into bulleted list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "转为有序列表",
+      "note": "创建或转换为数字编号列表",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "有序列表"
+        },
+        "en": {
+          "action": "Turn into Numbered List",
+          "short": "Numbered",
+          "note": "Create or turn into numbered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "转为折叠列表",
+      "note": "创建或转换为折叠 Toggle 列表",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "折叠列表"
+        },
+        "en": {
+          "action": "Turn into Toggle List",
+          "short": "Toggle",
+          "note": "Create or turn into toggle list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "转为代码块",
+      "note": "创建或转换为代码块",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "代码块"
+        },
+        "en": {
+          "action": "Turn into Code Block",
+          "short": "Code Blk",
+          "note": "Create or turn into code block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "转为子页面",
+      "note": "创建或转换为嵌套新页面",
+      "category": "块类型",
+      "i18n": {
+        "zh": {
+          "short": "子页面"
+        },
+        "en": {
+          "action": "Turn into New Page",
+          "short": "Sub Page",
+          "note": "Create or turn into sub-page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大界面",
+      "note": "调大 Notion 显示比例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase interface zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小界面",
+      "note": "调小 Notion 显示比例",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease interface zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "切换到上一个工作空间",
+      "note": "Windows/Linux 按工作空间切换器顺序切换到上一个",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一工作区"
+        },
+        "en": {
+          "action": "Previous Workspace",
+          "short": "Prev WS",
+          "note": "Switch to previous workspace (Win)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "切换到下一个工作空间",
+      "note": "Windows/Linux 按工作空间切换器顺序切换到下一个",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一工作区"
+        },
+        "en": {
+          "action": "Next Workspace",
+          "short": "Next WS",
+          "note": "Switch to next workspace (Win)"
         }
       }
     }
@@ -59,16 +919,43 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyK"
+      "Ctrl::KeyP",
+      "Ctrl::KeyK",
+      "Ctrl::KeyF",
+      "Ctrl::KeyL",
+      "Ctrl::BracketLeft",
+      "Ctrl::BracketRight",
+      "Ctrl+Shift::KeyU",
+      "Ctrl::KeyN",
+      "Ctrl+Shift::KeyN",
+      "Ctrl::KeyT",
+      "Ctrl+Shift::KeyT",
+      "Ctrl+Shift::KeyL",
+      "Ctrl::KeyR",
+      "Ctrl::KeyD",
+      "Ctrl::Slash",
+      "Ctrl+Shift::ArrowUp",
+      "Ctrl+Shift::ArrowDown",
+      "Ctrl::Enter",
+      "Ctrl+Alt::KeyT",
+      "Ctrl+Shift::KeyM",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyU",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyE",
+      "Ctrl+Shift::KeyH",
+      "Ctrl::Equal",
+      "Ctrl::Minus"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Notion DB 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Notion DB docs.",
+    "sourceNote": "剔除模板凑数条目（原 Ctrl+K「命令面板」非 Notion 默认）；依据 Notion 官方帮助《Keyboard shortcuts》https://www.notion.com/help/keyboard-shortcuts 核验并补齐 Windows 默认键位，含数据库预览、表格填充及核心快捷键。",
+    "sourceNoteEn": "Removed template filler (Ctrl+K 'Command' is not a Notion default); verified Windows defaults, including database peek and table fill, from official Notion Help 'Keyboard shortcuts' (https://www.notion.com/help/keyboard-shortcuts).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

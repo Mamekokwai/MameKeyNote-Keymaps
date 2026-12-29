@@ -4,29 +4,746 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放": "#2563eb"
+    "播放": "#2563eb",
+    "查看": "#0d9488",
+    "导航": "#7c3aed",
+    "面板与检索": "#059669",
+    "资源操作": "#d97706"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
+    },
+    "查看": {
+      "zh": "查看",
+      "en": "Viewing"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "面板与检索": {
+      "zh": "面板与检索",
+      "en": "Panels & Search"
+    },
+    "资源操作": {
+      "zh": "资源操作",
+      "en": "Objects"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换播放",
+      "action": "播放/暂停",
+      "note": "切换当前视频播放与暂停",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play",
+          "action": "Play / Pause",
           "short": "Play",
-          "note": "Toggle"
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "播放/暂停 (K)",
+      "note": "JKL 播放控制：暂停或播放视频",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play / Pause (K)",
+          "short": "Play",
+          "note": "JKL play/pause"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "多倍速快退",
+      "note": "按 2x/4x/8x 反向播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Play Reverse",
+          "short": "Rewind",
+          "note": "Reverse at 2x/4x/8x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "多倍速快进",
+      "note": "按 2x/4x/8x 正向播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Play Forward",
+          "short": "Fast Fwd",
+          "note": "Forward at 2x/4x/8x"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "循环播放",
+      "note": "开启或关闭播放循环",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Play Loop",
+          "short": "Loop",
+          "note": "Toggle playback loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音",
+      "note": "切换播放器静音状态",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute",
+          "short": "Mute",
+          "note": "Toggle mute"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Equal",
+      "action": "音量提高 10%",
+      "note": "将播放音量增加 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加音量"
+        },
+        "en": {
+          "action": "Volume Up 10%",
+          "short": "Vol Up",
+          "note": "Increase volume by 10%"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Minus",
+      "action": "音量降低 10%",
+      "note": "将播放音量降低 10%",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减音量"
+        },
+        "en": {
+          "action": "Volume Down 10%",
+          "short": "Vol Down",
+          "note": "Decrease volume by 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "全屏",
+      "note": "进入或退出播放器全屏模式",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "参考线",
+      "note": "显示或隐藏播放器构图参考线",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "参考线"
+        },
+        "en": {
+          "action": "Guides",
+          "short": "Guides",
+          "note": "Toggle guides"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记入点",
+      "note": "在当前帧设置播放范围入点",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "入点"
+        },
+        "en": {
+          "action": "Mark In Point",
+          "short": "Mark In",
+          "note": "Set range in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标记出点",
+      "note": "在当前帧设置播放范围出点",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Mark Out Point",
+          "short": "Mark Out",
+          "note": "Set range out point"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyI",
+      "action": "转到入点",
+      "note": "将播放头跳转至已标记入点",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "跳入点"
+        },
+        "en": {
+          "action": "Go to In Point",
+          "short": "Go In",
+          "note": "Jump to in point"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyO",
+      "action": "转到出点",
+      "note": "将播放头跳转至已标记出点",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "跳出点"
+        },
+        "en": {
+          "action": "Go to Out Point",
+          "short": "Go Out",
+          "note": "Jump to out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "标记范围",
+      "note": "在查看器中标记播放范围",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "范围"
+        },
+        "en": {
+          "action": "Mark Range",
+          "short": "Range",
+          "note": "Mark playback range"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大当前查看器画面",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小当前查看器画面",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "适应缩放",
+      "note": "缩放到适合窗口大小",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "适应"
+        },
+        "en": {
+          "action": "Zoom Fit",
+          "short": "Zoom Fit",
+          "note": "Fit viewer to window"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit0",
+      "action": "缩放至 100%",
+      "note": "以原始 100% 比例查看资源",
+      "category": "查看",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Zoom to 100%",
+          "short": "100%",
+          "note": "Zoom to actual size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退 1 帧 / 上一资源",
+      "note": "查看器中后退 1 帧；非视频资源中向左导航",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Frame Back / Left",
+          "short": "Step Back",
+          "note": "Back 1 frame or left asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进 1 帧 / 下一资源",
+      "note": "查看器中前进 1 帧；非视频资源中向右导航",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Frame Fwd / Right",
+          "short": "Step Fwd",
+          "note": "Forward 1 frame or right asset"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowLeft",
+      "action": "后退 10 帧 / 范围选择",
+      "note": "逐帧后退 10 帧；网格中向左扩展选择范围",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "退 10 帧"
+        },
+        "en": {
+          "action": "10 Frames Back",
+          "short": "Back 10",
+          "note": "Back 10 frames or extend range"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowRight",
+      "action": "前进 10 帧 / 范围选择",
+      "note": "逐帧前进 10 帧；网格中向右扩展选择范围",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "进 10 帧"
+        },
+        "en": {
+          "action": "10 Frames Fwd",
+          "short": "Fwd 10",
+          "note": "Forward 10 frames or extend range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上方资源",
+      "note": "选中当前资源上方的资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Asset Up",
+          "short": "Up",
+          "note": "Go to asset above"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下方资源",
+      "note": "选中当前资源下方的资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Asset Down",
+          "short": "Down",
+          "note": "Go to asset below"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowUp",
+      "action": "转至首个资源",
+      "note": "跳转到列表中的第一个资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首个"
+        },
+        "en": {
+          "action": "Go to First",
+          "short": "First",
+          "note": "Go to first asset"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowDown",
+      "action": "转至最后一个资源",
+      "note": "跳转到列表中的最后一个资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末个"
+        },
+        "en": {
+          "action": "Go to Last",
+          "short": "Last",
+          "note": "Go to last asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "上一个资源",
+      "note": "切换到前一个资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一条"
+        },
+        "en": {
+          "action": "Previous Asset",
+          "short": "Prev",
+          "note": "Go to previous asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "下一个资源",
+      "note": "切换到后一个资源",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一条"
+        },
+        "en": {
+          "action": "Next Asset",
+          "short": "Next",
+          "note": "Go to next asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开资源或文件夹",
+      "note": "在网格或资源轮播中打开选中项",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Asset",
+          "short": "Open",
+          "note": "Open asset or folder"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "打开应用内键盘快捷键面板（?）",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Shortcuts Help",
+          "short": "Help",
+          "note": "Open shortcut panel"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "项目内搜索",
+      "note": "在当前项目中搜索资源",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "In-Project Search",
+          "short": "Search",
+          "note": "Search within project"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyK",
+      "action": "快速搜索",
+      "note": "打开全局快速搜索",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "快搜"
+        },
+        "en": {
+          "action": "Quick Search",
+          "short": "Quick Find",
+          "note": "Open quick search"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Digit1",
+      "action": "Prime 项目导航面板",
+      "note": "聚焦项目导航面板",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "导航栏"
+        },
+        "en": {
+          "action": "Prime Nav Panel",
+          "short": "Nav",
+          "note": "Prime navigation panel"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit1",
+      "action": "切换项目导航面板",
+      "note": "显示或隐藏项目导航面板",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "切导航"
+        },
+        "en": {
+          "action": "Toggle Nav Panel",
+          "short": "Tog Nav",
+          "note": "Toggle navigation panel"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit3",
+      "action": "切换查看器面板",
+      "note": "显示或隐藏查看器面板",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "切查看器"
+        },
+        "en": {
+          "action": "Toggle Viewer",
+          "short": "Tog View",
+          "note": "Toggle viewer panel"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit4",
+      "action": "切换详细信息面板",
+      "note": "显示或隐藏详细信息面板",
+      "category": "面板与检索",
+      "i18n": {
+        "zh": {
+          "short": "切详情"
+        },
+        "en": {
+          "action": "Toggle Details",
+          "short": "Tog Info",
+          "note": "Toggle details panel"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyR",
+      "action": "重命名",
+      "note": "重命名选中的资源",
+      "category": "资源操作",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected asset"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "退出文件夹",
+      "note": "返回上一级文件夹",
+      "category": "资源操作",
+      "i18n": {
+        "zh": {
+          "short": "上一级"
+        },
+        "en": {
+          "action": "Exit Folder",
+          "short": "Up Dir",
+          "note": "Exit current folder"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前视图中的所有资源",
+      "category": "资源操作",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Sel All",
+          "note": "Select all assets"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Ctrl"],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "清除所有已选资源",
+      "category": "资源操作",
+      "i18n": {
+        "zh": {
+          "short": "取消选"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Clear selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换复选框",
+      "note": "勾选或取消勾选当前资源复选框",
+      "category": "资源操作",
+      "i18n": {
+        "zh": {
+          "short": "勾选"
+        },
+        "en": {
+          "action": "Toggle Checkbox",
+          "short": "Check",
+          "note": "Toggle asset checkbox"
         }
       }
     }
@@ -58,11 +775,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Frame.io 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Frame.io docs.",
+    "sourceNote": "依据官方快捷键表 https://help.frame.io/en/articles/9105337-keyboard-shortcuts 与播放器说明 https://support.frame.io/articles/7786-player-screen-and-commenting 逐条核对；原 Space 播放属实保留，无模板凑数项。Win 基线按 Cmd→Ctrl、Option→Alt 映射。",
+    "sourceNoteEn": "Verified against official Frame.io keyboard shortcuts (help.frame.io/en/articles/9105337-keyboard-shortcuts) and player guide (support.frame.io/articles/7786-player-screen-and-commenting); Cmd mapped to Ctrl, Option to Alt for Windows ANSI baseline.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

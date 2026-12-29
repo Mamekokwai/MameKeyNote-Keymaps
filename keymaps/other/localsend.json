@@ -18,17 +18,127 @@
         "Ctrl"
       ],
       "code": "KeyV",
-      "action": "粘贴",
-      "note": "粘贴文本",
+      "action": "粘贴并发送剪贴板",
+      "note": "从剪贴板粘贴内容并切换至「发送」页（Windows/Linux）",
       "category": "传输",
       "i18n": {
         "zh": {
-          "short": "粘贴"
+          "short": "粘贴发送"
         },
         "en": {
-          "action": "Paste",
+          "action": "Paste & Send",
           "short": "Paste",
-          "note": "Paste"
+          "note": "Paste clipboard content to send (Windows/Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴并发送剪贴板",
+      "note": "macOS 下 Command+V，从剪贴板粘贴并发送",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "粘贴发送"
+        },
+        "en": {
+          "action": "Paste & Send",
+          "short": "Paste",
+          "note": "Paste clipboard content to send (macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回或拒绝接收",
+      "note": "返回上一页；在接收页按 Esc 拒绝当前传入传输",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Back / Decline",
+          "short": "Back",
+          "note": "Pop page; decline incoming transfer on receive page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出应用",
+      "note": "Linux 下 Ctrl+Q 退出 LocalSend",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit App",
+          "short": "Exit",
+          "note": "Quit LocalSend (Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "macOS 下 Command+, 打开设置页",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open settings (macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "接受传入传输",
+      "note": "接收页无按钮聚焦时按 Enter 接受传入文件（1.19.0+ 新增）",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "接受"
+        },
+        "en": {
+          "action": "Accept Transfer",
+          "short": "Accept",
+          "note": "Accept incoming transfer when no button is focused"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "macOS 原生菜单 Command+W 关闭窗口",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close window (macOS)"
         }
       }
     }
@@ -64,11 +174,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 LocalSend 官方文档整理。",
-    "sourceNoteEn": "Compiled from official LocalSend docs.",
+    "sourceNote": "核验官方仓库 main 分支源码（https://github.com/localsend/localsend）：shortcut_watcher.dart（Ctrl+V、Cmd+V、Esc、Linux Ctrl+Q、macOS Cmd+,）、receive_page.dart（Esc 拒绝、Enter 接受）、MainMenu.xib（Cmd+W）。官方 GUI 仅公开以上键位；原 Ctrl+V 属真实默认，修正「粘贴文本」误述，按实际补齐 7 条。",
+    "sourceNoteEn": "Verified against official LocalSend main-branch sources (https://github.com/localsend/localsend): shortcut_watcher.dart, receive_page.dart and MainMenu.xib. Only these 7 GUI shortcuts are officially defined; the original Ctrl+V is genuine, corrected and expanded to 7 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,12 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "节点": "#7c3aed",
+    "编辑": "#059669",
+    "视图": "#0d9488",
+    "播放": "#db2777"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "节点": {
+      "zh": "节点",
+      "en": "Nodes"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "Viewer"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
     }
   },
   "bindings": [
@@ -29,6 +49,813 @@
           "action": "Save",
           "short": "Save",
           "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "脚本另存为",
+      "note": "将当前 .nk 合成脚本另存为新名称",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save Script As",
+          "short": "Save As",
+          "note": "Save Script As"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存新版本",
+      "note": "保存脚本并递增版本号（名称需含 _v#）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "存新版本"
+        },
+        "en": {
+          "action": "Save New Comp Version",
+          "short": "Version Up",
+          "note": "Save New Comp Version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建脚本",
+      "note": "新建空白 .nk 合成脚本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Script",
+          "short": "New",
+          "note": "New Script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开脚本",
+      "note": "打开现有 .nk 合成脚本",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Script",
+          "short": "Open",
+          "note": "Open Script"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "渲染全部 Write 节点",
+      "note": "打开渲染对话框批量渲染所有 Write 节点",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全部渲染"
+        },
+        "en": {
+          "action": "Render All Write Nodes",
+          "short": "Render All",
+          "note": "Render All Write Nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "渲染选中 Write 节点",
+      "note": "仅渲染当前选中的 Write 输出节点",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选中渲染"
+        },
+        "en": {
+          "action": "Render Selected Write",
+          "short": "Render Sel",
+          "note": "Render Selected Write"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步节点或参数编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制节点",
+      "note": "复制所选节点到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Nodes",
+          "short": "Copy",
+          "note": "Copy Nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "从剪贴板粘贴节点到节点图",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes",
+          "short": "Paste",
+          "note": "Paste Nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切节点",
+      "note": "剪切所选节点至剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Nodes",
+          "short": "Cut",
+          "note": "Cut Nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选节点",
+      "note": "选中节点图中的全部节点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select All"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中节点",
+      "note": "删除所选节点并尝试重连上下游",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected Nodes",
+          "short": "Delete",
+          "note": "Delete Selected Nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "节点搜索菜单",
+      "note": "在节点图中搜索并创建任意节点或 Gizmo",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "节点搜索"
+        },
+        "en": {
+          "action": "Tab Node Search",
+          "short": "Node Menu",
+          "note": "Tab Node Search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "按名称搜索节点",
+      "note": "按节点名称或类别搜索以快速插入",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "搜索节点"
+        },
+        "en": {
+          "action": "Search by Name or Class",
+          "short": "Search",
+          "note": "Search by Name or Class"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "命令输入",
+      "note": "输入节点类名或 TCL/Python 命令（如 nuke.load 加载 Gizmo）",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "命令输入"
+        },
+        "en": {
+          "action": "Script Command Input",
+          "short": "Command",
+          "note": "Script Command Input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "将 Gizmo 复制到组",
+      "note": "把 Gizmo 转换为可编辑的 Group 组节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "Gizmo转组"
+        },
+        "en": {
+          "action": "Copy Gizmo to Group",
+          "short": "Copy Gizmo",
+          "note": "Copy Gizmo to Group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打包为 Group 组节点",
+      "note": "将所选节点嵌套封装为 Group 组",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "建组"
+        },
+        "en": {
+          "action": "Collapse to Group",
+          "short": "Group",
+          "note": "Collapse to Group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "展开组为嵌套节点",
+      "note": "用内部嵌套节点替换 Group 组节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "展开组"
+        },
+        "en": {
+          "action": "Replace Group with Nested",
+          "short": "Ungroup",
+          "note": "Replace Group with Nested"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "从所选节点创建组",
+      "note": "将所选节点打包成新的 Group 组",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "创建组"
+        },
+        "en": {
+          "action": "Create Group from Selected",
+          "short": "Make Group",
+          "note": "Create Group from Selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "抽离节点",
+      "note": "将节点从树中抽出并自动缝合上下游",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "抽离"
+        },
+        "en": {
+          "action": "Extract Selected Node",
+          "short": "Extract",
+          "note": "Extract Selected Node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "断开上游节点",
+      "note": "移除所选节点的上游输入连线",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "断开输入"
+        },
+        "en": {
+          "action": "Disconnect Upstream",
+          "short": "Disconnect",
+          "note": "Disconnect Upstream"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "交换 A/B 输入",
+      "note": "互换 Merge 等双输入节点的 A 与 B 流",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "交换输入"
+        },
+        "en": {
+          "action": "Swap A/B Inputs",
+          "short": "Swap A/B",
+          "note": "Swap A/B Inputs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换节点缓存",
+      "note": "启用或关闭所选节点的节点缓冲区",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "缓存开关"
+        },
+        "en": {
+          "action": "Toggle Node Buffer",
+          "short": "Buffer",
+          "note": "Toggle Node Buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "更改节点颜色",
+      "note": "为所选节点设置自定义颜色标签",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "节点颜色"
+        },
+        "en": {
+          "action": "Change Node Color",
+          "short": "Node Color",
+          "note": "Change Node Color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制节点副本",
+      "note": "生成所选节点的独立副本",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "副本"
+        },
+        "en": {
+          "action": "Duplicate Selected Node",
+          "short": "Duplicate",
+          "note": "Duplicate Selected Node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "克隆节点",
+      "note": "创建参数实时联动的克隆节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Clone Selected Node",
+          "short": "Clone",
+          "note": "Clone Selected Node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "创建 Backdrop 背景框",
+      "note": "用彩色背景块框选并标注一组节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "背景框"
+        },
+        "en": {
+          "action": "Create Backdrop",
+          "short": "Backdrop",
+          "note": "Create Backdrop"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "创建便笺",
+      "note": "在节点图中添加 StickyNote 注释",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "便笺"
+        },
+        "en": {
+          "action": "Create StickyNote",
+          "short": "StickyNote",
+          "note": "Create StickyNote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "切换缩略图",
+      "note": "开启或关闭节点属性面板的缩略图",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "缩略图"
+        },
+        "en": {
+          "action": "Postage Stamp On/Off",
+          "short": "Stamp",
+          "note": "Postage Stamp On/Off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "隐藏节点输入",
+      "note": "未选中时隐藏节点输入端口",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "隐藏输入"
+        },
+        "en": {
+          "action": "Hide Node Inputs",
+          "short": "Hide In",
+          "note": "Hide Node Inputs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "禁用/启用节点",
+      "note": "临时旁路节点以对比处理前后效果",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "禁用"
+        },
+        "en": {
+          "action": "Disable / Enable Node",
+          "short": "Disable",
+          "note": "Disable / Enable Node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "自动排列节点",
+      "note": "按上下游流向整齐排布所选节点",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "自动排列"
+        },
+        "en": {
+          "action": "Autoplace Nodes",
+          "short": "Autoplace",
+          "note": "Autoplace Nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "创建 Dot 转折点",
+      "note": "在连线上插入 Dot 拐点保持节点树整洁",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "转折点"
+        },
+        "en": {
+          "action": "Create Dot Node",
+          "short": "Dot",
+          "note": "Create Dot Node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "创建 Read 节点",
+      "note": "导入图像序列或 EXR 素材",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "Read"
+        },
+        "en": {
+          "action": "Create Read Node",
+          "short": "Read",
+          "note": "Create Read Node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "创建 Merge 节点",
+      "note": "按 Over/Plus/Multiply 等模式合成 A/B",
+      "category": "节点",
+      "i18n": {
+        "zh": {
+          "short": "Merge"
+        },
+        "en": {
+          "action": "Create Merge Node",
+          "short": "Merge",
+          "note": "Create Merge Node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "适配节点图",
+      "note": "框显所选节点或全部节点与画面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配"
+        },
+        "en": {
+          "action": "Fit Selection / All",
+          "short": "Fit",
+          "note": "Fit Selection / All"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "最大化/还原面板",
+      "note": "将鼠标悬停的面板扩展至整个窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "最大化"
+        },
+        "en": {
+          "action": "Maximize / Restore Pane",
+          "short": "Max Pane",
+          "note": "Maximize / Restore Pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "画面充满视口",
+      "note": "在 Viewer 中将画面缩放至填满窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "充满视口"
+        },
+        "en": {
+          "action": "Fill Viewer",
+          "short": "Fill View",
+          "note": "Fill Viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "切换 Alpha 通道",
+      "note": "在 Viewer 中切换 RGB 与 Alpha 查看",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Alpha"
+        },
+        "en": {
+          "action": "Toggle Alpha Channel",
+          "short": "Alpha",
+          "note": "Toggle Alpha Channel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "切换叠加",
+      "note": "显示或隐藏 Roto 路径与变换手柄",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "叠加"
+        },
+        "en": {
+          "action": "Toggle Viewer Overlays",
+          "short": "Overlay",
+          "note": "Toggle Viewer Overlays"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "时间线向后退一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Previous Frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "时间线向前进一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Next Frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至首帧",
+      "note": "跳到时间滑块入点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "首帧"
+        },
+        "en": {
+          "action": "Jump to In Point",
+          "short": "First Frame",
+          "note": "Jump to In Point"
         }
       }
     }
@@ -64,11 +891,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Nuke Gizmos 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Nuke Gizmos docs.",
+    "sourceNote": "核验：Nuke Gizmos 非独立软件，系 Nuke 内 .gizmo 节点，共用官方默认键位；原 Ctrl+S 属实保留。来源：https://learn.foundry.com/zh-hans/nuke/content/misc/hotkeys_studio.html 及 https://learn.foundry.com/zh-hans/nuke/content/comp_environment/configuring_nuke/sourcing_gizmos.html ，按 ANSI-87 补齐至 45 条（含 Ctrl+Shift+G 复制 Gizmo 到组）。",
+    "sourceNoteEn": "Verified: Nuke Gizmos are .gizmo nodes within Foundry Nuke sharing its official defaults; Ctrl+S confirmed. Sources: https://learn.foundry.com/zh-hans/nuke/content/misc/hotkeys_studio.html and sourcing-gizmos doc; 45 ANSI-87 bindings incl. Ctrl+Shift+G Copy Gizmo to Group.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

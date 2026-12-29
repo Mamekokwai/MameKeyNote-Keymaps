@@ -4,12 +4,42 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#059669",
+    "格式": "#0284c7",
+    "选区": "#7c3aed",
+    "导航": "#db2777",
+    "公式": "#ea580c",
+    "菜单": "#475569"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "格式": {
+      "zh": "格式",
+      "en": "Formatting"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "公式": {
+      "zh": "公式",
+      "en": "Formulas"
+    },
+    "菜单": {
+      "zh": "菜单",
+      "en": "Menus"
     }
   },
   "bindings": [
@@ -17,18 +47,844 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开已有电子表格文件",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "打开"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Open file",
+          "short": "Open",
+          "note": "Open an existing spreadsheet file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为文件",
+      "note": "将电子表格另存为新文件；Zoho Sheet 日常编辑自动保存",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save as file",
+          "short": "Save As",
+          "note": "Save the spreadsheet as a new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印文件",
+      "note": "打印当前电子表格",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print file",
+          "short": "Print",
+          "note": "Print the current spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销上一步操作",
+      "note": "撤销最近一次编辑动作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo last action",
+          "short": "Undo",
+          "note": "Undo the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "重做上一步操作",
+      "note": "重做最近撤销的动作；覆盖浏览器快捷键时亦可用 Ctrl+Y",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo last action",
+          "short": "Redo",
+          "note": "Redo the last undone action; Ctrl+Y when overriding browser shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "重复上一步操作",
+      "note": "重复执行最近一次编辑动作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat last action",
+          "short": "Repeat",
+          "note": "Repeat the last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选单元格或区域",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected cells or range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选单元格或区域",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected cells or range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容到所选单元格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content into selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "插入行或列",
+      "note": "在所选位置插入行或列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入行列"
+        },
+        "en": {
+          "action": "Insert rows or columns",
+          "short": "Insert Rows",
+          "note": "Insert rows or columns at selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "删除行或列",
+      "note": "删除所选行或列",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除行列"
+        },
+        "en": {
+          "action": "Delete rows or columns",
+          "short": "Delete Rows",
+          "note": "Delete selected rows or columns"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F11",
+      "action": "插入新工作表",
+      "note": "在当前电子表格中新建工作表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新工作表"
+        },
+        "en": {
+          "action": "Insert a new worksheet",
+          "short": "New Sheet",
+          "note": "Insert a new worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "添加批注",
+      "note": "为所选单元格添加批注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加批注"
+        },
+        "en": {
+          "action": "Add comment",
+          "short": "Comment",
+          "note": "Add a comment to the selected cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "在表格中查找",
+      "note": "打开查找栏搜索当前电子表格",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find within spreadsheet",
+          "short": "Find",
+          "note": "Find text within the spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "替换",
+      "note": "打开替换对话框；覆盖浏览器快捷键时亦可用 Ctrl+H",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Open replace dialog; Ctrl+H when overriding browser shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑活动单元格",
+      "note": "进入当前活动单元格的编辑状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑单元格"
+        },
+        "en": {
+          "action": "Edit active cell",
+          "short": "Edit Cell",
+          "note": "Edit the active cell"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消单元格输入",
+      "note": "取消当前单元格的输入或退出编辑状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消输入"
+        },
+        "en": {
+          "action": "Cancel cell entry",
+          "short": "Cancel",
+          "note": "Cancel cell entry or editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗切换",
+      "note": "对所选单元格加粗或取消加粗",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold toggle",
+          "short": "Bold",
+          "note": "Toggle bold for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体切换",
+      "note": "对所选单元格设为斜体或取消斜体",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic toggle",
+          "short": "Italic",
+          "note": "Toggle italic for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线切换",
+      "note": "对所选单元格添加或取消下划线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline toggle",
+          "short": "Underline",
+          "note": "Toggle underline for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "删除线切换",
+      "note": "对所选单元格添加或取消删除线",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough toggle",
+          "short": "Strike",
+          "note": "Toggle strikethrough for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "打开设置单元格格式",
+      "note": "打开格式单元格对话框；覆盖浏览器快捷键时亦可用 Ctrl+1",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "单元格格式"
+        },
+        "en": {
+          "action": "Open format cells dialog",
+          "short": "Format Cells",
+          "note": "Open format cells dialog; Ctrl+1 when overriding browser shortcuts"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "应用货币格式",
+      "note": "将所选单元格设为货币数字格式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "货币格式"
+        },
+        "en": {
+          "action": "Apply currency format",
+          "short": "Currency",
+          "note": "Apply currency number format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "应用百分比格式",
+      "note": "将所选单元格设为百分比数字格式",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "百分比"
+        },
+        "en": {
+          "action": "Apply percentage format",
+          "short": "Percent",
+          "note": "Apply percentage number format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "增加缩进",
+      "note": "增加所选单元格内容的缩进量",
+      "category": "格式",
+      "i18n": {
+        "zh": {
+          "short": "增缩进"
+        },
+        "en": {
+          "action": "Increase indentation",
+          "short": "Indent",
+          "note": "Increase indentation for selected cells"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选工作表",
+      "note": "选中整个电子表格",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select whole spreadsheet",
+          "short": "Select All",
+          "note": "Select the whole spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "选择整列",
+      "note": "选中活动单元格所在列",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选整列"
+        },
+        "en": {
+          "action": "Select column",
+          "short": "Column",
+          "note": "Select the entire column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "选择整行",
+      "note": "选中活动单元格所在行",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选整行"
+        },
+        "en": {
+          "action": "Select row",
+          "short": "Row",
+          "note": "Select the entire row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "选至首格 A1",
+      "note": "从当前单元格选至 A1",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选至A1"
+        },
+        "en": {
+          "action": "Select to first cell A1",
+          "short": "To A1",
+          "note": "Extend selection to cell A1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "End",
+      "action": "选至数据区末尾",
+      "note": "从当前单元格选至数据区最后一个单元格",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "选至末尾"
+        },
+        "en": {
+          "action": "Select to last data cell",
+          "short": "To End",
+          "note": "Extend selection to last cell in data region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "转到数据区首格",
+      "note": "移动到数据区域第一个单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "首格"
+        },
+        "en": {
+          "action": "Go to first cell in data region",
+          "short": "First Cell",
+          "note": "Move to first cell in data region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "转到数据区末格",
+      "note": "移动到数据区域最后一个单元格",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末格"
+        },
+        "en": {
+          "action": "Go to last cell in data region",
+          "short": "Last Cell",
+          "note": "Move to last cell in data region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "转到单元格",
+      "note": "打开转到单元格命令",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定位"
+        },
+        "en": {
+          "action": "Go to cell command",
+          "short": "Go To",
+          "note": "Open go to cell dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "聚焦名称框",
+      "note": "将焦点移至名称框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "名称框"
+        },
+        "en": {
+          "action": "Focus name box",
+          "short": "Name Box",
+          "note": "Move focus to the name box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "下一个工作表",
+      "note": "切换到电子表格中的下一个工作表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下表"
+        },
+        "en": {
+          "action": "Move to next worksheet",
+          "short": "Next Sheet",
+          "note": "Switch to the next worksheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一个工作表",
+      "note": "切换到电子表格中的上一个工作表",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上表"
+        },
+        "en": {
+          "action": "Move to previous worksheet",
+          "short": "Prev Sheet",
+          "note": "Switch to the previous worksheet"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "重新计算公式",
+      "note": "重新计算工作表中的所有公式",
+      "category": "公式",
+      "i18n": {
+        "zh": {
+          "short": "重算"
+        },
+        "en": {
+          "action": "Recalculate formulas",
+          "short": "Recalc",
+          "note": "Recalculate all formulas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "切换绝对/相对引用",
+      "note": "在公式中切换绝对引用与相对引用",
+      "category": "公式",
+      "i18n": {
+        "zh": {
+          "short": "绝对引用"
+        },
+        "en": {
+          "action": "Toggle absolute and relative references",
+          "short": "Abs Ref",
+          "note": "Toggle absolute and relative references"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "自动求和",
+      "note": "插入 SUM 自动求和公式",
+      "category": "公式",
+      "i18n": {
+        "zh": {
+          "short": "自动求和"
+        },
+        "en": {
+          "action": "Auto sum",
+          "short": "Auto Sum",
+          "note": "Insert auto sum formula"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "显示函数对话框",
+      "note": "打开函数插入对话框",
+      "category": "公式",
+      "i18n": {
+        "zh": {
+          "short": "函数对话框"
+        },
+        "en": {
+          "action": "Show function dialog box",
+          "short": "Function",
+          "note": "Show the function dialog box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入数组公式",
+      "note": "在所选单元格区域插入数组公式",
+      "category": "公式",
+      "i18n": {
+        "zh": {
+          "short": "数组公式"
+        },
+        "en": {
+          "action": "Insert array formula",
+          "short": "Array Fmla",
+          "note": "Insert an array formula on selected range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "文件菜单",
+      "note": "聚焦文件菜单",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "文件菜单"
+        },
+        "en": {
+          "action": "File menu",
+          "short": "File Menu",
+          "note": "Focus the File menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "插入菜单",
+      "note": "聚焦插入菜单",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "插入菜单"
+        },
+        "en": {
+          "action": "Insert menu",
+          "short": "Insert Menu",
+          "note": "Focus the Insert menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "工具菜单",
+      "note": "聚焦工具菜单",
+      "category": "菜单",
+      "i18n": {
+        "zh": {
+          "short": "工具菜单"
+        },
+        "en": {
+          "action": "Tools menu",
+          "short": "Tools Menu",
+          "note": "Focus the Tools menu"
         }
       }
     }
@@ -59,16 +915,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyZ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zoho Sheet 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Zoho Sheet docs.",
+    "sourceNote": "依据 Zoho Sheet 官方帮助中心快捷键表（Windows 列）核验：https://help.zoho.com/portal/en/kb/sheet/getting-started-with-zoho-sheet/articles/view-all-the-keyboard-shortcuts-for-sheet-16-9-2019 。另据官方自动保存说明确认无 Ctrl+S 保存快捷键，已剔除原模板条目；收录 44 条官方默认键位。",
+    "sourceNoteEn": "Verified against Zoho Sheet official keyboard shortcuts help article (Windows column) and official auto-save doc; removed unverified Ctrl+S template entry. 44 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

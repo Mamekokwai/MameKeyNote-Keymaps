@@ -4,22 +4,739 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "样式": "#2563eb",
+    "段落格式": "#0284c7",
+    "字符格式": "#ea580c"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "样式": {
+      "zh": "样式",
+      "en": "Styles"
+    },
+    "段落格式": {
+      "zh": "段落格式",
+      "en": "Paragraph"
+    },
+    "字符格式": {
+      "zh": "字符格式",
+      "en": "Character"
     }
   },
   "bindings": [
     {
       "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "应用「普通」样式",
+      "note": "将所选内容设为普通（Normal）样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "普通样式"
+        },
+        "en": {
+          "action": "Apply Normal Style",
+          "short": "Normal",
+          "note": "Apply the Normal style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "应用「标题 1」样式",
+      "note": "将所选内容设为标题 1 样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "标题 1"
+        },
+        "en": {
+          "action": "Apply Heading 1 Style",
+          "short": "Heading 1",
+          "note": "Apply the Heading 1 style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "应用「标题 2」样式",
+      "note": "将所选内容设为标题 2 样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "标题 2"
+        },
+        "en": {
+          "action": "Apply Heading 2 Style",
+          "short": "Heading 2",
+          "note": "Apply the Heading 2 style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "应用「标题 3」样式",
+      "note": "将所选内容设为标题 3 样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "标题 3"
+        },
+        "en": {
+          "action": "Apply Heading 3 Style",
+          "short": "Heading 3",
+          "note": "Apply the Heading 3 style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "显示「应用样式」任务窗格",
+      "note": "打开应用样式窗格以按名称套用样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "应用样式"
+        },
+        "en": {
+          "action": "Apply Styles Pane",
+          "short": "Apply Styles",
+          "note": "Display the Apply Styles task pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "显示「样式」任务窗格",
+      "note": "打开样式库任务窗格以浏览和管理样式",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "样式窗格"
+        },
+        "en": {
+          "action": "Styles Pane",
+          "short": "Styles Pane",
+          "note": "Display the Styles task pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "启用自动套用格式",
+      "note": "自动套用格式设置",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "自动套用"
+        },
+        "en": {
+          "action": "Enable AutoFormat",
+          "short": "AutoFormat",
+          "note": "Enable AutoFormat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "删除段落格式",
+      "note": "清除所选段落的直接格式设置，恢复样式默认",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "清段落格"
+        },
+        "en": {
+          "action": "Clear Paragraph Formatting",
+          "short": "Clear Para",
+          "note": "Remove paragraph formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "删除手动字符格式",
+      "note": "清除手动设置的字符格式，还原为样式默认",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "清字符格"
+        },
+        "en": {
+          "action": "Clear Character Formatting",
+          "short": "Clear Fmt",
+          "note": "Remove manual character formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "显示「展现格式」窗格",
+      "note": "查看所选文字的格式与样式详情",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "展现格式"
+        },
+        "en": {
+          "action": "Reveal Formatting",
+          "short": "Reveal Fmt",
+          "note": "Display the Reveal Formatting task pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "显示所有非打印字符",
+      "note": "切换格式标记（非打印字符）的显示",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "格式标记"
+        },
+        "en": {
+          "action": "Show Formatting Marks",
+          "short": "Marks",
+          "note": "Show all nonprinting characters"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "显示所有「标题 1」",
+      "note": "大纲视图中仅显示具有标题 1 样式的标题",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "显标题 1"
+        },
+        "en": {
+          "action": "Show Heading 1",
+          "short": "Show H1",
+          "note": "Show all headings with the Heading 1 style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "展开或折叠全部标题",
+      "note": "大纲视图中扩展或折叠所有文本或标题",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "全部展开"
+        },
+        "en": {
+          "action": "Expand or Collapse All",
+          "short": "Expand All",
+          "note": "Expand or collapse all text or headings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "切换正文文本显示",
+      "note": "大纲视图中切换显示正文首行与全部正文",
+      "category": "样式",
+      "i18n": {
+        "zh": {
+          "short": "正文显示"
+        },
+        "en": {
+          "action": "Show Body Text",
+          "short": "Body Text",
+          "note": "Toggle between first line and all body text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "段落居中",
+      "note": "将当前段落设为居中对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "居中对齐"
+        },
+        "en": {
+          "action": "Center Paragraph",
+          "short": "Center",
+          "note": "Center the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "段落两端对齐",
+      "note": "将当前段落设为两端对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "两端对齐"
+        },
+        "en": {
+          "action": "Justify Paragraph",
+          "short": "Justify",
+          "note": "Justify the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "段落左对齐",
+      "note": "将当前段落设为左对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align Left",
+          "short": "Align L",
+          "note": "Align the paragraph to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "段落右对齐",
+      "note": "将当前段落设为右对齐",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align Right",
+          "short": "Align R",
+          "note": "Align the paragraph to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "缩进段落",
+      "note": "将段落向右缩进一个制表位",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "增加缩进"
+        },
+        "en": {
+          "action": "Indent Paragraph",
+          "short": "Indent",
+          "note": "Indent the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "删除段落缩进",
+      "note": "取消所选段落的缩进",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "取消缩进"
+        },
+        "en": {
+          "action": "Remove Paragraph Indent",
+          "short": "Unindent",
+          "note": "Remove a paragraph indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "创建悬挂缩进",
+      "note": "为当前段落设置悬挂缩进",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "悬挂缩进"
+        },
+        "en": {
+          "action": "Create Hanging Indent",
+          "short": "Hang Ind",
+          "note": "Create a hanging indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "删除悬挂缩进",
+      "note": "取消当前段落的悬挂缩进",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "去悬挂"
+        },
+        "en": {
+          "action": "Remove Hanging Indent",
+          "short": "No Hang",
+          "note": "Remove a hanging indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "单倍行距",
+      "note": "对段落应用单倍行距",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "单倍行距"
+        },
+        "en": {
+          "action": "Single Line Spacing",
+          "short": "1.0 Line",
+          "note": "Apply single spacing to the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "双倍行距",
+      "note": "对段落应用双倍行距",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "双倍行距"
+        },
+        "en": {
+          "action": "Double Line Spacing",
+          "short": "2.0 Line",
+          "note": "Apply double spacing to the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "1.5 倍行距",
+      "note": "对段落应用 1.5 倍行距",
+      "category": "段落格式",
+      "i18n": {
+        "zh": {
+          "short": "1.5 行距"
+        },
+        "en": {
+          "action": "1.5 Line Spacing",
+          "short": "1.5 Line",
+          "note": "Apply 1.5-line spacing to the paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "应用加粗格式",
+      "note": "切换所选文字的加粗格式",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Apply bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "应用倾斜格式",
+      "note": "切换所选文字的倾斜格式",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "倾斜"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Apply italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "应用下划线格式",
+      "note": "切换所选文字的下划线格式",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Apply underline formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "显示「字体」对话框",
+      "note": "打开字体对话框设置字符格式",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "字体设置"
+        },
+        "en": {
+          "action": "Font Dialog",
+          "short": "Font",
+          "note": "Display the Font dialog box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "增大字号",
+      "note": "增大所选文字的字号",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Font +",
+          "note": "Increase the font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "减小字号",
+      "note": "减小所选文字的字号",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Font -",
+          "note": "Decrease the font size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "字号增大 1 磅",
+      "note": "将所选文字字号精确增大 1 pt",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "字号+1"
+        },
+        "en": {
+          "action": "Increase Font Size 1pt",
+          "short": "Size +1",
+          "note": "Increase font size by 1 point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "字号减小 1 磅",
+      "note": "将所选文字字号精确减小 1 pt",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "字号-1"
+        },
+        "en": {
+          "action": "Decrease Font Size 1pt",
+          "short": "Size -1",
+          "note": "Decrease font size by 1 point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "切换字母大小写",
+      "note": "在大写、小写和标题大小写间切换所选文字",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "大小写"
+        },
+        "en": {
+          "action": "Change Case",
+          "short": "Case",
+          "note": "Cycle through uppercase, lowercase, and title case"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "全部大写",
+      "note": "将所选文字更改为全部大写",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "全大写"
+        },
+        "en": {
+          "action": "All Caps",
+          "short": "All Caps",
+          "note": "Change text to all uppercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "小型大写",
+      "note": "对所选文字应用小型大写格式",
+      "category": "字符格式",
+      "i18n": {
+        "zh": {
+          "short": "小型大写"
+        },
+        "en": {
+          "action": "Small Caps",
+          "short": "Small Caps",
+          "note": "Apply small caps formatting"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存文档",
+      "note": "保存当前 Word 文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +745,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save the document"
         }
       }
     }
@@ -58,16 +775,19 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyS",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyU"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Word Styles 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Word Styles docs.",
+    "sourceNote": "核对结论：原「保存工程」为模板措辞，已更正为官方「保存文档」。其余逐条核验自微软官方《Word 中的键盘快捷方式》https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word 的段落/字符格式、管理格式与大纲各节，均为 Word 默认键位（美式键盘）。",
+    "sourceNoteEn": "Verified against Microsoft's official 'Keyboard shortcuts in Word' (https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word). Corrected template wording on Ctrl+S; all bindings are official Word defaults (US ANSI).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

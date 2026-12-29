@@ -17,7 +17,7 @@
       "mods": [],
       "code": "Space",
       "action": "暂停",
-      "note": "切换播放",
+      "note": "切换播放（mpv 默认 cycle pause）",
       "category": "播放",
       "i18n": {
         "zh": {
@@ -27,6 +27,663 @@
           "action": "Pause",
           "short": "Pause",
           "note": "Toggle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "统计信息",
+      "note": "stats/display-stats：显示播放信息与统计",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计"
+        },
+        "en": {
+          "action": "Show Stats",
+          "short": "Stats",
+          "note": "stats/display-stats"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "切换统计",
+      "note": "stats/display-stats-toggle：切换统计信息显示",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "切换统计"
+        },
+        "en": {
+          "action": "Toggle Stats",
+          "short": "Stats",
+          "note": "Toggle stats overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "键位列表",
+      "note": "stats/display-page-4-toggle：显示当前生效键位",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "键位表"
+        },
+        "en": {
+          "action": "Key Bindings",
+          "short": "Keys",
+          "note": "Toggle bindings page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "打开控制台",
+      "note": "commands/open：打开 Lua 命令控制台",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "控制台"
+        },
+        "en": {
+          "action": "Open Console",
+          "short": "Console",
+          "note": "commands/open"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "切换 OSC",
+      "note": "osc/visibility：循环 OSC 控件可见性",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "OSC"
+        },
+        "en": {
+          "action": "OSC Visibility",
+          "short": "OSC",
+          "note": "Cycle OSC visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "选择菜单",
+      "note": "select/menu：打开脚本选择菜单",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "菜单"
+        },
+        "en": {
+          "action": "Select Menu",
+          "short": "Menu",
+          "note": "select/menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ContextMenu",
+      "action": "右键菜单",
+      "note": "select/context-menu：打开脚本上下文菜单",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Menu",
+          "note": "select/context-menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "右键菜单",
+      "note": "select/context-menu：打开脚本上下文菜单（键盘替代）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Menu",
+          "note": "Keyboard context menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "统计页 1",
+      "note": "stats.lua 默认键：默认统计页",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计1"
+        },
+        "en": {
+          "action": "Stats Page 1",
+          "short": "Page 1",
+          "note": "Default stats"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "统计页 2",
+      "note": "stats.lua 默认键：扩展帧耗时",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计2"
+        },
+        "en": {
+          "action": "Stats Page 2",
+          "short": "Page 2",
+          "note": "Frame timings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "统计页 3",
+      "note": "stats.lua 默认键：缓存统计",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计3"
+        },
+        "en": {
+          "action": "Stats Page 3",
+          "short": "Page 3",
+          "note": "Cache stats"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "统计页 4",
+      "note": "stats.lua 默认键：当前键位列表",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计4"
+        },
+        "en": {
+          "action": "Stats Page 4",
+          "short": "Page 4",
+          "note": "Key bindings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "统计页 5",
+      "note": "stats.lua 默认键：轨道信息",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计5"
+        },
+        "en": {
+          "action": "Stats Page 5",
+          "short": "Page 5",
+          "note": "Track info"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "统计页 6",
+      "note": "stats.lua 默认键：同步统计",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计6"
+        },
+        "en": {
+          "action": "Stats Page 6",
+          "short": "Page 6",
+          "note": "Sync stats"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "统计页 0",
+      "note": "stats.lua 默认键：内部性能信息",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "统计0"
+        },
+        "en": {
+          "action": "Stats Page 0",
+          "short": "Page 0",
+          "note": "Perf info"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上滚或上条",
+      "note": "stats.lua 上滚；console.lua 上一条历史",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上滚"
+        },
+        "en": {
+          "action": "Scroll Up / Prev",
+          "short": "Scroll Up",
+          "note": "Stats scroll; console history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下滚或下条",
+      "note": "stats.lua 下滚；console.lua 下一条历史",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下滚"
+        },
+        "en": {
+          "action": "Scroll Down / Next",
+          "short": "Scroll Dn",
+          "note": "Stats scroll; console history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "筛选键位",
+      "note": "stats.lua 默认键 key_search：过滤键位列表",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "筛选"
+        },
+        "en": {
+          "action": "Filter Bindings",
+          "short": "Filter",
+          "note": "Search stats bindings"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出脚本界面",
+      "note": "stats.lua key_exit 与 console.lua esc：关闭统计或控制台",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Script UI",
+          "short": "Exit",
+          "note": "Close stats or console"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "执行命令",
+      "note": "console.lua enter：提交当前命令",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "执行"
+        },
+        "en": {
+          "action": "Submit",
+          "short": "Submit",
+          "note": "Run console command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入换行",
+      "note": "console.lua shift+enter：输入换行",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Newline",
+          "short": "Newline",
+          "note": "Insert line break"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除前字符",
+      "note": "console.lua bs：删除光标前字符",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退格"
+        },
+        "en": {
+          "action": "Backspace",
+          "short": "Backspace",
+          "note": "Delete previous char"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除前词",
+      "note": "console.lua ctrl+bs：删除光标至词首",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "删前词"
+        },
+        "en": {
+          "action": "Delete Word",
+          "short": "Del Word",
+          "note": "Delete previous word"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "删除后词",
+      "note": "console.lua ctrl+del：删除光标至词尾",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "删后词"
+        },
+        "en": {
+          "action": "Delete Next Word",
+          "short": "Del Word",
+          "note": "Delete next word"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "插入模式",
+      "note": "console.lua ins：切换插入/改写模式",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "插入"
+        },
+        "en": {
+          "action": "Insert Mode",
+          "short": "Insert",
+          "note": "Toggle insert mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "光标左移",
+      "note": "console.lua left：光标左移一字符",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Cursor Left",
+          "short": "Cursor L",
+          "note": "Move cursor left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "光标右移",
+      "note": "console.lua right：光标右移一字符",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Cursor Right",
+          "short": "Cursor R",
+          "note": "Move cursor right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "自动补全",
+      "note": "console.lua tab：循环命令补全项",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Complete",
+          "short": "Complete",
+          "note": "Cycle completions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "反向补全",
+      "note": "console.lua shift+tab：反向循环补全项",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "反向补全"
+        },
+        "en": {
+          "action": "Complete Back",
+          "short": "Complete",
+          "note": "Reverse completions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "行首",
+      "note": "console.lua home：光标移至行首",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Home",
+          "note": "Go to line start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "行尾",
+      "note": "console.lua end：光标移至行尾",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "End",
+          "note": "Go to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "清空输入",
+      "note": "console.lua ctrl+c：清空当前输入行",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "清空行"
+        },
+        "en": {
+          "action": "Clear Line",
+          "short": "Clear",
+          "note": "Clear input line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清空日志",
+      "note": "console.lua ctrl+l：清空控制台日志缓冲",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "清日志"
+        },
+        "en": {
+          "action": "Clear Log",
+          "short": "Log",
+          "note": "Empty log buffer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "删至行首",
+      "note": "console.lua ctrl+u：删除光标至行首",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "删至行首"
+        },
+        "en": {
+          "action": "Delete To Start",
+          "short": "Del Start",
+          "note": "Delete to line start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "删至行尾",
+      "note": "console.lua ctrl+k：删除光标至行尾",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "删至行尾"
+        },
+        "en": {
+          "action": "Delete To End",
+          "short": "Del End",
+          "note": "Delete to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "console.lua ctrl+v：粘贴剪贴板文本",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "关闭控制台",
+      "note": "console.lua ctrl+[：关闭控制台",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "关控制台"
+        },
+        "en": {
+          "action": "Close Console",
+          "short": "Close",
+          "note": "Close console"
         }
       }
     }
@@ -59,11 +716,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 mpv Scripts 官方文档整理。",
-    "sourceNoteEn": "Compiled from official mpv Scripts docs.",
+    "sourceNote": "核验 mpv 官方源码 etc/input.conf 与 player/lua/{stats,console}.lua 默认键位：https://raw.githubusercontent.com/mpv-player/mpv/master/etc/input.conf；保留真实默认 Space，未发现模板项，补入 stats/osc/select/console 脚本默认键位。",
+    "sourceNoteEn": "Verified against official mpv etc/input.conf and player/lua/{stats,console}.lua default bindings; kept genuine Space and added stats/osc/select/console script defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

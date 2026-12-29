@@ -15,20 +15,605 @@
   "bindings": [
     {
       "mods": [
-        "Meta"
+        "Meta",
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "布局",
-      "note": "切换分区",
+      "code": "Backquote",
+      "action": "打开布局编辑器",
+      "note": "官方文档默认 Win+Shift+`（反引号）打开 FancyZones 布局编辑器，可在设置中更改",
       "category": "窗口",
       "i18n": {
         "zh": {
-          "short": "布局"
+          "short": "分区编辑"
         },
         "en": {
-          "action": "Snap Layout",
-          "short": "Snap",
-          "note": "Snap"
+          "action": "Open Layout Editor",
+          "short": "Editor",
+          "note": "Default Win+Shift+` to open the FancyZones layout editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "移动到上一个分区",
+      "note": "开启替代 Windows 贴靠热键且按区域索引移动时，Win+左移将焦点窗口移至上一分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上一分区"
+        },
+        "en": {
+          "action": "Move to Previous Zone",
+          "short": "Prev Zone",
+          "note": "Win+Left moves the focused window to the previous zone (Override Windows Snap, Zone index)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "移动到下一个分区",
+      "note": "开启替代 Windows 贴靠热键且按区域索引移动时，Win+右移将焦点窗口移至下一分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下一分区"
+        },
+        "en": {
+          "action": "Move to Next Zone",
+          "short": "Next Zone",
+          "note": "Win+Right moves the focused window to the next zone (Override Windows Snap, Zone index)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "按相对位置向上切换分区",
+      "note": "开启替代 Windows 贴靠热键且按相对位置移动时，Win+上移切换分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上移分区"
+        },
+        "en": {
+          "action": "Move Zone Up",
+          "short": "Zone Up",
+          "note": "Win+Up moves between zones (Override Windows Snap, Relative position)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "按相对位置向下切换分区",
+      "note": "开启替代 Windows 贴靠热键且按相对位置移动时，Win+下移切换分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下移分区"
+        },
+        "en": {
+          "action": "Move Zone Down",
+          "short": "Zone Down",
+          "note": "Win+Down moves between zones (Override Windows Snap, Relative position)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "PageUp",
+      "action": "同分区上一个窗口",
+      "note": "官方文档 Win+PgUp，在贴靠到同一分区的窗口间向上循环",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "分区上窗"
+        },
+        "en": {
+          "action": "Previous Window in Zone",
+          "short": "Prev Win",
+          "note": "Win+PgUp cycles between windows snapped to the same zone"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "PageDown",
+      "action": "同分区下一个窗口",
+      "note": "官方文档 Win+PgDn，在贴靠到同一分区的窗口间向下循环",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "分区下窗"
+        },
+        "en": {
+          "action": "Next Window in Zone",
+          "short": "Next Win",
+          "note": "Win+PgDn cycles between windows snapped to the same zone"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左扩展至多个分区",
+      "note": "开启替代 Windows 贴靠并选择相对位置时，Win+Ctrl+Alt+左方向键将窗口展开到多个分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "左扩展"
+        },
+        "en": {
+          "action": "Expand Zones Left",
+          "short": "Span Left",
+          "note": "Win+Ctrl+Alt+Left expands the window to multiple zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "向右扩展至多个分区",
+      "note": "开启替代 Windows 贴靠并选择相对位置时，Win+Ctrl+Alt+右方向键将窗口展开到多个分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "右扩展"
+        },
+        "en": {
+          "action": "Expand Zones Right",
+          "short": "Span Right",
+          "note": "Win+Ctrl+Alt+Right expands the window to multiple zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "向上扩展至多个分区",
+      "note": "开启替代 Windows 贴靠并选择相对位置时，Win+Ctrl+Alt+上方向键将窗口展开到多个分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上扩展"
+        },
+        "en": {
+          "action": "Expand Zones Up",
+          "short": "Span Up",
+          "note": "Win+Ctrl+Alt+Up expands the window to multiple zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下扩展至多个分区",
+      "note": "开启替代 Windows 贴靠并选择相对位置时，Win+Ctrl+Alt+下方向键将窗口展开到多个分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下扩展"
+        },
+        "en": {
+          "action": "Expand Zones Down",
+          "short": "Span Down",
+          "note": "Win+Ctrl+Alt+Down expands the window to multiple zones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "跨显示器旋转模式",
+      "note": "官方默认旋转模式快捷键 Alt+X，按住后再按左/右方向键将窗口轮换到相邻显示器",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "跨屏旋转"
+        },
+        "en": {
+          "action": "Rotation Mode",
+          "short": "Rotate",
+          "note": "Default Alt+X rotation mode modifier: hold then press Left/Right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "快速应用自定义布局 0",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 0",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 0"
+        },
+        "en": {
+          "action": "Apply Custom Layout 0",
+          "short": "Layout 0",
+          "note": "Quickly apply custom layout assigned to hotkey 0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "快速应用自定义布局 1",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 1",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 1"
+        },
+        "en": {
+          "action": "Apply Custom Layout 1",
+          "short": "Layout 1",
+          "note": "Quickly apply custom layout assigned to hotkey 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "快速应用自定义布局 2",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 2",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 2"
+        },
+        "en": {
+          "action": "Apply Custom Layout 2",
+          "short": "Layout 2",
+          "note": "Quickly apply custom layout assigned to hotkey 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "快速应用自定义布局 3",
+      "note": "官方 CLI 示例即分配 Win+Ctrl+Alt+3 给自定义布局；需开启快速布局切换",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 3"
+        },
+        "en": {
+          "action": "Apply Custom Layout 3",
+          "short": "Layout 3",
+          "note": "Quickly apply custom layout assigned to hotkey 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "快速应用自定义布局 4",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 4",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 4"
+        },
+        "en": {
+          "action": "Apply Custom Layout 4",
+          "short": "Layout 4",
+          "note": "Quickly apply custom layout assigned to hotkey 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "快速应用自定义布局 5",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 5",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 5"
+        },
+        "en": {
+          "action": "Apply Custom Layout 5",
+          "short": "Layout 5",
+          "note": "Quickly apply custom layout assigned to hotkey 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "快速应用自定义布局 6",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 6",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 6"
+        },
+        "en": {
+          "action": "Apply Custom Layout 6",
+          "short": "Layout 6",
+          "note": "Quickly apply custom layout assigned to hotkey 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "快速应用自定义布局 7",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 7",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 7"
+        },
+        "en": {
+          "action": "Apply Custom Layout 7",
+          "short": "Layout 7",
+          "note": "Quickly apply custom layout assigned to hotkey 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "快速应用自定义布局 8",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 8",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 8"
+        },
+        "en": {
+          "action": "Apply Custom Layout 8",
+          "short": "Layout 8",
+          "note": "Quickly apply custom layout assigned to hotkey 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "快速应用自定义布局 9",
+      "note": "需开启快速布局切换并在编辑器/CLI 中为该自定义布局分配编号 9",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "布局 9"
+        },
+        "en": {
+          "action": "Apply Custom Layout 9",
+          "short": "Layout 9",
+          "note": "Quickly apply custom layout assigned to hotkey 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "聚焦布局编辑器",
+      "note": "网格布局中按 Ctrl+Tab 聚焦布局；画布布局中在编辑器与对话框间切换",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "聚焦布局"
+        },
+        "en": {
+          "action": "Focus Layout",
+          "short": "Focus",
+          "note": "Focus the layout (Grid) or switch editor/dialog (Canvas)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换分区与分隔线焦点",
+      "note": "网格布局编辑器中按 Tab 遍历所有分区和分隔线",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "切换焦点"
+        },
+        "en": {
+          "action": "Focus Next Zone/Divider",
+          "short": "Zones",
+          "note": "Focus all zones and dividers in the Grid layout editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "分割选中分区",
+      "note": "网格布局编辑器中聚焦分区后按 S 分割该分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "分割分区"
+        },
+        "en": {
+          "action": "Split Zone",
+          "short": "Split",
+          "note": "Divide the focused zone in the Grid layout editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "分割选中分区",
+      "note": "网格布局编辑器中聚焦分区后按 Shift+S 分割该分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "分割分区"
+        },
+        "en": {
+          "action": "Split Zone Alt",
+          "short": "Split Alt",
+          "note": "Divide the focused zone with Shift+S in the Grid layout editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除分隔线并合并分区",
+      "note": "网格布局编辑器中聚焦分隔线后按 Delete 删除并合并相邻分区",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "合并分区"
+        },
+        "en": {
+          "action": "Delete Divider",
+          "short": "Merge",
+          "note": "Delete the focused divider and merge adjacent zones"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左移动分隔线或分区",
+      "note": "网格布局中移动分隔线；画布布局中左方向键将分区左移 10 像素",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move L",
+          "note": "Move divider (Grid) or move zone left 10px (Canvas)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右移动分隔线或分区",
+      "note": "网格布局中移动分隔线；画布布局中右方向键将分区右移 10 像素",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move R",
+          "note": "Move divider (Grid) or move zone right 10px (Canvas)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上移动分隔线或分区",
+      "note": "网格布局中移动分隔线；画布布局中上方向键将分区上移 10 像素",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move U",
+          "note": "Move divider (Grid) or move zone up 10px (Canvas)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下移动分隔线或分区",
+      "note": "网格布局中移动分隔线；画布布局中下方向键将分区下移 10 像素",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move D",
+          "note": "Move divider (Grid) or move zone down 10px (Canvas)"
         }
       }
     }
@@ -59,11 +644,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 FancyZones 官方文档整理。",
-    "sourceNoteEn": "Compiled from official FancyZones docs.",
+    "sourceNote": "逐条核对：原 Meta+KeyZ「切换分区」非官方默认，已剔除。现依据官方文档 https://learn.microsoft.com/en-us/windows/powertoys/fancyzones 快捷键表、编辑器键盘说明及 CLI 布局热键(0-9)补齐，并经本机 PowerToys FancyZones 默认配置印证 Win+Shift+` 激活键。",
+    "sourceNoteEn": "Verified entry-by-entry: the original Meta+KeyZ was not an official default and was removed. Rebuilt from official Microsoft Learn FancyZones docs (shortcut table, editor keyboard controls, CLI hotkeys 0-9) and confirmed Win+Shift+` against installed PowerToys defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

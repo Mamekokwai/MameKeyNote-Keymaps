@@ -4,9 +4,34 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
+    "字幕": "#7c3aed",
+    "工作区": "#0d9488",
+    "播放": "#059669",
+    "编辑": "#dc2626",
+    "视图": "#d97706",
     "文件": "#2563eb"
   },
   "categoryLabels": {
+    "字幕": {
+      "zh": "字幕",
+      "en": "字幕"
+    },
+    "工作区": {
+      "zh": "工作区",
+      "en": "工作区"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "播放"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "编辑"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "视图"
+    },
     "文件": {
       "zh": "文件",
       "en": "文件"
@@ -15,11 +40,437 @@
   "bindings": [
     {
       "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "添加新字幕轨道",
+      "note": "序列菜单：添加新字幕轨道（官方默认）",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕轨道"
+        },
+        "en": {
+          "action": "Add Caption Track",
+          "short": "Caption Track",
+          "note": "Add new caption track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "在播放指示器处添加字幕",
+      "note": "序列菜单：在播放指示器处添加字幕（官方默认）",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "添加字幕"
+        },
+        "en": {
+          "action": "Add Caption at Playhead",
+          "short": "Add Caption",
+          "note": "Add caption at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "转到下一个字幕段",
+      "note": "序列菜单：转到下一个字幕段（官方默认）",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "下一段"
+        },
+        "en": {
+          "action": "Next Caption Segment",
+          "short": "Next Caption",
+          "note": "Go to the next caption segment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "转到上一个字幕段",
+      "note": "序列菜单：转到上一个字幕段（官方默认）",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "上一段"
+        },
+        "en": {
+          "action": "Previous Caption Segment",
+          "short": "Prev Caption",
+          "note": "Go to the previous caption segment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "字幕和图形工作区",
+      "note": "窗口菜单工作区：字幕和图形（官方默认）",
+      "category": "工作区",
+      "i18n": {
+        "zh": {
+          "short": "字幕工作区"
+        },
+        "en": {
+          "action": "Captions and Graphics Workspace",
+          "short": "Workspace",
+          "note": "Switch to Captions and Graphics workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "时间轴面板",
+      "note": "窗口菜单：显示时间轴面板（官方默认）",
+      "category": "工作区",
+      "i18n": {
+        "zh": {
+          "short": "时间轴"
+        },
+        "en": {
+          "action": "Timeline Panel",
+          "short": "Timeline",
+          "note": "Show Timeline panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "节目监视器",
+      "note": "窗口菜单：显示节目监视器面板（官方默认）",
+      "category": "工作区",
+      "i18n": {
+        "zh": {
+          "short": "节目监视器"
+        },
+        "en": {
+          "action": "Program Monitor",
+          "short": "Program",
+          "note": "Show Program Monitor panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "播放与停止切换（官方默认）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play-Stop Toggle",
+          "short": "Play",
+          "note": "Play or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记入点",
+      "note": "标记菜单：标记入点（官方默认）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "标记入点"
+        },
+        "en": {
+          "action": "Mark In",
+          "short": "Mark In",
+          "note": "Mark In point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标记出点",
+      "note": "标记菜单：标记出点（官方默认）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "标记出点"
+        },
+        "en": {
+          "action": "Mark Out",
+          "short": "Mark Out",
+          "note": "Mark Out point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "转到入点",
+      "note": "标记菜单：转到入点（官方默认）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "转到入点"
+        },
+        "en": {
+          "action": "Go to In",
+          "short": "Go In",
+          "note": "Go to In point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "转到出点",
+      "note": "标记菜单：转到出点（官方默认）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "转到出点"
+        },
+        "en": {
+          "action": "Go to Out",
+          "short": "Go Out",
+          "note": "Go to Out point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "编辑菜单：撤销（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "编辑菜单：重做（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "添加编辑",
+      "note": "序列菜单：在播放指示器处添加编辑点（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加编辑"
+        },
+        "en": {
+          "action": "Add Edit",
+          "short": "Add Edit",
+          "note": "Add edit at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "添加编辑到所有轨道",
+      "note": "序列菜单：添加编辑到所有轨道（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全轨编辑"
+        },
+        "en": {
+          "action": "Add Edit to All Tracks",
+          "short": "All Tracks",
+          "note": "Add edit to all tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "提升",
+      "note": "序列菜单：提升（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提升"
+        },
+        "en": {
+          "action": "Lift",
+          "short": "Lift",
+          "note": "Lift selected range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Quote",
+      "action": "提取",
+      "note": "序列菜单：提取（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提取"
+        },
+        "en": {
+          "action": "Extract",
+          "short": "Extract",
+          "note": "Extract selected range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "清除",
+      "note": "编辑菜单：清除所选内容（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除"
+        },
+        "en": {
+          "action": "Clear",
+          "short": "Clear",
+          "note": "Clear selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "波纹删除",
+      "note": "编辑菜单：波纹删除（官方默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "波纹删除"
+        },
+        "en": {
+          "action": "Ripple Delete",
+          "short": "Ripple Del",
+          "note": "Ripple delete selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "序列菜单：放大时间轴（官方默认）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "序列菜单：缩小时间轴（官方默认）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "吸附",
+      "note": "序列菜单：在时间轴中吸附（官方默认）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Snap in Timeline",
+          "short": "Snap",
+          "note": "Toggle timeline snapping"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "文件菜单：保存工程（官方默认，原有条目核对保留）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -58,16 +509,20 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyS",
+      "Ctrl+Alt::KeyA",
+      "Ctrl+Alt::KeyC",
+      "Ctrl+Alt::ArrowDown",
+      "Ctrl+Alt::ArrowUp"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Premiere Captions 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Premiere Captions docs.",
+    "sourceNote": "核验 Adobe 官方默认快捷键页（helpx.adobe.com）：Premiere 无独立 Captions 应用，保留真实默认 Ctrl+S，按官方补齐字幕轨道、字幕段与工作区核心默认共 24 条。",
+    "sourceNoteEn": "Verified against Adobe official default keyboard shortcuts docs (helpx.adobe.com). No standalone Captions app; kept genuine Ctrl+S and completed 24 official Premiere Pro defaults for caption tracks, segments and workspace.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

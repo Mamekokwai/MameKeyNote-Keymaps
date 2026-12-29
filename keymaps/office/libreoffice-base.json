@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "导航与视图": "#0284c7",
+    "查询与设计": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Editing"
+    },
+    "导航与视图": {
+      "zh": "导航与视图",
+      "en": "Navigation & View"
+    },
+    "查询与设计": {
+      "zh": "查询与设计",
+      "en": "Query & Design"
     }
   },
   "bindings": [
@@ -17,9 +32,47 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建数据库",
+      "note": "创建新的 Base 数据库文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建库"
+        },
+        "en": {
+          "action": "New Database",
+          "short": "New DB",
+          "note": "Create a new database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开数据库",
+      "note": "打开已有数据库文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开库"
+        },
+        "en": {
+          "action": "Open Database",
+          "short": "Open",
+          "note": "Open an existing database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存当前数据库",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +81,583 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将当前数据库另存为新文件或格式",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save database with a new name or format"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前报表或文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print current report or document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "关闭数据库",
+      "note": "关闭当前数据库文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭库"
+        },
+        "en": {
+          "action": "Close Database",
+          "short": "Close DB",
+          "note": "Close current database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 LibreOffice",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit LibreOffice",
+          "short": "Exit",
+          "note": "Quit LibreOffice"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "选择性粘贴",
+      "note": "打开选择性粘贴对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择粘贴"
+        },
+        "en": {
+          "action": "Paste Special",
+          "short": "Paste Spec",
+          "note": "Open Paste Special dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "激活底部查找工具栏",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Activate Find toolbar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找和替换",
+      "note": "打开查找与替换对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找替换"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Replace",
+          "note": "Open Find and Replace dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中内容；查询设计中删除表",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection or table in query design"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开 LibreOffice 帮助",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Open LibreOffice Help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F1",
+      "action": "上下文帮助",
+      "note": "显示当前项目的上下文帮助",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "上下文帮助"
+        },
+        "en": {
+          "action": "Context Help",
+          "short": "Ctx Help",
+          "note": "Show context help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F2",
+      "action": "扩展提示",
+      "note": "显示选中命令或控件的扩展提示",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "扩展提示"
+        },
+        "en": {
+          "action": "Extended Tips",
+          "short": "Ext Tips",
+          "note": "Show extended tips for selected control"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "数据源浏览器",
+      "note": "打开数据源浏览器与数据表视图",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "数据源"
+        },
+        "en": {
+          "action": "Data Source Browser",
+          "short": "Data Sources",
+          "note": "Open Data Source Browser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "下一窗格",
+      "note": "焦点移至下一子窗口或查询设计区域",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "下一窗格"
+        },
+        "en": {
+          "action": "Next Subwindow",
+          "short": "Next Pane",
+          "note": "Focus next subwindow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F6",
+      "action": "上一窗格",
+      "note": "焦点移至上一可见子窗口",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "上一窗格"
+        },
+        "en": {
+          "action": "Previous Subwindow",
+          "short": "Prev Pane",
+          "note": "Focus previous subwindow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F10",
+      "action": "上下文菜单",
+      "note": "打开上下文菜单",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Menu",
+          "note": "Open context menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消",
+      "note": "取消当前操作或退出选择",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel action or leave selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "预览查询",
+      "note": "在查询设计中显示查询结果预览",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "预览查询"
+        },
+        "en": {
+          "action": "Preview Query",
+          "short": "Preview",
+          "note": "Show query preview in query design"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "运行查询",
+      "note": "在查询设计中执行查询",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "运行查询"
+        },
+        "en": {
+          "action": "Run Query",
+          "short": "Run Query",
+          "note": "Execute the query"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "添加表或查询",
+      "note": "在查询设计中向视图添加表或查询",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "添加表"
+        },
+        "en": {
+          "action": "Add Table or Query",
+          "short": "Add Table",
+          "note": "Add table or query to design"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "选择连接线",
+      "note": "在查询设计中选中表之间的连接线",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "选连接线"
+        },
+        "en": {
+          "action": "Select Connection Line",
+          "short": "Select Link",
+          "note": "Select connection line in query design"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "跳至首行",
+      "note": "数据表视图中将指针移到第一行",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "首行"
+        },
+        "en": {
+          "action": "Go to First Row",
+          "short": "First Row",
+          "note": "Move pointer to first row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "跳至末行",
+      "note": "数据表视图中将指针移到最后一行",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "末行"
+        },
+        "en": {
+          "action": "Go to Last Row",
+          "short": "Last Row",
+          "note": "Move pointer to last row"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "选中整列",
+      "note": "数据表视图中选中当前列",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "选整列"
+        },
+        "en": {
+          "action": "Select Column",
+          "short": "Sel Column",
+          "note": "Select current column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "打开组合框",
+      "note": "控件属性窗口中展开组合框列表",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "展开列表"
+        },
+        "en": {
+          "action": "Open Combo Box",
+          "short": "Open Combo",
+          "note": "Open combo box in Control Properties"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "插入新行",
+      "note": "控件属性窗口中插入新行",
+      "category": "查询与设计",
+      "i18n": {
+        "zh": {
+          "short": "插入新行"
+        },
+        "en": {
+          "action": "Insert New Line",
+          "short": "New Line",
+          "note": "Insert a new line"
         }
       }
     }
@@ -64,11 +693,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Base 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Base docs.",
+    "sourceNote": "原 Ctrl+S 属实保留。核验来源：help.libreoffice.org/latest/en-US/text/shared/04/01020000.html（数据库快捷键）、.../01010000.html（通用快捷键）、wiki.documentfoundation.org/images/8/8c/LO4.x_Reference_Writer_Base_Math.pdf 及官方源码 Accelerators.xcu；共 34 条默认键位。",
+    "sourceNoteEn": "Verified against LibreOffice official Database and General Shortcut Keys help, TDF Base reference card and Accelerators.xcu source; Ctrl+S confirmed, expanded to 34 default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

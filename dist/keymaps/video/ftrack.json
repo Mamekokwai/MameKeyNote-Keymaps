@@ -4,31 +4,371 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "全局": "#7c3aed",
+    "任务表格": "#059669",
+    "审阅回放": "#0d9488"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "全局": {
+      "zh": "全局",
+      "en": "System"
+    },
+    "任务表格": {
+      "zh": "任务表格",
+      "en": "Spreadsheet"
+    },
+    "审阅回放": {
+      "zh": "审阅回放",
+      "en": "Review"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "打开搜索对话框",
+      "note": "系统范围内打开全局搜索对话框",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Open Search",
+          "short": "Search",
+          "note": "Open the search dialogue"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存表格更改",
+      "note": "保存任务电子表格或版本页中做出的更改",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Changes",
           "short": "Save",
-          "note": "Save"
+          "note": "Save changes made to the spreadsheet / versions page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "聚焦项目搜索框",
+      "note": "在新导航中打开或聚焦项目搜索字段",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "项目搜索"
+        },
+        "en": {
+          "action": "Focus Project Search",
+          "short": "Project Search",
+          "note": "Open/focus the project search field in new navigation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "聚焦书签搜索框",
+      "note": "在新导航中打开或聚焦书签搜索字段",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "书签搜索"
+        },
+        "en": {
+          "action": "Focus Bookmark Search",
+          "short": "Bookmark Search",
+          "note": "Open/focus the bookmark search field in new navigation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销表格更改",
+      "note": "撤销任务电子表格或版本页中上一步更改",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last change made to the spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做表格更改",
+      "note": "重做任务电子表格或版本页中已撤销的更改",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the last undone change in the spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "添加任务",
+      "note": "在所选层级下向项目添加任务",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "添加任务"
+        },
+        "en": {
+          "action": "Add Task",
+          "short": "Add Task",
+          "note": "Add a task to a selected level in the project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制所选对象",
+      "note": "复制电子表格中选定的对象",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy the selected object/s into the spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴对象",
+      "note": "将已复制的对象粘贴到电子表格中",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste the copied object/s into the spreadsheet"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "移动所选对象",
+      "note": "在项目中移动选定的对象",
+      "category": "任务表格",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move the selected object/s within the project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "审阅会话中逐帧后退",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step back one frame in a review session"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "审阅会话中逐帧前进",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step forward one frame in a review session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "时间线上一项",
+      "note": "审阅时间线中跳至上一项",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Previous Timeline Item",
+          "short": "Prev Item",
+          "note": "Step to previous item in the review timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "时间线下一项",
+      "note": "审阅时间线中跳至下一项",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Next Timeline Item",
+          "short": "Next Item",
+          "note": "Step to next item in the review timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放或暂停",
+      "note": "播放或暂停审阅视频片段",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Play or pause a video clip"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "圆形批注工具",
+      "note": "激活审阅圆形批注工具",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "圆形批注"
+        },
+        "en": {
+          "action": "Circle Tool",
+          "short": "Circle",
+          "note": "Activate circle annotation tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "箭头批注工具",
+      "note": "激活审阅箭头批注工具",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "箭头批注"
+        },
+        "en": {
+          "action": "Arrow Tool",
+          "short": "Arrow",
+          "note": "Activate arrow annotation tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "激活审阅缩放工具，按 Alt 切换放大或缩小",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Zoom Tool",
+          "short": "Zoom",
+          "note": "Activate zoom in/out tool (Alt toggles direction)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "平移工具",
+      "note": "激活审阅平移工具",
+      "category": "审阅回放",
+      "i18n": {
+        "zh": {
+          "short": "平移"
+        },
+        "en": {
+          "action": "Pan Tool",
+          "short": "Pan",
+          "note": "Activate pan tool"
         }
       }
     }
@@ -59,16 +399,21 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyM"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 ftrack Studio 官方文档整理。",
-    "sourceNoteEn": "Compiled from official ftrack Studio docs.",
+    "sourceNote": "来源：https://help.ftrack-studio.backlight.co/hc/en-us/articles/13129938258327-Using-Keyboard-Shortcuts 与 http://ftrack.rtd.ftrack.com/en/3.5.20/using/reviewing/client_reviews/using_review_sessions.html 。核对结论：原Ctrl+S确为默认（保存表格更改，非「保存工程」，已修正），补齐系统/表格/审阅键位至19条。",
+    "sourceNoteEn": "Verified against official ftrack Studio docs Using Keyboard Shortcuts (help.ftrack-studio.backlight.co) and review sessions docs: original Ctrl+S is a genuine default (save spreadsheet changes); corrected and completed to 19 core bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

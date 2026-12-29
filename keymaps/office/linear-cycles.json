@@ -14,22 +14,388 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyK",
       "action": "命令",
       "note": "命令面板",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "命令"
-        },
-        "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
-        }
+        "zh": { "short": "命令" },
+        "en": { "action": "Command", "short": "Cmd", "note": "Cmd" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "切换看板布局",
+      "note": "官方文档 display-options/board-layout：Cmd/Ctrl+B 切换列表与看板布局",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "看板" },
+        "en": { "action": "Toggle Board", "short": "Board", "note": "Toggle list/board layout" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "官方文档 editor：Cmd/Ctrl+I Italic",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "斜体" },
+        "en": { "action": "Italic", "short": "Italic", "note": "Italic text" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "官方文档 editor：Cmd/Ctrl+U Underline",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下划线" },
+        "en": { "action": "Underline", "short": "Underline", "note": "Underline text" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "行内代码",
+      "note": "官方文档 editor：Cmd/Ctrl+E Inline code",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "代码" },
+        "en": { "action": "Inline Code", "short": "Inline Code", "note": "Format as inline code" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyX",
+      "action": "删除线",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+X Strikethrough",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "删除线" },
+        "en": { "action": "Strikethrough", "short": "Strike", "note": "Strikethrough text" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Digit8",
+      "action": "无序列表",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+8 Bulleted list",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "项目符号" },
+        "en": { "action": "Bulleted List", "short": "Bullets", "note": "Insert bulleted list" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Digit9",
+      "action": "有序列表",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+9 Numbered list",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "编号列表" },
+        "en": { "action": "Numbered List", "short": "Numbers", "note": "Insert numbered list" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Digit7",
+      "action": "待办清单",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+7 Checklist",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "待办清单" },
+        "en": { "action": "Checklist", "short": "Checklist", "note": "Insert checklist" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Enter",
+      "action": "勾选待办项",
+      "note": "官方文档 editor：Cmd/Ctrl+Enter 勾选或取消清单项",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "勾选" },
+        "en": { "action": "Check Item", "short": "Check Item", "note": "Toggle checklist item" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyU",
+      "action": "添加附件",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+U Attach files",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "附件" },
+        "en": { "action": "Attach Files", "short": "Attach", "note": "Attach files" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "官方文档 creating-issues/editor：Cmd/Ctrl+A 全选议题或编辑器内容",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all issues or editor content" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "官方文档 editor/creating-issues：Cmd/Ctrl+Z Undo",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "官方文档 editor：Cmd/Ctrl+Shift+Z Redo",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyM",
+      "action": "移动到其他团队",
+      "note": "官方文档 creating-issues：Cmd/Ctrl+Shift+M 移动议题到其他团队",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移动团队" },
+        "en": { "action": "Move to Team", "short": "Move Team", "note": "Move issue to another team" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyV",
+      "action": "显示选项",
+      "note": "官方文档 display-options：Shift+V 打开显示选项",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "显示选项" },
+        "en": { "action": "Display Options", "short": "Display Opts", "note": "Open display options" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "新建议题",
+      "note": "官方文档 creating-issues：C 打开新建议题窗口",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "新建" },
+        "en": { "action": "Create Issue", "short": "Create", "note": "Create new issue" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyC",
+      "action": "按模板新建议题",
+      "note": "官方文档 creating-issues：Option/Alt+C 使用模板新建议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "模板新建" },
+        "en": { "action": "Create From Template", "short": "Template", "note": "Create issue from template" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一议题",
+      "note": "官方文档 creating-issues：J/↓ 向下浏览议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下一项" },
+        "en": { "action": "Next Issue", "short": "Next", "note": "Highlight next issue" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一议题",
+      "note": "官方文档 creating-issues：J/K 向上浏览议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": { "action": "Previous Issue", "short": "Prev", "note": "Highlight previous issue" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一议题",
+      "note": "官方文档 creating-issues：↑/↓ 导航议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向下" },
+        "en": { "action": "Down", "short": "Down", "note": "Highlight issue below" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一议题",
+      "note": "官方文档 creating-issues：↑/↓ 导航议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "向上" },
+        "en": { "action": "Up", "short": "Up", "note": "Highlight issue above" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "选中议题",
+      "note": "官方文档 creating-issues/board-layout：X 选中高亮议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "选中" },
+        "en": { "action": "Select Issue", "short": "Select", "note": "Select highlighted issue" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyX",
+      "action": "多选议题",
+      "note": "官方文档 board-layout：Shift+X 选择多个议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "多选" },
+        "en": { "action": "Multi Select", "short": "Multi-Select", "note": "Select multiple issues" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowDown",
+      "action": "向下扩展选择",
+      "note": "官方文档 creating-issues：Shift+↓ 连续多选议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "扩展选择" },
+        "en": { "action": "Extend Selection Down", "short": "Extend Sel", "note": "Extend selection downward" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "ArrowUp",
+      "action": "向上扩展选择",
+      "note": "官方文档 creating-issues：Shift+↑ 连续多选议题",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "扩展选择" },
+        "en": { "action": "Extend Selection Up", "short": "Extend Sel", "note": "Extend selection upward" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "清除选择",
+      "note": "官方文档 creating-issues：Esc 清除列表/看板选择",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Clear Selection", "short": "Escape", "note": "Clear selection or go back" }
+      }
+    },
+    {
+      "mods": ["Alt", "Shift"],
+      "code": "ArrowUp",
+      "action": "移至列顶",
+      "note": "官方文档 creating-issues/board-layout：Option/Alt+Shift+↑ 移至顶部",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至顶" },
+        "en": { "action": "Move to Top", "short": "To Top", "note": "Move issue to top" }
+      }
+    },
+    {
+      "mods": ["Alt", "Shift"],
+      "code": "ArrowDown",
+      "action": "移至列底",
+      "note": "官方文档 creating-issues/board-layout：Option/Alt+Shift+↓ 移至底部",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "移至底" },
+        "en": { "action": "Move to Bottom", "short": "To Bottom", "note": "Move issue to bottom" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowUp",
+      "action": "上移议题",
+      "note": "官方文档 creating-issues：Option/Alt+↑ 增量上移",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上移" },
+        "en": { "action": "Move Up", "short": "Move Up", "note": "Move issue up incrementally" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowDown",
+      "action": "下移议题",
+      "note": "官方文档 creating-issues：Option/Alt+↓ 增量下移",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下移" },
+        "en": { "action": "Move Down", "short": "Move Down", "note": "Move issue down incrementally" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "折叠泳道",
+      "note": "官方文档 board-layout：T 折叠或展开泳道",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "泳道" },
+        "en": { "action": "Toggle Swimlane", "short": "Swimlane", "note": "Collapse or expand swimlane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "速览卡片详情",
+      "note": "官方文档 board-layout：悬停卡片时按 Space 速览",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "速览" },
+        "en": { "action": "Peek", "short": "Peek", "note": "Peek at issue details" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "全局搜索",
+      "note": "官方文档 navigating-linear：/ 搜索议题、项目与文档",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Search", "short": "Search", "note": "Search across workspace" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "官方文档 navigating-linear/joining-your-team：? 查看全部快捷键",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Shortcuts Help", "short": "Help", "note": "View keyboard shortcuts" }
       }
     }
   ],
@@ -64,11 +430,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Linear Cycles 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Linear Cycles docs.",
+    "sourceNote": "核对结论：原 Ctrl+K 命令面板确为 Linear 官方默认，保留；Cycles 为 Linear 内建迭代功能，无独立快捷键表，依官方文档 https://linear.app/docs/creating-issues、https://linear.app/docs/editor、https://linear.app/docs/board-layout、https://linear.app/docs/display-options、https://linear.app/enablement/guide/navigating-linear 补齐核心默认键位。",
+    "sourceNoteEn": "Verified: Ctrl+K command menu is an official Linear default and kept. Cycles is a built-in Linear feature; core defaults compiled from https://linear.app/docs/creating-issues, /docs/editor, /docs/board-layout, /docs/display-options, /enablement/guide/navigating-linear.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

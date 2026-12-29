@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "查找与导航": "#0d9488",
+    "排版与视图": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "查找与导航": {
+      "zh": "查找与导航",
+      "en": "Find & Navigate"
+    },
+    "排版与视图": {
+      "zh": "排版与视图",
+      "en": "Typeset & View"
     }
   },
   "bindings": [
@@ -17,9 +32,67 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建 (New)",
+      "note": "新建空白 TeX 文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Create a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "从模板新建 (New from Template...)",
+      "note": "基于模板创建新文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "模板新建"
+        },
+        "en": {
+          "action": "New from Template",
+          "short": "New Template",
+          "note": "Create a document from a template"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开 (Open...)",
+      "note": "打开已有文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open an existing document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存 (Save)",
+      "note": "保存当前文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -28,7 +101,757 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save the current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为 (Save As...)",
+      "note": "以新文件名保存文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save the document under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "全部保存 (Save All)",
+      "note": "保存所有已打开的文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "全部保存"
+        },
+        "en": {
+          "action": "Save All",
+          "short": "Save All",
+          "note": "Save all open documents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭 (Close)",
+      "note": "关闭当前文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close the current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 TeXworks (Quit TeXworks)",
+      "note": "退出 TeXworks 程序",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit TeXworks",
+          "short": "Quit",
+          "note": "Quit TeXworks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印 PDF (Print PDF...)",
+      "note": "PDF 查看器中打印当前 PDF",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印PDF"
+        },
+        "en": {
+          "action": "Print PDF",
+          "short": "Print PDF",
+          "note": "Print the PDF in the viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销 (Undo)",
+      "note": "撤销上一步编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做 (Redo)",
+      "note": "重做已撤销的编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切 (Cut)",
+      "note": "剪切选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制 (Copy)",
+      "note": "复制选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴 (Paste)",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选 (Select All)",
+      "note": "选中当前文档全部文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减少缩进 (Unindent)",
+      "note": "取消选中行的缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减缩进"
+        },
+        "en": {
+          "action": "Unindent",
+          "short": "Unindent",
+          "note": "Decrease indentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增加缩进 (Indent)",
+      "note": "增加选中行的缩进",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Increase indentation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "取消注释 (Uncomment)",
+      "note": "取消选中行的注释标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消注释"
+        },
+        "en": {
+          "action": "Uncomment",
+          "short": "Uncomment",
+          "note": "Uncomment selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "注释 (Comment)",
+      "note": "为选中行添加注释标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Comment",
+          "short": "Comment",
+          "note": "Comment selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "平衡定界符 (Balance Delimiters)",
+      "note": "选中成对的括号等定界符及其内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "匹配括号"
+        },
+        "en": {
+          "action": "Balance Delimiters",
+          "short": "Balance",
+          "note": "Select balanced delimiters"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "插入引用 (Insert Citations...)",
+      "note": "从文献库插入引用",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入引用"
+        },
+        "en": {
+          "action": "Insert Citations",
+          "short": "Citations",
+          "note": "Insert citations"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "清除 (Clear)",
+      "note": "PDF 查看器中的清除命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除"
+        },
+        "en": {
+          "action": "Clear",
+          "short": "Clear",
+          "note": "Clear in the PDF viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找 (Find...)",
+      "note": "打开查找栏",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open the find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "再次查找 (Find Again)",
+      "note": "查找下一个匹配项",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "继续查找"
+        },
+        "en": {
+          "action": "Find Again",
+          "short": "Find Again",
+          "note": "Find the next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找选区 (Find Selection)",
+      "note": "以当前选中文本进行查找",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "查找选区"
+        },
+        "en": {
+          "action": "Find Selection",
+          "short": "Find Sel",
+          "note": "Find the selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "复制到查找 (Copy to Find)",
+      "note": "将选中文本复制到查找栏",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "复制到查找"
+        },
+        "en": {
+          "action": "Copy to Find",
+          "short": "Copy Find",
+          "note": "Copy selection to the find bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "替换 (Replace...)",
+      "note": "打开替换栏",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Open the replace bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "再次替换 (Replace Again)",
+      "note": "重复上一次替换",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "继续替换"
+        },
+        "en": {
+          "action": "Replace Again",
+          "short": "Replace Again",
+          "note": "Repeat the last replacement"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "复制到替换 (Copy to Replace)",
+      "note": "将选中文本复制到替换栏",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "复制到替换"
+        },
+        "en": {
+          "action": "Copy to Replace",
+          "short": "Copy Rep",
+          "note": "Copy selection to the replace bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "跳转到行 (Go to Line...)",
+      "note": "跳转到指定行号",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Goto Line",
+          "note": "Go to a specific line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "跳转到页 (Go to Page...)",
+      "note": "PDF 查看器跳转到指定页码",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转页"
+        },
+        "en": {
+          "action": "Go to Page",
+          "short": "Goto Page",
+          "note": "Go to a specific PDF page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Quote",
+      "action": "跳转预览/源码 (Go to Preview / Source)",
+      "note": "编辑器中跳至预览，PDF 查看器中跳回源码",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "预览跳转"
+        },
+        "en": {
+          "action": "Go to Preview / Source",
+          "short": "Preview",
+          "note": "Switch between source and PDF preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "返回上一视图 (Go to previous view)",
+      "note": "PDF 查看器返回上一个视图位置",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "上一视图"
+        },
+        "en": {
+          "action": "Go to previous view",
+          "short": "Prev View",
+          "note": "Return to previous PDF view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "上一页 (Previous Page)",
+      "note": "PDF 查看器翻至上一页",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Page",
+          "short": "Prev Page",
+          "note": "Go to previous PDF page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "下一页 (Next Page)",
+      "note": "PDF 查看器翻至下一页",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Page",
+          "note": "Go to next PDF page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "排版编译 (Typeset)",
+      "note": "运行默认排版引擎编译文档",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "排版"
+        },
+        "en": {
+          "action": "Typeset",
+          "short": "Typeset",
+          "note": "Run the default typesetting tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "显示选区 (Show Selection)",
+      "note": "在 PDF 预览中定位并显示当前选区",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "显示选区"
+        },
+        "en": {
+          "action": "Show Selection",
+          "short": "Show Selection",
+          "note": "Show the selection in the preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "隐藏控制台输出 (Hide Console Output)",
+      "note": "隐藏排版控制台输出面板",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏输出"
+        },
+        "en": {
+          "action": "Hide Console Output",
+          "short": "Hide Output",
+          "note": "Hide the console output"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "实际大小 (Actual Size)",
+      "note": "PDF 查看器按 100% 实际大小显示",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "实际大小"
+        },
+        "en": {
+          "action": "Actual Size",
+          "short": "Actual Size",
+          "note": "Show PDF at actual size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "适应宽度 (Fit to Width)",
+      "note": "PDF 查看器缩放至适合页面宽度",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "适宽"
+        },
+        "en": {
+          "action": "Fit to Width",
+          "short": "Fit Width",
+          "note": "Fit PDF to width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "适应窗口 (Fit to Window)",
+      "note": "PDF 查看器缩放至适合整个窗口",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "适窗"
+        },
+        "en": {
+          "action": "Fit to Window",
+          "short": "Fit Window",
+          "note": "Fit PDF to window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "适应内容宽度 (Fit to Content Width)",
+      "note": "PDF 查看器缩放至适合内容宽度",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "适内容宽"
+        },
+        "en": {
+          "action": "Fit to Content Width",
+          "short": "Fit Content",
+          "note": "Fit PDF to content width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全屏 (Full Screen)",
+      "note": "PDF 查看器切换全屏显示",
+      "category": "排版与视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen"
         }
       }
     }
@@ -64,11 +887,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 TeXworks 官方文档整理。",
-    "sourceNoteEn": "Compiled from official TeXworks docs.",
+    "sourceNote": "依据 TeXworks 官方手册默认快捷键表核对：https://github.com/TeXworks/manual/blob/main/src/en/shortcutsTeXDocument.tex 与 shortcutsPDFDocument.tex。原 Ctrl+S=保存属实，合并去重补全为 43 条官方默认键位。",
+    "sourceNoteEn": "Verified against official TeXworks manual shortcut tables (TeXworks/manual: shortcutsTeXDocument.tex and shortcutsPDFDocument.tex); original Ctrl+S Save confirmed, expanded to 43 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

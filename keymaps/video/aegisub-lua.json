@@ -4,31 +4,792 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "字幕编辑": "#7c3aed",
+    "音频打轴": "#0d9488",
+    "视频时间": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "字幕编辑": {
+      "zh": "字幕编辑",
+      "en": "Line Editing"
+    },
+    "音频打轴": {
+      "zh": "音频打轴",
+      "en": "Audio Timing"
+    },
+    "视频时间": {
+      "zh": "视频时间",
+      "en": "Video & Time"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存字幕工程",
+      "note": "保存当前字幕文件（官方命令 subtitle/save）",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Subtitle",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current subtitle file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存字幕（subtitle/save/as）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save subtitle with a new name"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建字幕",
+      "note": "创建新的空白字幕文件（subtitle/new）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Subtitle",
+          "short": "New",
+          "note": "Create a new subtitle file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开字幕",
+      "note": "打开已有字幕文件（subtitle/open）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Subtitle",
+          "short": "Open",
+          "note": "Open an existing subtitle file"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出程序",
+      "note": "退出 Aegisub（app/exit）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit",
+          "short": "Exit",
+          "note": "Quit Aegisub"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyO",
+      "action": "选项设置",
+      "note": "打开选项与热键配置（app/options）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "选项"
+        },
+        "en": {
+          "action": "Options",
+          "short": "Options",
+          "note": "Open options and hotkey settings"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "查找文本",
+      "note": "在字幕中查找文本（subtitle/find）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find text in subtitles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "重复上次查找（subtitle/find/next）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next match"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyH",
+      "action": "查找并替换",
+      "note": "打开查找替换对话框（edit/find_replace）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find & Replace",
+          "short": "Replace",
+          "note": "Open find and replace dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助文档",
+      "note": "打开 Aegisub 帮助主题（help/contents）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help Contents",
+          "short": "Help",
+          "note": "Open help contents"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑（edit/undo）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的编辑（edit/redo）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制字幕行",
+      "note": "复制选中字幕行（edit/line/copy）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Line",
+          "short": "Copy",
+          "note": "Copy selected subtitle lines"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切字幕行",
+      "note": "剪切选中字幕行（edit/line/cut）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Line",
+          "short": "Cut",
+          "note": "Cut selected subtitle lines"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴字幕行",
+      "note": "粘贴字幕行（edit/line/paste）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Line",
+          "short": "Paste",
+          "note": "Paste subtitle lines"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "覆盖粘贴",
+      "note": "粘贴并覆盖目标行（edit/line/paste/over）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "覆盖粘贴"
+        },
+        "en": {
+          "action": "Paste Over",
+          "short": "Paste Over",
+          "note": "Paste over existing lines"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "复制行并下移",
+      "note": "复制当前行并向后错开（edit/line/duplicate/shift）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制下移"
+        },
+        "en": {
+          "action": "Duplicate Line",
+          "short": "Duplicate",
+          "note": "Duplicate line shifted forward"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyD",
+      "action": "复制行并上移",
+      "note": "复制当前行并向前错开（edit/line/duplicate/shift_back）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制上移"
+        },
+        "en": {
+          "action": "Duplicate Back",
+          "short": "Dup Up",
+          "note": "Duplicate line shifted backward"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Delete",
+      "action": "删除字幕行",
+      "note": "删除选中字幕行（edit/line/delete）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Delete",
+          "note": "Delete selected subtitle line"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选字幕行",
+      "note": "选中字幕栏全部行（subtitle/select/all，字幕栏上下文）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all subtitle lines"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowDown",
+      "action": "下移字幕行",
+      "note": "将选中行在字幕栏下移（grid/move/down）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Move selected line down"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowUp",
+      "action": "上移字幕行",
+      "note": "将选中行在字幕栏上移（grid/move/up）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Move selected line up"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit1",
+      "action": "设置主颜色",
+      "note": "在字幕编辑框切换主颜色（edit/color/primary）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "主色"
+        },
+        "en": {
+          "action": "Primary Color",
+          "short": "Primary",
+          "note": "Set primary color in edit box"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit2",
+      "action": "设置次颜色",
+      "note": "在字幕编辑框切换次颜色（edit/color/secondary）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "次色"
+        },
+        "en": {
+          "action": "Secondary Color",
+          "short": "Secondary",
+          "note": "Set secondary color in edit box"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit3",
+      "action": "设置边框颜色",
+      "note": "在字幕编辑框切换边框颜色（edit/color/outline）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "边框色"
+        },
+        "en": {
+          "action": "Outline Color",
+          "short": "Outline",
+          "note": "Set outline color in edit box"
+        }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit4",
+      "action": "设置阴影颜色",
+      "note": "在字幕编辑框切换阴影颜色（edit/color/shadow）",
+      "category": "字幕编辑",
+      "i18n": {
+        "zh": {
+          "short": "阴影色"
+        },
+        "en": {
+          "action": "Shadow Color",
+          "short": "Shadow",
+          "note": "Set shadow color in edit box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "试听入点前音频",
+      "note": "播放选中行入点前一段音频（audio/play/selection/before，音频上下文）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听入点前"
+        },
+        "en": {
+          "action": "Play Before Start",
+          "short": "Pre-Start",
+          "note": "Play audio before selection start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "试听出点后音频",
+      "note": "播放选中行出点后一段音频（audio/play/selection/after）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听出点后"
+        },
+        "en": {
+          "action": "Play After End",
+          "short": "Post-End",
+          "note": "Play audio after selection end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "试听入点后音频",
+      "note": "播放选中行开头一段音频（audio/play/selection/begin）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听入点后"
+        },
+        "en": {
+          "action": "Play Line Head",
+          "short": "Line Head",
+          "note": "Play audio at selection begin"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "试听出点前音频",
+      "note": "播放选中行末尾一段音频（audio/play/selection/end）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "听出点前"
+        },
+        "en": {
+          "action": "Play Line Tail",
+          "short": "Line Tail",
+          "note": "Play audio at selection end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "试听当前行音频",
+      "note": "播放当前字幕行对应音频（audio/play/line）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "播当前行"
+        },
+        "en": {
+          "action": "Play Audio Line",
+          "short": "Play Line",
+          "note": "Play audio for active subtitle line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "提交时间轴",
+      "note": "确认波形上的时间修改（audio/commit，音频上下文）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "提交"
+        },
+        "en": {
+          "action": "Commit Timing",
+          "short": "Commit",
+          "note": "Commit timing edits on audio"
+        }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "KeyG",
+      "action": "提交并使用默认时间",
+      "note": "提交时间修改并重置下一行默认时长（audio/commit/default）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "默认提交"
+        },
+        "en": {
+          "action": "Commit Default",
+          "short": "Commit Def",
+          "note": "Commit and use default timing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "播放或暂停音频",
+      "note": "切换音频播放（audio/play/toggle）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Toggle Playback",
+          "short": "Pause",
+          "note": "Toggle audio playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "停止音频",
+      "note": "停止音频播放（audio/stop，音频上下文）",
+      "category": "音频打轴",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop Audio",
+          "short": "Stop",
+          "note": "Stop audio playback"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "视频定位聚焦",
+      "note": "在视频画面中聚焦并定位（video/focus_seek）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "视频定位"
+        },
+        "en": {
+          "action": "Focus Seek",
+          "short": "Seek",
+          "note": "Focus video seek control"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "播放视频",
+      "note": "播放/暂停视频预览（video/play）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play Video",
+          "short": "Play",
+          "note": "Play or pause video"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "跳转到指定时间",
+      "note": "打开跳转对话框（video/jump）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Jump To Time",
+          "short": "Jump",
+          "note": "Jump to a specified time"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "平移时间",
+      "note": "批量平移所选行时间（time/shift）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "平移时间"
+        },
+        "en": {
+          "action": "Shift Times",
+          "short": "Shift",
+          "note": "Shift subtitle times"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit1",
+      "action": "跳至视频开头",
+      "note": "跳转至视频起始处（video/jump/start）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "跳至开头"
+        },
+        "en": {
+          "action": "Jump To Start",
+          "short": "Start",
+          "note": "Jump to video start"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit2",
+      "action": "跳至视频结尾",
+      "note": "跳转至视频末尾（video/jump/end）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "跳至结尾"
+        },
+        "en": {
+          "action": "Jump To End",
+          "short": "End",
+          "note": "Jump to video end"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit3",
+      "action": "吸附视频起点",
+      "note": "对齐至视频开始时间（time/snap/start_video）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "吸附起点"
+        },
+        "en": {
+          "action": "Snap To Start",
+          "short": "Snap Start",
+          "note": "Snap to video start"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit4",
+      "action": "吸附视频终点",
+      "note": "对齐至视频结束时间（time/snap/end_video）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "吸附终点"
+        },
+        "en": {
+          "action": "Snap To End",
+          "short": "Snap End",
+          "note": "Snap to video end"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit5",
+      "action": "吸附场景切点",
+      "note": "对齐至最近场景切换帧（time/snap/scene）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "吸附场景"
+        },
+        "en": {
+          "action": "Snap To Scene",
+          "short": "Snap Scene",
+          "note": "Snap to scene change"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Digit6",
+      "action": "吸附当前帧",
+      "note": "对齐至视频当前帧（time/frame/current）",
+      "category": "视频时间",
+      "i18n": {
+        "zh": {
+          "short": "吸附当前帧"
+        },
+        "en": {
+          "action": "Snap Current Frame",
+          "short": "Snap Frame",
+          "note": "Snap to current video frame"
         }
       }
     }
@@ -64,11 +825,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Aegisub Lua 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Aegisub Lua docs.",
+    "sourceNote": "核验 Aegisub 官方源码 default_hotkey.json（https://raw.githubusercontent.com/Aegisub/Aegisub/master/src/libresrc/default_hotkey.json）：Aegisub Lua 共用其默认热键表，Ctrl+S 确为 subtitle/save，原条目属实并保留；按 ANSI-87 白名单补齐 44 条官方默认键位。",
+    "sourceNoteEn": "Verified against official Aegisub src/libresrc/default_hotkey.json (https://raw.githubusercontent.com/Aegisub/Aegisub/master/src/libresrc/default_hotkey.json): Ctrl+S is a genuine default (subtitle/save); added 44 official defaults restricted to US ANSI-87 keys.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

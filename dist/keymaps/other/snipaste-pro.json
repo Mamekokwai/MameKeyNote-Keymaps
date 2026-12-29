@@ -4,15 +4,729 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "截图": "#2563eb"
+    "截图": "#2563eb",
+    "全局热键": "#7c3aed",
+    "贴图": "#059669",
+    "标注": "#0d9488"
   },
   "categoryLabels": {
     "截图": {
       "zh": "截图",
       "en": "截图"
+    },
+    "全局热键": {
+      "zh": "全局热键",
+      "en": "Global Hotkeys"
+    },
+    "贴图": {
+      "zh": "贴图",
+      "en": "Pinned Image"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotation"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "开始截图",
+      "note": "默认全局截图热键，进入区域与窗口自动检测截图",
+      "category": "全局热键",
+      "i18n": {
+        "zh": {
+          "short": "开始截图"
+        },
+        "en": {
+          "action": "Start Snip",
+          "short": "Snip",
+          "note": "Default global hotkey to start snipping"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "贴图剪贴板内容",
+      "note": "默认全局贴图热键，将剪贴板图片、文本或颜色置顶贴在屏幕上",
+      "category": "全局热键",
+      "i18n": {
+        "zh": {
+          "short": "贴图"
+        },
+        "en": {
+          "action": "Paste Clipboard",
+          "short": "Paste",
+          "note": "Default global hotkey to paste clipboard content as a pinned image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "隐藏/显示所有贴图",
+      "note": "再次按下恢复显示所有贴图窗口，不影响已关闭贴图计数",
+      "category": "全局热键",
+      "i18n": {
+        "zh": {
+          "short": "显隐贴图"
+        },
+        "en": {
+          "action": "Hide/Show All Pinned Images",
+          "short": "Toggle Pins",
+          "note": "Toggle visibility of all pinned windows"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换窗口/界面元素检测",
+      "note": "截图时在窗口自动检测与界面元素检测之间切换",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "切换检测"
+        },
+        "en": {
+          "action": "Toggle Window/Element Detection",
+          "short": "Detect",
+          "note": "Toggle between window and element detection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "显示/隐藏捕获的鼠标指针",
+      "note": "官方文档记为 ` 或 !，控制截图结果中是否包含鼠标指针",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "鼠标指针"
+        },
+        "en": {
+          "action": "Show/Hide Captured Cursor",
+          "short": "Cursor",
+          "note": "Toggle the captured mouse cursor in snips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "设置截屏区域为全屏",
+      "note": "截图时将选区快速扩展至整个屏幕",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "全屏选区"
+        },
+        "en": {
+          "action": "Fullscreen Selection",
+          "short": "Fullscreen",
+          "note": "Set the snipping area to fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重复上一次成功截图区域",
+      "note": "将截屏区域设置为上一次成功截图时的区域",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "重复选区"
+        },
+        "en": {
+          "action": "Repeat Last Snip Area",
+          "short": "Repeat",
+          "note": "Reuse the last successful snipping area"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "回放上一条截图记录",
+      "note": "进入截图后回溯更早的成功截图选区记录",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "上条记录"
+        },
+        "en": {
+          "action": "Previous Snip Record",
+          "short": "Prev Snip",
+          "note": "Switch to the previous snip record"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "回放下一条截图记录",
+      "note": "进入截图后前进到更新的成功截图选区记录",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "下条记录"
+        },
+        "en": {
+          "action": "Next Snip Record",
+          "short": "Next Snip",
+          "note": "Switch to the next snip record"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新截图",
+      "note": "专业版专属：刷新当前屏幕内容后再截图",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "刷新截图"
+        },
+        "en": {
+          "action": "Refresh Screenshot",
+          "short": "Refresh",
+          "note": "PRO only: refresh screenshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上边界扩大 1 像素",
+      "note": "逐像素扩大截屏区域上边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "扩上1px"
+        },
+        "en": {
+          "action": "Enlarge Top Edge 1px",
+          "short": "Expand Up",
+          "note": "Enlarge the top snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "左边界扩大 1 像素",
+      "note": "逐像素扩大截屏区域左边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "扩左1px"
+        },
+        "en": {
+          "action": "Enlarge Left Edge 1px",
+          "short": "Expand Left",
+          "note": "Enlarge the left snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下边界扩大 1 像素",
+      "note": "逐像素扩大截屏区域下边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "扩下1px"
+        },
+        "en": {
+          "action": "Enlarge Bottom Edge 1px",
+          "short": "Expand Down",
+          "note": "Enlarge the bottom snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "右边界扩大 1 像素",
+      "note": "逐像素扩大截屏区域右边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "扩右1px"
+        },
+        "en": {
+          "action": "Enlarge Right Edge 1px",
+          "short": "Expand Right",
+          "note": "Enlarge the right snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上边界缩小 1 像素",
+      "note": "逐像素缩小截屏区域上边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "缩上1px"
+        },
+        "en": {
+          "action": "Shrink Top Edge 1px",
+          "short": "Shrink Up",
+          "note": "Shrink the top snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "左边界缩小 1 像素",
+      "note": "逐像素缩小截屏区域左边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "缩左1px"
+        },
+        "en": {
+          "action": "Shrink Left Edge 1px",
+          "short": "Shrink Left",
+          "note": "Shrink the left snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下边界缩小 1 像素",
+      "note": "逐像素缩小截屏区域下边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "缩下1px"
+        },
+        "en": {
+          "action": "Shrink Bottom Edge 1px",
+          "short": "Shrink Down",
+          "note": "Shrink the bottom snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "右边界缩小 1 像素",
+      "note": "逐像素缩小截屏区域右边界",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "缩右1px"
+        },
+        "en": {
+          "action": "Shrink Right Edge 1px",
+          "short": "Shrink Right",
+          "note": "Shrink the right snipping edge by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "直接将截图贴到屏幕",
+      "note": "截图完成后直接固定为贴图窗口",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "截图贴图"
+        },
+        "en": {
+          "action": "Paste Screenshot to Screen",
+          "short": "Pin Snip",
+          "note": "Pin the captured screenshot to screen directly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "复制截图并退出截屏",
+      "note": "完成截图并写入剪贴板后退出截屏模式",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "复制退出"
+        },
+        "en": {
+          "action": "Copy Snip and Quit Snipping",
+          "short": "Copy Snip",
+          "note": "Copy the screenshot and quit snipping"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "中止截屏",
+      "note": "任何时刻取消当前截图流程；贴图窗口按 Esc 隐藏标注条或关闭窗口",
+      "category": "截图",
+      "i18n": {
+        "zh": {
+          "short": "中止截屏"
+        },
+        "en": {
+          "action": "Abort Snipping",
+          "short": "Cancel",
+          "note": "Abort snipping, or hide the paint bar / close the image window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "贴图顺时针旋转 90°",
+      "note": "贴图窗口聚焦时顺时针旋转图像 90 度",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "顺时针转"
+        },
+        "en": {
+          "action": "Rotate Image 90° CW",
+          "short": "Rotate CW",
+          "note": "Rotate pinned image clockwise by 90 degrees"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "贴图逆时针旋转 90°",
+      "note": "贴图窗口聚焦时逆时针旋转图像 90 度",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "逆时针转"
+        },
+        "en": {
+          "action": "Rotate Image 90° CCW",
+          "short": "Rotate CCW",
+          "note": "Rotate pinned image counter-clockwise by 90 degrees"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "水平翻转贴图",
+      "note": "左右镜像翻转当前贴图窗口",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Image Horizontally",
+          "short": "Flip H",
+          "note": "Flip pinned image horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "垂直翻转贴图",
+      "note": "上下镜像翻转当前贴图窗口",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip Image Vertically",
+          "short": "Flip V",
+          "note": "Flip pinned image vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "切换灰度转换",
+      "note": "专业版专属：贴图窗口切换灰度显示",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "灰度转换"
+        },
+        "en": {
+          "action": "Toggle Grayscale Conversion",
+          "short": "Grayscale",
+          "note": "PRO only: toggle grayscale conversion"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "切换颜色反转",
+      "note": "专业版专属：贴图窗口切换颜色反转显示",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "颜色反转"
+        },
+        "en": {
+          "action": "Toggle Color Inversion",
+          "short": "Invert",
+          "note": "PRO only: toggle color inversion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Escape",
+      "action": "销毁贴图窗口",
+      "note": "彻底销毁当前贴图，无法通过再次贴图恢复",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "销毁贴图"
+        },
+        "en": {
+          "action": "Destroy Image Window",
+          "short": "Destroy",
+          "note": "Destroy the pinned image window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭贴图窗口",
+      "note": "关闭当前贴图窗口，可通过贴图热键恢复",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "关闭贴图"
+        },
+        "en": {
+          "action": "Close Image Window",
+          "short": "Close Pin",
+          "note": "Close the image window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制纯文本",
+      "note": "当贴图由文字转换而来时复制其纯文本内容",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "复制文本"
+        },
+        "en": {
+          "action": "Copy Plain Text",
+          "short": "Copy Text",
+          "note": "Copy plain text if the image was converted from text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "用剪贴板内容替换贴图",
+      "note": "将当前贴图窗口内容替换为剪贴板中的内容",
+      "category": "贴图",
+      "i18n": {
+        "zh": {
+          "short": "替换贴图"
+        },
+        "en": {
+          "action": "Replace Image with Clipboard",
+          "short": "Replace",
+          "note": "Replace the pinned image with clipboard content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制光标处颜色值",
+      "note": "放大镜可见时复制指向像素的 RGB/HEX 颜色代码",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "取色复制"
+        },
+        "en": {
+          "action": "Copy Pixel Color",
+          "short": "Copy Color",
+          "note": "Copy color value when the magnifier is visible"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "光标上移 1 像素",
+      "note": "逐像素向上移动鼠标光标",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "光标上移"
+        },
+        "en": {
+          "action": "Move Cursor Up 1px",
+          "short": "Move Up",
+          "note": "Move the cursor up by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "光标左移 1 像素",
+      "note": "逐像素向左移动鼠标光标",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "光标左移"
+        },
+        "en": {
+          "action": "Move Cursor Left 1px",
+          "short": "Move Left",
+          "note": "Move the cursor left by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "光标下移 1 像素",
+      "note": "逐像素向下移动鼠标光标",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "光标下移"
+        },
+        "en": {
+          "action": "Move Cursor Down 1px",
+          "short": "Move Down",
+          "note": "Move the cursor down by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "光标右移 1 像素",
+      "note": "逐像素向右移动鼠标光标",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "光标右移"
+        },
+        "en": {
+          "action": "Move Cursor Right 1px",
+          "short": "Move Right",
+          "note": "Move the cursor right by 1 pixel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "显示/隐藏标注工具条",
+      "note": "截图或贴图编辑时快速切换标注工具条显隐",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "工具条"
+        },
+        "en": {
+          "action": "Show/Hide Paint Bar",
+          "short": "Paint Bar",
+          "note": "Toggle the paint bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销上一次标注",
+      "note": "撤销上一步标注，可通过重做恢复",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo Last Edit",
+          "short": "Undo",
+          "note": "Undo the last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "移除所有标注",
+      "note": "一次性清除全部标注，无法再恢复",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "清除标注"
+        },
+        "en": {
+          "action": "Remove All Edits",
+          "short": "Clear Edits",
+          "note": "Remove all edits permanently"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
@@ -29,6 +743,83 @@
           "action": "Copy",
           "short": "Copy",
           "note": "Copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "恢复下一个标注",
+      "note": "重做已撤销的标注步骤",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Restore Next Edit",
+          "short": "Redo",
+          "note": "Redo the next edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存图像到文件",
+      "note": "弹出保存对话框将当前图像保存为文件",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Image as File",
+          "short": "Save",
+          "note": "Save the image as a file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存到快捷保存目录",
+      "note": "按预设规则静默保存到快捷保存文件夹",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "快捷保存"
+        },
+        "en": {
+          "action": "Save to Quick Save Folder",
+          "short": "Quick Save",
+          "note": "Save to the Quick Save folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "发送图像到打印机",
+      "note": "将当前图像直接发送至打印机",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Send Image to Printer",
+          "short": "Print",
+          "note": "Send the image to the printer"
         }
       }
     }
@@ -63,11 +854,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Snipaste Pro 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Snipaste Pro docs.",
+    "sourceNote": "核验官方文档 https://docs.snipaste.com/key-bindings （源 https://docs.snipaste.com/wiki/Key-Bindings.md）及 https://docs.snipaste.com/getting-started ：原 Ctrl+C 复制图像属真实默认保留；按 Win/Linux 默认表补齐 44 条（含 F5/5/6 专业版专属键位），纯鼠标手势与单修饰键未收录。",
+    "sourceNoteEn": "Verified against official Snipaste docs https://docs.snipaste.com/key-bindings and https://docs.snipaste.com/getting-started. Original Ctrl+C is a genuine default and retained; 44 Windows/Linux default bindings compiled, including PRO-only F5, 5 and 6.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

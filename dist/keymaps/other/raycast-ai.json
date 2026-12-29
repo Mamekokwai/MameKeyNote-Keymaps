@@ -15,20 +15,785 @@
   "bindings": [
     {
       "mods": [
-        "Meta"
+        "Meta",
+        "Shift"
       ],
-      "code": "KeyK",
-      "action": "命令",
-      "note": "命令面板",
+      "code": "KeyS",
+      "action": "切换聊天侧边栏",
+      "note": "AI Chat 中显示或隐藏聊天历史侧边栏（⇧⌘S）",
       "category": "效率",
       "i18n": {
         "zh": {
-          "short": "命令"
+          "short": "侧栏"
         },
         "en": {
-          "action": "Command",
-          "short": "Cmd",
-          "note": "Cmd"
+          "action": "Toggle History Sidebar",
+          "short": "Sidebar",
+          "note": "Toggle chat history sidebar (⇧⌘S)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索聊天",
+      "note": "AI Chat 中搜索历史对话（⇧⌘F）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "搜聊天"
+        },
+        "en": {
+          "action": "Search Chats",
+          "short": "Search",
+          "note": "Search chats (⇧⌘F)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "按序号跳转聊天",
+      "note": "按住 ⌘ 显示序号，⌘1–⌘9 跳转到侧边栏前 9 个聊天，此处以 1 为例",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "聊天1"
+        },
+        "en": {
+          "action": "Jump to Sidebar Chat",
+          "short": "Chat 1",
+          "note": "Jump to one of the first nine chats (⌘1–⌘9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "转入 AI Chat",
+      "note": "将 Quick AI 对话或选中项发送到 AI Chat（⌘J）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "转聊天"
+        },
+        "en": {
+          "action": "Send to AI Chat",
+          "short": "To Chat",
+          "note": "Send selected item or Quick AI chat to AI Chat (⌘J)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "聊天内查找",
+      "note": "AI Chat 中打开查找栏（⌘F）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in Chat",
+          "short": "Find",
+          "note": "Open Find in Chat (⌘F)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "下一处匹配",
+      "note": "聊天内查找的下一处匹配（⌘G 或 ↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Next Match",
+          "short": "Next",
+          "note": "Next match in chat (⌘G or ↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "上一处匹配",
+      "note": "聊天内查找的上一处匹配（⇧⌘G 或 ⇧↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Previous Match",
+          "short": "Prev",
+          "note": "Previous match in chat (⇧⌘G or ⇧↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加附件",
+      "note": "向 AI 对话输入框添加附件（⇧⌘A）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "附件"
+        },
+        "en": {
+          "action": "Add Attachment",
+          "short": "Attach",
+          "note": "Add attachment to composer (⇧⌘A)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "分叉对话",
+      "note": "从某条消息创建分支对话（⇧⌘B）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "分叉"
+        },
+        "en": {
+          "action": "Branch Chat",
+          "short": "Branch",
+          "note": "Branch chat from a message (⇧⌘B)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "编辑上一条消息",
+      "note": "AI 输入框为空时按 ↑ 编辑上一条消息，继续按 ↑/↓ 翻阅历史消息",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "改上条"
+        },
+        "en": {
+          "action": "Edit Last Message",
+          "short": "Edit",
+          "note": "Edit last message when composer is empty (↑)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "开始或接受听写",
+      "note": "开始语音听写，或接受正在进行的听写（⌃M）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "听写"
+        },
+        "en": {
+          "action": "Toggle Dictation",
+          "short": "Dictate",
+          "note": "Start dictating or accept dictation (⌃M)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换 AI 模型",
+      "note": "更改当前对话使用的 AI 模型（⇧⌘M）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "换模型"
+        },
+        "en": {
+          "action": "Change AI Model",
+          "short": "Model",
+          "note": "Change AI model (⇧⌘M)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "调整创造力",
+      "note": "更改 AI 回复的创造力级别（⇧⌘Y）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "创造力"
+        },
+        "en": {
+          "action": "Change Creativity",
+          "short": "Creativity",
+          "note": "Change creativity level (⇧⌘Y)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "调整推理强度",
+      "note": "更改 AI 推理强度（⇧⌘U）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "推理"
+        },
+        "en": {
+          "action": "Change Reasoning Effort",
+          "short": "Reasoning",
+          "note": "Change reasoning effort (⇧⌘U)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "归档聊天",
+      "note": "归档当前 AI 对话（⌥⌘A）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Archive Chat",
+          "short": "Archive",
+          "note": "Archive chat (⌥⌘A)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "删除未固定聊天",
+      "note": "删除所有未固定聊天并移入最近删除，固定聊天保留（⌃⇧X）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "删未固定"
+        },
+        "en": {
+          "action": "Delete Unpinned Chats",
+          "short": "Delete",
+          "note": "Delete all unpinned chats (⌃⇧X)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "创建项目",
+      "note": "在 AI Chat 中创建新项目（⌃⌘N）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "建项目"
+        },
+        "en": {
+          "action": "Create Project",
+          "short": "New Project",
+          "note": "Create project (⌃⌘N)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "移动到项目",
+      "note": "将聊天移动到指定项目（⌃⌘M）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "移项目"
+        },
+        "en": {
+          "action": "Move to Project",
+          "short": "Move",
+          "note": "Move chat to project (⌃⌘M)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "重新生成回复",
+      "note": "使用同一模型重新生成上一条 AI 回复（⌘R）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "重生成"
+        },
+        "en": {
+          "action": "Regenerate Response",
+          "short": "Regen",
+          "note": "Regenerate last response (⌘R)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "换模型重生成",
+      "note": "使用其他模型重新生成上一条 AI 回复（⇧⌘R）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "换模重生"
+        },
+        "en": {
+          "action": "Regenerate with Model",
+          "short": "Model Regen",
+          "note": "Regenerate last response with a different model (⇧⌘R)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建聊天",
+      "note": "开始新的 AI 对话（⌘N）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "新聊天"
+        },
+        "en": {
+          "action": "New Chat",
+          "short": "New",
+          "note": "Start a fresh chat (⌘N)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "上一条快速问答",
+      "note": "Quick AI 中切换到上一条最近对话（⌘[）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "上一条"
+        },
+        "en": {
+          "action": "Previous Quick AI Chat",
+          "short": "Prev Chat",
+          "note": "Navigate to previous Quick AI chat (⌘[)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "下一条快速问答",
+      "note": "Quick AI 中切换到下一条最近对话（⌘]）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "下一条"
+        },
+        "en": {
+          "action": "Next Quick AI Chat",
+          "short": "Next Chat",
+          "note": "Navigate to next Quick AI chat (⌘])"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "进入 Quick AI",
+      "note": "在 Root Search 中按 Tab 进入 Quick AI 快速问答",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "快速AI"
+        },
+        "en": {
+          "action": "Enter Quick AI",
+          "short": "Quick AI",
+          "note": "Start a Quick AI question from Root Search (Tab)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "发送消息或执行",
+      "note": "发送 AI 消息、提交表单或执行主操作（↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send or Primary Action",
+          "short": "Send",
+          "note": "Send message or run primary action (↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "输入框换行",
+      "note": "AI 对话输入框中插入换行（⇧↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "换行"
+        },
+        "en": {
+          "action": "Insert New Line",
+          "short": "Newline",
+          "note": "Add a new line in composer (⇧↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "次要操作",
+      "note": "执行次要操作，或临时切换 AI 发送行为（⌘↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "次要"
+        },
+        "en": {
+          "action": "Secondary Action",
+          "short": "Secondary",
+          "note": "Execute secondary action (⌘↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "第三操作",
+      "note": "执行第三操作，如主要发送为 ⌘↵ 时（⌥↵）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "第三"
+        },
+        "en": {
+          "action": "Tertiary Action",
+          "short": "Tertiary",
+          "note": "Execute tertiary action (⌥↵)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "呼出 Raycast",
+      "note": "官方默认全局热键 ⌥Space，打开或关闭 Raycast",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "呼出框"
+        },
+        "en": {
+          "action": "Toggle Raycast",
+          "short": "Toggle",
+          "note": "Default global hotkey Option+Space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "打开操作面板",
+      "note": "显示当前选中项的可用操作（⌘K；原「命令面板」表述已按官方文档更正）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "操作"
+        },
+        "en": {
+          "action": "Open Action Panel",
+          "short": "Actions",
+          "note": "Open or close the Action Panel (⌘K)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回或关闭",
+      "note": "返回上一级视图；Root Search 中关闭窗口，也可取消听写与查找栏（Esc）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Go Back or Close",
+          "short": "Back",
+          "note": "Go back or close the Raycast window (Esc)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Escape",
+      "action": "返回根目录",
+      "note": "回到 Root Search 根目录（⌘Esc，Mac）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "回根"
+        },
+        "en": {
+          "action": "Pop to Root",
+          "short": "Root",
+          "note": "Pop to Root (⌘Esc on Mac)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭 Raycast 窗口（⌘W）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "关窗"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close the Raycast window (⌘W)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 Raycast 设置（⌘,）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open Settings (⌘,)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开用户指南",
+      "note": "打开 Raycast 官方用户指南（⇧⌘/）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "指南"
+        },
+        "en": {
+          "action": "Open User Guide",
+          "short": "Guide",
+          "note": "Open the User Guide (⇧⌘/)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "列表下一项",
+      "note": "在结果列表中向下移动选中项（↓）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "Move down in the list (↓)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下一页结果",
+      "note": "跳转到下一页结果（⌥↓）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Page",
+          "note": "Jump to next page of results (⌥↓)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上一页结果",
+      "note": "跳转到上一页结果（⌥↑）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Previous Page",
+          "short": "Prev Page",
+          "note": "Jump to previous page of results (⌥↑)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "打开当前选中的项目（⌘O）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Item",
+          "short": "Open",
+          "note": "Open item (⌘O)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "在 Finder 显示",
+      "note": "在 Finder 中显示选中项目（⇧⌘O）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "显位置"
+        },
+        "en": {
+          "action": "Reveal in Finder",
+          "short": "Reveal",
+          "note": "Reveal in Finder (⇧⌘O)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyY",
+      "action": "切换快速预览",
+      "note": "切换选中项目的 Quick Look 预览（⌘Y）",
+      "category": "效率",
+      "i18n": {
+        "zh": {
+          "short": "预览"
+        },
+        "en": {
+          "action": "Toggle Quick Look",
+          "short": "Preview",
+          "note": "Toggle Quick Look preview (⌘Y)"
         }
       }
     }
@@ -59,11 +824,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Raycast AI 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Raycast AI docs.",
+    "sourceNote": "逐条核验官方 Raycast Manual：https://manual.raycast.com/keyboard-shortcuts 、https://manual.raycast.com/ai/ai-chat 、https://manual.raycast.com/ai/quick-ai 。原 Meta+K 实为打开操作面板（非命令面板），已修正；按官方默认补齐 AI Chat/Quick AI 与启动器核心键位，剔除不确定项。",
+    "sourceNoteEn": "Verified against the official Raycast Manual (manual.raycast.com/keyboard-shortcuts, /ai/ai-chat, /ai/quick-ai). Corrected the original Meta+K entry to Open Action Panel and completed official default shortcuts for AI Chat, Quick AI, and the launcher.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

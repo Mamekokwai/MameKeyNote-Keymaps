@@ -19,7 +19,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步剪辑操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -28,7 +28,776 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的剪辑操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放 / 循环倒放倍速",
+      "note": "连按 J 循环切换反向播放倍速",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Rewind",
+          "short": "Rewind",
+          "note": "Reverse shuttle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停播放",
+      "note": "暂停或停止 J/K/L 穿梭播放",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause",
+          "short": "Pause",
+          "note": "Pause playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正放 / 循环快放倍速",
+      "note": "连按 L 循环切换正向播放倍速",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "快放"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Forward",
+          "note": "Forward shuttle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放 / 停止",
+      "note": "在监视器中启停播放",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play / Stop",
+          "short": "Play/Stop",
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "播放选区",
+      "note": "仅循环播放当前标记的区间",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "播放选区"
+        },
+        "en": {
+          "action": "Play Zone",
+          "short": "Play Zone",
+          "note": "Play marked zone"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "循环播放选区",
+      "note": "反复循环播放时间线选中区间",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "循环选区"
+        },
+        "en": {
+          "action": "Loop Zone",
+          "short": "Loop Zone",
+          "note": "Loop playback of zone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设置选区入点",
+      "note": "在当前播放头位置标记起点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设入点"
+        },
+        "en": {
+          "action": "Set Zone In",
+          "short": "Set In",
+          "note": "Set in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设置选区出点",
+      "note": "在当前播放头位置标记终点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "设出点"
+        },
+        "en": {
+          "action": "Set Zone Out",
+          "short": "Set Out",
+          "note": "Set out point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "转到选区起点",
+      "note": "将播放头跳转到选区开始处",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区起点"
+        },
+        "en": {
+          "action": "Go to Zone Start",
+          "short": "Zone Start",
+          "note": "Jump to zone start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "转到选区终点",
+      "note": "将播放头跳转到选区结束处",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选区终点"
+        },
+        "en": {
+          "action": "Go to Zone End",
+          "short": "Zone End",
+          "note": "Jump to zone end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "对齐播放头到鼠标位置",
+      "note": "时间轴中将播放头吸附到指针处",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对齐鼠标"
+        },
+        "en": {
+          "action": "Align Playhead to Mouse",
+          "short": "Align",
+          "note": "Align playhead to mouse"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "转到下一个参考标记",
+      "note": "时间轴中跳至下一 Guide 标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下个标记"
+        },
+        "en": {
+          "action": "Go to Next Guide",
+          "short": "Next Guide",
+          "note": "Jump to next guide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "转到上一个参考标记",
+      "note": "时间轴中跳至上一 Guide 标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上个标记"
+        },
+        "en": {
+          "action": "Go to Previous Guide",
+          "short": "Prev Guide",
+          "note": "Jump to previous guide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "转到项目起点",
+      "note": "播放头跳至时间轴最开始",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "项目起点"
+        },
+        "en": {
+          "action": "Go to Project Start",
+          "short": "Proj Start",
+          "note": "Jump to project start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "转到项目终点",
+      "note": "播放头跳至时间轴末尾",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "项目终点"
+        },
+        "en": {
+          "action": "Go to Project End",
+          "short": "Proj End",
+          "note": "Jump to project end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进一帧",
+      "note": "播放头逐帧向前移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "前进一帧"
+        },
+        "en": {
+          "action": "Forward 1 Frame",
+          "short": "Fwd Frame",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退一帧",
+      "note": "播放头逐帧向后移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "后退一帧"
+        },
+        "en": {
+          "action": "Rewind 1 Frame",
+          "short": "Back Frame",
+          "note": "Step backward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "添加 / 移除时间线标记",
+      "note": "在播放头处添加或删除 Guide 标记",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加标记"
+        },
+        "en": {
+          "action": "Add / Remove Guide",
+          "short": "Guide",
+          "note": "Toggle guide at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "切分播放头处片段",
+      "note": "在当前播放头切断活动轨道片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切分片段"
+        },
+        "en": {
+          "action": "Cut Clip",
+          "short": "Cut Clip",
+          "note": "Split active clip at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "切分全部片段",
+      "note": "在播放头处切断所有未锁定轨道片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全部切分"
+        },
+        "en": {
+          "action": "Cut All Clips",
+          "short": "Cut All",
+          "note": "Split all unlocked clips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "剃刀工具",
+      "note": "切换 timeline 剃刀以点击切分片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剃刀工具"
+        },
+        "en": {
+          "action": "Razor Tool",
+          "short": "Razor",
+          "note": "Switch to razor tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择工具",
+      "note": "切换回时间线选择工具",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择工具"
+        },
+        "en": {
+          "action": "Selection Tool",
+          "short": "Select",
+          "note": "Switch to selection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "间隔工具",
+      "note": "整体平移播放头之后的全部后续片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "间隔工具"
+        },
+        "en": {
+          "action": "Spacer Tool",
+          "short": "Spacer",
+          "note": "Shift subsequent clips"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "插入选区到时间线",
+      "note": "将源素材选区插入当前轨道播放头处",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插入片段"
+        },
+        "en": {
+          "action": "Insert Clip Zone",
+          "short": "Insert",
+          "note": "Insert source zone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "覆盖选区到时间线",
+      "note": "用源素材选区覆盖当前轨道内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "覆盖片段"
+        },
+        "en": {
+          "action": "Overwrite Clip Zone",
+          "short": "Overwrite",
+          "note": "Overwrite timeline zone"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "混合片段生成转场",
+      "note": "在两片段交接处创建过渡转场",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "混合片段"
+        },
+        "en": {
+          "action": "Mix Clips",
+          "short": "Mix Clips",
+          "note": "Create transition between clips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "提取时间线选区",
+      "note": "移出选区内容并闭合空隙",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提取选区"
+        },
+        "en": {
+          "action": "Extract Timeline Zone",
+          "short": "Extract Zone",
+          "note": "Remove zone and close gap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "提升时间线选区",
+      "note": "移除选区内容并保留空隙",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提升选区"
+        },
+        "en": {
+          "action": "Lift Timeline Zone",
+          "short": "Lift Zone",
+          "note": "Remove zone leaving gap"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "提取片段",
+      "note": "从时间线删除片段并移除空隙",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提取片段"
+        },
+        "en": {
+          "action": "Extract Clip",
+          "short": "Extract Clip",
+          "note": "Delete clip and close gap"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组选中片段",
+      "note": "将当前选中的多个片段编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组片段"
+        },
+        "en": {
+          "action": "Group Clips",
+          "short": "Group",
+          "note": "Group selected clips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组片段",
+      "note": "解除当前选区的片段编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Clips",
+          "short": "Ungroup",
+          "note": "Ungroup selected clips"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制片段",
+      "note": "复制选中片段并置于其后",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制片段"
+        },
+        "en": {
+          "action": "Duplicate Clip",
+          "short": "Duplicate",
+          "note": "Duplicate selected clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "添加字幕",
+      "note": "在播放头位置添加字幕条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加字幕"
+        },
+        "en": {
+          "action": "Add Subtitle",
+          "short": "Subtitle",
+          "note": "Add subtitle at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换监视器",
+      "note": "在素材监视器与项目监视器间切换",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "切换监视器"
+        },
+        "en": {
+          "action": "Switch Monitor",
+          "short": "Switch",
+          "note": "Switch clip/project monitor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "插入选区到素材库",
+      "note": "将素材监视器入出点区间加入项目素材库",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "存入素材库"
+        },
+        "en": {
+          "action": "Insert Zone in Project Bin",
+          "short": "Insert Bin",
+          "note": "Insert zone into bin"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换全部轨道锁定",
+      "note": "一次性锁定或解锁所有时间线轨道",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "锁定全部"
+        },
+        "en": {
+          "action": "Toggle All Track Lock",
+          "short": "Lock All",
+          "note": "Lock all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "切换全部轨道隐藏 / 静音",
+      "note": "切换选中视频/音频轨道隐藏或静音",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "静音全部"
+        },
+        "en": {
+          "action": "Toggle All Track Hidden/Mute",
+          "short": "Mute All",
+          "note": "Hide or mute all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "切换全部轨道激活",
+      "note": "三点编辑中切换全部轨道目标状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "激活全部"
+        },
+        "en": {
+          "action": "Toggle All Tracks Active",
+          "short": "Active All",
+          "note": "Activate all tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "开始预览渲染",
+      "note": "启动时间线预览渲染",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "预览渲染"
+        },
+        "en": {
+          "action": "Start Preview Render",
+          "short": "Prev Render",
+          "note": "Start preview rendering"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "打开渲染窗口",
+      "note": "打开成片渲染导出设置窗口",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "渲染导出"
+        },
+        "en": {
+          "action": "Render",
+          "short": "Render",
+          "note": "Open render dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "配置键盘快捷键",
+      "note": "打开快捷键自定义设置窗口",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "配置快捷键"
+        },
+        "en": {
+          "action": "Configure Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Configure shortcuts"
         }
       }
     }
@@ -64,11 +833,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Kdenlive 进阶 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Kdenlive 进阶 docs.",
+    "sourceNote": "逐条核验 Kdenlive 官方手册《Keyboard Shortcuts》https://docs.kdenlive.org/en/user_interface/shortcuts.html；原模板撤销 Ctrl+Z 确属官方默认键位，保留并补齐播放穿梭、剪辑、时间线、字幕与渲染等进阶默认键位，均按 US ANSI 码位记录。",
+    "sourceNoteEn": "Verified against official Kdenlive Handbook 'Keyboard Shortcuts' https://docs.kdenlive.org/en/user_interface/shortcuts.html; template Ctrl+Z Undo confirmed as official default and expanded with shuttle, editing, timeline, subtitle and render defaults (US ANSI codes).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

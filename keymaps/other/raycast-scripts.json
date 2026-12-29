@@ -14,23 +14,332 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
-      "code": "KeyR",
-      "action": "运行",
-      "note": "执行脚本",
+      "mods": ["Alt"],
+      "code": "Space",
+      "action": "呼出/关闭 Raycast 主窗口",
+      "note": "官方默认全局热键 Option+Space（可在设置中改为 Command+Space）",
       "category": "效率",
-      "i18n": {
-        "zh": {
-          "short": "运行"
-        },
-        "en": {
-          "action": "Run Script",
-          "short": "Run",
-          "note": "Run"
-        }
-      }
+      "i18n": { "zh": { "short": "呼出窗口" }, "en": { "action": "Toggle Raycast Window", "short": "Toggle", "note": "Default global hotkey Option+Space" } }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "运行选中的脚本命令",
+      "note": "根搜索主操作 ↵：在搜索结果中选中脚本后回车执行",
+      "category": "效率",
+      "i18n": { "zh": { "short": "运行脚本" }, "en": { "action": "Run Primary Action", "short": "Run", "note": "Run the primary action for the selected script" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyK",
+      "action": "打开操作面板",
+      "note": "在脚本条目上打开 Action Panel，可经 Configure Command → Record Hotkey 绑定全局热键",
+      "category": "效率",
+      "i18n": { "zh": { "short": "操作面板" }, "en": { "action": "Open Action Panel", "short": "Actions", "note": "Open the contextual Action Panel" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Enter",
+      "action": "执行次操作或提交表单",
+      "note": "操作面板中执行次操作，表单视图中提交数据",
+      "category": "效率",
+      "i18n": { "zh": { "short": "次操作" }, "en": { "action": "Secondary Action", "short": "Secondary", "note": "Run the secondary action or submit a form" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Enter",
+      "action": "执行第三操作",
+      "note": "操作面板中执行第三操作",
+      "category": "效率",
+      "i18n": { "zh": { "short": "第三操作" }, "en": { "action": "Tertiary Action", "short": "Tertiary", "note": "Run the tertiary action" } }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回上一级或关闭窗口",
+      "note": "关闭操作面板/返回上层视图，在根搜索页关闭 Raycast 窗口",
+      "category": "效率",
+      "i18n": { "zh": { "short": "返回" }, "en": { "action": "Go Back or Dismiss", "short": "Back", "note": "Go back one view or dismiss Raycast" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Escape",
+      "action": "直接返回根搜索页",
+      "note": "Pop to Root：从任意嵌套视图立即回到根搜索",
+      "category": "效率",
+      "i18n": { "zh": { "short": "回根页" }, "en": { "action": "Pop to Root", "short": "To Root", "note": "Return directly to root search" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyW",
+      "action": "关闭 Raycast 窗口",
+      "note": "关闭当前 Raycast 窗口",
+      "category": "效率",
+      "i18n": { "zh": { "short": "关窗口" }, "en": { "action": "Close Window", "short": "Close", "note": "Close the Raycast window" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Comma",
+      "action": "打开设置 / 配置命令",
+      "note": "根搜索中打开 Raycast 设置或 Configure Command",
+      "category": "效率",
+      "i18n": { "zh": { "short": "设置" }, "en": { "action": "Open Settings", "short": "Settings", "note": "Open Settings or Configure Command" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "Comma",
+      "action": "配置当前扩展",
+      "note": "Configure Extension：打开当前扩展的专属设置",
+      "category": "效率",
+      "i18n": { "zh": { "short": "扩展设置" }, "en": { "action": "Configure Extension", "short": "Ext Config", "note": "Open settings for the active extension" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyD",
+      "action": "禁用当前命令",
+      "note": "Disable Command：在根搜索中禁用选中的命令",
+      "category": "效率",
+      "i18n": { "zh": { "short": "禁用命令" }, "en": { "action": "Disable Command", "short": "Disable", "note": "Disable the selected command" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "Slash",
+      "action": "打开用户指南",
+      "note": "打开 Raycast 官方用户指南",
+      "category": "效率",
+      "i18n": { "zh": { "short": "用户指南" }, "en": { "action": "Open User Guide", "short": "Guide", "note": "Open the Raycast User Guide" } }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "选择下一项",
+      "note": "在结果列表或操作面板中向下移动高亮",
+      "category": "效率",
+      "i18n": { "zh": { "short": "下一项" }, "en": { "action": "Select Next Item", "short": "Next", "note": "Move selection down in list" } }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "选择上一项",
+      "note": "在结果列表或操作面板中向上移动高亮",
+      "category": "效率",
+      "i18n": { "zh": { "short": "上一项" }, "en": { "action": "Select Previous Item", "short": "Prev", "note": "Move selection up in list" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "Emacs 式下移一项",
+      "note": "默认启用的 Emacs 导航绑定，同 ArrowDown",
+      "category": "效率",
+      "i18n": { "zh": { "short": "下移" }, "en": { "action": "Move Down", "short": "Down", "note": "Emacs-style move down" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "Emacs 式上移一项",
+      "note": "默认启用的 Emacs 导航绑定，同 ArrowUp",
+      "category": "效率",
+      "i18n": { "zh": { "short": "上移" }, "en": { "action": "Move Up", "short": "Up", "note": "Emacs-style move up" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowDown",
+      "action": "跳到下一页结果",
+      "note": "列表视图中翻到下一页结果",
+      "category": "效率",
+      "i18n": { "zh": { "short": "下页" }, "en": { "action": "Next Page", "short": "Next Page", "note": "Jump to next page of results" } }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "ArrowUp",
+      "action": "跳到上一页结果",
+      "note": "列表视图中翻到上一页结果",
+      "category": "效率",
+      "i18n": { "zh": { "short": "上页" }, "en": { "action": "Previous Page", "short": "Prev Page", "note": "Jump to previous page of results" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "ArrowDown",
+      "action": "跳到下一分区",
+      "note": "列表视图中跳到下一个分组",
+      "category": "效率",
+      "i18n": { "zh": { "short": "下分区" }, "en": { "action": "Next Section", "short": "Next Sec", "note": "Jump to next section" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "ArrowUp",
+      "action": "跳到上一分区",
+      "note": "列表视图中跳到上一个分组",
+      "category": "效率",
+      "i18n": { "zh": { "short": "上分区" }, "en": { "action": "Previous Section", "short": "Prev Sec", "note": "Jump to previous section" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "ArrowDown",
+      "action": "下移收藏项",
+      "note": "在根搜索中向下调整收藏条目的排序",
+      "category": "效率",
+      "i18n": { "zh": { "short": "收藏下移" }, "en": { "action": "Move Favorite Down", "short": "Fav Down", "note": "Move a favorite item down" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "ArrowUp",
+      "action": "上移收藏项",
+      "note": "在根搜索中向上调整收藏条目的排序",
+      "category": "效率",
+      "i18n": { "zh": { "short": "收藏上移" }, "en": { "action": "Move Favorite Up", "short": "Fav Up", "note": "Move a favorite item up" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyF",
+      "action": "添加到收藏",
+      "note": "将根搜索中选中的命令加入收藏",
+      "category": "效率",
+      "i18n": { "zh": { "short": "加收藏" }, "en": { "action": "Add to Favorites", "short": "Favorite", "note": "Add selected item to Favorites" } }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "导航到父目录",
+      "note": "在文件浏览结果中返回上一级目录",
+      "category": "效率",
+      "i18n": { "zh": { "short": "父目录" }, "en": { "action": "Parent Directory", "short": "Parent", "note": "Navigate to parent directory" } }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "移到下一表单字段",
+      "note": "在脚本参数表单中切换到下一个输入项",
+      "category": "效率",
+      "i18n": { "zh": { "short": "下一字段" }, "en": { "action": "Next Form Field", "short": "Next Field", "note": "Move to the next field" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyO",
+      "action": "打开选中项",
+      "note": "用默认应用打开选中的条目",
+      "category": "效率",
+      "i18n": { "zh": { "short": "打开" }, "en": { "action": "Open Item", "short": "Open", "note": "Open the selected item" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyO",
+      "action": "在访达中显示",
+      "note": "Reveal in Finder / File Explorer",
+      "category": "效率",
+      "i18n": { "zh": { "short": "访达显示" }, "en": { "action": "Reveal in Finder", "short": "Reveal", "note": "Reveal in Finder or File Explorer" } }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyO",
+      "action": "用其他应用打开",
+      "note": "Open With… 选择打开方式",
+      "category": "效率",
+      "i18n": { "zh": { "short": "方式打开" }, "en": { "action": "Open With", "short": "Open With", "note": "Open with another app" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyY",
+      "action": "切换快速预览",
+      "note": "Toggle Quick Look 预览",
+      "category": "效率",
+      "i18n": { "zh": { "short": "快速预览" }, "en": { "action": "Toggle Quick Look", "short": "Quick Look", "note": "Toggle Quick Look preview" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyE",
+      "action": "编辑选中项",
+      "note": "编辑当前条目",
+      "category": "效率",
+      "i18n": { "zh": { "short": "编辑" }, "en": { "action": "Edit Item", "short": "Edit", "note": "Edit the selected item" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyI",
+      "action": "显示详情信息",
+      "note": "Show info / details 查看选中条目详情",
+      "category": "效率",
+      "i18n": { "zh": { "short": "详情" }, "en": { "action": "Show Info", "short": "Info", "note": "Show item info or details" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "创建副本",
+      "note": "Duplicate 当前条目",
+      "category": "效率",
+      "i18n": { "zh": { "short": "副本" }, "en": { "action": "Duplicate Item", "short": "Dup", "note": "Duplicate the selected item" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Period",
+      "action": "置顶或取消置顶",
+      "note": "Pin / unpin 当前条目",
+      "category": "效率",
+      "i18n": { "zh": { "short": "置顶" }, "en": { "action": "Pin or Unpin", "short": "Pin", "note": "Pin or unpin the item" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "Period",
+      "action": "显示隐藏项",
+      "note": "Show hidden items 切换隐藏文件显示",
+      "category": "效率",
+      "i18n": { "zh": { "short": "隐藏项" }, "en": { "action": "Show Hidden Items", "short": "Hidden", "note": "Toggle hidden items" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "将选中条目的值复制到剪贴板",
+      "category": "效率",
+      "i18n": { "zh": { "short": "复制" }, "en": { "action": "Copy", "short": "Copy", "note": "Copy the selected value" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyC",
+      "action": "复制深链接",
+      "note": "Copy Deeplink：复制命令的 Raycast 深链接（次复制操作）",
+      "category": "效率",
+      "i18n": { "zh": { "short": "复制链接" }, "en": { "action": "Copy Deeplink", "short": "Deeplink", "note": "Copy secondary value or deeplink" } }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "删除选中项",
+      "note": "在支持的列表中删除当前条目",
+      "category": "效率",
+      "i18n": { "zh": { "short": "删除" }, "en": { "action": "Delete Item", "short": "Delete", "note": "Delete the selected item" } }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "文本编辑通用撤销操作",
+      "category": "效率",
+      "i18n": { "zh": { "short": "撤销" }, "en": { "action": "Undo", "short": "Undo", "note": "Undo in text fields" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "文本编辑通用重做操作",
+      "category": "效率",
+      "i18n": { "zh": { "short": "重做" }, "en": { "action": "Redo", "short": "Redo", "note": "Redo in text fields" } }
+    },
+    {
+      "mods": ["Meta", "Shift"],
+      "code": "KeyB",
+      "action": "报告问题",
+      "note": "Report a bug 向 Raycast 反馈缺陷",
+      "category": "效率",
+      "i18n": { "zh": { "short": "报告问题" }, "en": { "action": "Report a Bug", "short": "Bug", "note": "Report a bug" } }
+    },
+    {
+      "mods": ["Meta", "Alt"],
+      "code": "KeyF",
+      "action": "请求新功能",
+      "note": "Request a feature 向 Raycast 提交功能建议",
+      "category": "效率",
+      "i18n": { "zh": { "short": "功能建议" }, "en": { "action": "Request a Feature", "short": "Feature", "note": "Request a feature" } }
     }
   ],
   "meta": {
@@ -59,11 +368,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Raycast Scripts 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Raycast Scripts docs.",
+    "sourceNote": "核验来源：https://manual.raycast.com/keyboard-shortcuts 、https://manual.raycast.com/script-commands 、https://manual.raycast.com/action-panel 及 github.com/raycast/script-commands。Raycast Scripts 为 Raycast 内置脚本命令功能，无独立默认热键（脚本热键由用户自行录制）；原 Meta+KeyR『运行脚本』无官方依据（⌘R 实为刷新）已剔除，按官方手册补齐 41 条 Mac 默认键位。",
+    "sourceNoteEn": "Verified via official Raycast Manual (https://manual.raycast.com/keyboard-shortcuts, /script-commands). Script Commands have no dedicated default hotkeys; removed unsourced Meta+KeyR 'Run Script' (Cmd+R is Refresh) and compiled 41 official macOS defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

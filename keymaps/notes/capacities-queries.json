@@ -33,17 +33,37 @@
         "Ctrl"
       ],
       "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
+      "action": "撤销上一步更改",
+      "note": "撤销最近一次编辑操作",
       "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
         },
         "en": {
-          "action": "Undo",
+          "action": "Undo last change",
           "short": "Undo",
-          "note": "Undo current action"
+          "note": "Undo last change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做上一步更改",
+      "note": "恢复被撤销的编辑（亦可用 Ctrl+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo last change",
+          "short": "Redo",
+          "note": "Redo last change"
         }
       }
     },
@@ -51,18 +71,426 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyB",
+      "action": "加粗选中文字",
+      "note": "切换粗体格式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Format bold",
+          "short": "Bold",
+          "note": "Format selected text as bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体选中文字",
+      "note": "切换斜体格式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italicize",
+          "short": "Italic",
+          "note": "Italicize selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文字添加或取消下划线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Underline selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或文档",
+      "action": "删除线",
+      "note": "为选中文字添加或取消删除线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除线"
+        },
+        "en": {
+          "action": "Strikethrough",
+          "short": "Strike",
+          "note": "Strikethrough selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "高亮选中文字",
+      "note": "高亮当前文本选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight selection",
+          "short": "Highlight",
+          "note": "Highlight selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "设为行内代码",
+      "note": "将选中文字格式化为代码；在块选区下转为代码块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "代码"
+        },
+        "en": {
+          "action": "Format as code",
+          "short": "Code",
+          "note": "Format selection as code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "设为 TeX 公式",
+      "note": "将选中文字格式化为 TeX 公式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "公式"
+        },
+        "en": {
+          "action": "Format as TeX",
+          "short": "Formula",
+          "note": "Format selection as TeX formula"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "纯文本粘贴",
+      "note": "不带格式粘贴文本或块内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "纯粘贴"
+        },
+        "en": {
+          "action": "Paste plain text",
+          "short": "Paste Plain",
+          "note": "Paste without formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "勾选待办或开合折叠块",
+      "note": "切换当前块或块选区中的待办状态与折叠状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "待办切换"
+        },
+        "en": {
+          "action": "Toggle to-do",
+          "short": "To-do",
+          "note": "Check to-do or toggle active block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前块",
+      "note": "将活动块或选中块上移一位",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移块"
+        },
+        "en": {
+          "action": "Move block up",
+          "short": "Move Up",
+          "note": "Move active block up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前块",
+      "note": "将活动块或选中块下移一位",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移块"
+        },
+        "en": {
+          "action": "Move block down",
+          "short": "Move Down",
+          "note": "Move active block down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中块",
+      "note": "复制当前选中的块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制块"
+        },
+        "en": {
+          "action": "Duplicate blocks",
+          "short": "Duplicate",
+          "note": "Duplicate selected blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "分组或取消分组块",
+      "note": "将选中块编组或解散当前组块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分组"
+        },
+        "en": {
+          "action": "Group blocks",
+          "short": "Group",
+          "note": "Group or ungroup selected blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选当前层级块",
+      "note": "选中当前层级或上一层级的所有块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选块"
+        },
+        "en": {
+          "action": "Select all blocks",
+          "short": "Select All",
+          "note": "Select all blocks on current level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建当前类型对象",
+      "note": "创建与当前类型一致的新对象",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "新建对象"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save project or document"
+          "action": "New object",
+          "short": "New Object",
+          "note": "Create new object of current type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "添加新内容",
+      "note": "在当前空间添加新内容",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新内容"
+        },
+        "en": {
+          "action": "Add new content",
+          "short": "Add Content",
+          "note": "Add new content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "快速捕获新建笔记",
+      "note": "在系统全局打开快速捕获的笔记框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "速记"
+        },
+        "en": {
+          "action": "Quick Capture note",
+          "short": "Quick Note",
+          "note": "Open global quick capture note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "新建任务",
+      "note": "创建新的任务对象（Pro）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新任务"
+        },
+        "en": {
+          "action": "Create new task",
+          "short": "New Task",
+          "note": "Create a new task (Pro)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "删除当前页面",
+      "note": "删除当前打开的对象页面（亦可用 Ctrl+Delete）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删页面"
+        },
+        "en": {
+          "action": "Delete current page",
+          "short": "Delete Page",
+          "note": "Delete current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "搜索当前空间",
+      "note": "检索当前空间内容（亦可用 Ctrl+P 或 Ctrl+O）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search this space",
+          "short": "Search",
+          "note": "Search this space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打开操作面板",
+      "note": "通过命令面板执行操作",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Action palette",
+          "short": "Actions",
+          "note": "Open action palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "打开扩展搜索",
+      "note": "进行范围更广的扩展检索",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "扩展搜索"
+        },
+        "en": {
+          "action": "Extended search",
+          "short": "Ext Search",
+          "note": "Open extended search"
         }
       }
     },
@@ -71,34 +499,347 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
+      "action": "在当前页内查找",
+      "note": "查找当前页面中的文本",
       "category": "导航",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "页内查找"
         },
         "en": {
-          "action": "Find",
+          "action": "Find in page",
           "short": "Find",
-          "note": "Search current view"
+          "note": "Find text in current page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "打开新标签页",
+      "note": "新建标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "Open new tab",
+          "short": "New Tab",
+          "note": "Open a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前活动标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close current tab",
+          "short": "Close Tab",
+          "note": "Close current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "重新打开已关闭标签",
+      "note": "恢复最近关闭的标签页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Reopen closed tab",
+          "short": "Reopen Tab",
+          "note": "Reopen last closed tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "跳转到日历今日",
+      "note": "打开日历并跳转至今天（连按两次直达今日）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日日历"
+        },
+        "en": {
+          "action": "Go to Calendar",
+          "short": "Calendar",
+          "note": "Go to calendar or today"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "切换空间",
+      "note": "在当前工作区的不同空间间切换",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切空间"
+        },
+        "en": {
+          "action": "Switch space",
+          "short": "Switch Space",
+          "note": "Switch current space"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "返回上一条浏览历史（亦可用 Ctrl+[）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate back",
+          "short": "Back",
+          "note": "Navigate back in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "前往下一条浏览历史（亦可用 Ctrl+]）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Navigate forward",
+          "short": "Forward",
+          "note": "Navigate forward in history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "快速捕获搜索",
+      "note": "全局打开快速捕获的搜索框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "速搜"
+        },
+        "en": {
+          "action": "Quick Capture search",
+          "short": "Quick Search",
+          "note": "Open global quick capture search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "打开今日每日笔记",
+      "note": "全局直达今天的每日笔记",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今日笔记"
+        },
+        "en": {
+          "action": "Today's daily note",
+          "short": "Today Note",
+          "note": "Open today's daily note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "进入应用设置页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open settings",
+          "short": "Settings",
+          "note": "Open Capacities settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "切换深色模式",
+      "note": "在浅色与深色主题间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "深色模式"
+        },
+        "en": {
+          "action": "Toggle dark mode",
+          "short": "Dark Mode",
+          "note": "Toggle dark mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "显示或隐藏快捷键菜单",
+      "note": "打开快捷键速查面板（亦可用 Shift+/）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Shortcuts menu",
+          "short": "Shortcuts",
+          "note": "Show or hide shortcuts menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "切换左侧边栏",
+      "note": "显示或隐藏左侧导航栏（亦可用 Ctrl+Shift+←）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左边栏"
+        },
+        "en": {
+          "action": "Toggle left sidebar",
+          "short": "Left Sidebar",
+          "note": "Show or hide left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "切换右侧面板",
+      "note": "显示或隐藏右侧上下文面板（亦可用 Ctrl+Shift+→）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右边栏"
+        },
+        "en": {
+          "action": "Toggle right sidepanel",
+          "short": "Right Panel",
+          "note": "Show or hide right side panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "切换专注模式",
+      "note": "进入或退出专注模式（Pro）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "专注模式"
+        },
+        "en": {
+          "action": "Toggle focus mode",
+          "short": "Focus Mode",
+          "note": "Toggle focus mode (Pro)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "开始演示模式",
+      "note": "以幻灯片形式展示当前页面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "演示"
+        },
+        "en": {
+          "action": "Presentation mode",
+          "short": "Present",
+          "note": "Start presentation mode"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
+      "action": "退出演示或关闭菜单",
+      "note": "退出演示模式或关闭快速捕获与菜单",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "退出"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Exit mode",
+          "short": "Exit",
+          "note": "Exit presentation or close menu"
         }
       }
     }
@@ -134,11 +875,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Capacities Queries 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Capacities Queries docs.",
+    "sourceNote": "依据 Capacities 官方文档《Shortcuts》(https://docs.capacities.io/reference/shortcuts) 的 Windows/Linux 默认键位逐条核对；剔除无官方依据的 Ctrl+S，Ctrl+Z、Ctrl+F、Esc 均属官方默认，共 42 条。",
+    "sourceNoteEn": "Verified against official Capacities Shortcuts docs (https://docs.capacities.io/reference/shortcuts) Windows/Linux defaults; removed undocumented Ctrl+S, kept Ctrl+Z, Ctrl+F, Esc; 42 official bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

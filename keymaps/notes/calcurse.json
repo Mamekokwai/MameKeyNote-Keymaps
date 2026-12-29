@@ -29,12 +29,82 @@
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消",
+      "note": "取消当前操作（generic-cancel）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Cancel ongoing action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "选择",
+      "note": "选中高亮项（generic-select）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select",
+          "short": "Select",
+          "note": "Select highlighted item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "帮助",
+      "note": "显示帮助提示（generic-help，?）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Display available help screens"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出当前菜单或 calcurse（generic-quit）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Exit menu or quit calcurse"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存笔记页面",
+      "note": "保存 calcurse 数据（generic-save 默认含 s/S/^S）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -43,62 +113,649 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save note page"
+          "note": "Save calcurse data"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索笔记内容",
-      "category": "导航",
+      "code": "KeyR",
+      "action": "重新加载",
+      "note": "重新载入约会与待办项（generic-reload）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "重载"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search notes"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销文本编辑",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo edit"
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload appointments and todos"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出搜索面板",
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制当前选中项（generic-copy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "粘贴",
+      "note": "在当前位置粘贴条目（generic-paste，亦为 ^V）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste item at current position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换面板",
+      "note": "切换到主界面下一个面板（generic-change-view）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "切窗"
+        },
+        "en": {
+          "action": "Change View",
+          "short": "Chg Win",
+          "note": "Select next panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一面板",
+      "note": "切换到上一个面板（generic-prev-view，KEY_BTAB）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前窗"
+        },
+        "en": {
+          "action": "Prev View",
+          "short": "Prev Win",
+          "note": "Select previous panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "从外部文件导入数据（generic-import）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Import",
+          "short": "Import",
+          "note": "Import data from external file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "导出",
+      "note": "导出数据为其他格式（generic-export）",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export",
+          "short": "Export",
+          "note": "Export data to another format"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转日期",
+      "note": "选择要跳转的日期（generic-goto）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "跳转"
+        },
+        "en": {
+          "action": "Go to",
+          "short": "Go to",
+          "note": "Select day to go to"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "配置菜单",
+      "note": "进入配置菜单（generic-config-menu）",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "配置"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close search"
+          "action": "Config",
+          "short": "Config",
+          "note": "Enter configuration menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重绘",
+      "note": "重绘 calcurse 屏幕（generic-redraw，^R）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重绘"
+        },
+        "en": {
+          "action": "Redraw",
+          "short": "Redraw",
+          "note": "Redraw calcurse screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "新增约会",
+      "note": "添加约会，不限当前面板（generic-add-appt，^A）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加约会"
+        },
+        "en": {
+          "action": "Add Appt",
+          "short": "Add Appt",
+          "note": "Add an appointment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新增待办",
+      "note": "添加待办事项，不限当前面板（generic-add-todo，^T）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加待办"
+        },
+        "en": {
+          "action": "Add Todo",
+          "short": "Add Todo",
+          "note": "Add a todo item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "前一天",
+      "note": "日历向前移动一天（generic-prev-day，亦为 ^H）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前一天"
+        },
+        "en": {
+          "action": "-1 Day",
+          "short": "-1 Day",
+          "note": "Move to previous day"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "后一天",
+      "note": "日历向后移动一天（generic-next-day，亦为 ^L）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后一天"
+        },
+        "en": {
+          "action": "+1 Day",
+          "short": "+1 Day",
+          "note": "Move to next day"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "前一周",
+      "note": "日历向前移动一周（generic-prev-week，亦为 ^K）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前一周"
+        },
+        "en": {
+          "action": "-1 Week",
+          "short": "-1 Week",
+          "note": "Move to previous week"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "后一周",
+      "note": "日历向后移动一周（generic-next-week）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后一周"
+        },
+        "en": {
+          "action": "+1 Week",
+          "short": "+1 Week",
+          "note": "Move to next week"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "前一月",
+      "note": "日历向前移动一月（generic-prev-month）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前一月"
+        },
+        "en": {
+          "action": "-1 Month",
+          "short": "-1 Month",
+          "note": "Move to previous month"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "后一月",
+      "note": "日历向后移动一月（generic-next-month）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后一月"
+        },
+        "en": {
+          "action": "+1 Month",
+          "short": "+1 Month",
+          "note": "Move to next month"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "回到今天",
+      "note": "跳转到今天，不限当前面板（generic-goto-today，^G）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Today",
+          "short": "Today",
+          "note": "Go to today"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "命令模式",
+      "note": "进入命令模式（generic-command，:）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "命令"
+        },
+        "en": {
+          "action": "Command",
+          "short": "Command",
+          "note": "Enter command mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "右移",
+      "note": "向右移动光标（move-right）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Right",
+          "short": "Right",
+          "note": "Move cursor right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "左移",
+      "note": "向左移动光标（move-left）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Left",
+          "short": "Left",
+          "note": "Move cursor left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移",
+      "note": "向下移动光标（move-down）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Down",
+          "short": "Down",
+          "note": "Move cursor down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移",
+      "note": "向上移动光标（move-up）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Up",
+          "short": "Up",
+          "note": "Move cursor up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "周首",
+      "note": "在日历面板中选中本周第一天（start-of-week）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "周首"
+        },
+        "en": {
+          "action": "Beg Week",
+          "short": "Beg Week",
+          "note": "Select first day of week"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "周末",
+      "note": "在日历面板中选中本周最后一天（end-of-week，$）",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "周末"
+        },
+        "en": {
+          "action": "End Week",
+          "short": "End Week",
+          "note": "Select last day of week"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "新增条目",
+      "note": "向当前面板添加条目（add-item）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "新增"
+        },
+        "en": {
+          "action": "Add Item",
+          "short": "Add Item",
+          "note": "Add item to selected panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除条目",
+      "note": "删除当前选中条目（del-item）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Del Item",
+          "short": "Del Item",
+          "note": "Delete selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑条目",
+      "note": "编辑当前选中条目（edit-item）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑"
+        },
+        "en": {
+          "action": "Edit Item",
+          "short": "Edit Itm",
+          "note": "Edit selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "查看条目",
+      "note": "在弹窗中显示选中条目（view-item，亦为 RET）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "查看"
+        },
+        "en": {
+          "action": "View",
+          "short": "View",
+          "note": "Display selected item in popup"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "标记重要",
+      "note": "将选中条目标记为重要（flag-item，!）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Flag Item",
+          "short": "Flag Itm",
+          "note": "Flag item as important"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重复条目",
+      "note": "重复当前条目（repeat）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重复"
+        },
+        "en": {
+          "action": "Repeat",
+          "short": "Repeat",
+          "note": "Repeat an item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "编辑笔记",
+      "note": "为选中条目添加或编辑笔记（edit-note）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编笔记"
+        },
+        "en": {
+          "action": "Edit Note",
+          "short": "EditNote",
+          "note": "Attach or edit note for item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "查看笔记",
+      "note": "查看选中条目附带的笔记（view-note，>）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "看笔记"
+        },
+        "en": {
+          "action": "View Note",
+          "short": "ViewNote",
+          "note": "View note attached to item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "提高优先级",
+      "note": "提高待办面板中任务优先级（raise-priority，+）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "提优先"
+        },
+        "en": {
+          "action": "Raise Prio",
+          "short": "Prio.+",
+          "note": "Raise task priority"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "降低优先级",
+      "note": "降低待办面板中任务优先级（lower-priority，-）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "降优先"
+        },
+        "en": {
+          "action": "Lower Prio",
+          "short": "Prio.-",
+          "note": "Lower task priority"
         }
       }
     }
@@ -130,17 +787,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 calcurse 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from calcurse open-source docs.",
+    "sourceNote": "核对官方源码 keydef[] 默认键位表 https://raw.githubusercontent.com/lfos/calcurse/master/src/keys.c 及手册 https://calcurse.org/files/manual.html：剔除模板项 Ctrl+F/Ctrl+Z，保留并修正官方 ^S 与 ESC，按官方默认补齐。",
+    "sourceNoteEn": "Verified against official keydef[] defaults in lfos/calcurse src/keys.c (https://raw.githubusercontent.com/lfos/calcurse/master/src/keys.c) and calcurse.org/files/manual.html; removed template Ctrl+F/Ctrl+Z, kept ^S/ESC, added official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

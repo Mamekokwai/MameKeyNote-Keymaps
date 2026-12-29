@@ -24,77 +24,465 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索输出或符号",
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "锁定",
+      "note": "切换锁定/普通模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "锁定" },
+        "en": { "action": "Lock", "short": "Lock", "note": "Toggle Locked mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Zellij 会话",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Quit", "short": "Quit", "note": "Quit Zellij" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyN",
+      "action": "新窗格",
+      "note": "新建窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "新窗格" },
+        "en": { "action": "New Pane", "short": "New Pane", "note": "Create a new pane" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyI",
+      "action": "左移标签",
+      "note": "将当前标签左移",
       "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search output or symbols"
-        }
+        "zh": { "short": "左移标签" },
+        "en": { "action": "Move Tab Left", "short": "Tab Left", "note": "Move tab left" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Alt"],
+      "code": "KeyO",
+      "action": "右移标签",
+      "note": "将当前标签右移",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "右移标签" },
+        "en": { "action": "Move Tab Right", "short": "Tab Right", "note": "Move tab right" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyH",
+      "action": "左移焦点",
+      "note": "向左切换焦点或标签",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "左移焦点" },
+        "en": { "action": "Move Focus Or Tab Left", "short": "Focus Left", "note": "Move focus or tab left" }
+      }
+    },
+    {
+      "mods": ["Alt"],
       "code": "KeyL",
-      "action": "清屏",
-      "note": "清空终端缓冲",
-      "category": "终端",
+      "action": "右移焦点",
+      "note": "向右切换焦点或标签",
+      "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "清屏"
-        },
-        "en": {
-          "action": "Clear",
-          "short": "Clear",
-          "note": "Clear terminal buffer"
-        }
+        "zh": { "short": "右移焦点" },
+        "en": { "action": "Move Focus Or Tab Right", "short": "Focus Right", "note": "Move focus or tab right" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "中断",
-      "note": "终止当前任务",
-      "category": "终端",
+      "mods": ["Alt"],
+      "code": "KeyJ",
+      "action": "下移焦点",
+      "note": "向下切换焦点",
+      "category": "导航",
       "i18n": {
-        "zh": {
-          "short": "中断"
-        },
-        "en": {
-          "action": "Interrupt",
-          "short": "Stop",
-          "note": "Stop current task"
-        }
+        "zh": { "short": "下移焦点" },
+        "en": { "action": "Move Focus Down", "short": "Focus Down", "note": "Move focus down" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyK",
+      "action": "上移焦点",
+      "note": "向上切换焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上移焦点" },
+        "en": { "action": "Move Focus Up", "short": "Focus Up", "note": "Move focus up" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Equal",
+      "action": "增大",
+      "note": "增大窗格尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "增大" },
+        "en": { "action": "Increase", "short": "Increase", "note": "Increase pane size" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Minus",
+      "action": "减小",
+      "note": "减小窗格尺寸",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "减小" },
+        "en": { "action": "Decrease", "short": "Decrease", "note": "Decrease pane size" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "BracketLeft",
+      "action": "上一布局",
+      "note": "切换到上一布局",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "上一布局" },
+        "en": { "action": "Previous Swap Layout", "short": "Prev Layout", "note": "Previous swap layout" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "BracketRight",
+      "action": "下一布局",
+      "note": "切换到下一布局",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "下一布局" },
+        "en": { "action": "Next Swap Layout", "short": "Next Layout", "note": "Next swap layout" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "窗格模式",
+      "note": "进入窗格模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "窗格模式" },
+        "en": { "action": "Pane Mode", "short": "Pane Mode", "note": "Switch to Pane mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "缩放模式",
+      "note": "进入缩放模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "缩放模式" },
+        "en": { "action": "Resize Mode", "short": "Resize Mode", "note": "Switch to Resize mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "滚动模式",
+      "note": "进入滚动模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "滚动模式" },
+        "en": { "action": "Scroll Mode", "short": "Scroll Mode", "note": "Switch to Scroll mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "会话模式",
+      "note": "进入会话模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "会话模式" },
+        "en": { "action": "Session Mode", "short": "Session Mode", "note": "Switch to Session mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "标签模式",
+      "note": "进入标签模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "标签模式" },
+        "en": { "action": "Tab Mode", "short": "Tab Mode", "note": "Switch to Tab mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyB",
+      "action": "Tmux模式",
+      "note": "进入 Tmux 模式",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "Tmux模式" },
+        "en": { "action": "Tmux Mode", "short": "Tmux Mode", "note": "Switch to Tmux mode" }
       }
     },
     {
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前模式",
+      "note": "退出当前模式返回普通模式",
       "category": "视图",
       "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current mode"
-        }
+        "zh": { "short": "取消" },
+        "en": { "action": "Cancel", "short": "Cancel", "note": "Exit current mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "切换焦点",
+      "note": "窗格模式：切换焦点",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换焦点" },
+        "en": { "action": "Switch Focus", "short": "Switch Focus", "note": "Switch focus in Pane mode" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "新建窗格",
+      "note": "窗格模式：新建窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "新建窗格" },
+        "en": { "action": "New Pane", "short": "New Pane", "note": "Create a new pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "关闭窗格",
+      "note": "窗格模式：关闭当前窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "关闭窗格" },
+        "en": { "action": "Close Pane", "short": "Close Pane", "note": "Close focused pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "全屏",
+      "note": "窗格模式：切换全屏",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "全屏" },
+        "en": { "action": "Fullscreen", "short": "Fullscreen", "note": "Toggle focus fullscreen" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "窗格边框",
+      "note": "窗格模式：显示/隐藏边框",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "边框" },
+        "en": { "action": "Pane Frames", "short": "Pane Frames", "note": "Toggle pane frames" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "嵌入窗格",
+      "note": "窗格模式：嵌入或浮动窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "嵌入窗格" },
+        "en": { "action": "Embed Pane", "short": "Embed Pane", "note": "Embed or float pane" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "向右新建",
+      "note": "窗格模式：向右新建窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "向右新建" },
+        "en": { "action": "New Right", "short": "New Right", "note": "New pane to the right" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "标签1",
+      "note": "标签模式：跳转到标签 1",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "标签1" },
+        "en": { "action": "Go To Tab 1", "short": "Tab 1", "note": "Go to tab 1" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换标签",
+      "note": "标签模式：切换上一个标签",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "切换标签" },
+        "en": { "action": "Toggle Tab", "short": "Toggle Tab", "note": "Toggle previous tab" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "左拆分",
+      "note": "标签模式：向左拆出窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "左拆分" },
+        "en": { "action": "Break Left", "short": "Break Left", "note": "Break pane left" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "右拆分",
+      "note": "标签模式：向右拆出窗格",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "右拆分" },
+        "en": { "action": "Break Right", "short": "Break Right", "note": "Break pane right" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "搜索",
+      "note": "滚动模式：进入搜索",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "搜索" },
+        "en": { "action": "Search", "short": "Search", "note": "Enter search mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "下翻页",
+      "note": "滚动/搜索模式：向下翻页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下翻页" },
+        "en": { "action": "Page Down", "short": "Page Down", "note": "Page scroll down" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "滚到底部",
+      "note": "滚动/搜索模式：滚到底部",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "到底部" },
+        "en": { "action": "Scroll To Bottom", "short": "Scroll Bottom", "note": "Scroll to bottom" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "向下滚动",
+      "note": "滚动/搜索模式：向下滚动",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "下滚" },
+        "en": { "action": "Scroll Down", "short": "Scroll Down", "note": "Scroll down" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上滚动",
+      "note": "滚动/搜索模式：向上滚动",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "上滚" },
+        "en": { "action": "Scroll Up", "short": "Scroll Up", "note": "Scroll up" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "半页上滚",
+      "note": "滚动/搜索模式：向上滚动半页",
+      "category": "导航",
+      "i18n": {
+        "zh": { "short": "半页上滚" },
+        "en": { "action": "Half Page Scroll Up", "short": "Half Up", "note": "Half page scroll up" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "全词匹配",
+      "note": "搜索模式：切换全词匹配",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "全词匹配" },
+        "en": { "action": "Whole Word", "short": "Whole Word", "note": "Toggle whole word search" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "区分大小写",
+      "note": "搜索模式：切换大小写敏感",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "大小写" },
+        "en": { "action": "Case Sensitivity", "short": "Case Toggle", "note": "Toggle case sensitivity" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认搜索",
+      "note": "进入搜索模式：开始搜索",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "开始搜索" },
+        "en": { "action": "Start Search", "short": "Start Search", "note": "Start search" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "分离会话",
+      "note": "会话模式：分离当前会话",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "分离" },
+        "en": { "action": "Detach", "short": "Detach", "note": "Detach from session" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "会话管理",
+      "note": "会话模式：打开会话管理器",
+      "category": "终端",
+      "i18n": {
+        "zh": { "short": "会话列表" },
+        "en": { "action": "Session Manager", "short": "Sessions", "note": "Open session manager" }
       }
     }
   ],
@@ -130,11 +518,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 zellij-cli 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from zellij-cli open-source docs.",
+    "sourceNote": "核对官方默认配置 https://raw.githubusercontent.com/zellij-org/zellij/v0.40.1/zellij-utils/assets/config/default.kdl ：原 Ctrl+F/L/C 模板条目已剔除，仅 Esc 属实；按官方 keybinds 补全。",
+    "sourceNoteEn": "Verified against https://raw.githubusercontent.com/zellij-org/zellij/v0.40.1/zellij-utils/assets/config/default.kdl : Ctrl+F/L/C template entries removed, Esc kept; core defaults added.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

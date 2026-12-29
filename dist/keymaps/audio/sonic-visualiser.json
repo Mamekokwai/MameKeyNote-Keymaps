@@ -4,90 +4,370 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放与导航": "#2563eb",
-    "缩放与图层": "#7c3aed",
-    "文件操作": "#0d9488"
+    "传输": "#2563eb",
+    "导航": "#7c3aed",
+    "缩放": "#0d9488",
+    "工具": "#059669",
+    "标注": "#d97706",
+    "文件": "#dc2626",
+    "编辑": "#2563eb",
+    "视图": "#7c3aed"
   },
   "categoryLabels": {
-    "播放与导航": {
-      "zh": "播放与导航",
+    "传输": {
+      "zh": "传输",
       "en": "Transport"
     },
-    "缩放与图层": {
-      "zh": "缩放与图层",
-      "en": "Zoom & Layers"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "文件操作": {
-      "zh": "文件操作",
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotate"
+    },
+    "文件": {
+      "zh": "文件",
       "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放 / 暂停",
-      "note": "启停音频分析播放",
-      "category": "播放与导航",
+      "action": "播放/暂停",
+      "note": "启动或停止当前音频回放",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "播放停止"
+          "short": "播/停"
         },
         "en": {
           "action": "Play / Pause",
-          "short": "Play/Pause",
+          "short": "Play",
           "note": "Toggle audio playback"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyG",
-      "action": "放大水平时间轴",
-      "note": "放大频谱与波形",
-      "category": "缩放与图层",
+      "code": "Home",
+      "action": "回到片头",
+      "note": "将播放指针重置到音频起点",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "放大"
+          "short": "片头"
         },
         "en": {
-          "action": "Zoom In",
-          "short": "Zoom In",
-          "note": "Zoom in horizontally"
+          "action": "Rewind to start",
+          "short": "Start",
+          "note": "Rewind to beginning of audio"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyH",
-      "action": "缩小水平时间轴",
-      "note": "缩小频谱总览",
-      "category": "缩放与图层",
+      "code": "End",
+      "action": "跳至片尾",
+      "note": "将播放指针移动到音频末尾",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "缩小"
+          "short": "片尾"
         },
         "en": {
-          "action": "Zoom Out",
-          "short": "Zoom Out",
-          "note": "Zoom out horizontally"
+          "action": "Jump to end",
+          "short": "End",
+          "note": "Fast forward to end of audio"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左滚动",
+      "note": "波形与频谱视图向左微移",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Scroll left",
+          "short": "Left",
+          "note": "Scroll view left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右滚动",
+      "note": "波形与频谱视图向右微移",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Scroll right",
+          "short": "Right",
+          "note": "Scroll view right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "向左翻页",
+      "note": "视图向左跳转一屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Jump left",
+          "short": "PgUp",
+          "note": "Scroll view left by one page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "向右翻页",
+      "note": "视图向右跳转一屏",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Jump right",
+          "short": "PgDn",
+          "note": "Scroll view right by one page"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyS",
-      "action": "切换选区循环",
-      "note": "循环播放当前选定区间",
-      "category": "播放与导航",
+      "action": "仅播放选区",
+      "note": "开启或关闭仅回放选定时间区间",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "循环选区"
+          "short": "播选区"
         },
         "en": {
-          "action": "Toggle Loop",
+          "action": "Constrain to selection",
+          "short": "Play Sel",
+          "note": "Toggle play selection only"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "循环播放",
+      "note": "开启或关闭循环回放模式",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle loop",
           "short": "Loop",
-          "note": "Toggle loop playback"
+          "note": "Toggle looped playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "放大时间轴",
+      "note": "提高水平时间轴缩放倍率",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "缩小时间轴",
+      "note": "降低水平时间轴缩放倍率",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "重置默认缩放",
+      "note": "恢复时间轴默认缩放级别",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset zoom",
+          "short": "Reset",
+          "note": "Restore default zoom level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "导航工具",
+      "note": "拖动平移波形与时间轴",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "导航具"
+        },
+        "en": {
+          "action": "Navigate tool",
+          "short": "Nav",
+          "note": "Select Navigate tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "选区工具",
+      "note": "在波形上框选时间区间",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "选区具"
+        },
+        "en": {
+          "action": "Select tool",
+          "short": "Select",
+          "note": "Select time range tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "编辑工具",
+      "note": "移动或调整标注点与音符",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "编辑具"
+        },
+        "en": {
+          "action": "Edit tool",
+          "short": "Edit",
+          "note": "Select Edit tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "绘制工具",
+      "note": "在标注图层上直接绘制数据点",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "绘制具"
+        },
+        "en": {
+          "action": "Draw tool",
+          "short": "Draw",
+          "note": "Select Draw tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "测量工具",
+      "note": "测量频谱上的频率与时间差",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "测量具"
+        },
+        "en": {
+          "action": "Measure tool",
+          "short": "Measure",
+          "note": "Select Measure tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "音符工具",
+      "note": "在音符图层中绘制和编辑音符",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "音符具"
+        },
+        "en": {
+          "action": "Note tool",
+          "short": "Note",
+          "note": "Select Note editing tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "插入时间标记点",
+      "note": "在当前播放位置添加 Time Instant 标记",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "插标点"
+        },
+        "en": {
+          "action": "Insert time instant",
+          "short": "Mark",
+          "note": "Insert time instant at playhead"
         }
       }
     },
@@ -96,17 +376,17 @@
         "Ctrl"
       ],
       "code": "KeyO",
-      "action": "打开音频文件",
-      "note": "加载 WAV/OGG/MP3 分析",
-      "category": "文件操作",
+      "action": "打开文件",
+      "note": "打开音频文件或 .sv 会话工程",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "打开"
         },
         "en": {
-          "action": "Open Audio",
+          "action": "Open file",
           "short": "Open",
-          "note": "Open audio file"
+          "note": "Open audio or session file"
         }
       }
     },
@@ -115,17 +395,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存会话 (.sv)",
-      "note": "保存当前分析图层工程",
-      "category": "文件操作",
+      "action": "保存会话",
+      "note": "保存当前分析图层为 .sv 会话",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save Session",
+          "action": "Save session",
           "short": "Save",
-          "note": "Save SV session"
+          "note": "Save current session"
         }
       }
     },
@@ -135,8 +415,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销标注或图层编辑",
-      "category": "文件操作",
+      "note": "撤销上一步图层或标注编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -144,7 +424,60 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo last edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除当前选中的标注点或选区内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selection",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏视图",
+      "note": "切换全屏频谱分析界面",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen mode"
         }
       }
     }
@@ -185,16 +518,17 @@
     "macEquivalents": [
       "Ctrl::KeyO",
       "Ctrl::KeyS",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Sonic Visualiser 官方文档《Keyboard Shortcuts》（https://www.sonicvisualiser.org/）整理。",
-    "sourceNoteEn": "Compiled from official Sonic Visualiser docs 'Keyboard Shortcuts' (https://www.sonicvisualiser.org/).",
+    "sourceNote": "依据 Sonic Visualiser 官方手册（sonicvisualiser.org/doc/reference）默认快捷键表核验整理。",
+    "sourceNoteEn": "Verified against Sonic Visualiser official reference manual default keyboard shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

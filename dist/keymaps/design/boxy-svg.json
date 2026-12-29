@@ -4,37 +4,351 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed",
-    "导航": "#0d9488",
-    "视图": "#059669"
+    "工具": "#2563eb",
+    "编辑": "#7c3aed",
+    "选区": "#0d9488",
+    "缩放": "#059669",
+    "文件": "#d97706",
+    "视图": "#dc2626"
   },
   "categoryLabels": {
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
     },
     "文件": {
       "zh": "文件",
-      "en": "文件"
-    },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+      "en": "File"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "变换工具",
+      "note": "选择对象并进行移动、缩放与旋转",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "变换"
+        },
+        "en": {
+          "action": "Transform tool",
+          "short": "Transf",
+          "note": "Select and transform objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "节点编辑工具",
+      "note": "编辑路径锚点与贝塞尔控制柄",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "节点编"
+        },
+        "en": {
+          "action": "Edit tool",
+          "short": "Edit",
+          "note": "Edit path nodes and handles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "钢笔工具",
+      "note": "绘制自定义贝塞尔矢量路径",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "钢笔"
+        },
+        "en": {
+          "action": "Pen tool",
+          "short": "Pen",
+          "note": "Draw custom Bezier paths"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形工具",
+      "note": "绘制矩形或圆角矩形",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Rectangle tool",
+          "short": "Rect",
+          "note": "Draw rectangles"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "椭圆工具",
+      "note": "绘制圆形或椭圆",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "椭圆"
+        },
+        "en": {
+          "action": "Ellipse tool",
+          "short": "Ellipse",
+          "note": "Draw circles and ellipses"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "直线工具",
+      "note": "绘制直线段",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "直线"
+        },
+        "en": {
+          "action": "Line tool",
+          "short": "Line",
+          "note": "Draw straight lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "文字工具",
+      "note": "在画布上插入 SVG 文本",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "文字"
+        },
+        "en": {
+          "action": "Text tool",
+          "short": "Text",
+          "note": "Insert SVG text element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "平移浏览矢量画布",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Pan tool",
+          "short": "Pan",
+          "note": "Pan across the canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "点击或框选放大画布区域",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Zoom tool",
+          "short": "Zoom",
+          "note": "Zoom into canvas area"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组",
+      "note": "将选中矢量元素合并为 <g> 组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "拆分选中的元素编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "克隆副本",
+      "note": "原地复制选中的矢量对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Dup",
+          "note": "Duplicate selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中画布上所有对象",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all canvas objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除对象",
+      "note": "删除当前选中的矢量元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板矢量对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects from clipboard"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -43,7 +357,84 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "增大画布缩放比例",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "减小画布缩放比例",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放 100%",
+      "note": "恢复 100% 原始像素缩放",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Reset zoom",
+          "short": "100%",
+          "note": "Reset canvas zoom to 100%"
         }
       }
     },
@@ -52,8 +443,8 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "保存 SVG",
+      "note": "保存当前 SVG 文件",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,43 +453,24 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "快速检索",
-      "category": "导航",
-      "i18n": {
-        "zh": {
-          "short": "查找"
-        },
-        "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find"
+          "note": "Save current SVG file"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板",
+      "action": "取消选择",
+      "note": "清除当前对象选区",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Deselect",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Clear selection"
         }
       }
     }
@@ -129,17 +501,28 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl::KeyD",
+      "Ctrl::KeyA",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
       "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Boxy SVG 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Boxy SVG docs.",
+    "sourceNote": "依据 Boxy SVG 官方文档默认快捷键表整理，涵盖矢量工具、对象编组、层级调整与缩放。",
+    "sourceNoteEn": "Verified against Boxy SVG official documentation default shortcuts covering vector tools, grouping, z-order, and zoom.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

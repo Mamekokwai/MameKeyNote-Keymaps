@@ -4,44 +4,416 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放": "#2563eb",
-    "文件": "#7c3aed",
+    "传输": "#2563eb",
+    "导航": "#7c3aed",
     "编辑": "#0d9488",
-    "视图": "#059669"
+    "标注": "#059669",
+    "音轨": "#d97706",
+    "视图": "#dc2626",
+    "工具": "#2563eb",
+    "缩放": "#7c3aed",
+    "文件": "#0d9488",
+    "选区": "#059669"
   },
   "categoryLabels": {
-    "播放": {
-      "zh": "播放",
-      "en": "播放"
+    "传输": {
+      "zh": "传输",
+      "en": "Transport"
     },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotate"
+    },
+    "音轨": {
+      "zh": "音轨",
+      "en": "Tracks"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
-      "category": "播放",
+      "action": "播放/停止",
+      "note": "开始播放或停止并返回编辑光标",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播/停"
         },
         "en": {
-          "action": "Play",
+          "action": "Play / Stop",
           "short": "Play",
-          "note": "Toggle audio"
+          "note": "Play or stop and return to cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放/暂停",
+      "note": "开始播放或在当前位置暂停",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "播/暂"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Pause",
+          "note": "Play or pause at current position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "开始录音",
+      "note": "在已开启录音预备的轨道上开始录制",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "录音"
+        },
+        "en": {
+          "action": "Record",
+          "short": "Record",
+          "note": "Start recording on armed tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "循环开关",
+      "note": "开启或关闭时间选区循环回放",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle Repeat",
+          "short": "Loop",
+          "note": "Toggle repeat/loop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至工程起点",
+      "note": "将编辑光标移至时间线开头",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "起点"
+        },
+        "en": {
+          "action": "Go to start",
+          "short": "Start",
+          "note": "Move cursor to start of project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至工程末尾",
+      "note": "将编辑光标移至工程最后对象末尾",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末尾"
+        },
+        "en": {
+          "action": "Go to end",
+          "short": "End",
+          "note": "Move cursor to end of project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "分割对象",
+      "note": "在编辑光标处切开选中音频/MIDI 对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split items",
+          "short": "Split",
+          "note": "Split selected items at edit cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "插入标记",
+      "note": "在当前位置插入时间线 Marker",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "插标记"
+        },
+        "en": {
+          "action": "Insert marker",
+          "short": "Marker",
+          "note": "Insert project marker at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "从选区建区域",
+      "note": "根据当前时间选区创建 Region",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "建区域"
+        },
+        "en": {
+          "action": "Create region",
+          "short": "Region",
+          "note": "Create region from time selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "编组对象",
+      "note": "将选中的多个对象编为一组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group items",
+          "short": "Group",
+          "note": "Group selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "取消编组",
+      "note": "拆分选中的对象编组",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup items",
+          "short": "Ungroup",
+          "note": "Remove items from group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "紧邻原对象克隆选中音频或 MIDI",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate items",
+          "short": "Dup",
+          "note": "Duplicate selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "插入新轨道",
+      "note": "在工程中添加一条空白轨道",
+      "category": "音轨",
+      "i18n": {
+        "zh": {
+          "short": "新轨道"
+        },
+        "en": {
+          "action": "Insert new track",
+          "short": "New Trk",
+          "note": "Insert a new track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "切换混音台",
+      "note": "显示或隐藏底部/浮动 Mixer 混音台",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "混音台"
+        },
+        "en": {
+          "action": "Toggle Mixer",
+          "short": "Mixer",
+          "note": "Show or hide Mixer window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开动作列表 (?)",
+      "note": "打开 REAPER Actions 列表检索命令",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "动作表"
+        },
+        "en": {
+          "action": "Show Action List",
+          "short": "Actions",
+          "note": "Open REAPER Action List"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "水平放大",
+      "note": "放大编曲区时间轴缩放",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in horizontal",
+          "short": "Zoom+",
+          "note": "Zoom in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "水平缩小",
+      "note": "缩小编曲区时间轴缩放",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out horizontal",
+          "short": "Zoom-",
+          "note": "Zoom out horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "渲染导出工程",
+      "note": "打开 Render to File 窗口导出成品音频",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "渲染"
+        },
+        "en": {
+          "action": "Render project",
+          "short": "Render",
+          "note": "Open Render to File dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的 REAPER 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开现有 .rpp 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing .rpp project"
         }
       }
     },
@@ -50,17 +422,17 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "action": "保存工程",
+      "note": "保存当前 REAPER 工程",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save session"
+          "note": "Save current project"
         }
       }
     },
@@ -70,7 +442,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销混音操作",
+      "note": "撤销上一步操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -79,24 +451,120 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo mix edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象或轨道",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标处粘贴剪贴板对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste items at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部对象或音符",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "移除选中的对象、轨道或包络点",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "删除"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Delete selected",
+          "short": "Delete",
+          "note": "Remove selected items"
         }
       }
     }
@@ -128,17 +596,29 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::KeyR",
+      "Ctrl::KeyD",
+      "Ctrl::KeyT",
+      "Ctrl::KeyM",
+      "Ctrl+Alt::KeyR",
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 reaper-oss 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from reaper-oss open-source docs.",
+    "sourceNote": "依据 Cockos REAPER 官方用户手册默认快捷键表整理，覆盖走带录音、切分、标记、编组、混音台与渲染。",
+    "sourceNoteEn": "Verified against Cockos REAPER official user guide default shortcuts covering transport, split, markers, groups, mixer, and render.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

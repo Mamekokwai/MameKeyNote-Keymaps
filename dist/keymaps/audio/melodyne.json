@@ -4,90 +4,192 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "音符工具": "#2563eb",
-    "播放与编辑": "#7c3aed",
-    "视图控制": "#0d9488"
+    "传输": "#2563eb",
+    "工具": "#7c3aed",
+    "选区": "#0d9488",
+    "编辑": "#059669",
+    "文件": "#d97706",
+    "缩放": "#dc2626"
   },
   "categoryLabels": {
-    "音符工具": {
-      "zh": "音符工具",
-      "en": "Note Tools"
+    "传输": {
+      "zh": "传输",
+      "en": "Transport"
     },
-    "播放与编辑": {
-      "zh": "播放与编辑",
-      "en": "Play & Edit"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
-    "视图控制": {
-      "zh": "视图控制",
-      "en": "View"
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放 / 停止",
-      "note": "启停人声或和声试听",
-      "category": "播放与编辑",
+      "action": "播放/停止",
+      "note": "启停当前音轨试听回放",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "播放停止"
+          "short": "播/停"
         },
         "en": {
           "action": "Play / Stop",
-          "short": "Play/Stop",
-          "note": "Toggle playback"
+          "short": "Play",
+          "note": "Start or stop playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "播放选中音符",
+      "note": "仅试听当前选中的音符团块",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "播选中"
+        },
+        "en": {
+          "action": "Play selection",
+          "short": "Play Sel",
+          "note": "Play only selected note blobs"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "主工具循环切换",
-      "note": "在音高、共振峰、振幅等主工具间轮换",
-      "category": "音符工具",
+      "code": "Enter",
+      "action": "停止并返回起点",
+      "note": "停止播放并将光标移回播放起点",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "回起点"
+        },
+        "en": {
+          "action": "Return to start",
+          "short": "Start",
+          "note": "Stop and return cursor to start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "主工具 (Main Tool)",
+      "note": "上下文智能工具（音高/时间/分离）",
+      "category": "工具",
       "i18n": {
         "zh": {
           "short": "主工具"
         },
         "en": {
-          "action": "Cycle Main Tool",
-          "short": "Main Tool",
-          "note": "Cycle main editing tools"
+          "action": "Main Tool",
+          "short": "Main",
+          "note": "Activate context-sensitive Main Tool"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyA",
+      "code": "F2",
       "action": "音高工具 (Pitch)",
-      "note": "上下拖动修正音高",
-      "category": "音符工具",
+      "note": "调整音符中心音高、漂移与颤音",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "音高工具"
+          "short": "音高"
         },
         "en": {
           "action": "Pitch Tool",
           "short": "Pitch",
-          "note": "Activate Pitch tool"
+          "note": "Activate Pitch Tool"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyT",
-      "action": "时间工具 (Time)",
-      "note": "左右拖动对齐节奏",
-      "category": "音符工具",
+      "code": "F3",
+      "action": "共振峰工具 (Formant)",
+      "note": "调节人声或乐器音色共振峰",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "时间工具"
+          "short": "共振峰"
+        },
+        "en": {
+          "action": "Formant Tool",
+          "short": "Formant",
+          "note": "Activate Formant Tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "振幅工具 (Amplitude)",
+      "note": "调整单个音符音量与淡入淡出",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "振幅"
+        },
+        "en": {
+          "action": "Amplitude Tool",
+          "short": "Amp",
+          "note": "Activate Amplitude Tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "时间工具 (Time)",
+      "note": "拉伸压缩音符时长并对齐节拍",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "时间"
         },
         "en": {
           "action": "Time Tool",
           "short": "Time",
-          "note": "Activate Time tool"
+          "note": "Activate Time Tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "音符分离工具",
+      "note": "切分或合并相连的音符团块",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "分离"
+        },
+        "en": {
+          "action": "Note Separation Tool",
+          "short": "Split",
+          "note": "Activate Note Separation Tool"
         }
       }
     },
@@ -96,16 +198,16 @@
         "Ctrl"
       ],
       "code": "KeyA",
-      "action": "全选音符团块",
-      "note": "选中当前轨道全部 Blob",
-      "category": "播放与编辑",
+      "action": "全选音符",
+      "note": "选中当前轨道中的全部音符团块",
+      "category": "选区",
       "i18n": {
         "zh": {
           "short": "全选"
         },
         "en": {
-          "action": "Select All Blobs",
-          "short": "Select All",
+          "action": "Select all blobs",
+          "short": "All",
           "note": "Select all note blobs"
         }
       }
@@ -114,18 +216,92 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyD",
-      "action": "复制选中音符",
+      "code": "KeyC",
+      "action": "复制音符",
       "note": "复制选中的音符团块",
-      "category": "播放与编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Duplicate Blobs",
-          "short": "Duplicate",
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected blobs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切音符",
+      "note": "剪切选中的音符团块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected blobs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴音符",
+      "note": "在当前位置粘贴音符团块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied blobs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "重复粘贴",
+      "note": "快速克隆当前选中的音符团块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Dup",
           "note": "Duplicate selected blobs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除音符",
+      "note": "删除选中的音符团块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete blobs",
+          "short": "Delete",
+          "note": "Delete selected note blobs"
         }
       }
     },
@@ -136,7 +312,7 @@
       "code": "KeyZ",
       "action": "撤销",
       "note": "撤销上一步修音操作",
-      "category": "播放与编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -149,19 +325,97 @@
       }
     },
     {
-      "mods": [],
-      "code": "KeyM",
-      "action": "静音选中音符",
-      "note": "静音或恢复选定 Blob",
-      "category": "视图控制",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "静音音符"
+          "short": "重做"
         },
         "en": {
-          "action": "Mute Blobs",
-          "short": "Mute",
-          "note": "Mute selected note blobs"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "独立版中打开音频或工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open file",
+          "short": "Open",
+          "note": "Open audio or project file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存当前 Melodyne 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save project",
+          "short": "Save",
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "放大音符编辑区视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in note editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小音符编辑区视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out note editor"
         }
       }
     }
@@ -199,18 +453,26 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyA",
-      "Ctrl::KeyD"
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
+      "Ctrl::KeyD",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::Equal",
+      "Ctrl::Minus"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Celemony Melodyne 5 官方手册《Shortcuts》（https://www.celemony.com/）整理。",
-    "sourceNoteEn": "Compiled from official Celemony Melodyne 5 Manual 'Shortcuts' (https://www.celemony.com/).",
+    "sourceNote": "依据 Celemony Melodyne 5 官方手册《Shortcuts》默认键位整理，覆盖 F1–F6 音符修音工具、播放控制与缩放。",
+    "sourceNoteEn": "Verified against Celemony Melodyne 5 official manual 'Shortcuts' covering F1-F6 tools, transport, and zoom.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

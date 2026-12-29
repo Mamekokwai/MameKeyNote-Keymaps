@@ -4,39 +4,64 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "传输与录制": "#2563eb",
-    "时间轴编辑": "#7c3aed",
-    "视图与工程": "#0d9488"
+    "传输": "#2563eb",
+    "缩放": "#7c3aed",
+    "视图": "#0d9488",
+    "导航": "#059669",
+    "编辑": "#d97706",
+    "选区": "#dc2626",
+    "音轨": "#2563eb",
+    "文件": "#7c3aed"
   },
   "categoryLabels": {
-    "传输与录制": {
-      "zh": "传输与录制",
+    "传输": {
+      "zh": "传输",
       "en": "Transport"
     },
-    "时间轴编辑": {
-      "zh": "时间轴编辑",
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "编辑": {
+      "zh": "编辑",
       "en": "Edit"
     },
-    "视图与工程": {
-      "zh": "视图与工程",
-      "en": "View & File"
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "音轨": {
+      "zh": "音轨",
+      "en": "Tracks"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放 / 停止",
-      "note": "控制时间线播放启停",
-      "category": "传输与录制",
+      "action": "播放/停止",
+      "note": "启停时间线音频与乐器回放",
+      "category": "传输",
       "i18n": {
         "zh": {
-          "short": "播放停止"
+          "short": "播/停"
         },
         "en": {
           "action": "Play / Stop",
-          "short": "Play/Stop",
-          "note": "Toggle playback"
+          "short": "Play",
+          "note": "Start or stop timeline playback"
         }
       }
     },
@@ -45,9 +70,9 @@
         "Meta"
       ],
       "code": "Space",
-      "action": "录音",
-      "note": "开始录制音频或乐器",
-      "category": "传输与录制",
+      "action": "开始/停止录音",
+      "note": "在就绪轨道上开始或停止录音",
+      "category": "传输",
       "i18n": {
         "zh": {
           "short": "录音"
@@ -55,16 +80,16 @@
         "en": {
           "action": "Record",
           "short": "Record",
-          "note": "Start recording"
+          "note": "Start or stop recording"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyL",
-      "action": "循环开关",
-      "note": "开启或关闭循环区间",
-      "category": "传输与录制",
+      "action": "循环播放开关",
+      "note": "开启或关闭循环区间回放",
+      "category": "传输",
       "i18n": {
         "zh": {
           "short": "循环"
@@ -72,7 +97,94 @@
         "en": {
           "action": "Toggle Loop",
           "short": "Loop",
-          "note": "Toggle loop range"
+          "note": "Toggle loop playback range"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "返回工程起点",
+      "note": "将播放头快速移回 0 点",
+      "category": "传输",
+      "i18n": {
+        "zh": {
+          "short": "回起点"
+        },
+        "en": {
+          "action": "Return to zero",
+          "short": "Start",
+          "note": "Move playhead to session start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "水平放大时间轴",
+      "note": "放大当前时间轴波形视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in horizontal",
+          "short": "Zoom+",
+          "note": "Zoom timeline in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "水平缩小时间轴",
+      "note": "缩小当前时间轴波形视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out horizontal",
+          "short": "Zoom-",
+          "note": "Zoom timeline out horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "切换时间线/混音台",
+      "note": "在 Timeline 编曲视图与 Mixer 混音台间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切混音"
+        },
+        "en": {
+          "action": "Toggle Timeline / Mixer",
+          "short": "Mixer",
+          "note": "Switch between Timeline and Mixer views"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "跳至下一瞬态",
+      "note": "将光标移动到音频波形的下一个瞬态点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下瞬态"
+        },
+        "en": {
+          "action": "Tab to transient",
+          "short": "Trans+",
+          "note": "Jump to next audio transient"
         }
       }
     },
@@ -81,17 +193,17 @@
         "Meta"
       ],
       "code": "KeyE",
-      "action": "在光标处分割片段",
-      "note": "切分选中的音频或 MIDI 片段",
-      "category": "时间轴编辑",
+      "action": "分割片段",
+      "note": "在播放头或选区边界切分片段",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "分割片段"
+          "short": "分割"
         },
         "en": {
-          "action": "Split Clip",
+          "action": "Separate / Split clip",
           "short": "Split",
-          "note": "Split clip at playhead"
+          "note": "Split clip at cursor or selection"
         }
       }
     },
@@ -100,17 +212,93 @@
         "Meta"
       ],
       "code": "KeyD",
-      "action": "复制选中片段",
-      "note": "克隆当前片段",
-      "category": "时间轴编辑",
+      "action": "复制副本",
+      "note": "紧邻原片段克隆选中音频或 MIDI",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "复制片段"
+          "short": "克隆"
         },
         "en": {
-          "action": "Duplicate Clip",
-          "short": "Duplicate",
+          "action": "Duplicate clip",
+          "short": "Dup",
           "note": "Duplicate selected clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中片段或选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中片段或选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "在光标处粘贴剪贴板片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard clip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前轨道或焦点区域全部内容",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items in focus"
         }
       }
     },
@@ -120,8 +308,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步操作",
-      "category": "时间轴编辑",
+      "note": "撤销上一步编辑或混音操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -129,7 +317,140 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo last edit"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除选中片段",
+      "note": "移除选中的音频或 MIDI 片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selection",
+          "short": "Delete",
+          "note": "Delete selected clip or range"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "独奏选中轨道",
+      "note": "切换选中音轨的 Solo 状态",
+      "category": "音轨",
+      "i18n": {
+        "zh": {
+          "short": "独奏"
+        },
+        "en": {
+          "action": "Solo track",
+          "short": "Solo",
+          "note": "Toggle solo on selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "静音选中轨道",
+      "note": "切换选中音轨的 Mute 状态",
+      "category": "音轨",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute track",
+          "short": "Mute",
+          "note": "Toggle mute on selected track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建音轨",
+      "note": "打开新建音频/乐器/总线轨道对话框",
+      "category": "音轨",
+      "i18n": {
+        "zh": {
+          "short": "新音轨"
+        },
+        "en": {
+          "action": "New tracks",
+          "short": "New Trk",
+          "note": "Open New Tracks dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的 LUNA 录音工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New session",
+          "short": "New",
+          "note": "Create a new LUNA session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开现有 LUNA 工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open session",
+          "short": "Open",
+          "note": "Open an existing LUNA session"
         }
       }
     },
@@ -138,55 +459,17 @@
         "Meta"
       ],
       "code": "KeyS",
-      "action": "保存会话",
-      "note": "保存当前 LUNA 工程",
-      "category": "视图与工程",
+      "action": "保存工程",
+      "note": "手动保存当前工程快照",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save Session",
+          "action": "Save session",
           "short": "Save",
-          "note": "Save session"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Meta"
-      ],
-      "code": "Equal",
-      "action": "放大时间轴",
-      "note": "放大波形与音符",
-      "category": "视图与工程",
-      "i18n": {
-        "zh": {
-          "short": "放大"
-        },
-        "en": {
-          "action": "Zoom In",
-          "short": "Zoom In",
-          "note": "Zoom timeline in"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Meta"
-      ],
-      "code": "Minus",
-      "action": "缩小时间轴",
-      "note": "缩小时间轴视图",
-      "category": "视图与工程",
-      "i18n": {
-        "zh": {
-          "short": "缩小"
-        },
-        "en": {
-          "action": "Zoom Out",
-          "short": "Zoom Out",
-          "note": "Zoom timeline out"
+          "note": "Save current session"
         }
       }
     }
@@ -227,11 +510,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Universal Audio LUNA 官方快捷键指南（https://www.uaudio.com/）整理。",
-    "sourceNoteEn": "Compiled from official Universal Audio LUNA shortcuts guide (https://www.uaudio.com/).",
+    "sourceNote": "依据 Universal Audio LUNA 官方快捷键指南（macOS 基准键位）核验整理，涵盖录音、R/T 缩放、分割与混音视图切换。",
+    "sourceNoteEn": "Verified against Universal Audio LUNA official shortcuts guide (macOS base) covering recording, R/T zoom, split, and mixer toggle.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

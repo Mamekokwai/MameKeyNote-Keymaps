@@ -5,43 +5,55 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "播放": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "检索": "#7c3aed",
+    "导航": "#0d9488",
+    "工具": "#059669",
+    "视图": "#d97706",
+    "文件": "#dc2626"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
     },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
     {
-      "mods": [],
+      "mods": [
+        "Ctrl"
+      ],
       "code": "Space",
-      "action": "播放",
-      "note": "切换音频播放",
+      "action": "播放/暂停",
+      "note": "切换当前曲目播放或暂停",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放"
+          "short": "播/停"
         },
         "en": {
-          "action": "Play",
+          "action": "Play / Pause",
           "short": "Play",
-          "note": "Toggle audio"
+          "note": "Toggle audio playback"
         }
       }
     },
@@ -49,18 +61,208 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存音频工程",
+      "code": "Comma",
+      "action": "上一首",
+      "note": "播放列表中的上一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一首"
+        },
+        "en": {
+          "action": "Previous song",
+          "short": "Prev",
+          "note": "Play previous song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "下一首",
+      "note": "播放列表中的下一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一首"
+        },
+        "en": {
+          "action": "Next song",
+          "short": "Next",
+          "note": "Play next song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "快进",
+      "note": "在当前曲目中向前跳转",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Seek forward",
+          "short": "Fwd",
+          "note": "Seek forward in song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "快退",
+      "note": "在当前曲目中向后跳转",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Seek backward",
+          "short": "Back",
+          "note": "Seek backward in song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增大音量",
+      "note": "提高播放器音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol+",
+          "note": "Increase playback volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "减小音量",
+      "note": "降低播放器音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol-",
+          "note": "Decrease playback volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "聚焦搜索栏",
+      "note": "选中曲库搜索框输入查询表达式",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "搜索栏"
+        },
+        "en": {
+          "action": "Focus search",
+          "short": "Search",
+          "note": "Focus library search bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "定位当前播放曲目",
+      "note": "在曲库列表中滚动高亮正在播放的歌曲",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "定位曲"
+        },
+        "en": {
+          "action": "Jump to playing",
+          "short": "Jump",
+          "note": "Scroll to currently playing song"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "编辑音频标签",
+      "note": "打开选中曲目的标签与元数据属性窗口",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "编标签"
+        },
+        "en": {
+          "action": "Edit tags / Properties",
+          "short": "Tags",
+          "note": "Open tag editor for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "曲目信息窗口",
+      "note": "查看当前曲目的详细信息与歌词",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "Song information",
+          "short": "Info",
+          "note": "Open song information window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "添加本地文件",
+      "note": "打开本地音频文件或文件夹",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "开文件"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save session"
+          "action": "Open file",
+          "short": "Open",
+          "note": "Open local audio file"
         }
       }
     },
@@ -68,35 +270,73 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销混音操作",
-      "category": "编辑",
+      "code": "KeyU",
+      "action": "打开网络流位置",
+      "note": "添加在线广播或音频流 URL",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "开URL"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo mix edit"
+          "action": "Open location",
+          "short": "URL",
+          "note": "Open audio stream location"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "首选项",
+      "note": "打开 Quod Libet 设置对话框",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences dialog"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "关闭当前浮层",
+      "code": "F11",
+      "action": "全屏模式",
+      "note": "切换播放器窗口全屏显示",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "全屏"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Close overlay"
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Quod Libet 播放器",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Quod Libet"
         }
       }
     }
@@ -128,17 +368,27 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::Space",
+      "Ctrl::Comma",
+      "Ctrl::Period",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::KeyL",
+      "Ctrl::KeyJ",
+      "Ctrl::KeyI",
+      "Ctrl::KeyO",
+      "Ctrl::KeyU",
+      "Ctrl::KeyP",
+      "Ctrl::KeyQ"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 quodlibet-oss 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from quodlibet-oss open-source docs.",
+    "sourceNote": "依据 Quod Libet 官方用户手册（quodlibet.readthedocs.io）默认快捷键整理，涵盖播放控制、曲库检索与标签编辑。",
+    "sourceNoteEn": "Verified against Quod Libet official documentation (quodlibet.readthedocs.io) covering playback, search, and tag editing.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

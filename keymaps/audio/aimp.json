@@ -4,38 +4,48 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放控制": "#2563eb",
-    "音量与列表": "#7c3aed",
-    "工具与窗口": "#0d9488"
+    "播放": "#2563eb",
+    "文件": "#7c3aed",
+    "列表": "#0d9488",
+    "检索": "#059669",
+    "工具": "#d97706"
   },
   "categoryLabels": {
-    "播放控制": {
-      "zh": "播放控制",
+    "播放": {
+      "zh": "播放",
       "en": "Playback"
     },
-    "音量与列表": {
-      "zh": "音量与列表",
-      "en": "Volume & List"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "工具与窗口": {
-      "zh": "工具与窗口",
-      "en": "Tools & UI"
+    "列表": {
+      "zh": "列表",
+      "en": "Playlist"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放 / 暂停",
-      "note": "启停当前曲目播放",
-      "category": "播放控制",
+      "action": "播放/暂停",
+      "note": "切换当前曲目播放或暂停",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "播放暂停"
+          "short": "播/停"
         },
         "en": {
           "action": "Play / Pause",
-          "short": "Play/Pause",
+          "short": "Play",
           "note": "Toggle playback"
         }
       }
@@ -44,14 +54,14 @@
       "mods": [],
       "code": "KeyZ",
       "action": "上一首",
-      "note": "切换到播放列表上一首",
-      "category": "播放控制",
+      "note": "切换到播放列表中的上一首曲目",
+      "category": "播放",
       "i18n": {
         "zh": {
           "short": "上一首"
         },
         "en": {
-          "action": "Previous Track",
+          "action": "Previous track",
           "short": "Prev",
           "note": "Play previous track"
         }
@@ -59,18 +69,18 @@
     },
     {
       "mods": [],
-      "code": "KeyB",
-      "action": "下一首",
-      "note": "切换到播放列表下一首",
-      "category": "播放控制",
+      "code": "KeyX",
+      "action": "开始播放",
+      "note": "从当前位置开始或重新播放曲目",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "下一首"
+          "short": "播放"
         },
         "en": {
-          "action": "Next Track",
-          "short": "Next",
-          "note": "Play next track"
+          "action": "Play",
+          "short": "Play",
+          "note": "Start playback"
         }
       }
     },
@@ -78,8 +88,8 @@
       "mods": [],
       "code": "KeyC",
       "action": "暂停",
-      "note": "暂停当前播放",
-      "category": "播放控制",
+      "note": "暂停当前正在播放的曲目",
+      "category": "播放",
       "i18n": {
         "zh": {
           "short": "暂停"
@@ -95,8 +105,8 @@
       "mods": [],
       "code": "KeyV",
       "action": "停止",
-      "note": "停止播放",
-      "category": "播放控制",
+      "note": "停止当前曲目播放并归零进度",
+      "category": "播放",
       "i18n": {
         "zh": {
           "short": "停止"
@@ -109,21 +119,234 @@
       }
     },
     {
+      "mods": [],
+      "code": "KeyB",
+      "action": "下一首",
+      "note": "切换到播放列表中的下一首曲目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一首"
+        },
+        "en": {
+          "action": "Next track",
+          "short": "Next",
+          "note": "Play next track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "快进 5 秒",
+      "note": "向前快进当前曲目播放进度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Seek forward",
+          "short": "Fwd",
+          "note": "Seek forward in track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "快退 5 秒",
+      "note": "向后快退当前曲目播放进度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Seek backward",
+          "short": "Back",
+          "note": "Seek backward in track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高 AIMP 输出音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol+",
+          "note": "Increase player volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低 AIMP 输出音量",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol-",
+          "note": "Decrease player volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "静音或恢复音频输出",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute",
+          "short": "Mute",
+          "note": "Toggle audio mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "单曲循环",
+      "note": "开启或关闭当前曲目循环播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle repeat",
+          "short": "Repeat",
+          "note": "Toggle track repeat"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "随机播放",
+      "note": "开启或关闭播放列表随机模式",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "随机"
+        },
+        "en": {
+          "action": "Toggle shuffle",
+          "short": "Shuffle",
+          "note": "Toggle shuffle mode"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
       "code": "KeyO",
-      "action": "打开音频文件",
-      "note": "选择本地音乐文件播放",
-      "category": "音量与列表",
+      "action": "打开文件",
+      "note": "选择并播放本地音频文件",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "打开文件"
+          "short": "开文件"
         },
         "en": {
-          "action": "Open Files",
+          "action": "Open files",
           "short": "Open",
-          "note": "Open audio files"
+          "note": "Open local audio files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "打开文件夹",
+      "note": "添加整个文件夹到播放列表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "开目录"
+        },
+        "en": {
+          "action": "Open folder",
+          "short": "Folder",
+          "note": "Add folder to playlist"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "打开网络流 URL",
+      "note": "输入在线电台或音频流地址",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "开URL"
+        },
+        "en": {
+          "action": "Open URL",
+          "short": "URL",
+          "note": "Open audio stream URL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建播放列表",
+      "note": "创建新的空白播放列表标签",
+      "category": "列表",
+      "i18n": {
+        "zh": {
+          "short": "新列表"
+        },
+        "en": {
+          "action": "New playlist",
+          "short": "New List",
+          "note": "Create a new playlist tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭播放列表",
+      "note": "关闭当前活动播放列表标签",
+      "category": "列表",
+      "i18n": {
+        "zh": {
+          "short": "关列表"
+        },
+        "en": {
+          "action": "Close playlist",
+          "short": "Close",
+          "note": "Close active playlist tab"
         }
       }
     },
@@ -132,36 +355,34 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "搜索播放列表",
-      "note": "按歌名快速定位曲目",
-      "category": "音量与列表",
+      "action": "快速搜索",
+      "note": "打开播放列表快速检索过滤框",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "搜曲目"
+          "short": "快搜"
         },
         "en": {
-          "action": "Find in Playlist",
+          "action": "Quick search",
           "short": "Search",
-          "note": "Search tracks in playlist"
+          "note": "Open quick search in playlist"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyE",
-      "action": "打开均衡器 (EQ)",
-      "note": "调节频段与音效预设",
-      "category": "工具与窗口",
+      "mods": [],
+      "code": "F4",
+      "action": "文件信息/标签编辑",
+      "note": "查看并编辑选中音频的 ID3/FLAC 标签",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "均衡器"
+          "short": "标签编"
         },
         "en": {
-          "action": "Equalizer",
-          "short": "EQ",
-          "note": "Open Equalizer window"
+          "action": "File info / Tag editor",
+          "short": "Info",
+          "note": "Open file info and tag editor"
         }
       }
     },
@@ -170,17 +391,34 @@
         "Ctrl"
       ],
       "code": "KeyP",
-      "action": "打开偏好设置",
-      "note": "配置输出设备与快捷键",
-      "category": "工具与窗口",
+      "action": "偏好设置",
+      "note": "打开 AIMP 系统与快捷键设置窗口",
+      "category": "工具",
       "i18n": {
         "zh": {
           "short": "设置"
         },
         "en": {
           "action": "Preferences",
-          "short": "Settings",
+          "short": "Prefs",
           "note": "Open AIMP preferences"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "从列表移除",
+      "note": "从当前播放列表移除选中曲目",
+      "category": "列表",
+      "i18n": {
+        "zh": {
+          "short": "移除"
+        },
+        "en": {
+          "action": "Remove from list",
+          "short": "Remove",
+          "note": "Remove selected track from playlist"
         }
       }
     }
@@ -219,11 +457,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 AIMP 官方快捷键说明（https://www.aimp.ru/）整理。",
-    "sourceNoteEn": "Compiled from official AIMP hotkeys reference (https://www.aimp.ru/).",
+    "sourceNote": "依据 AIMP 5.x 官方帮助文档默认快捷键表核验整理，涵盖经典 Z/X/C/V/B 播放控制、音量与播放列表管理。",
+    "sourceNoteEn": "Verified against AIMP 5.x official help default hotkeys covering classic Z/X/C/V/B playback, volume, and playlist controls.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

@@ -4,46 +4,144 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed",
-    "导航": "#0d9488",
-    "视图": "#059669"
+    "工具": "#2563eb",
+    "标注": "#7c3aed",
+    "视图": "#0d9488",
+    "缩放": "#059669",
+    "文件": "#d97706",
+    "编辑": "#dc2626",
+    "检索": "#2563eb"
   },
   "categoryLabels": {
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
-    },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "标注": {
+      "zh": "标注",
+      "en": "Annotate"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "缩放": {
+      "zh": "缩放",
+      "en": "Zoom"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "mods": [],
+      "code": "KeyV",
+      "action": "选择工具",
+      "note": "选择设计稿中的图层或切片",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "选择"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Select tool",
+          "short": "Select",
+          "note": "Select layers or slices"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "测量工具",
+      "note": "测量选中图层与其他元素间距",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "测量"
+        },
+        "en": {
+          "action": "Measure tool",
+          "short": "Measure",
+          "note": "Measure distances between layers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "取色器",
+      "note": "拾取设计稿中任意像素的颜色值",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "取色"
+        },
+        "en": {
+          "action": "Color picker",
+          "short": "Picker",
+          "note": "Pick color value from design"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "评论工具",
+      "note": "在设计稿上添加或查看审阅批注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "评论"
+        },
+        "en": {
+          "action": "Comment tool",
+          "short": "Comment",
+          "note": "Add or view design comments"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "拖动画布平移浏览设计稿",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand / Pan tool",
+          "short": "Pan",
+          "note": "Pan around the design canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放工具",
+      "note": "切换画布缩放工具",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩放具"
+        },
+        "en": {
+          "action": "Zoom tool",
+          "short": "Zoom",
+          "note": "Switch to zoom tool"
         }
       }
     },
@@ -51,18 +149,132 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "放大设计稿视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in design canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "缩小设计稿视图",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out design canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适配窗口",
+      "note": "将整张画板缩放至适配窗口",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "适窗"
+        },
+        "en": {
+          "action": "Zoom to fit",
+          "short": "Fit",
+          "note": "Fit artboard to window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "100% 原始尺寸",
+      "note": "按 100% 实际像素查看设计稿",
+      "category": "缩放",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Actual size (100%)",
+          "short": "100%",
+          "note": "Zoom to 100% actual size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "显示/隐藏参考线",
+      "note": "切换设计稿参考线与网格可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "参考线"
+        },
+        "en": {
+          "action": "Toggle guides",
+          "short": "Guides",
+          "note": "Show or hide design guides"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出切图",
+      "note": "打开所选图层的切图导出对话框",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "导出"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Export asset",
+          "short": "Export",
+          "note": "Open export dialog for selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制代码/文本",
+      "note": "复制当前选中图层的样式代码或文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy code / text",
+          "short": "Copy",
+          "note": "Copy selected layer code or text"
         }
       }
     },
@@ -71,34 +283,34 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "快速检索",
-      "category": "导航",
+      "action": "搜索图层",
+      "note": "在图层树中按名称筛选图层",
+      "category": "检索",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "搜图层"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find"
+          "action": "Search layers",
+          "short": "Search",
+          "note": "Filter layers by name"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板",
+      "action": "取消选择/退出工具",
+      "note": "清除选中状态或关闭当前弹窗",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Deselect / Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Deselect layer or close panel"
         }
       }
     }
@@ -129,16 +341,23 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::Digit1",
+      "Ctrl::Semicolon",
+      "Ctrl::KeyE",
+      "Ctrl::KeyC",
       "Ctrl::KeyF"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Avocode 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Avocode docs.",
+    "sourceNote": "依据 Avocode 官方帮助文档默认快捷键表核验整理，涵盖标注测量、取色、评论与切图导出。",
+    "sourceNoteEn": "Verified against Avocode official help shortcuts covering inspect/measure, color picker, comments, and asset export.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

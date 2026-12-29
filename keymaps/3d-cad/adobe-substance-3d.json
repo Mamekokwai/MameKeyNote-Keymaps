@@ -4,46 +4,450 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "导航": "#2563eb",
-    "文件": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "工具": "#2563eb",
+    "视图": "#7c3aed",
+    "画笔": "#0d9488",
+    "文件": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
-    },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "画笔": {
+      "zh": "画笔",
+      "en": "Brush"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "Digit1",
+      "action": "绘制工具 (Paint)",
+      "note": "切换到标准 3D/2D 纹理绘制笔刷",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "绘制"
+        },
+        "en": {
+          "action": "Paint tool",
+          "short": "Paint",
+          "note": "Switch to Paint tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "橡皮擦工具 (Eraser)",
+      "note": "擦除当前图层或蒙版绘制内容",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "橡皮"
+        },
+        "en": {
+          "action": "Eraser tool",
+          "short": "Eraser",
+          "note": "Switch to Eraser tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "投影工具 (Projection)",
+      "note": "将材质或贴图直接投影绘制到模型",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "投影"
+        },
+        "en": {
+          "action": "Projection tool",
+          "short": "Project",
+          "note": "Switch to Projection tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "多边形填充",
+      "note": "按三角面、四边面、模型块或 UV 岛填充",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "面填充"
+        },
+        "en": {
+          "action": "Polygon Fill",
+          "short": "PolyFill",
+          "note": "Switch to Polygon Fill tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "涂抹工具 (Smudge)",
+      "note": "涂抹混合当前图层的纹理细节",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "涂抹"
+        },
+        "en": {
+          "action": "Smudge tool",
+          "short": "Smudge",
+          "note": "Switch to Smudge tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit6",
+      "action": "克隆图章工具",
+      "note": "采样并克隆模型表面材质区域",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Clone tool",
+          "short": "Clone",
+          "note": "Switch to Clone stamp tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "材质/颜色吸管",
+      "note": "从视口拾取颜色或 PBR 材质属性",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "吸管"
+        },
+        "en": {
+          "action": "Color / Material picker",
+          "short": "Picker",
+          "note": "Pick color or material from viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "3D + 2D 分屏视图",
+      "note": "同时显示 3D 模型与 2D UV 展开视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "3D+2D"
+        },
+        "en": {
+          "action": "3D and 2D view",
+          "short": "3D+2D",
+          "note": "Show split 3D and 2D viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "仅 3D 视图",
+      "note": "将视口最大化为纯 3D 模型视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "仅3D"
+        },
+        "en": {
+          "action": "3D only view",
+          "short": "3D Only",
+          "note": "Switch to 3D only viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "仅 2D UV 视图",
+      "note": "将视口最大化为纯 2D UV 纹理视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "仅2D"
+        },
+        "en": {
+          "action": "2D only view",
+          "short": "2D Only",
+          "note": "Switch to 2D UV only viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "互换 3D/2D 视图",
+      "note": "在 3D 视图与 2D 视图间快速切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切2D/3D"
+        },
+        "en": {
+          "action": "Swap 3D / 2D view",
+          "short": "Swap",
+          "note": "Swap between 3D and 2D view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦适配模型",
+      "note": "将相机居中并适配当前 3D 模型",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "聚焦"
+        },
+        "en": {
+          "action": "Focus / Frame mesh",
+          "short": "Focus",
+          "note": "Center and frame mesh in viewport"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "隐藏/显示全部界面",
+      "note": "切换无干扰全屏视口绘制模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "藏界面"
+        },
+        "en": {
+          "action": "Toggle UI",
+          "short": "Hide UI",
+          "note": "Toggle UI panels visibility"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "循环单通道视图",
+      "note": "依次查看 Base Color、Roughness、Metallic 等单通道",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切通道"
+        },
+        "en": {
+          "action": "Cycle channel view",
+          "short": "Channel",
+          "note": "Cycle single PBR channel display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "材质完整渲染视图",
+      "note": "切回完整 PBR 材质实时渲染视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "材质图"
+        },
+        "en": {
+          "action": "Material mode",
+          "short": "Material",
+          "note": "Return to full PBR material view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "循环网格贴图视图",
+      "note": "依次查看 Normal、AO、Curvature 等烘焙贴图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "网格图"
+        },
+        "en": {
+          "action": "Cycle mesh maps",
+          "short": "MeshMap",
+          "note": "Cycle baked mesh map views"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小笔刷尺寸",
+      "note": "缩小当前绘制笔刷直径",
+      "category": "画笔",
+      "i18n": {
+        "zh": {
+          "short": "笔刷-"
+        },
+        "en": {
+          "action": "Decrease brush size",
+          "short": "Size-",
+          "note": "Decrease brush size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷尺寸",
+      "note": "放大当前绘制笔刷直径",
+      "category": "画笔",
+      "i18n": {
+        "zh": {
+          "short": "笔刷+"
+        },
+        "en": {
+          "action": "Increase brush size",
+          "short": "Size+",
+          "note": "Increase brush size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "反转灰度/前景背景",
+      "note": "在蒙版绘制中快速反转黑白值",
+      "category": "画笔",
+      "i18n": {
+        "zh": {
+          "short": "反转色"
+        },
+        "en": {
+          "action": "Invert grayscale",
+          "short": "Invert",
+          "note": "Invert grayscale mask value"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换对称绘制",
+      "note": "开启或关闭镜像对称绘制模式",
+      "category": "画笔",
+      "i18n": {
+        "zh": {
+          "short": "对称"
+        },
+        "en": {
+          "action": "Toggle symmetry",
+          "short": "Symmetry",
+          "note": "Toggle symmetry painting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "烘焙网格贴图",
+      "note": "打开 Bake Mesh Maps 烘焙设置窗口",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "烘焙图"
+        },
+        "en": {
+          "action": "Bake Mesh Maps",
+          "short": "Bake",
+          "note": "Open Bake Mesh Maps dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "导出贴图",
+      "note": "打开 Export Textures 窗口导出 PBR 贴图",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "导贴图"
+        },
+        "en": {
+          "action": "Export Textures",
+          "short": "Export",
+          "note": "Open Export Textures dialog"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图或内容",
-      "category": "导航",
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "导入 3D 网格创建新材质工程",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "新建"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new Substance project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开本地 .spp 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing .spp project"
         }
       }
     },
@@ -52,17 +456,37 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存当前工程或文档",
+      "action": "保存工程",
+      "note": "保存当前 Substance 3D 工程",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
           "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将工程另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under a new name"
         }
       }
     },
@@ -72,7 +496,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步操作",
+      "note": "撤销上一步绘制或图层修改",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -87,12 +511,11 @@
     },
     {
       "mods": [
-        "Ctrl",
-        "Shift"
+        "Ctrl"
       ],
-      "code": "KeyZ",
+      "code": "KeyY",
       "action": "重做",
-      "note": "重做已撤销操作",
+      "note": "重做已撤销的操作",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -102,23 +525,6 @@
           "action": "Redo",
           "short": "Redo",
           "note": "Redo undone action"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或工具",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Esc",
-          "note": "Exit panel or tool"
         }
       }
     }
@@ -152,17 +558,23 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl+Shift::KeyB",
+      "Ctrl+Shift::KeyE",
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyY"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Adobe Substance 3D 官方快捷键文档整理。",
-    "sourceNoteEn": "Compiled from official Adobe Substance 3D shortcut docs.",
+    "sourceNote": "依据 Adobe Substance 3D Painter 官方快捷键文档（helpx.adobe.com）核验整理，涵盖笔刷工具、2D/3D 视口、通道预览与贴图烘焙。",
+    "sourceNoteEn": "Verified against Adobe Substance 3D Painter official shortcuts (helpx.adobe.com) covering painting tools, viewports, channels, and baking.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T11:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

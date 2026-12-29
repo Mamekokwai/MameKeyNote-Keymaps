@@ -24,21 +24,19 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
+      "mods": [],
+      "code": "F5",
+      "action": "求值模型",
+      "note": "重新求值代码并生成模型，同时保存代码到 URL",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "求值"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Evaluate Model",
+          "short": "Evaluate",
+          "note": "Evaluate code and regenerate model, save to URL"
         }
       }
     },
@@ -47,51 +45,85 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存项目",
+      "note": "保存项目文件并求值模型，同时写入 URL；macOS 对应 Meta+S",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save Project",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save project, evaluate and save to URL"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "KeyW",
+      "action": "移动控制器",
+      "note": "切换变换控制器为移动模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "移动"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Translate Gizmo",
+          "short": "Move",
+          "note": "Set transform gizmo mode to translate"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "KeyE",
+      "action": "旋转控制器",
+      "note": "切换变换控制器为旋转模式",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "旋转"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Rotate Gizmo",
+          "short": "Rotate",
+          "note": "Set transform gizmo mode to rotate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "缩放控制器",
+      "note": "切换变换控制器为缩放模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale Gizmo",
+          "short": "Scale",
+          "note": "Set transform gizmo mode to scale"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换坐标系",
+      "note": "在局部与世界坐标系间切换变换控制器",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "坐标系"
+        },
+        "en": {
+          "action": "Toggle Gizmo Space",
+          "short": "Space",
+          "note": "Toggle local/world gizmo space"
         }
       }
     }
@@ -123,17 +155,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
       "Ctrl::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 cascadestudio 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from cascadestudio open-source docs.",
+    "sourceNote": "核验官方源码 zalo/CascadeStudio（https://github.com/zalo/CascadeStudio）：EditorManager.js 定义 F5 求值、Ctrl/Cmd+S 保存项目；CascadeViewHandles.js 定义 W/E/R/X 变换控制器。剔除原模板 Ctrl+Z、F、Esc 条目，官方默认键位共 6 条。",
+    "sourceNoteEn": "Verified from official zalo/CascadeStudio source (https://github.com/zalo/CascadeStudio): EditorManager.js defines F5 evaluate and Ctrl/Cmd+S save project; CascadeViewHandles.js defines W/E/R/X gizmo controls. Removed template entries; 6 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

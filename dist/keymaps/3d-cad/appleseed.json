@@ -27,18 +27,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "appleseed.studio 新建项目",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "appleseed.studio 打开项目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载项目",
+      "note": "重新载入当前项目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload project",
+          "short": "Reload",
+          "note": "Reload current project"
         }
       }
     },
@@ -47,51 +85,593 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
+      "action": "保存项目",
+      "note": "保存当前项目",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save model or config"
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存工作室设置",
+      "note": "保存 appleseed.studio 设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存设置"
+        },
+        "en": {
+          "action": "Save studio settings",
+          "short": "Save Settings",
+          "note": "Save appleseed.studio settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "重载工作室设置",
+      "note": "重新载入 appleseed.studio 设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "重载设置"
+        },
+        "en": {
+          "action": "Reload studio settings",
+          "short": "Reload Settings",
+          "note": "Reload appleseed.studio settings"
         }
       }
     },
     {
       "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
+      "code": "F11",
+      "action": "切换全部面板",
+      "note": "显示或隐藏所有面板",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "面板"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Toggle all panels",
+          "short": "Panels",
+          "note": "Show or hide all panels"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "action": "取消并关闭窗口",
+      "note": "取消当前操作并关闭窗口",
       "category": "视图",
       "i18n": {
         "zh": {
           "short": "取消"
         },
         "en": {
-          "action": "Cancel",
+          "action": "Cancel and close window",
           "short": "Cancel",
-          "note": "Cancel command"
+          "note": "Cancel and close the window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "应用修改",
+      "note": "实体编辑器中应用更改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用"
+        },
+        "en": {
+          "action": "Apply changes",
+          "short": "Apply",
+          "note": "Apply changes in entity editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "应用修改并关闭",
+      "note": "实体编辑器中应用更改并关闭窗口",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "应用关闭"
+        },
+        "en": {
+          "action": "Apply and close",
+          "short": "Apply/Close",
+          "note": "Apply changes and close window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中实体",
+      "note": "视口中删除所选实体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selected entity",
+          "short": "Delete",
+          "note": "Delete the selected entity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制渲染到剪贴板",
+      "note": "需先 Shift+左键点击渲染聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "复制渲染"
+        },
+        "en": {
+          "action": "Copy render to clipboard",
+          "short": "Copy Render",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "框选对象",
+      "note": "聚焦视口后框选所选对象；需先 Shift+左键点击渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Frame selected object",
+          "short": "Frame",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "设置渲染区域",
+      "note": "需先 Shift+左键点击渲染聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设区域"
+        },
+        "en": {
+          "action": "Set render region",
+          "short": "Region",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "清除渲染区域",
+      "note": "需先 Shift+左键点击渲染聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清区域"
+        },
+        "en": {
+          "action": "Clear render region",
+          "short": "Clear Region",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "清除框选",
+      "note": "需先 Shift+左键点击渲染聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "清框"
+        },
+        "en": {
+          "action": "Clear frame",
+          "short": "Clear Frame",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "切换像素检查器",
+      "note": "需先 Shift+左键点击渲染聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "像素"
+        },
+        "en": {
+          "action": "Toggle pixel inspector",
+          "short": "Inspector",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "官方 + 键；需先聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom In",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "官方 - 键；需先聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom Out",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "重置缩放",
+      "note": "官方 * 键；需先聚焦视口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset zoom",
+          "short": "Reset Zoom",
+          "note": "Focus viewport with Shift+LMB first"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "开始交互渲染",
+      "note": "启动交互式渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "交互渲染"
+        },
+        "en": {
+          "action": "Start interactive rendering",
+          "short": "Interactive",
+          "note": "Start interactive rendering"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "开始最终渲染",
+      "note": "启动最终渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "最终渲染"
+        },
+        "en": {
+          "action": "Start final rendering",
+          "short": "Final Render",
+          "note": "Start final rendering"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F5",
+      "action": "停止渲染",
+      "note": "停止交互或最终渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "停止渲染"
+        },
+        "en": {
+          "action": "Stop rendering",
+          "short": "Stop Render",
+          "note": "Stop interactive or final rendering"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "渲染设置",
+      "note": "打开渲染设置",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "渲染设置"
+        },
+        "en": {
+          "action": "Rendering settings",
+          "short": "Render Settings",
+          "note": "Open rendering settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "色彩诊断模式",
+      "note": "Color diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "色彩诊断"
+        },
+        "en": {
+          "action": "Color diagnostic mode",
+          "short": "Color",
+          "note": "Color diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "覆盖率诊断模式",
+      "note": "Coverage diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "覆盖率"
+        },
+        "en": {
+          "action": "Coverage diagnostic mode",
+          "short": "Coverage",
+          "note": "Coverage diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "重心坐标诊断模式",
+      "note": "Barycentric coordinates diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重心坐标"
+        },
+        "en": {
+          "action": "Barycentric diagnostic mode",
+          "short": "Barycentric",
+          "note": "Barycentric coordinates diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "UV 坐标诊断模式",
+      "note": "UV coordinates diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "UV诊断"
+        },
+        "en": {
+          "action": "UV coordinates diagnostic mode",
+          "short": "UV Diagnostic",
+          "note": "UV coordinates diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "切线诊断模式",
+      "note": "Tangents diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切线"
+        },
+        "en": {
+          "action": "Tangents diagnostic mode",
+          "short": "Tangents",
+          "note": "Tangents diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit6",
+      "action": "副切线诊断模式",
+      "note": "Bitangents diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "副切线"
+        },
+        "en": {
+          "action": "Bitangents diagnostic mode",
+          "short": "Bitangents",
+          "note": "Bitangents diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "几何法线诊断模式",
+      "note": "Geometric normals diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "几何法线"
+        },
+        "en": {
+          "action": "Geometric normals diagnostic mode",
+          "short": "Geo Normals",
+          "note": "Geometric normals diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "着色法线诊断模式",
+      "note": "Shading normals diagnostic mode",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "着色法线"
+        },
+        "en": {
+          "action": "Shading normals diagnostic mode",
+          "short": "Shade Normals",
+          "note": "Shading normals diagnostic mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit9",
+      "action": "未修改着色法线诊断模式",
+      "note": "未应用凹凸/法线贴图前的着色法线",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "原着色法线"
+        },
+        "en": {
+          "action": "Unmodified shading normals mode",
+          "short": "Raw Normals",
+          "note": "Shading normals before bump/normal mapping"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "打开单元测试窗口",
+      "note": "Open unit tests window",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "单元测试"
+        },
+        "en": {
+          "action": "Open unit tests window",
+          "short": "Unit Tests",
+          "note": "Open unit tests window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "打开单元基准窗口",
+      "note": "Open unit benchmarks window",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "基准测试"
+        },
+        "en": {
+          "action": "Open unit benchmarks window",
+          "short": "Benchmarks",
+          "note": "Open unit benchmarks window"
         }
       }
     }
@@ -123,17 +703,34 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyR",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Shift::KeyR",
+      "Ctrl::Enter",
+      "Ctrl::KeyC",
+      "Ctrl+Shift::Digit1",
+      "Ctrl+Shift::Digit2",
+      "Ctrl+Shift::Digit3",
+      "Ctrl+Shift::Digit4",
+      "Ctrl+Shift::Digit5",
+      "Ctrl+Shift::Digit6",
+      "Ctrl+Shift::Digit7",
+      "Ctrl+Shift::Digit8",
+      "Ctrl+Shift::Digit9",
+      "Ctrl+Shift::KeyT",
+      "Ctrl+Shift::KeyB"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 appleseed 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from appleseed open-source docs.",
+    "sourceNote": "核验来源：https://appleseedhq.net/docs/appleseed.studio.html 官方键盘快捷键表。原 Ctrl+Z 撤销属模板凑数已剔除；Ctrl+S、F、Escape 与官方一致并修正描述，按官方表补齐至 35 条；macOS 以 Cmd 替代 Ctrl。",
+    "sourceNoteEn": "Verified against official appleseed.studio keyboard shortcuts at https://appleseedhq.net/docs/appleseed.studio.html. Removed template Ctrl+Z entry, corrected Ctrl+S/F/Escape and added remaining official defaults (35 total).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

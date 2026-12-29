@@ -4,29 +4,752 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放": "#2563eb"
+    "播放": "#2563eb",
+    "时间线剪辑": "#7c3aed",
+    "光标与标记": "#0d9488",
+    "轨道与视图": "#d97706",
+    "工程与文件": "#059669"
   },
   "categoryLabels": {
     "播放": {
       "zh": "播放",
-      "en": "播放"
+      "en": "Playback"
+    },
+    "时间线剪辑": {
+      "zh": "时间线剪辑",
+      "en": "Timeline Edit"
+    },
+    "光标与标记": {
+      "zh": "光标与标记",
+      "en": "Cursor & Markers"
+    },
+    "轨道与视图": {
+      "zh": "轨道与视图",
+      "en": "Tracks & View"
+    },
+    "工程与文件": {
+      "zh": "工程与文件",
+      "en": "Project & File"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放",
-      "note": "切换播放",
+      "action": "播放 / 停止",
+      "note": "开始播放；播放中再按 Space 或 Esc 停止（光标返回起播点）",
       "category": "播放",
       "i18n": {
         "zh": {
           "short": "播放"
         },
         "en": {
-          "action": "Play",
-          "short": "Play",
-          "note": "Toggle"
+          "action": "Start / Stop Playback",
+          "short": "Play/Stop",
+          "note": "Start playback; press again or Esc to stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放 / 原地暂停",
+      "note": "暂停时播放头停留在当前帧（Ctrl+F12 同效）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Pause",
+          "note": "Pause leaving playhead in place"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "从项目起点播放",
+      "note": "Shift+F12 同效",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "从头播放"
+        },
+        "en": {
+          "action": "Play from Start",
+          "short": "Play Start",
+          "note": "Start playback from beginning of project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "停止播放",
+      "note": "停止当前播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop Playback",
+          "short": "Stop",
+          "note": "Stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "反向穿梭播放",
+      "note": "J/K/L 穿梭控制：连按 J 提高倒放速度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Scrub Backward",
+          "short": "Rewind",
+          "note": "Scrub playback backward; tap to speed up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停穿梭播放",
+      "note": "停止 J/L 倍速穿梭",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "穿梭暂停"
+        },
+        "en": {
+          "action": "Pause Shuttle",
+          "short": "Pause",
+          "note": "Pause J/L shuttle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正向穿梭播放",
+      "note": "J/K/L 穿梭控制：连按 L 逐级提高正放速度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快放"
+        },
+        "en": {
+          "action": "Scrub Forward",
+          "short": "Forward",
+          "note": "Scrub playback forward; tap to speed up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "循环播放",
+      "note": "循环播放时间线上的循环区域（Ctrl+Shift+L 同效）",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Looped Playback",
+          "short": "Loop",
+          "note": "Toggle looped playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "在光标处分割事件",
+      "note": "Split events at cursor：在当前光标位置切分选中片段",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split Events at Cursor",
+          "short": "Split",
+          "note": "Split selected event at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "智能分割选中事件",
+      "note": "Smart Split selected event",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "智能分割"
+        },
+        "en": {
+          "action": "Smart Split Event",
+          "short": "Smart Split",
+          "note": "Smart split selected event"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "Delete selection（Shift+Delete 为剪切）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "Delete selected events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "Undo（Alt+Backspace 同效）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "Redo（Ctrl+Y 同效）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone operation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中项",
+      "note": "Cut selection（Shift+Delete 同效）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Selection",
+          "short": "Cut",
+          "note": "Cut selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中项",
+      "note": "Copy selection（Ctrl+Insert 同效）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selection",
+          "short": "Copy",
+          "note": "Copy selection to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴剪贴板内容",
+      "note": "Paste from clipboard（Shift+Insert 同效）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选事件",
+      "note": "Select all events",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all events"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "切换到下一个编辑工具",
+      "note": "循环切换常规编辑、包络线、选区与缩放工具",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "切换工具"
+        },
+        "en": {
+          "action": "Next Edit Tool",
+          "short": "Next Tool",
+          "note": "Switch to next editing tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "编组选中事件",
+      "note": "Group selected events（U 键取消编组）",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group Events",
+          "short": "Group",
+          "note": "Group selected events"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "取消编组",
+      "note": "Ungroup selected events，常用于分离音视频",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Events",
+          "short": "Ungroup",
+          "note": "Ungroup selected events"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "自动波纹编辑开关",
+      "note": "Auto ripple mode：删除/移动片段时联调后续素材",
+      "category": "时间线剪辑",
+      "i18n": {
+        "zh": {
+          "short": "自动波纹"
+        },
+        "en": {
+          "action": "Auto Ripple Mode",
+          "short": "Auto Ripple",
+          "note": "Toggle auto ripple mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳到时间选区或可见区起点",
+      "note": "Go to beginning of time selection or viewable area",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "跳到起点"
+        },
+        "en": {
+          "action": "Go to Start",
+          "short": "Go Start",
+          "note": "Beginning of time selection or view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到时间选区或可见区终点",
+      "note": "Go to end of time selection or viewable area",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "跳到终点"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "Go End",
+          "note": "End of time selection or view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "跳到项目起点",
+      "note": "Go to beginning of project",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "项目起点"
+        },
+        "en": {
+          "action": "Project Start",
+          "short": "Proj Start",
+          "note": "Go to beginning of project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "光标左移一帧",
+      "note": "Move one frame left / Go to previous frame",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "左移一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Frame Left",
+          "note": "Move cursor one frame left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "光标右移一帧",
+      "note": "Move one frame right / Go to next frame",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "右移一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Frame Right",
+          "note": "Move cursor one frame right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设置入点",
+      "note": "Set in point of time selection",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "设入点"
+        },
+        "en": {
+          "action": "Set In Point",
+          "short": "In Point",
+          "note": "Set in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设置出点",
+      "note": "Set out point of time selection",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "设出点"
+        },
+        "en": {
+          "action": "Set Out Point",
+          "short": "Out Point",
+          "note": "Set out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "插入标记",
+      "note": "Insert marker at cursor",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "插入标记"
+        },
+        "en": {
+          "action": "Insert Marker",
+          "short": "Marker",
+          "note": "Insert marker at cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "插入区域",
+      "note": "Insert region at cursor",
+      "category": "光标与标记",
+      "i18n": {
+        "zh": {
+          "short": "插入区域"
+        },
+        "en": {
+          "action": "Insert Region",
+          "short": "Region",
+          "note": "Insert region at cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "插入新音频轨道",
+      "note": "Insert new audio track",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "加音频轨"
+        },
+        "en": {
+          "action": "Insert Audio Track",
+          "short": "Audio Track",
+          "note": "Insert new audio track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "插入新视频轨道",
+      "note": "Insert new video track",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "加视频轨"
+        },
+        "en": {
+          "action": "Insert Video Track",
+          "short": "Video Track",
+          "note": "Insert new video track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "静音选中轨道",
+      "note": "Mute selected tracks",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "静音轨道"
+        },
+        "en": {
+          "action": "Mute Tracks",
+          "short": "Mute",
+          "note": "Mute selected tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "独奏选中轨道",
+      "note": "Solo selected tracks",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "独奏轨道"
+        },
+        "en": {
+          "action": "Solo Tracks",
+          "short": "Solo",
+          "note": "Solo selected tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "启用 / 关闭吸附",
+      "note": "Enable/disable snapping",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Toggle Snapping",
+          "short": "Snapping",
+          "note": "Enable or disable snapping"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "显示视频预览窗口",
+      "note": "Show Video Preview window",
+      "category": "轨道与视图",
+      "i18n": {
+        "zh": {
+          "short": "视频预览"
+        },
+        "en": {
+          "action": "Video Preview",
+          "short": "Preview",
+          "note": "Show Video Preview window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "Create new project",
+      "category": "工程与文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New Project",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开已有项目",
+      "note": "Open existing project",
+      "category": "工程与文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存项目",
+      "note": "Save project",
+      "category": "工程与文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Project",
+          "short": "Save",
+          "note": "Save project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "项目属性",
+      "note": "Project properties",
+      "category": "工程与文件",
+      "i18n": {
+        "zh": {
+          "short": "项目属性"
+        },
+        "en": {
+          "action": "Project Properties",
+          "short": "Properties",
+          "note": "Open project properties"
         }
       }
     }
@@ -57,11 +780,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 VEGAS Edit 官方文档整理。",
-    "sourceNoteEn": "Compiled from official VEGAS Edit docs.",
+    "sourceNote": "核验来源：MAGIX 官方帮助中心 VEGAS《Keyboard Shortcuts》https://help.magix-hub.com/video/vegas/en/content/topics/shortcutkeys.htm。VEGAS Edit 与 VEGAS Pro 共用默认键盘配置；原有 Space 播放项属实保留，并据官方默认表补齐至 40 条。",
+    "sourceNoteEn": "Verified against official MAGIX VEGAS Help 'Keyboard Shortcuts' (https://help.magix-hub.com/video/vegas/en/content/topics/shortcutkeys.htm). VEGAS Edit shares VEGAS Pro's default keymap; original Space Play entry confirmed and expanded to 40 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

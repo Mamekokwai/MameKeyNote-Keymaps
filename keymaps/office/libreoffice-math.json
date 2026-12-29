@@ -4,32 +4,468 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图": "#059669",
+    "公式": "#0d9488"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "编辑"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "视图"
+    },
+    "公式": {
+      "zh": "公式",
+      "en": "公式"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": ["Ctrl"],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存当前文档（通用默认键位，原条目核实属实保留）",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Saves the current document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建",
+      "note": "创建新文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "新建" },
+        "en": { "action": "New", "short": "New", "note": "Creates a new document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打开" },
+        "en": { "action": "Open", "short": "Open", "note": "Opens a document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印文档",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "打印" },
+        "en": { "action": "Print", "short": "Print", "note": "Prints the document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F4",
+      "action": "关闭文档",
+      "note": "关闭当前文档；关闭最后一个文档时退出 LibreOffice",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close Document", "short": "Close Doc", "note": "Closes the current document" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出应用程序",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Exit", "short": "Exit", "note": "Exits the application" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyN",
+      "action": "模板",
+      "note": "打开模板对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "模板" },
+        "en": { "action": "Templates", "short": "Templates", "note": "Opens the Templates dialog" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cuts out the selected elements" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copies the selected items" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "从剪贴板粘贴",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Pastes from the clipboard" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyV",
+      "action": "选择性粘贴",
+      "note": "打开选择性粘贴对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "选贴" },
+        "en": { "action": "Paste Special", "short": "Paste Special", "note": "Opens the Paste Special dialog" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Selects all" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undoes the last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redoes the last action" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyY",
+      "action": "重复命令",
+      "note": "重复上一条命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重复" },
+        "en": { "action": "Repeat", "short": "Repeat", "note": "Repeats the last command" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "激活查找工具栏",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "查找" },
+        "en": { "action": "Find", "short": "Find", "note": "Activates the Find toolbar" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyH",
+      "action": "查找和替换",
+      "note": "打开查找和替换对话框",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "替换" },
+        "en": { "action": "Find and Replace", "short": "Find Replace", "note": "Calls the Find and Replace dialog" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyF",
+      "action": "重复查找",
+      "note": "搜索上次输入的搜索词",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "再查找" },
+        "en": { "action": "Repeat Find", "short": "Repeat Find", "note": "Searches for the last entered search term" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyX",
+      "action": "切换 Unicode 表示法",
+      "note": "在 Unicode 字符与十六进制码点间切换（默认）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "Unicode" },
+        "en": { "action": "Toggle Unicode Notation", "short": "Unicode", "note": "Toggles between Unicode character and hexadecimal notation" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "启动 LibreOffice 帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Help", "short": "Help", "note": "Starts LibreOffice Help" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F1",
+      "action": "上下文帮助",
+      "note": "显示上下文帮助",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "上下文" },
+        "en": { "action": "Context Help", "short": "Context Help", "note": "Context Help" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F2",
+      "action": "扩展提示",
+      "note": "为当前命令或控件开启扩展提示",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "提示" },
+        "en": { "action": "Extended Tips", "short": "Ext Tips", "note": "Turns on Extended Tips" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换窗格",
+      "note": "在命令窗口与元素窗格间切换，或聚焦下一个可见子窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "切窗格" },
+        "en": { "action": "Switch Pane", "short": "Switch Pane", "note": "Switches between Commands window and Elements pane" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F6",
+      "action": "上一窗格",
+      "note": "将焦点移至上一个子窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "前窗格" },
+        "en": { "action": "Previous Subwindow", "short": "Prev Pane", "note": "Sets focus in previous subwindow" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "F6",
+      "action": "聚焦文档",
+      "note": "将焦点设回文档画布",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "聚焦" },
+        "en": { "action": "Focus Document", "short": "Focus Doc", "note": "Sets focus in the document canvas" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyR",
+      "action": "重绘",
+      "note": "重绘文档视图",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "重绘" },
+        "en": { "action": "Redraw", "short": "Redraw", "note": "Redraws the document view" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "文件菜单",
+      "note": "激活第一个菜单（文件菜单）",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "菜单" },
+        "en": { "action": "Activate Menu", "short": "File Menu", "note": "Activates the first menu (File menu)" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F10",
+      "action": "上下文菜单",
+      "note": "打开上下文菜单",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "右键菜单" },
+        "en": { "action": "Context Menu", "short": "Context Menu", "note": "Opens the context menu" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "F10",
+      "action": "停靠切换",
+      "note": "停靠或取消停靠浮动子窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "停靠" },
+        "en": { "action": "Dock or Undock", "short": "Dock Toggle", "note": "Docks and undocks floating subwindows" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt", "Shift"],
+      "code": "Home",
+      "action": "显示/隐藏主菜单",
+      "note": "切换主菜单栏的显示状态",
+      "category": "视图",
+      "i18n": {
+        "zh": { "short": "菜单栏" },
+        "en": { "action": "Toggle Main Menu", "short": "Toggle Menu", "note": "Shows or hides the main menu" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "下一个错误",
+      "note": "公式快捷键：跳至下一个错误",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "下错误" },
+        "en": { "action": "Next Error", "short": "Next Error", "note": "Next Error (Formula Shortcut Keys)" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F3",
+      "action": "上一个错误",
+      "note": "公式快捷键：跳至上一个错误",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "上错误" },
+        "en": { "action": "Previous Error", "short": "Prev Error", "note": "Previous Error (Formula Shortcut Keys)" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "下一个占位符",
+      "note": "公式快捷键：跳至下一个标记（占位符）",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "下占位" },
+        "en": { "action": "Next Marker", "short": "Next Marker", "note": "Next Marker (Placeholder)" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "F4",
+      "action": "上一个占位符",
+      "note": "公式快捷键：跳至上一个标记（占位符）",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "上占位" },
+        "en": { "action": "Previous Marker", "short": "Prev Marker", "note": "Previous Marker (Placeholder)" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "更新",
+      "note": "公式快捷键：更新公式显示",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "更新" },
+        "en": { "action": "Update", "short": "Update", "note": "Update (Formula Shortcut Keys)" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一类别或函数",
+      "note": "元素窗格：向左移动至上一类别或函数",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "上一项" },
+        "en": { "action": "Previous Item", "short": "Prev Item", "note": "Move left to previous category or function" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一类别或函数",
+      "note": "元素窗格：向右移动至下一类别或函数",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "下一项" },
+        "en": { "action": "Next Item", "short": "Next Item", "note": "Move right to next category or function" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "跳至首个函数",
+      "note": "元素窗格：从首个类别项跳至该类别首个函数",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "首函数" },
+        "en": { "action": "First Function", "short": "First Func", "note": "Jump from first category item to first function" }
+      }
+    },
+    {
+      "mods": ["Shift"],
+      "code": "Tab",
+      "action": "跳至末个函数",
+      "note": "元素窗格：从末个类别项跳至该类别末个函数",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "末函数" },
+        "en": { "action": "Last Function", "short": "Last Func", "note": "Jump from last category item to last function" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "选择类别或插入函数",
+      "note": "元素窗格：选择类别或将函数插入命令窗口",
+      "category": "公式",
+      "i18n": {
+        "zh": { "short": "插入" },
+        "en": { "action": "Select or Insert", "short": "Insert Func", "note": "Selects a category or inserts a function" }
       }
     }
   ],
@@ -64,11 +500,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 LibreOffice Math 官方文档整理。",
-    "sourceNoteEn": "Compiled from official LibreOffice Math docs.",
+    "sourceNote": "核验 LibreOffice/help 官方帮助页：https://help.libreoffice.org/latest/en-US/text/smath/04/01020000.xhp https://help.libreoffice.org/latest/en-US/text/smath/guide/keyboard.xhp https://help.libreoffice.org/latest/en-US/text/shared/04/01010000.xhp ；原 Ctrl+S 属实保留，补至 40 条。",
+    "sourceNoteEn": "Verified against official LibreOffice/help sources: smath/04/01020000.xhp, smath/guide/keyboard.xhp, shared/04/01010000.xhp. Original Ctrl+S confirmed; expanded to 40 official default shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

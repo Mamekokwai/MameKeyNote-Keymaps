@@ -5,7 +5,11 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "文件": "#2563eb",
-    "编辑": "#7c3aed"
+    "编辑": "#7c3aed",
+    "播放": "#0d9488",
+    "视图": "#2563eb",
+    "节点与序列": "#059669",
+    "Roto与绘画": "#d97706"
   },
   "categoryLabels": {
     "文件": {
@@ -15,25 +19,230 @@
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "Viewer"
+    },
+    "节点与序列": {
+      "zh": "节点与序列",
+      "en": "Nodes & Sequence"
+    },
+    "Roto与绘画": {
+      "zh": "Roto与绘画",
+      "en": "Roto & Paint"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "mods": [],
+      "code": "KeyZ",
+      "action": "后退一帧",
+      "note": "播放控制：向后单帧步进",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "后退"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Step Backward 1 Frame",
+          "short": "Step Back",
+          "note": "Step backward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "前一关键帧",
+      "note": "播放控制：跳至前一关键帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前关键帧"
+        },
+        "en": {
+          "action": "Previous Keyframe",
+          "short": "Prev Key",
+          "note": "Moves to the previous keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "前进一帧",
+      "note": "播放控制：向前单帧步进",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Step Forward 1 Frame",
+          "short": "Step Fwd",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "后一关键帧",
+      "note": "播放控制：跳至后一关键帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后关键帧"
+        },
+        "en": {
+          "action": "Next Keyframe",
+          "short": "Next Key",
+          "note": "Moves to the next keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "倒放",
+      "note": "播放控制：反向播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "倒放"
+        },
+        "en": {
+          "action": "Play Backward",
+          "short": "Rewind",
+          "note": "Plays backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "播放/停止",
+      "note": "播放控制：开始或停止播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Stop or Start Playback",
+          "short": "Play/Stop",
+          "note": "Stops or starts playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正向播放",
+      "note": "播放控制：正向播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "正向播放"
+        },
+        "en": {
+          "action": "Play Forward",
+          "short": "Play",
+          "note": "Plays forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "停止播放",
+      "note": "播放控制：停止播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop Playback",
+          "short": "Stop",
+          "note": "Stops playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至首帧",
+      "note": "播放控制：移动到第一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "首帧"
+        },
+        "en": {
+          "action": "First Frame",
+          "short": "First Frame",
+          "note": "Moves to the first frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至末帧",
+      "note": "播放控制：移动到最后一帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "末帧"
+        },
+        "en": {
+          "action": "Last Frame",
+          "short": "Last Frame",
+          "note": "Moves to the last frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "适配视图",
+      "note": "视图缩放：使图像适合 Viewer 窗口",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配"
+        },
+        "en": {
+          "action": "Fit Image in Viewer",
+          "short": "Fit",
+          "note": "Fits the image in the Viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "100%居中",
+      "note": "视图缩放：以 100% 比例居中显示图像",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中100%"
+        },
+        "en": {
+          "action": "Center at 100%",
+          "short": "Center 100%",
+          "note": "Centers the image in the Viewer at 100%"
         }
       }
     },
@@ -41,18 +250,507 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
+      "code": "KeyF",
+      "action": "居中选中对象",
+      "note": "视图缩放：将所选对象居中于 Viewer",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "居中对象"
+        },
+        "en": {
+          "action": "Center Selected Object",
+          "short": "Center Obj",
+          "note": "Centers selected object in the Viewer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "叠加显示开关",
+      "note": "显示/隐藏线、形状或对象等叠加内容",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "叠加"
+        },
+        "en": {
+          "action": "Toggle Overlays",
+          "short": "Overlays",
+          "note": "Toggles the display of overlays"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "Alpha 循环显示",
+      "note": "在全彩图像、叠加 Alpha、纯 Alpha 间循环",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Alpha循环"
+        },
+        "en": {
+          "action": "Cycle Alpha Display",
+          "short": "Alpha Cycle",
+          "note": "Cycles between full color, alpha overlay and alpha only"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "Roto Alpha 预览",
+      "note": "切换 Roto 节点输出并叠加显示 Alpha",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Roto叠加"
+        },
+        "en": {
+          "action": "Roto Overlay Alpha",
+          "short": "Roto Alpha",
+          "note": "Toggles Roto node view mode to Output and displays the alpha"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "反转 Alpha",
+      "note": "在 Viewer 中反转 Alpha 显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反Alpha"
+        },
+        "en": {
+          "action": "Invert Alpha",
+          "short": "Invert A",
+          "note": "Inverts the alpha in the Viewer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "红通道开关",
+      "note": "切换红色通道显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "红通道"
+        },
+        "en": {
+          "action": "Toggle Red Channel",
+          "short": "Red Ch",
+          "note": "Toggles the red channel on and off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "绿通道开关",
+      "note": "切换绿色通道显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "绿通道"
+        },
+        "en": {
+          "action": "Toggle Green Channel",
+          "short": "Green Ch",
+          "note": "Toggles the green channel on and off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "蓝通道开关",
+      "note": "切换蓝色通道显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "蓝通道"
+        },
+        "en": {
+          "action": "Toggle Blue Channel",
+          "short": "Blue Ch",
+          "note": "Toggles the blue channel on and off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "Alpha通道开关",
+      "note": "切换 Alpha 通道显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "Alpha通道"
+        },
+        "en": {
+          "action": "Toggle Alpha Channel",
+          "short": "Alpha Ch",
+          "note": "Toggles the alpha channel on and off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "下一节点",
+      "note": "在节点弹出菜单中切换至下一个节点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下一节点"
+        },
+        "en": {
+          "action": "Next Node",
+          "short": "Next Node",
+          "note": "Cycles to next node in the Node pop-up menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "上一节点",
+      "note": "在节点弹出菜单中切换至上一个节点",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上一节点"
+        },
+        "en": {
+          "action": "Previous Node",
+          "short": "Prev Node",
+          "note": "Cycles to the previous node in the Node pop-up menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切对象",
+      "note": "编辑：剪切所选对象",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "剪切"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Cut Object",
+          "short": "Cut",
+          "note": "Cuts an object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制对象",
+      "note": "编辑：复制所选对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Object",
+          "short": "Copy",
+          "note": "Copies an object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴对象",
+      "note": "编辑：粘贴对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Object",
+          "short": "Paste",
+          "note": "Pastes an object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "搜索节点",
+      "note": "节点树：打开搜索窗口输入节点名称并添加",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "搜索节点"
+        },
+        "en": {
+          "action": "Search Nodes",
+          "short": "Find Node",
+          "note": "Opens a search window to add a node by name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "整理节点",
+      "note": "节点树：整齐排列所有节点",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "整理节点"
+        },
+        "en": {
+          "action": "Clean Up Nodes",
+          "short": "Align Nodes",
+          "note": "Neatly aligns all nodes in the Trees window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "启用/禁用节点",
+      "note": "节点树：启用或禁用所选节点",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "禁用节点"
+        },
+        "en": {
+          "action": "Enable/Disable Node",
+          "short": "Toggle Node",
+          "note": "Enables or disables the selected node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "提取节点",
+      "note": "节点树：从树中提取所选节点",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "提取节点"
+        },
+        "en": {
+          "action": "Extract Node",
+          "short": "Extract",
+          "note": "Extracts the selected node from the Tree"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设置入点",
+      "note": "序列编辑器：设置 Mark IN 点",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "入点"
+        },
+        "en": {
+          "action": "Set Mark IN",
+          "short": "Mark In",
+          "note": "Sets a Mark IN point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设置出点",
+      "note": "序列编辑器：设置 Mark OUT 点",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Set Mark OUT",
+          "short": "Mark Out",
+          "note": "Sets a Mark OUT point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选",
+      "note": "序列编辑器：删除所选内容",
+      "category": "节点与序列",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "Deletes the selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "B样条",
+      "note": "Roto：选择 B-Spline 形状工具",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "B样条"
+        },
+        "en": {
+          "action": "B-Spline",
+          "short": "B-Spline",
+          "note": "Selects B-Spline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "X样条",
+      "note": "Roto：选择 X-Spline 形状工具",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "X样条"
+        },
+        "en": {
+          "action": "X-Spline",
+          "short": "X-Spline",
+          "note": "Selects X-Spline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "贝塞尔",
+      "note": "Roto：选择 Bézier 形状工具",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "贝塞尔"
+        },
+        "en": {
+          "action": "Bezier",
+          "short": "Bezier",
+          "note": "Selects Bezier"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "磁性手绘",
+      "note": "Roto：选择 Magnetic Freehand 工具",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "磁性手绘"
+        },
+        "en": {
+          "action": "Magnetic Freehand",
+          "short": "Magnet Draw",
+          "note": "Selects Magnetic Freehand"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "圆形",
+      "note": "Roto：选择 Circle 形状工具",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "圆形"
+        },
+        "en": {
+          "action": "Circle",
+          "short": "Circle",
+          "note": "Selects Circle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "羽化手柄",
+      "note": "Roto：显示/隐藏形状羽化手柄",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "羽化手柄"
+        },
+        "en": {
+          "action": "Toggle Feather Handle",
+          "short": "Feather",
+          "note": "Toggles the shape feather handle on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "边缘捕捉",
+      "note": "将所选控制点吸附至最近可检测边缘",
+      "category": "Roto与绘画",
+      "i18n": {
+        "zh": {
+          "short": "边缘捕捉"
+        },
+        "en": {
+          "action": "Snap to Edge",
+          "short": "Edge Snap",
+          "note": "Snap selected control points to the nearest detectable edge"
         }
       }
     }
@@ -83,17 +781,19 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX",
+      "Ctrl::KeyF"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Silhouette 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Silhouette docs.",
+    "sourceNote": "核验来源：Boris FX 官方《Silhouette 2024.5 用户指南》附录B键盘快捷键表 https://cdn.borisfx.com/borisfx/Documentation/silhouette-2024/silhouette-2024.5/Appendices-Keyboard%20Shortcuts.html 。原 Ctrl+S/Ctrl+Z 不见于官方默认表，判为模板条目剔除；依官方表补齐 40 条核心默认键位（Windows Ctrl 对应官方 Ctrl/Cmd）。",
+    "sourceNoteEn": "Verified against Boris FX official Silhouette 2024.5 User Guide, Appendix B Keyboard Shortcuts. Removed unverified template entries Ctrl+S/Ctrl+Z; added 40 core official defaults (Win Ctrl = official Ctrl/Cmd).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

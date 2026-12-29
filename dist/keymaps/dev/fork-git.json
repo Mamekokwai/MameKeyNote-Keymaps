@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "仓库操作": "#2563eb"
+    "仓库操作": "#2563eb",
+    "视图导航": "#7c3aed",
+    "提交与暂存": "#0891b2",
+    "文件操作": "#059669"
   },
   "categoryLabels": {
     "仓库操作": {
       "zh": "仓库操作",
       "en": "Git Actions"
+    },
+    "视图导航": {
+      "zh": "视图导航",
+      "en": "Navigation"
+    },
+    "提交与暂存": {
+      "zh": "提交与暂存",
+      "en": "Commit & Stage"
+    },
+    "文件操作": {
+      "zh": "文件操作",
+      "en": "File Actions"
     }
   },
   "bindings": [
@@ -17,9 +32,640 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "Digit1",
+      "action": "显示本地改动视图",
+      "note": "再次按下聚焦提交信息输入框",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "改动视图"
+        },
+        "en": {
+          "action": "Show Changes View",
+          "short": "Changes",
+          "note": "Second press focuses commit message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "显示所有提交视图",
+      "note": "再次按下跳转到 HEAD",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "提交视图"
+        },
+        "en": {
+          "action": "Show All Commits View",
+          "short": "Commits",
+          "note": "Second press jumps to HEAD"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "定位 HEAD",
+      "note": "在提交历史中跳转并显示 HEAD",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "定位HEAD"
+        },
+        "en": {
+          "action": "Reveal HEAD",
+          "short": "HEAD",
+          "note": "Jump to HEAD in commit history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyP",
-      "action": "拉取远端 (Pull)",
-      "note": "从远程分支拉取提交",
+      "action": "打开快速启动窗口",
+      "note": "命令面板 Quick Launch，可搜索并执行命令；非拉取",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "快速启动"
+        },
+        "en": {
+          "action": "Quick Launch",
+          "short": "Quick Launch",
+          "note": "Open command palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "选择下一个标签页",
+      "note": "在打开的仓库标签间切换",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "下一标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Select next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "选择上一个标签页",
+      "note": "在打开的仓库标签间反向切换",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "上一标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Select previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "打开新标签页",
+      "note": "新建仓库标签",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前仓库标签",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大界面",
+      "note": "增大界面缩放比例",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Increase UI zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小界面",
+      "note": "减小界面缩放比例",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Decrease UI zoom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开偏好设置",
+      "note": "打开 Fork Preferences 设置窗口",
+      "category": "视图导航",
+      "i18n": {
+        "zh": {
+          "short": "偏好设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open Fork preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索提交",
+      "note": "All Commits 视图中按信息或 SHA 检索历史；差异视图中亦用于内联搜索",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Commit Search",
+          "short": "Search",
+          "note": "Search commit history"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "下一个搜索结果",
+      "note": "提交搜索后跳转到下一处匹配",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "下一结果"
+        },
+        "en": {
+          "action": "Next Result",
+          "short": "Next",
+          "note": "Jump to next search result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "上一个搜索结果",
+      "note": "提交搜索后跳转到上一处匹配",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "上一结果"
+        },
+        "en": {
+          "action": "Previous Result",
+          "short": "Previous",
+          "note": "Jump to previous search result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制提交信息",
+      "note": "复制所选提交的信息；在改动视图中复制所选文件完整路径",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "复制提交"
+        },
+        "en": {
+          "action": "Copy Commit Info",
+          "short": "Copy",
+          "note": "Copy commit information"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除分支或存储",
+      "note": "移除所选分支或 stash；在仓库管理器中移除仓库",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Remove Branch/Stash",
+          "short": "Remove",
+          "note": "Remove branch or stash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "按活动分支过滤",
+      "note": "仅显示当前活动分支相关提交",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "活动分支"
+        },
+        "en": {
+          "action": "Filter Active Branch",
+          "short": "Filter",
+          "note": "Filter by active branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "提交",
+      "note": "提交当前暂存的改动",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "提交"
+        },
+        "en": {
+          "action": "Commit",
+          "short": "Commit",
+          "note": "Commit staged changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "提交并推送",
+      "note": "提交后立即推送到远端",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "提交推送"
+        },
+        "en": {
+          "action": "Commit and Push",
+          "short": "Commit Push",
+          "note": "Commit then push"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "暂存或取消暂存",
+      "note": "暂存/取消暂存所选文件或行；在仓库管理器中打开仓库",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "暂存"
+        },
+        "en": {
+          "action": "Stage/Unstage",
+          "short": "Stage",
+          "note": "Stage or unstage selected file or lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "暂存所选文件",
+      "note": "暂存或取消暂存所选文件或行",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "暂存所选"
+        },
+        "en": {
+          "action": "Stage Selected",
+          "short": "Stage Sel",
+          "note": "Stage/unstage selected files or lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "暂存所有文件",
+      "note": "暂存或取消暂存全部改动文件",
+      "category": "提交与暂存",
+      "i18n": {
+        "zh": {
+          "short": "暂存全部"
+        },
+        "en": {
+          "action": "Stage All",
+          "short": "Stage All",
+          "note": "Stage/unstage all files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "丢弃所选改动",
+      "note": "丢弃所选文件或行的改动",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "丢弃"
+        },
+        "en": {
+          "action": "Discard",
+          "short": "Discard",
+          "note": "Discard selected file or lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "丢弃所选改动",
+      "note": "丢弃所选文件或行的改动（等价于 Backspace）",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "丢弃所选"
+        },
+        "en": {
+          "action": "Discard Selected",
+          "short": "Discard",
+          "note": "Discard selected file or lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "外部差异工具打开",
+      "note": "在外部 diff 工具中打开所选文件",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "外部差异"
+        },
+        "en": {
+          "action": "External Diff",
+          "short": "Ext Diff",
+          "note": "Open selected file in external diff tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "文件资源管理器打开",
+      "note": "在系统文件资源管理器中打开仓库目录",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "资源管理器"
+        },
+        "en": {
+          "action": "Open in File Explorer",
+          "short": "Explorer",
+          "note": "Show repository in File Explorer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "在终端中打开",
+      "note": "在终端中打开仓库目录",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "打开终端"
+        },
+        "en": {
+          "action": "Open in Terminal",
+          "short": "Terminal",
+          "note": "Open repository in terminal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新仓库",
+      "note": "刷新当前仓库状态",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh repository"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "初始化新仓库",
+      "note": "在当前目录初始化 Git 仓库",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "初始化"
+        },
+        "en": {
+          "action": "Init Repository",
+          "short": "Init Repo",
+          "note": "Init new repository"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "克隆新仓库",
+      "note": "克隆远端仓库到本地",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Clone Repository",
+          "short": "Clone Repo",
+          "note": "Clone new repository"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开仓库或文件",
+      "note": "打开仓库；在改动视图中打开所选文件",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Repository",
+          "short": "Open Repo",
+          "note": "Open repository or selected file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "抓取远端",
+      "note": "Fetch 远端更新",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "抓取"
+        },
+        "en": {
+          "action": "Fetch",
+          "short": "Fetch",
+          "note": "Fetch from remote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "快速抓取",
+      "note": "Quick Fetch，抓取当前上游",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "快速抓取"
+        },
+        "en": {
+          "action": "Quick Fetch",
+          "short": "Quick Fetch",
+          "note": "Quick fetch current upstream"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "拉取远端",
+      "note": "Pull 当前分支远端提交",
       "category": "仓库操作",
       "i18n": {
         "zh": {
@@ -34,39 +680,140 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift",
+        "Alt"
       ],
-      "code": "KeyF",
-      "action": "搜索提交",
-      "note": "按信息或 SHA 检索历史",
+      "code": "KeyL",
+      "action": "快速拉取",
+      "note": "Quick Pull，拉取当前上游",
       "category": "仓库操作",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "快速拉取"
         },
         "en": {
-          "action": "Search Commits",
-          "short": "Search",
-          "note": "Search commit history"
+          "action": "Quick Pull",
+          "short": "Quick Pull",
+          "note": "Quick pull current upstream"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销最近操作",
+      "code": "KeyP",
+      "action": "推送到远端",
+      "note": "Push 当前分支到远端",
       "category": "仓库操作",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "推送"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo last action"
+          "action": "Push",
+          "short": "Push",
+          "note": "Push to remote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "快速推送",
+      "note": "Quick Push，推送当前上游",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "快速推送"
+        },
+        "en": {
+          "action": "Quick Push",
+          "short": "Quick Push",
+          "note": "Quick push current upstream"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "新建分支",
+      "note": "基于当前提交创建分支",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "新分支"
+        },
+        "en": {
+          "action": "New Branch",
+          "short": "New Branch",
+          "note": "Create new branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "新建标签",
+      "note": "创建 Git tag",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tag",
+          "short": "New Tag",
+          "note": "Create new tag"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "创建存储",
+      "note": "将当前改动保存为 stash",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "创建存储"
+        },
+        "en": {
+          "action": "Create Stash",
+          "short": "Stash",
+          "note": "Create stash from changes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名仓库",
+      "note": "在仓库管理器中重命名仓库",
+      "category": "仓库操作",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Repository",
+          "short": "Rename",
+          "note": "Rename repository in manager"
         }
       }
     }
@@ -104,18 +851,22 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
       "Ctrl::KeyP",
       "Ctrl::KeyF",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyD"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Fork 官方快捷键说明（https://git-fork.com/）整理。",
-    "sourceNoteEn": "Compiled from official Fork shortcuts guide (https://git-fork.com/).",
+    "sourceNote": "依据 Fork 官方仓库快捷键清单 https://github.com/fork-dev/TrackerWin/issues/333 及官方博客 https://fork.dev/blog/posts/quick-launch/ 逐条核对；原 Ctrl+P「拉取」应为快速启动，拉取为 Ctrl+Shift+L；Ctrl+Z 撤销无官方依据已剔除，保留 Ctrl+F 提交搜索。",
+    "sourceNoteEn": "Verified against official Fork shortcut list (https://github.com/fork-dev/TrackerWin/issues/333) and official blog (https://fork.dev/blog/posts/quick-launch/); removed unverified Ctrl+Z and corrected Ctrl+P (Quick Launch), Pull is Ctrl+Shift+L.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

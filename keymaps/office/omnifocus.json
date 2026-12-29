@@ -18,17 +18,77 @@
         "Meta"
       ],
       "code": "KeyN",
-      "action": "新建任务",
-      "note": "创建新行动项",
+      "action": "新建动作",
+      "note": "在当前所选项目中创建新行动项，或在收件箱中创建新项",
       "category": "操作与搜索",
       "i18n": {
         "zh": {
-          "short": "新建任务"
+          "short": "新建动作"
         },
         "en": {
           "action": "New Action",
-          "short": "New Task",
-          "note": "Create new action"
+          "short": "New Action",
+          "note": "Create a new action in the selected project or Inbox"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "在项目中或基于项目层次的透视中创建新项目",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建项目"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New Project",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开与最前面窗口相同的新窗口",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Window",
+          "note": "Open a new window matching the frontmost window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "新建标签",
+      "note": "创建新的标签项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建标签"
+        },
+        "en": {
+          "action": "New Tag",
+          "short": "New Tag",
+          "note": "Create a new tag"
         }
       }
     },
@@ -36,18 +96,78 @@
       "mods": [
         "Meta"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "查找行动或项目",
+      "code": "KeyO",
+      "action": "快速打开",
+      "note": "快速定位并打开透视、文件夹、项目或标签",
       "category": "操作与搜索",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "快速打开"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search actions and projects"
+          "action": "Quick Open",
+          "short": "Quick Open",
+          "note": "Quickly open perspectives, folders, projects, or tags"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "显示/隐藏快速入口",
+      "note": "OmniFocus 运行时全局呼出快速入口窗口，可在通用预置中自定义",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "快速入口"
+        },
+        "en": {
+          "action": "Show/Hide Quick Entry",
+          "short": "Quick Entry",
+          "note": "Global shortcut to show or hide Quick Entry"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "显示/隐藏快速入口（前台）",
+      "note": "仅在 OmniFocus 为当前前台应用时生效的默认快速入口快捷键",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "快速入口"
+        },
+        "en": {
+          "action": "Show/Hide Quick Entry",
+          "short": "Quick Entry",
+          "note": "Show or hide Quick Entry when OmniFocus is frontmost"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "立即同步",
+      "note": "与同步服务器同步数据库",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "同步"
+        },
+        "en": {
+          "action": "Sync Now",
+          "short": "Sync Now",
+          "note": "Synchronize database with sync server"
         }
       }
     },
@@ -56,17 +176,711 @@
         "Meta"
       ],
       "code": "KeyK",
-      "action": "完成选中项",
-      "note": "标记为已完成",
+      "action": "整理",
+      "note": "按视图选项整理主大纲，并将已指定项目或标签的收件箱项移入相应位置",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "整理"
+        },
+        "en": {
+          "action": "Clean Up",
+          "short": "Clean Up",
+          "note": "Tidy up the outline and move assigned Inbox items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "设置/清除完成状态",
+      "note": "将选中项标记为已完成或清除已完成状态",
       "category": "操作与搜索",
       "i18n": {
         "zh": {
           "short": "完成"
         },
         "en": {
-          "action": "Complete",
+          "action": "Set/Clear Completed Status",
           "short": "Complete",
-          "note": "Mark action complete"
+          "note": "Toggle completed status of the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "设置/清除丢弃状态",
+      "note": "将选中项标记为已丢弃或清除丢弃状态",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "丢弃"
+        },
+        "en": {
+          "action": "Set/Clear Dropped Status",
+          "short": "Drop",
+          "note": "Toggle dropped status of the selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "设置/清除标记",
+      "note": "为选中项添加或取消标记",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Set/Clear Flag",
+          "short": "Flag",
+          "note": "Toggle flag on the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销最近一次更改",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo the most recent change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重新执行最近一次撤销的更改",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the most recently undone change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选文本或项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text or items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝",
+      "note": "拷贝所选文本或项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text or items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的文本或项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste text or items from the clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除所选项目",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete the selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前大纲中的全部项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消当前的所有选择",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "复制所选项目",
+      "note": "创建选中项的副本",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "复制项"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate the selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "查找/转到搜索字段",
+      "note": "在 Mac 上打开查找或跳转到搜索字段",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find/Go to Search Field",
+          "short": "Find",
+          "note": "Find or jump to the search field on Mac"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "切换到收件箱透视",
+      "note": "打开内置收件箱透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "收件箱"
+        },
+        "en": {
+          "action": "Inbox",
+          "short": "Inbox",
+          "note": "Open the Inbox perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit2",
+      "action": "切换到项目透视",
+      "note": "打开内置项目透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "项目"
+        },
+        "en": {
+          "action": "Projects",
+          "short": "Projects",
+          "note": "Open the Projects perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit3",
+      "action": "切换到标签透视",
+      "note": "打开内置标签透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Tags",
+          "short": "Tags",
+          "note": "Open the Tags perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit4",
+      "action": "切换到预测透视",
+      "note": "打开内置预测透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "预测"
+        },
+        "en": {
+          "action": "Forecast",
+          "short": "Forecast",
+          "note": "Open the Forecast perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit5",
+      "action": "切换到已标记透视",
+      "note": "打开内置已标记透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "已标记"
+        },
+        "en": {
+          "action": "Flagged",
+          "short": "Flagged",
+          "note": "Open the Flagged perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit6",
+      "action": "切换到附近透视",
+      "note": "打开内置附近透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "附近"
+        },
+        "en": {
+          "action": "Nearby",
+          "short": "Nearby",
+          "note": "Open the Nearby perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit7",
+      "action": "切换到回顾透视",
+      "note": "打开内置回顾透视",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "回顾"
+        },
+        "en": {
+          "action": "Review",
+          "short": "Review",
+          "note": "Open the Review perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "聚焦所选项目/取消聚焦",
+      "note": "仅显示所选项目或文件夹，或退出聚焦状态（Pro）",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "聚焦"
+        },
+        "en": {
+          "action": "Focus on Selected Projects/Unfocus",
+          "short": "Focus",
+          "note": "Focus on selection or unfocus (Pro)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "标记已回顾",
+      "note": "将选中项目标记为已回顾",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "已回顾"
+        },
+        "en": {
+          "action": "Mark Reviewed",
+          "short": "Reviewed",
+          "note": "Mark selected project as reviewed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "打开预置",
+      "note": "打开 OmniFocus 预置窗口",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "预置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "Open OmniFocus Settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭最前面的窗口",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "关闭窗口"
+        },
+        "en": {
+          "action": "Close",
+          "short": "Close",
+          "note": "Close the frontmost window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyQ",
+      "action": "退出 OmniFocus",
+      "note": "退出应用程序",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit OmniFocus",
+          "short": "Quit",
+          "note": "Quit the application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Digit2",
+      "action": "转到大纲",
+      "note": "切换至主大纲键盘导航",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "转到大纲"
+        },
+        "en": {
+          "action": "Go to Outline",
+          "short": "Go Outline",
+          "note": "Switch keyboard navigation to the main outline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "Digit3",
+      "action": "转到检查器",
+      "note": "切换至检查器键盘导航",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "转到检查器"
+        },
+        "en": {
+          "action": "Go to Inspector",
+          "short": "Go Inspector",
+          "note": "Switch keyboard navigation to the inspector"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "显示/隐藏检查器",
+      "note": "切换检查器面板的显示状态",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "检查器"
+        },
+        "en": {
+          "action": "Show/Hide Inspector",
+          "short": "Inspector",
+          "note": "Toggle the inspector panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "显示/隐藏边栏",
+      "note": "切换边栏的显示状态",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "边栏"
+        },
+        "en": {
+          "action": "Show/Hide Sidebar",
+          "short": "Sidebar",
+          "note": "Toggle the sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "显示/隐藏视图选项",
+      "note": "打开或关闭当前透视的视图选项",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "视图选项"
+        },
+        "en": {
+          "action": "Show/Hide View Options",
+          "short": "View Options",
+          "note": "Toggle view options for the current perspective"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "进入/退出全屏",
+      "note": "在全屏与单窗口模式间切换",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Enter/Exit Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyP",
+      "action": "显示/隐藏透视列表",
+      "note": "切换透视列表窗口",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "透视列表"
+        },
+        "en": {
+          "action": "Show/Hide Perspectives List",
+          "short": "Perspectives",
+          "note": "Toggle the Perspectives List"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "缩进",
+      "note": "将选中项缩进一级",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Indent the selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "取消缩进",
+      "note": "将选中项取消一级缩进",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "取消缩进"
+        },
+        "en": {
+          "action": "Outdent",
+          "short": "Outdent",
+          "note": "Outdent the selected items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "下移",
+      "note": "将选中项在大纲中向下移动",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Move selected items down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "ArrowUp",
+      "action": "上移",
+      "note": "将选中项在大纲中向上移动",
+      "category": "操作与搜索",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Move selected items up"
         }
       }
     }
@@ -105,11 +919,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 The Omni Group OmniFocus 官方快捷键手册（https://www.omnigroup.com/omnifocus/）整理。",
-    "sourceNoteEn": "Compiled from official OmniFocus shortcuts manual (https://www.omnigroup.com/omnifocus/).",
+    "sourceNote": "依据 OmniFocus 4 官方参考手册 Commands and Shortcuts（https://support.omnigroup.com/documentation/omnifocus/universal/4.7.1/en/commands/）逐条核对 Mac 默认键位。原 Command+F 搜索、Command+K 完成属模板误配，已更正为 Option+Command+F 查找与 Command+K 整理、空格完成，并补齐至 45 条官方核心默认键位。",
+    "sourceNoteEn": "Verified Mac defaults against the official OmniFocus 4 Reference Manual, Commands and Shortcuts (https://support.omnigroup.com/documentation/omnifocus/universal/4.7.1/en/commands/); corrected mislabeled template entries and completed 45 core bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

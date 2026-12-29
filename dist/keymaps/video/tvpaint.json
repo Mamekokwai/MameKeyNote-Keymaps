@@ -5,7 +5,9 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "逐帧与播放": "#2563eb",
-    "文件与撤销": "#7c3aed"
+    "文件与撤销": "#7c3aed",
+    "绘图与工具": "#0891b2",
+    "视图与面板": "#d97706"
   },
   "categoryLabels": {
     "逐帧与播放": {
@@ -15,23 +17,197 @@
     "文件与撤销": {
       "zh": "文件与撤销",
       "en": "File"
+    },
+    "绘图与工具": {
+      "zh": "绘图与工具",
+      "en": "Drawing"
+    },
+    "视图与面板": {
+      "zh": "视图与面板",
+      "en": "View"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "播放 / 停止",
-      "note": "循环预览逐帧动画",
+      "action": "播放 / 暂停",
+      "note": "播放时暂停或继续播放",
       "category": "逐帧与播放",
       "i18n": {
         "zh": {
           "short": "播放停止"
         },
         "en": {
-          "action": "Play / Stop",
+          "action": "Play / Pause",
           "short": "Play/Pause",
-          "note": "Toggle playback"
+          "note": "Pause or resume playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左移动一帧",
+      "note": "切换到当前图层左侧图像",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Go Left",
+          "short": "Prev Frame",
+          "note": "Move one frame left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右移动一帧",
+      "note": "切换到当前图层右侧图像",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Go Right",
+          "short": "Next Frame",
+          "note": "Move one frame right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一实例",
+      "note": "跳转到前一个曝光实例",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "上一实例"
+        },
+        "en": {
+          "action": "Previous Instance",
+          "short": "Prev Instance",
+          "note": "Go to previous instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "下一实例",
+      "note": "跳转到后一个曝光实例",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "下一实例"
+        },
+        "en": {
+          "action": "Next Instance",
+          "short": "Next Instance",
+          "note": "Go to next instance"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "图层首帧",
+      "note": "跳转到当前图层的起始位置",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "首帧"
+        },
+        "en": {
+          "action": "First Image",
+          "short": "First Image",
+          "note": "Go to layer start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "图层末帧",
+      "note": "跳转到当前图层的结束位置",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "末帧"
+        },
+        "en": {
+          "action": "Last Image",
+          "short": "Last Image",
+          "note": "Go to layer end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "添加 / 移除书签",
+      "note": "为当前帧切换时间轴书签",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "书签开关"
+        },
+        "en": {
+          "action": "Toggle Bookmark",
+          "short": "Bookmark",
+          "note": "Toggle timeline bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一书签",
+      "note": "跳转到左侧最近的书签帧",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "上一书签"
+        },
+        "en": {
+          "action": "Previous Bookmark",
+          "short": "Prev Mark",
+          "note": "Go to previous bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "下一书签",
+      "note": "跳转到右侧最近的书签帧",
+      "category": "逐帧与播放",
+      "i18n": {
+        "zh": {
+          "short": "下一书签"
+        },
+        "en": {
+          "action": "Next Bookmark",
+          "short": "Next Mark",
+          "note": "Go to next bookmark"
         }
       }
     },
@@ -56,6 +232,26 @@
     },
     {
       "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存工程",
+      "note": "以新路径保存当前工程",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project as"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyZ",
@@ -70,6 +266,525 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新的动画工程",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有 .tvpp 工程",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭工程",
+      "note": "关闭当前动画工程",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "关闭工程"
+        },
+        "en": {
+          "action": "Close Project",
+          "short": "Close",
+          "note": "Close current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭窗口",
+      "note": "关闭当前面板窗口而不关闭工程",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close Win",
+          "note": "Close current window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "快捷键设置",
+      "note": "打开键盘快捷键配置面板",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Configure Shortcuts",
+          "short": "Shortcuts",
+          "note": "Open keyboard shortcuts panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "首选项",
+      "note": "打开偏好设置面板",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "首选项"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Prefs",
+          "note": "Open preferences panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前画布或图层全部内容",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选区或动画图层",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection or layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选区或动画图层",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection or layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴选区或动画图层",
+      "category": "文件与撤销",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste selection or layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "着色模式",
+      "note": "Drawing Mode 01：Color",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "着色"
+        },
+        "en": {
+          "action": "Color Mode",
+          "short": "Color Mode",
+          "note": "Drawing mode 01"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "背后模式",
+      "note": "Drawing Mode 02：Behind，仅作用于透明区域",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "背后"
+        },
+        "en": {
+          "action": "Behind Mode",
+          "short": "Behind",
+          "note": "Drawing mode 02"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "擦除模式",
+      "note": "Drawing Mode 03：Erase，使像素透明",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "擦除"
+        },
+        "en": {
+          "action": "Erase Mode",
+          "short": "Erase",
+          "note": "Drawing mode 03"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "叠画模式",
+      "note": "Drawing Mode 04：Panto",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "叠画"
+        },
+        "en": {
+          "action": "Panto Mode",
+          "short": "Panto",
+          "note": "Drawing mode 04"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "合并模式",
+      "note": "Drawing Mode 05：Merge",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Merge Mode",
+          "short": "Merge",
+          "note": "Drawing mode 05"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "阴影模式",
+      "note": "Drawing Mode 06：Shade",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "阴影"
+        },
+        "en": {
+          "action": "Shade Mode",
+          "short": "Shade",
+          "note": "Drawing mode 06"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "减淡模式",
+      "note": "Drawing Mode 07：Light",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "减淡"
+        },
+        "en": {
+          "action": "Light Mode",
+          "short": "Light",
+          "note": "Drawing mode 07"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "上色模式",
+      "note": "Drawing Mode 08：Colorize",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "上色"
+        },
+        "en": {
+          "action": "Colorize Mode",
+          "short": "Colorize",
+          "note": "Drawing mode 08"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "笔触形状",
+      "note": "选择自由手绘 Stroke 形状",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "笔触"
+        },
+        "en": {
+          "action": "Stroke Shape",
+          "short": "Stroke",
+          "note": "Select stroke shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "点状形状",
+      "note": "选择自由手绘 Dot 形状",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "点状"
+        },
+        "en": {
+          "action": "Dot Shape",
+          "short": "Dot",
+          "note": "Select dot shape"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "清除图层",
+      "note": "清空当前图像或选区",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "清除"
+        },
+        "en": {
+          "action": "Clear Layer",
+          "short": "Clear",
+          "note": "Clear current layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "变换定位",
+      "note": "激活形状变换的 Position 工具",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "变换"
+        },
+        "en": {
+          "action": "Transform",
+          "short": "Transform",
+          "note": "Shape transform position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "应用形状",
+      "note": "确认并绘制当前多边形或样条",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "应用"
+        },
+        "en": {
+          "action": "Apply Shape",
+          "short": "Apply",
+          "note": "Apply current shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消形状",
+      "note": "放弃正在绘制的形状",
+      "category": "绘图与工具",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel Shape",
+          "short": "Cancel",
+          "note": "Cancel current shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "色彩面板",
+      "note": "显示 / 隐藏 Color Panel",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": {
+          "short": "色彩面板"
+        },
+        "en": {
+          "action": "Toggle Color Panel",
+          "short": "Color Panel",
+          "note": "Show or hide color panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "工具面板",
+      "note": "显示 / 隐藏 Tools Panel",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": {
+          "short": "工具面板"
+        },
+        "en": {
+          "action": "Toggle Tools Panel",
+          "short": "Tool Panel",
+          "note": "Show or hide tools panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏显示",
+      "note": "以全屏方式播放动画",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Play animation fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "水平翻转视图",
+      "note": "仅翻转画布显示，不改变工程内容",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Horizontally",
+          "short": "Flip X",
+          "note": "Flip canvas display on X axis"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "垂直翻转视图",
+      "note": "仅翻转画布显示，不改变工程内容",
+      "category": "视图与面板",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip Vertically",
+          "short": "Flip Y",
+          "note": "Flip canvas display on Y axis"
         }
       }
     }
@@ -110,16 +825,19 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyS",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 TVPaint 官方快捷键手册（https://www.tvpaint.com/）整理。",
-    "sourceNoteEn": "Compiled from official TVPaint shortcuts manual (https://www.tvpaint.com/).",
+    "sourceNote": "核验来源：官方文档 doc.tvpaint.com（保存/复制/形状/书签/翻转）、doc-tvp11.tvpaint.com（Space、F2-F4、Ctrl+K、F11）及官方论坛默认键位表 forum.tvpaint.com/forum/viewtopic.php?t=14713。原有 3 条均为真实默认键位，已保留并补全。",
+    "sourceNoteEn": "Verified against official TVPaint docs (doc.tvpaint.com, doc-tvp11.tvpaint.com) and the default keymap dump on forum.tvpaint.com (t=14713); original 3 entries confirmed and expanded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

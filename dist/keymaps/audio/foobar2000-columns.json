@@ -4,17 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed"
+    "播放列表": "#2563eb",
+    "搜索": "#7c3aed",
+    "编辑": "#0d9488"
   },
   "categoryLabels": {
+    "播放列表": {
+      "zh": "播放列表",
+      "en": "Playlist"
+    },
+    "搜索": {
+      "zh": "搜索",
+      "en": "Search"
+    },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
-    },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
+      "en": "Edit"
     }
   },
   "bindings": [
@@ -22,18 +27,35 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "code": "Enter",
+      "action": "将选中项加入播放队列",
+      "note": "播放列表视图聚焦时，将当前选中曲目加入播放队列；行内编辑多行字段时插入换行",
+      "category": "播放列表",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "加入队列"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
+          "action": "Add Selection to Playback Queue",
+          "short": "Queue",
+          "note": "Add selected tracks to playback queue; insert newline in multiline inline edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放选中曲目",
+      "note": "播放列表视图或搜索栏聚焦时播放焦点/高亮曲目；行内编辑时保存更改并退出",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play Selected Item",
+          "short": "Play",
+          "note": "Play highlighted track or search result; save and exit inline editing"
         }
       }
     },
@@ -41,18 +63,454 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyF",
+      "action": "打开搜索栏",
+      "note": "打开播放列表搜索栏；若关闭搜索栏选项则打开弹出式播放列表搜索窗口",
+      "category": "搜索",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "打开搜索"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Open Search Bar",
+          "short": "Search",
+          "note": "Open playlist search bar or pop-up playlist search window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开搜索栏或下一结果",
+      "note": "播放列表聚焦时打开搜索栏；搜索栏聚焦时跳至下一条搜索结果",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "下一结果"
+        },
+        "en": {
+          "action": "Open Search / Next Result",
+          "short": "Next Hit",
+          "note": "Open search bar or navigate to next search result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F3",
+      "action": "上一搜索结果",
+      "note": "打开搜索栏或跳至上一条搜索结果",
+      "category": "搜索",
+      "i18n": {
+        "zh": {
+          "short": "上一结果"
+        },
+        "en": {
+          "action": "Previous Search Result",
+          "short": "Prev Hit",
+          "note": "Open search bar or navigate to previous search result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "行内元数据编辑",
+      "note": "播放列表聚焦时激活当前选中项的元数据行内编辑；多项选中可编辑同一字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "行内编辑"
+        },
+        "en": {
+          "action": "Inline Metadata Editing",
+          "short": "Inline Edit",
+          "note": "Activate inline metadata editing for the current selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消行内编辑",
+      "note": "行内编辑激活时取消更改并退出编辑模式",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消编辑"
+        },
+        "en": {
+          "action": "Cancel Inline Edit",
+          "short": "Cancel",
+          "note": "Cancel changes and exit inline editing mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一编辑字段",
+      "note": "行内编辑时保存更改并前进到下一个字段（末列时到下一曲目）；常规界面下切换焦点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下一字段"
+        },
+        "en": {
+          "action": "Next Field",
+          "short": "Next Field",
+          "note": "Save changes and advance to the next editable field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一编辑字段",
+      "note": "行内编辑时保存更改并后退到上一个字段（首列时到上一曲目）；常规界面下反向切换焦点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上一字段"
+        },
+        "en": {
+          "action": "Previous Field",
+          "short": "Prev Field",
+          "note": "Save changes and advance to the previous editable field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移并选中上一项",
+      "note": "播放列表常规导航选中并聚焦上一曲目；搜索栏聚焦时定位上一条搜索结果",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "上一项"
+        },
+        "en": {
+          "action": "Select Previous Item",
+          "short": "Prev Item",
+          "note": "Select and focus previous track or previous search result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移并选中下一项",
+      "note": "播放列表常规导航选中并聚焦下一曲目；搜索栏聚焦时定位下一条搜索结果",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "下一项"
+        },
+        "en": {
+          "action": "Select Next Item",
+          "short": "Next Item",
+          "note": "Select and focus next track or next search result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上翻页并选中",
+      "note": "选中并聚焦上一页首项（替代选择模式下按约定扩展或调整选区）",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up Select",
+          "short": "Page Up",
+          "note": "Select and focus first item of previous page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下翻页并选中",
+      "note": "选中并聚焦下一页首项（替代选择模式下按约定扩展或调整选区）",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down Select",
+          "short": "Page Down",
+          "note": "Select and focus first item of next page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "选中首项",
+      "note": "选中并聚焦播放列表第一项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "首项"
+        },
+        "en": {
+          "action": "Select First Item",
+          "short": "First",
+          "note": "Select and focus the first item in the playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "选中末项",
+      "note": "选中并聚焦播放列表最后一项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "末项"
+        },
+        "en": {
+          "action": "Select Last Item",
+          "short": "Last",
+          "note": "Select and focus the last item in the playlist"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换焦点项选中",
+      "note": "替代选择模式下切换当前焦点项的选中状态",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "切换选中"
+        },
+        "en": {
+          "action": "Toggle Focused Selection",
+          "short": "Toggle",
+          "note": "Toggle selection state of the focused item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "非连续多选",
+      "note": "替代选择模式下结合方向键构建非连续选区",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "非连续选"
+        },
+        "en": {
+          "action": "Non-contiguous Selection",
+          "short": "Multi-select",
+          "note": "Build non-contiguous selections in alternative selection mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上扩展选区",
+      "note": "替代选择模式下将选区向上扩展至上一项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "上扩选"
+        },
+        "en": {
+          "action": "Extend Selection Up",
+          "short": "Extend Up",
+          "note": "Move focus upward while expanding selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下扩展选区",
+      "note": "替代选择模式下将选区向下扩展至下一项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "下扩选"
+        },
+        "en": {
+          "action": "Extend Selection Down",
+          "short": "Extend Down",
+          "note": "Move focus downward while expanding selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageUp",
+      "action": "向上扩展选区一页",
+      "note": "替代选择模式下按 Shift+PgUp 移动焦点并扩展选区",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "页上扩选"
+        },
+        "en": {
+          "action": "Extend Selection Page Up",
+          "short": "Ext PgUp",
+          "note": "Extend selection by one page upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "PageDown",
+      "action": "向下扩展选区一页",
+      "note": "替代选择模式下按 Shift+PgDn 移动焦点并扩展选区",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "页下扩选"
+        },
+        "en": {
+          "action": "Extend Selection Page Down",
+          "short": "Ext PgDn",
+          "note": "Extend selection by one page downward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Home",
+      "action": "扩展选区至首项",
+      "note": "替代选择模式下按 Shift+Home 选中至列表首项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "选至首项"
+        },
+        "en": {
+          "action": "Extend to First",
+          "short": "To First",
+          "note": "Extend selection to the first item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "End",
+      "action": "扩展选区至末项",
+      "note": "替代选择模式下按 Shift+End 选中至列表末项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "选至末项"
+        },
+        "en": {
+          "action": "Extend to Last",
+          "short": "To Last",
+          "note": "Extend selection to the last item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "仅上移焦点",
+      "note": "替代选择模式下向上移动焦点而不改变选中项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "焦点上移"
+        },
+        "en": {
+          "action": "Move Focus Up",
+          "short": "Focus Up",
+          "note": "Move focus upward without changing selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "仅下移焦点",
+      "note": "替代选择模式下向下移动焦点而不改变选中项",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "焦点下移"
+        },
+        "en": {
+          "action": "Move Focus Down",
+          "short": "Focus Down",
+          "note": "Move focus downward without changing selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移选中项",
+      "note": "替代选择模式下将已选曲目向上移动到新位置",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "上移选中"
+        },
+        "en": {
+          "action": "Move Selected Up",
+          "short": "Move Up",
+          "note": "Move selected items upward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移选中项",
+      "note": "替代选择模式下将已选曲目向下移动到新位置",
+      "category": "播放列表",
+      "i18n": {
+        "zh": {
+          "short": "下移选中"
+        },
+        "en": {
+          "action": "Move Selected Down",
+          "short": "Move Down",
+          "note": "Move selected items downward"
         }
       }
     }
@@ -83,11 +541,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Columns UI 官方文档整理（https://yuo.be/）。",
-    "sourceNoteEn": "Compiled from official Columns UI docs (https://yuo.be/).",
+    "sourceNote": "核验官方 Columns UI 文档 https://columns-ui.readthedocs.io/en/latest/playlist-view/keyboard-shortcuts.html 、inline-editing.html 及 https://yuo.be/wiki/columns_ui:playlist_view ：Ctrl+Enter/Ctrl+F/F2/F3/Shift+F3 与选择导航键位均有据；原 Ctrl+Z 撤销、Ctrl+S 保存工程属模板项（foobar2000 核心而非 Columns UI），已剔除。",
+    "sourceNoteEn": "Verified official Columns UI docs (columns-ui.readthedocs.io/en/latest/playlist-view/keyboard-shortcuts.html, inline-editing.html) and yuo.be/wiki/columns_ui:playlist_view. Removed unverified template entries Ctrl+Z and Ctrl+S (foobar2000 core, not Columns UI).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

@@ -4,32 +4,331 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "复习评分": "#0284c7",
+    "复习操作": "#7c3aed"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "复习评分": {
+      "zh": "复习评分",
+      "en": "Review Ratings"
+    },
+    "复习操作": {
+      "zh": "复习操作",
+      "en": "Review Actions"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Alt"],
+      "code": "Digit0",
+      "action": "打开闪卡间隔重复",
+      "note": "全局打开所有笔记本中到期闪卡的复习面板",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "闪卡复习" },
+        "en": { "action": "Open Flashcard Review", "short": "Review", "note": "Open global spaced repetition panel" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyF",
+      "action": "间隔重复（当前文档）",
+      "note": "对当前文档或其子文档中的闪卡开始复习",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "间隔重复" },
+        "en": { "action": "Spaced Repetition", "short": "Repeat", "note": "Review flashcards in current document" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyF",
+      "action": "快速制卡",
+      "note": "将当前块快速设为闪卡（基于文档制卡）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "快速制卡" },
+        "en": { "action": "Quick Create Card", "short": "Make Card", "note": "Turn current block into a flashcard" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "KeyD",
+      "action": "标记（挖空答案）",
+      "note": "插入标记元素，作为闪卡复习时隐藏的答案",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "标记" },
+        "en": { "action": "Mark Cloze", "short": "Mark", "note": "Mark text as cloze answer" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "显示答案 / 评级良好",
+      "note": "问题面显示答案，答案面直接评为「良好」",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "显示答案" },
+        "en": { "action": "Reveal or Rate Good", "short": "Reveal", "note": "Show answer, then rate Good" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "显示答案 / 评级良好",
+      "note": "问题面显示答案，答案面直接评为「良好」",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "显示答案" },
+        "en": { "action": "Reveal or Rate Good", "short": "Reveal", "note": "Show answer, then rate Good" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "评级：重来",
+      "note": "完全忘记，需要重新学习",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "重来" },
+        "en": { "action": "Rate Again", "short": "Again", "note": "Forgotten completely" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "评级：重来",
+      "note": "完全忘记，需要重新学习（1 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "重来" },
+        "en": { "action": "Rate Again", "short": "Again", "note": "Alternative key for Again" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "评级：重来",
+      "note": "完全忘记，需要重新学习（1 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "重来" },
+        "en": { "action": "Rate Again", "short": "Again", "note": "Alternative key for Again" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "评级：困难",
+      "note": "回忆起来了但很吃力",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "困难" },
+        "en": { "action": "Rate Hard", "short": "Hard", "note": "Recalled with difficulty" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "评级：困难",
+      "note": "回忆起来了但很吃力（2 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "困难" },
+        "en": { "action": "Rate Hard", "short": "Hard", "note": "Alternative key for Hard" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "评级：困难",
+      "note": "回忆起来了但很吃力（2 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "困难" },
+        "en": { "action": "Rate Hard", "short": "Hard", "note": "Alternative key for Hard" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "评级：良好",
+      "note": "能够正确回忆",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "良好" },
+        "en": { "action": "Rate Good", "short": "Good", "note": "Recalled correctly" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "评级：良好",
+      "note": "能够正确回忆（3 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "良好" },
+        "en": { "action": "Rate Good", "short": "Good", "note": "Alternative key for Good" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "评级：良好",
+      "note": "能够正确回忆（3 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "良好" },
+        "en": { "action": "Rate Good", "short": "Good", "note": "Alternative key for Good" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "评级：简单",
+      "note": "非常轻松就能回忆",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "简单" },
+        "en": { "action": "Rate Easy", "short": "Easy", "note": "Recalled effortlessly" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "评级：简单",
+      "note": "非常轻松就能回忆（4 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "简单" },
+        "en": { "action": "Rate Easy", "short": "Easy", "note": "Alternative key for Easy" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "评级：简单",
+      "note": "非常轻松就能回忆（4 的替代键）",
+      "category": "复习评分",
+      "i18n": {
+        "zh": { "short": "简单" },
+        "en": { "action": "Rate Easy", "short": "Easy", "note": "Alternative key for Easy" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "跳过当前卡片",
+      "note": "本轮跳过当前闪卡，不提交评分",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "跳过" },
+        "en": { "action": "Skip Card", "short": "Skip", "note": "Skip current card this round" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "跳过当前卡片",
+      "note": "本轮跳过当前闪卡（0 的替代键）",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "跳过" },
+        "en": { "action": "Skip Card", "short": "Skip", "note": "Alternative key for Skip" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "撤销上次评分",
+      "note": "撤销上一张卡的复习评分",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo Rating", "short": "Undo", "note": "Undo previous review rating" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "撤销上次评分",
+      "note": "撤销上一张卡的复习评分（P 的替代键）",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo Rating", "short": "Undo", "note": "Alternative key for Undo" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑当前卡片",
+      "note": "编辑当前闪卡的来源内容",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "编辑" },
+        "en": { "action": "Edit Card", "short": "Edit", "note": "Edit current card source" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "稍后编辑",
+      "note": "标记当前卡片待稍后编辑",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "稍后编辑" },
+        "en": { "action": "Edit Later", "short": "Edit Later", "note": "Edit current card later" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "朗读卡片",
+      "note": "朗读当前闪卡内容",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "朗读" },
+        "en": { "action": "Read Aloud", "short": "Read Aloud", "note": "Read current card aloud" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "稍后学习",
+      "note": "将当前卡片延后学习",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "稍后学习" },
+        "en": { "action": "Study Later", "short": "Study Later", "note": "Study current card later" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "设置到期时间",
+      "note": "设置当前闪卡的下次到期时间",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "设置到期" },
+        "en": { "action": "Set Due Time", "short": "Set Due", "note": "Set current card due time" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "打开闪卡管理",
+      "note": "打开闪卡管理界面",
+      "category": "复习操作",
+      "i18n": {
+        "zh": { "short": "卡片管理" },
+        "en": { "action": "Manage Cards", "short": "Manage", "note": "Open flashcard management" }
       }
     }
   ],
@@ -59,16 +358,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl+Alt::KeyF"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 SiYuan Flashcards 官方文档整理。",
-    "sourceNoteEn": "Compiled from official SiYuan Flashcards docs.",
+    "sourceNote": "核对结论：原 Ctrl+S 保存条目为模板凑数（思源自动保存），已剔除。现依据思源笔记官方用户指南 https://siyuannote.com/article/1725202936 与官方源码 https://github.com/siyuan-note/siyuan/blob/master/app/src/card/flashcardV2State.ts 补齐 28 条闪卡默认键位；快捷键总表见 https://siyuannote.com/article/1725202940 。",
+    "sourceNoteEn": "Verified: the original Ctrl+S entry was a generic template placeholder and was removed. 28 official default flashcard shortcuts compiled from the SiYuan User Guide (https://siyuannote.com/article/1725202936) and official source app/src/card/flashcardV2State.ts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:05:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

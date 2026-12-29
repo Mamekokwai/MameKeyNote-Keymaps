@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "仿真与视图": "#2563eb"
+    "仿真与视图": "#2563eb",
+    "文件与编辑": "#0d9488",
+    "视图与工具": "#7c3aed",
+    "2D板片工具": "#db2777"
   },
   "categoryLabels": {
     "仿真与视图": {
       "zh": "仿真与视图",
       "en": "Simulation & View"
+    },
+    "文件与编辑": {
+      "zh": "文件与编辑",
+      "en": "File & Edit"
+    },
+    "视图与工具": {
+      "zh": "视图与工具",
+      "en": "View & Tools"
+    },
+    "2D板片工具": {
+      "zh": "2D板片工具",
+      "en": "2D Pattern Tools"
     }
   },
   "bindings": [
@@ -67,6 +82,756 @@
           "note": "Undo edit"
         }
       }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "创建新的 CLO 项目",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "打开已有 .zprj 项目",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中的板片或对象",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的板片或对象",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "镜像粘贴",
+      "note": "以镜像方式粘贴板片",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像粘贴"
+        },
+        "en": {
+          "action": "Mirror Paste",
+          "short": "Mirror Paste",
+          "note": "Paste mirrored"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选区",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert Sel",
+          "note": "Invert selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "对称板片(带缝纫)",
+      "note": "生成带缝纫关系的对称板片",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "对称板片"
+        },
+        "en": {
+          "action": "Symmetric Pattern",
+          "short": "Symmetric",
+          "note": "Symmetric pattern with sewing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "选择/移动工具",
+      "note": "3D 窗口选择与移动工具",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "选择/移动"
+        },
+        "en": {
+          "action": "Select & Move",
+          "short": "Select/Move",
+          "note": "3D select and move tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "显示/隐藏服装",
+      "note": "切换 3D 服装显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "显示服装"
+        },
+        "en": {
+          "action": "Show Garment",
+          "short": "Garment",
+          "note": "Toggle garment display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "显示/隐藏3D缝纫线",
+      "note": "切换 3D 缝纫接合线显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "3D缝纫线"
+        },
+        "en": {
+          "action": "Show Seamlines",
+          "short": "Seamlines",
+          "note": "Toggle 3D seamlines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "显示/隐藏虚拟模特",
+      "note": "切换虚拟模特显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "虚拟模特"
+        },
+        "en": {
+          "action": "Show Avatar",
+          "short": "Avatar",
+          "note": "Toggle avatar display"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "显示/隐藏安排点",
+      "note": "切换安排点显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "安排点"
+        },
+        "en": {
+          "action": "Arrange Points",
+          "short": "Arrange Pts",
+          "note": "Toggle arrangement points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "显示/隐藏X-Ray结合处",
+      "note": "切换 X-Ray 结合处显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "X-Ray结合"
+        },
+        "en": {
+          "action": "Show X-Ray",
+          "short": "X-Ray",
+          "note": "Toggle X-Ray joints"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "显示/隐藏截面框架",
+      "note": "切换截面视图定位框架",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "截面框架"
+        },
+        "en": {
+          "action": "Section Frame",
+          "short": "Section",
+          "note": "Toggle section view frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "浓密纹理表面",
+      "note": "带面料厚度的纹理渲染",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "浓密纹理"
+        },
+        "en": {
+          "action": "Thick Texture",
+          "short": "Thick Tex",
+          "note": "Textured surface with thickness"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "纹理表面",
+      "note": "不带厚度的纹理渲染",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "纹理表面"
+        },
+        "en": {
+          "action": "Texture Surface",
+          "short": "Texture",
+          "note": "Textured surface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "浓密黑白表面",
+      "note": "带厚度的黑白渲染",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "浓密黑白"
+        },
+        "en": {
+          "action": "Thick Mono",
+          "short": "Thick Mono",
+          "note": "Monochrome with thickness"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "黑白表面",
+      "note": "黑白渲染",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "黑白表面"
+        },
+        "en": {
+          "action": "Mono Surface",
+          "short": "Mono",
+          "note": "Monochrome surface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "半透明表面",
+      "note": "所有面料半透明显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "半透明"
+        },
+        "en": {
+          "action": "Transparent",
+          "short": "Transparent",
+          "note": "Transparent surface"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "应力图",
+      "note": "以颜色和 kPa 显示织物应力",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "应力图"
+        },
+        "en": {
+          "action": "Stress Map",
+          "short": "Stress Map",
+          "note": "Show stress map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "应变图",
+      "note": "显示面料拉伸率",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "应变图"
+        },
+        "en": {
+          "action": "Strain Map",
+          "short": "Strain Map",
+          "note": "Show strain map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "试穿图",
+      "note": "显示服装松紧与可穿性",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "试穿图"
+        },
+        "en": {
+          "action": "Fit Map",
+          "short": "Fit Map",
+          "note": "Show fit map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦缩放",
+      "note": "聚焦并缩放视图",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "聚焦缩放"
+        },
+        "en": {
+          "action": "Focus Zoom",
+          "short": "Focus Zoom",
+          "note": "Zoom to focus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "显示/隐藏库",
+      "note": "切换库面板显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "显示库"
+        },
+        "en": {
+          "action": "Show Library",
+          "short": "Library",
+          "note": "Toggle library panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新纹理",
+      "note": "刷新 3D 纹理显示",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "刷新纹理"
+        },
+        "en": {
+          "action": "Refresh Textures",
+          "short": "Refresh",
+          "note": "Refresh textures"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "重置3D安排(所选)",
+      "note": "重置所选板片的 3D 安排位置",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "重置安排"
+        },
+        "en": {
+          "action": "Reset 3D Arrange",
+          "short": "Reset 3D",
+          "note": "Reset selected 3D arrangement"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "水平翻转",
+      "note": "水平翻转所选 3D 板片",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Horizontally",
+          "short": "Flip",
+          "note": "Flip pattern horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "添加到外面",
+      "note": "将板片叠加安排到外面",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "添加到外面"
+        },
+        "en": {
+          "action": "Superimpose Under",
+          "short": "Add Outside",
+          "note": "Superimpose onto outer layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "添加到里面",
+      "note": "将板片叠加安排到里面",
+      "category": "视图与工具",
+      "i18n": {
+        "zh": {
+          "short": "添加到里面"
+        },
+        "en": {
+          "action": "Superimpose Over",
+          "short": "Add Inside",
+          "note": "Superimpose onto inner layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "变形板片",
+      "note": "2D 板片变形工具",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "变形板片"
+        },
+        "en": {
+          "action": "Transform Pattern",
+          "short": "Transform",
+          "note": "Transform pattern"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "编辑板片",
+      "note": "编辑板片外轮廓",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "编辑板片"
+        },
+        "en": {
+          "action": "Edit Pattern",
+          "short": "Edit Pattern",
+          "note": "Edit pattern outline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "编辑曲率",
+      "note": "编辑板片曲线曲率",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "编辑曲率"
+        },
+        "en": {
+          "action": "Edit Curvature",
+          "short": "Curvature",
+          "note": "Edit curve curvature"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "编辑曲线点",
+      "note": "编辑曲线控制点",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "曲线点"
+        },
+        "en": {
+          "action": "Edit Curve Point",
+          "short": "Curve Point",
+          "note": "Edit curve control point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "添加点/分割线",
+      "note": "添加点或分割线段",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "加点/分割"
+        },
+        "en": {
+          "action": "Add Point",
+          "short": "Add Point",
+          "note": "Add point or split line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "多边形",
+      "note": "创建多边形板片",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "多边形"
+        },
+        "en": {
+          "action": "Polygon",
+          "short": "Polygon",
+          "note": "Draw polygon pattern"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "内部多边形/线",
+      "note": "创建内部多边形或内部线",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "内部多边形"
+        },
+        "en": {
+          "action": "Internal Polygon",
+          "short": "Internal Poly",
+          "note": "Draw internal polygon or line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "编辑缝纫",
+      "note": "编辑缝纫线",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "编辑缝纫"
+        },
+        "en": {
+          "action": "Edit Sewing",
+          "short": "Edit Sewing",
+          "note": "Edit sewing lines"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "分段缝纫",
+      "note": "分段缝纫工具",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "分段缝纫"
+        },
+        "en": {
+          "action": "Segment Sewing",
+          "short": "Seg Sewing",
+          "note": "Segment sewing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "自由缝纫",
+      "note": "自由缝纫工具",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "自由缝纫"
+        },
+        "en": {
+          "action": "Free Sewing",
+          "short": "Free Sewing",
+          "note": "Free sewing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "编辑明线",
+      "note": "编辑明线工具",
+      "category": "2D板片工具",
+      "i18n": {
+        "zh": {
+          "short": "编辑明线"
+        },
+        "en": {
+          "action": "Edit Topstitch",
+          "short": "Topstitch",
+          "note": "Edit topstitch"
+        }
+      }
     }
   ],
   "meta": {
@@ -108,11 +873,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 CLO 3D 官方快捷键说明（https://www.clo3d.com/）整理。",
-    "sourceNoteEn": "Compiled from official CLO 3D shortcuts guide (https://www.clo3d.com/).",
+    "sourceNote": "核验 CLO 官方帮助中心(support.clo3d.com/hc/zh-cn/articles/115001025968、115000512508、115000513128、115000483207、51521137972121)与官方 CLO3D_Quality_Standard_Ver_4.0.0.pdf，并对照 CLO 快捷键表 PDF(efsa.gr)及 DefKey；原有 Space/Ctrl+S/Ctrl+Z 确为真实默认键位，予以保留并补全。",
+    "sourceNoteEn": "Verified against official CLO support docs (support.clo3d.com) and CLO3D_Quality_Standard_Ver_4.0.0.pdf, cross-checked with CLO shortcut sheet PDF and DefKey; original Space/Ctrl+S/Ctrl+Z confirmed as real defaults and expanded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

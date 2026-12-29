@@ -34,7 +34,7 @@
       "mods": [],
       "code": "KeyE",
       "action": "归档邮件",
-      "note": "归档当前会话",
+      "note": "归档当前会话（Mark Done）",
       "category": "邮件流",
       "i18n": {
         "zh": {
@@ -43,7 +43,7 @@
         "en": {
           "action": "Archive",
           "short": "Archive",
-          "note": "Archive thread"
+          "note": "Mark done (archive) thread"
         }
       }
     },
@@ -53,7 +53,7 @@
       ],
       "code": "KeyK",
       "action": "打开命令面板",
-      "note": "键盘执行邮件动作",
+      "note": "Superhuman Command，键盘执行邮件动作",
       "category": "邮件流",
       "i18n": {
         "zh": {
@@ -62,7 +62,762 @@
         "en": {
           "action": "Command Bar",
           "short": "Cmd Bar",
-          "note": "Open command bar"
+          "note": "Open Superhuman Command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索邮件",
+      "note": "打开搜索栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search",
+          "short": "Search",
+          "note": "Open search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "撤销上一步操作",
+      "note": "撤销刚才的邮件操作",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "选中当前会话",
+      "note": "选择当前会话以便批量操作",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "选会话"
+        },
+        "en": {
+          "action": "Select Conversation",
+          "short": "Select",
+          "note": "Select current conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回并清除选择",
+      "note": "退出当前视图或清除已选会话",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "返回"
+        },
+        "en": {
+          "action": "Back / Clear Selection",
+          "short": "Back",
+          "note": "Go back or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "标记未完成",
+      "note": "撤销归档，将会话恢复为未完成",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "未归档"
+        },
+        "en": {
+          "action": "Mark Not Done",
+          "short": "Unarchive",
+          "note": "Mark conversation not done"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "稍后提醒（暂停）",
+      "note": "设置提醒时间以暂缓处理会话",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "提醒"
+        },
+        "en": {
+          "action": "Remind Me (Snooze)",
+          "short": "Snooze",
+          "note": "Snooze conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "加星标",
+      "note": "为当前会话添加或取消星标",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "星标"
+        },
+        "en": {
+          "action": "Star",
+          "short": "Star",
+          "note": "Star conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "切换已读/未读",
+      "note": "切换当前会话的已读状态",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "已读"
+        },
+        "en": {
+          "action": "Mark Read or Unread",
+          "short": "Read/Unread",
+          "note": "Toggle read state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "移入垃圾箱",
+      "note": "删除当前会话（对应 # 键）",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Trash",
+          "short": "Trash",
+          "note": "Move conversation to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "标记为垃圾邮件",
+      "note": "举报当前会话为垃圾邮件（对应 ! 键）",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "垃圾邮件"
+        },
+        "en": {
+          "action": "Mark Spam",
+          "short": "Spam",
+          "note": "Mark conversation as spam"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "静音会话",
+      "note": "静音当前会话通知",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute",
+          "short": "Mute",
+          "note": "Mute conversation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "取消订阅",
+      "note": "取消订阅当前发件人列表",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "退订"
+        },
+        "en": {
+          "action": "Unsubscribe",
+          "short": "Unsubscribe",
+          "note": "Unsubscribe from sender"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "回复发件人",
+      "note": "回复当前邮件",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "回复"
+        },
+        "en": {
+          "action": "Reply",
+          "short": "Reply",
+          "note": "Reply to sender"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "转发邮件",
+      "note": "转发当前邮件",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "转发"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Forward",
+          "note": "Forward current message"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "展开邮件",
+      "note": "展开当前折叠的邮件内容",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Expand Message",
+          "short": "Expand",
+          "note": "Expand current message"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "展开全部邮件",
+      "note": "展开会话中所有折叠邮件",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "全展开"
+        },
+        "en": {
+          "action": "Expand All Messages",
+          "short": "Expand All",
+          "note": "Expand all messages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开链接与附件",
+      "note": "打开当前邮件中的链接或附件",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "开附件"
+        },
+        "en": {
+          "action": "Open Links & Attachments",
+          "short": "Open Links",
+          "note": "Open links and attachments"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "添加或移除标签",
+      "note": "为当前会话添加或移除标签",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "标签"
+        },
+        "en": {
+          "action": "Add or Remove Label",
+          "short": "Label",
+          "note": "Toggle label on conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "移除标签",
+      "note": "从当前会话移除标签",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "去标签"
+        },
+        "en": {
+          "action": "Remove Label",
+          "short": "Unlabel",
+          "note": "Remove label from conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一个会话",
+      "note": "在列表中移动到下一条会话",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "下一条"
+        },
+        "en": {
+          "action": "Next Conversation",
+          "short": "Next Thread",
+          "note": "Move to next conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一个会话",
+      "note": "在列表中移动到上一条会话",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "上一条"
+        },
+        "en": {
+          "action": "Previous Conversation",
+          "short": "Prev Thread",
+          "note": "Move to previous conversation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一分栏",
+      "note": "切换到下一个分栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "下一栏"
+        },
+        "en": {
+          "action": "Next Split",
+          "short": "Next Split",
+          "note": "Move to next split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一分栏",
+      "note": "切换到上一个分栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "上一栏"
+        },
+        "en": {
+          "action": "Previous Split",
+          "short": "Prev Split",
+          "note": "Move to previous split"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "向下滚动",
+      "note": "向下滚动邮件内容",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "下滚"
+        },
+        "en": {
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "Scroll down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "向上滚动",
+      "note": "向上滚动邮件内容",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "上滚"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "Scroll up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开新的 Superhuman 窗口",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Window",
+          "note": "Open new window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "打开新的标签页",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Open new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前标签页",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "切换草稿",
+      "note": "在主视图与草稿之间切换",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "草稿"
+        },
+        "en": {
+          "action": "Switch to or from a Draft",
+          "short": "Drafts",
+          "note": "Switch to or from a draft"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "发送邮件",
+      "note": "在撰写面板发送邮件",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "发送"
+        },
+        "en": {
+          "action": "Send",
+          "short": "Send",
+          "note": "Send composed email"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "发送并标记完成",
+      "note": "发送后自动归档当前会话",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "发并归档"
+        },
+        "en": {
+          "action": "Send & Mark Done",
+          "short": "Send Done",
+          "note": "Send and mark done"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "即时发送",
+      "note": "立即发送邮件（Instant Send）",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "即发"
+        },
+        "en": {
+          "action": "Instant Send",
+          "short": "Instant Send",
+          "note": "Send instantly"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "填写收件人",
+      "note": "撰写时聚焦 To 收件人栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "收件人"
+        },
+        "en": {
+          "action": "Compose To",
+          "short": "To",
+          "note": "Focus To field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "添加抄送",
+      "note": "撰写时聚焦 Cc 抄送栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "抄送"
+        },
+        "en": {
+          "action": "Compose Cc",
+          "short": "Cc",
+          "note": "Focus Cc field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "添加密送",
+      "note": "撰写时聚焦 Bcc 密送栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "密送"
+        },
+        "en": {
+          "action": "Compose Bcc",
+          "short": "Bcc",
+          "note": "Focus Bcc field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "编辑主题",
+      "note": "撰写时聚焦主题栏",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "主题"
+        },
+        "en": {
+          "action": "Edit Subject",
+          "short": "Subject",
+          "note": "Focus subject field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加附件",
+      "note": "撰写时打开文件附件选择器",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "附件"
+        },
+        "en": {
+          "action": "Attach",
+          "short": "Attach",
+          "note": "Attach file to draft"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "放弃草稿",
+      "note": "丢弃当前正在撰写的草稿",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "弃草稿"
+        },
+        "en": {
+          "action": "Discard Draft",
+          "short": "Discard",
+          "note": "Discard current draft"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Semicolon",
+      "action": "使用片段",
+      "note": "在撰写时插入文本片段（Snippet）",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "片段"
+        },
+        "en": {
+          "action": "Use Snippet",
+          "short": "Snippet",
+          "note": "Insert snippet while composing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "撰写时将选中文字设为粗体",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Format text bold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "撰写时将选中文字设为斜体",
+      "category": "邮件流",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italics",
+          "short": "Italics",
+          "note": "Format text italic"
         }
       }
     }
@@ -106,11 +861,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Superhuman 官方快捷键指南（https://superhuman.com/）整理。",
-    "sourceNoteEn": "Compiled from official Superhuman shortcuts guide (https://superhuman.com/).",
+    "sourceNote": "核对官方快捷键表 https://superhuman.com/shortcuts 与官方 PDF https://download.superhuman.com/Superhuman%20Keyboard%20Shortcuts.pdf（v8 Mac Edition，⌘ 对应 Win Ctrl）：原有 C/E/Ctrl+K 均为真实默认键位，已保留并补齐核心默认键位。",
+    "sourceNoteEn": "Verified against official Superhuman shortcut sheet (https://superhuman.com/shortcuts and https://download.superhuman.com/Superhuman%20Keyboard%20Shortcuts.pdf, v8 Mac Edition; Cmd mapped to Ctrl on Windows). Original C/E/Ctrl+K confirmed; core defaults completed.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

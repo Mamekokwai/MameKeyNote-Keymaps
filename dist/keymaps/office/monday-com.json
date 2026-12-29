@@ -4,12 +4,22 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "搜索与导航": "#2563eb"
+    "搜索与导航": "#2563eb",
+    "单元格编辑": "#059669",
+    "项目与分组": "#7c3aed"
   },
   "categoryLabels": {
     "搜索与导航": {
       "zh": "搜索与导航",
-      "en": "Search"
+      "en": "Search & Navigation"
+    },
+    "单元格编辑": {
+      "zh": "单元格编辑",
+      "en": "Cell Editing"
+    },
+    "项目与分组": {
+      "zh": "项目与分组",
+      "en": "Items & Groups"
     }
   },
   "bindings": [
@@ -19,7 +29,7 @@
       ],
       "code": "KeyK",
       "action": "全局快速搜索",
-      "note": "搜索看板、脉冲与文件",
+      "note": "打开快速搜索，跳转看板、仪表盘与文档（官方 Quick Search）",
       "category": "搜索与导航",
       "i18n": {
         "zh": {
@@ -27,8 +37,167 @@
         },
         "en": {
           "action": "Quick Search",
-          "short": "Quick Find",
-          "note": "Search boards and items"
+          "short": "Quick Search",
+          "note": "Open Quick Search to jump to boards and docs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭项目页、对话框或搜索",
+      "note": "官方 Close Item Page / Close Dialogs / Close Search 共用 Esc，合并为单条",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "关闭弹层"
+        },
+        "en": {
+          "action": "Close Overlay",
+          "short": "Close",
+          "note": "Close item page, dialog or search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "打开/关闭导航栏",
+      "note": "切换左侧导航面板显示",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "切换导航"
+        },
+        "en": {
+          "action": "Toggle Navigation",
+          "short": "Navigation",
+          "note": "Open or close navigation pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开快捷键菜单",
+      "note": "官方提示 Shift + ?（US ANSI 下 ? 即 Shift+Slash）打开快捷键菜单",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "快捷键菜单"
+        },
+        "en": {
+          "action": "Open Shortcuts Menu",
+          "short": "Shortcuts",
+          "note": "Open shortcuts menu with Shift + ?"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下导航",
+      "note": "向下移动焦点或单元格选择",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "向下"
+        },
+        "en": {
+          "action": "Navigate Down",
+          "short": "Down",
+          "note": "Move focus down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上导航",
+      "note": "向上移动焦点或单元格选择",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "向上"
+        },
+        "en": {
+          "action": "Navigate Up",
+          "short": "Up",
+          "note": "Move focus up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左导航",
+      "note": "向左移动焦点或单元格选择",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "向左"
+        },
+        "en": {
+          "action": "Navigate Left",
+          "short": "Left",
+          "note": "Move focus left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右导航",
+      "note": "向右移动焦点或单元格选择",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "向右"
+        },
+        "en": {
+          "action": "Navigate Right",
+          "short": "Right",
+          "note": "Move focus right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "移动到下一单元格",
+      "note": "在看板网格中跳到下一个单元格",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "下一格"
+        },
+        "en": {
+          "action": "Navigate To Next Cell",
+          "short": "Next Cell",
+          "note": "Move to next cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "移动到上一单元格",
+      "note": "在看板网格中跳到上一个单元格",
+      "category": "搜索与导航",
+      "i18n": {
+        "zh": {
+          "short": "上一格"
+        },
+        "en": {
+          "action": "Navigate To Previous Cell",
+          "short": "Prev Cell",
+          "note": "Move to previous cell"
         }
       }
     },
@@ -37,17 +206,242 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "过滤当前看板",
-      "note": "按状态或负责人筛选",
+      "action": "搜索当前看板",
+      "note": "按官方文档更正原标注「过滤当前看板」：Ctrl+F 对应 Search Board",
       "category": "搜索与导航",
       "i18n": {
         "zh": {
-          "short": "过滤"
+          "short": "搜索看板"
         },
         "en": {
-          "action": "Filter Board",
-          "short": "Filter",
-          "note": "Filter current board"
+          "action": "Search Board",
+          "short": "Board Search",
+          "note": "Search the current board"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑单元格内容",
+      "note": "进入当前选中单元格的编辑状态",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑单元格"
+        },
+        "en": {
+          "action": "Edit Cell Content",
+          "short": "Edit Cell",
+          "note": "Edit focused cell content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "清除单元格内容",
+      "note": "清空当前选中单元格的内容",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "清除单元格"
+        },
+        "en": {
+          "action": "Clear Cell Content",
+          "short": "Clear Cell",
+          "note": "Clear focused cell content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "打开列视图",
+      "note": "打开当前单元格所属列的列视图",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "列视图"
+        },
+        "en": {
+          "action": "Open Column View",
+          "short": "Column View",
+          "note": "Open column view for focused cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制单元格内容",
+      "note": "复制选中单元格内容",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Cell Content",
+          "short": "Copy",
+          "note": "Copy cell content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴单元格内容",
+      "note": "粘贴到选中单元格",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Cell Content",
+          "short": "Paste",
+          "note": "Paste cell content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切单元格内容",
+      "note": "剪切选中单元格内容",
+      "category": "单元格编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Cell Content",
+          "short": "Cut",
+          "note": "Cut cell content"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "选中项目",
+      "note": "选中看板中的当前项目（Select Item）",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "选中项目"
+        },
+        "en": {
+          "action": "Select Item",
+          "short": "Select Item",
+          "note": "Select the current item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "选中连续项目范围",
+      "note": "选中一段连续项目以进行批量操作",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "范围选中"
+        },
+        "en": {
+          "action": "Select Range Of Items",
+          "short": "Select Range",
+          "note": "Select a range of items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "新建分组",
+      "note": "在当前看板中新建分组（Create New Group）",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "新建分组"
+        },
+        "en": {
+          "action": "Create New Group",
+          "short": "New Group",
+          "note": "Create a new group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "新建列",
+      "note": "在当前看板中新建列（Create New Column）",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "新建列"
+        },
+        "en": {
+          "action": "Create New Column",
+          "short": "New Column",
+          "note": "Create a new column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "打开活动日志",
+      "note": "查看看板变更记录（Open Activity Log）",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "活动日志"
+        },
+        "en": {
+          "action": "Open Activity Log",
+          "short": "Activity Log",
+          "note": "Open board activity log"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "折叠/展开所有分组",
+      "note": "官方 Mac 与 PC 两列均标注 Ctrl + G",
+      "category": "项目与分组",
+      "i18n": {
+        "zh": {
+          "short": "全部折叠"
+        },
+        "en": {
+          "action": "Collapse/Expand All Groups",
+          "short": "All Groups",
+          "note": "Collapse or expand all groups"
         }
       }
     }
@@ -91,11 +485,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 monday.com 官方快捷键文档（https://monday.com/）整理。",
-    "sourceNoteEn": "Compiled from official monday.com shortcuts docs (https://monday.com/).",
+    "sourceNote": "依据官方帮助中心 monday.com Shortcuts（https://support.monday.com/hc/en-us/articles/115005339905-monday-com-Shortcuts，2026-11-29 更新）PC 列逐条核对：原 Ctrl+K、Ctrl+F 均为真实默认键位，Ctrl+F 更正为「搜索看板」；补齐其余键盘键位，Esc 三种关闭用途合并为一条，鼠标组合与标注歧义的 Option+A 未收录。",
+    "sourceNoteEn": "Verified against official monday.com Shortcuts (https://support.monday.com/hc/en-us/articles/115005339905-monday-com-Shortcuts, 2026-11-29) PC column: Ctrl+K/Ctrl+F confirmed (Ctrl+F = Search Board); keyboard-only rows added, Esc closes merged, mouse combos and ambiguous Option+A excluded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

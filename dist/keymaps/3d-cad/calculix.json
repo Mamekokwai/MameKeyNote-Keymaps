@@ -24,74 +24,431 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销建模操作",
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一条命令",
+      "note": "命令行调出上一条输入命令",
       "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "上一条"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo modeling step"
+          "action": "Previous Command",
+          "short": "Prev Cmd",
+          "note": "Recall previous command"
         }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存模型或配置",
-      "category": "文件",
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一条命令",
+      "note": "命令行调出下一条输入命令",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "下一条"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save model or config"
+          "action": "Next Command",
+          "short": "Next Cmd",
+          "note": "Recall next command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上一结果集",
+      "note": "plot/plus 后显示上一结果集或上一载荷工况",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上集"
+        },
+        "en": {
+          "action": "Previous Set",
+          "short": "Prev Set",
+          "note": "Previous set or loadcase"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下一结果集",
+      "note": "plot/plus 后显示下一结果集或下一载荷工况",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下集"
+        },
+        "en": {
+          "action": "Next Set",
+          "short": "Next Set",
+          "note": "Next set or loadcase"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "选择节点",
+      "note": "qadd/qrem 等交互命令中按 n 拾取节点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "节点"
+        },
+        "en": {
+          "action": "Select Node",
+          "short": "Node",
+          "note": "Pick nodes in interactive commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "选择单元",
+      "note": "qadd/qrem 等交互命令中按 e 拾取单元",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "单元"
+        },
+        "en": {
+          "action": "Select Element",
+          "short": "Element",
+          "note": "Pick elements in interactive commands"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyF",
-      "action": "适配",
-      "note": "视图适配居中",
-      "category": "视图",
+      "action": "选择面",
+      "note": "qadd/qrem 等交互命令中按 f 拾取单元面",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "面"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit view to bounds"
+          "action": "Select Face",
+          "short": "Face",
+          "note": "Pick element faces in interactive commands"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "取消当前命令",
+      "code": "KeyP",
+      "action": "选择点",
+      "note": "qadd/qrem 等交互命令中按 p 拾取几何点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "点"
+        },
+        "en": {
+          "action": "Select Point",
+          "short": "Point",
+          "note": "Pick geometry points in interactive commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选择线",
+      "note": "qadd/qrem 等交互命令中按 l 拾取几何线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "线"
+        },
+        "en": {
+          "action": "Select Line",
+          "short": "Line",
+          "note": "Pick lines in interactive commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选择曲面",
+      "note": "qadd/qrem 等交互命令中按 s 拾取曲面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "曲面"
+        },
+        "en": {
+          "action": "Select Surface",
+          "short": "Surface",
+          "note": "Pick surfaces in interactive commands"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "选择体",
+      "note": "qadd/qrem 等交互命令中按 b 拾取体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "体"
+        },
+        "en": {
+          "action": "Select Body",
+          "short": "Body",
+          "note": "Pick bodies in interactive commands"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "选择 NURBS 曲面",
+      "note": "qadd/qrem 中按大写 S 拾取 NURBS 曲面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "NURBS面"
+        },
+        "en": {
+          "action": "Select Nurb Surface",
+          "short": "Nurb Srf",
+          "note": "Pick NURBS surfaces (uppercase S)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "选择 NURBS 线",
+      "note": "qadd/qrem 中按大写 L 拾取 NURBS 线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "NURBS线"
+        },
+        "en": {
+          "action": "Select Nurb Line",
+          "short": "Nurb Line",
+          "note": "Pick NURBS lines (uppercase L)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "选择节点文本",
+      "note": "qadd 中按 t 拾取节点附着的文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "文本"
+        },
+        "en": {
+          "action": "Select Node Text",
+          "short": "Node Text",
+          "note": "Pick node-attached text in qadd"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出命令",
+      "note": "交互命令中按 q 退出当前命令",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Command",
+          "short": "Quit",
+          "note": "Quit interactive command"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销上一步",
+      "note": "qcut/qmov/qnod 等命令中按 u 撤销上一步操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo Last Action",
+          "short": "Undo",
+          "note": "Undo last interactive action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形框选",
+      "note": "连续按两次 r 定义矩形拾取区域的两角",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Rectangular Pick",
+          "short": "Rect Pick",
+          "note": "Press r twice to define pick rectangle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "全部模式",
+      "note": "框选前按 a 选取范围内全部实体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全部"
+        },
+        "en": {
+          "action": "All Mode",
+          "short": "All",
+          "note": "Select all entities in pick area"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "单个模式",
+      "note": "框选前按 i 仅选取离视点最近的实体",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "单个"
+        },
+        "en": {
+          "action": "Individual Mode",
+          "short": "Single",
+          "note": "Select only closest entity"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "像素测距",
+      "note": "在两处像素位置按 w 测量显示几何比例的距离",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "测距"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel command"
+          "action": "Measure Pixels",
+          "short": "Measure",
+          "note": "Measure distance between two pixels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "生成图元",
+      "note": "qline/qsur 等命令中按 g 生成线或面",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "生成"
+        },
+        "en": {
+          "action": "Generate",
+          "short": "Generate",
+          "note": "Generate line or surface"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动",
+      "note": "qnod/qmov 中移动到目标位置后按 m 完成移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Move picked entities to target"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "提高网格密度",
+      "note": "qmsh 中按 h 提高所选曲面的网格密度",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加密"
+        },
+        "en": {
+          "action": "Mesh Denser",
+          "short": "Denser",
+          "note": "Increase mesh density in qmsh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "切换结构化网格",
+      "note": "qmsh 中按 x 切换非结构化与结构化单元类型",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "结构化"
+        },
+        "en": {
+          "action": "Structured Mesh",
+          "short": "Structured",
+          "note": "Toggle structured element type"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "忽略坐标",
+      "note": "enq 搜索范围中按空格表示省略该坐标（无限范围）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "省略"
+        },
+        "en": {
+          "action": "Skip Coordinate",
+          "short": "Skip Coord",
+          "note": "Omit coordinate in enq range"
         }
       }
     }
@@ -122,18 +479,15 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
+    "macEquivalents": [],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 calculix 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from calculix open-source docs.",
+    "sourceNote": "核验官方 CalculiX GraphiX 手册 http://dhondt.de/cgx_2.22.pdf：第6.2节仅列方向键与翻页键，第9章列交互拾取键；cgx 无 Ctrl+Z/Ctrl+S/F/Esc 默认快捷键，原4条模板条目已剔除。",
+    "sourceNoteEn": "Verified against official CalculiX GraphiX User's Manual (http://dhondt.de/cgx_2.22.pdf, section 6.2 Special Keys and chapter 9 interactive keys). Removed 4 unverified template bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

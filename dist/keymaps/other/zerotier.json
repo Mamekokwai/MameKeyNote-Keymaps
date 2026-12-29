@@ -24,17 +24,17 @@
         "Alt"
       ],
       "code": "KeyZ",
-      "action": "唤出 ZeroTier 控制面板",
-      "note": "ZTCenter 社区中文控制台全局热键（基于官方 ZeroTier One 1.16.2 服务）；窗口隐藏到托盘或彻底隐藏后按此组合唤出",
+      "action": "唤出 ZTCenter 中文控制面板",
+      "note": "ZTCenter 社区控制台唯一全局热键（基于官方 ZeroTier One 1.16.2 服务）；src/core/syswin.py 调用 RegisterHotKey(MOD_CONTROL|MOD_ALT|MOD_NOREPEAT, ord('Z'))，窗口隐藏到托盘或彻底隐藏后按此组合唤出；来源 https://github.com/GeQian233/ztcenter-zh/blob/main/src/core/syswin.py 与 README",
       "category": "面板",
       "i18n": {
         "zh": {
           "short": "唤出面板"
         },
         "en": {
-          "action": "Summon ZeroTier Control Panel",
+          "action": "Summon ZTCenter Control Panel",
           "short": "Summon Panel",
-          "note": "Global hotkey of the community ZTCenter GUI built on the official ZeroTier One 1.16.2 service; restores the hidden panel"
+          "note": "Sole global hotkey of the community ZTCenter GUI on the official ZeroTier One 1.16.2 service; registered in src/core/syswin.py via RegisterHotKey(MOD_CONTROL|MOD_ALT|MOD_NOREPEAT, ord('Z'))"
         }
       }
     },
@@ -42,18 +42,18 @@
       "mods": [
         "Meta"
       ],
-      "code": "KeyS",
-      "action": "搜索并启动 ZeroTier 控制面板",
-      "note": "Windows 搜索（Win+S）输入 ZeroTier 启动 GUI 控制台，社区教程推荐；非 ZeroTier 客户端内置热键",
-      "category": "面板",
+      "code": "KeyR",
+      "action": "打开运行对话框以启动或配置 ZeroTier CLI",
+      "note": "官方 FAQ 步骤：按 Win+R 打开运行对话框，输入 cmd 后提权运行 zerotier-cli；官方博客亦以 Win+R 输入 shell:startup 设置 ZeroTier 开机自启。来源 https://docs.zerotier.com/faq/win-appcrashes 与 https://zerotier.com/blog/zerotier-makes-running-private-cloud-storage-more-accessible-and-easier-to-use/",
+      "category": "命令行",
       "i18n": {
         "zh": {
-          "short": "搜索启动"
+          "short": "运行对话框"
         },
         "en": {
-          "action": "Search and Launch ZeroTier GUI",
-          "short": "Launch",
-          "note": "Use Windows Search (Win+S) to find and launch the ZeroTier GUI; community-recommended, not a built-in client hotkey"
+          "action": "Open Run Dialog for ZeroTier CLI",
+          "short": "Run Dialog",
+          "note": "Official Windows FAQ: press Win+R to open Run, then type cmd for zerotier-cli; official blog also uses Win+R with shell:startup for ZeroTier autostart"
         }
       }
     },
@@ -64,7 +64,7 @@
       ],
       "code": "Enter",
       "action": "以管理员身份打开命令提示符执行 zerotier-cli",
-      "note": "官方 Windows FAQ：Win+R 输入 cmd 后按此组合提权，用于运行 zerotier-cli status/listnetworks/join/leave",
+      "note": "官方 Windows FAQ：Win+R 输入 cmd 后按此组合提权，用于运行 zerotier-cli status/listnetworks/join/leave；来源 https://docs.zerotier.com/faq/win-appcrashes",
       "category": "命令行",
       "i18n": {
         "zh": {
@@ -74,6 +74,25 @@
           "action": "Open Elevated Command Prompt for zerotier-cli",
           "short": "Admin Terminal",
           "note": "Official Windows FAQ: after Win+R and typing cmd, press this combo to elevate and run zerotier-cli status/listnetworks/join/leave"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "打开高级用户菜单以管理员终端运行 zerotier-cli",
+      "note": "官方 Windows FAQ「Alternative: PowerShell Administration」：按 Win+X 选择 PowerShell (Admin) 或 Terminal (Admin) 后运行 zerotier-cli 命令；来源 https://docs.zerotier.com/faq/win-appcrashes",
+      "category": "命令行",
+      "i18n": {
+        "zh": {
+          "short": "管理员菜单"
+        },
+        "en": {
+          "action": "Open Power User Menu for Admin Terminal",
+          "short": "Admin Menu",
+          "note": "Official Windows FAQ: press Win+X and select PowerShell (Admin) or Terminal (Admin) to run zerotier-cli commands"
         }
       }
     }
@@ -110,11 +129,11 @@
     "presetType": "community_recommended",
     "sourceType": "community_tested",
     "maintainerType": "maintainer",
-    "sourceNote": "非官方默认，属可自定义/社区推荐配置，需在客户端设置中手动绑定或启用。官方 ZeroTier One 1.16.x Windows 托盘程序无默认快捷键；以下组合键来自 ZTCenter 社区控制台文档与源码、官方文档及社区教程，逐条 URL 见证据清单",
-    "sourceNoteEn": "Not official defaults: customizable/community-recommended shortcuts that require manual binding or enabling. Official ZeroTier One 1.16.x Windows tray app has no built-in hotkeys; sources are listed in the evidence list",
+    "sourceNote": "官方 ZeroTier One 1.16.x Windows 托盘无内置热键；社区 ZTCenter 唯一全局热键 Ctrl+Alt+Z 见 github.com/GeQian233/ztcenter-zh 的 README 与 src/core/syswin.py；docs.zerotier.com/faq/win-appcrashes 与 zerotier.com/blog 给出 Win+R、Ctrl+Shift+Enter、Win+X 提权/自启流程。剔除无来源 Win+S，仅留 4 条可核验项。",
+    "sourceNoteEn": "Official ZeroTier One Windows tray has no built-in hotkeys. ZTCenter community GUI has one global hotkey Ctrl+Alt+Z (github.com/GeQian233/ztcenter-zh, src/core/syswin.py); docs.zerotier.com/faq/win-appcrashes documents Win+R, Ctrl+Shift+Enter, Win+X. Unverified Win+S removed; 4 verified combos.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-28T00:00:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -4,56 +4,390 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed"
+    "文件": "#7c3aed",
+    "传输": "#0891b2",
+    "工程设置": "#d97706",
+    "试听": "#059669",
+    "预设": "#db2777",
+    "编辑": "#2563eb"
   },
   "categoryLabels": {
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
-    },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "传输": {
+      "zh": "传输",
+      "en": "Transport"
+    },
+    "工程设置": {
+      "zh": "工程设置",
+      "en": "Project Settings"
+    },
+    "试听": {
+      "zh": "试听",
+      "en": "Auditioning"
+    },
+    "预设": {
+      "zh": "预设",
+      "en": "Presets"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "新建 Ozone 工程（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "Create New Project", "short": "New", "note": "Create a new Ozone project" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开已有 Ozone 工程（官方 Keyboard Shortcuts p.105，WIN）",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "打开" },
+        "en": { "action": "Open Project", "short": "Open", "note": "Open an existing Ozone project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存工程",
+      "note": "保存当前 Ozone 工程（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save Project", "short": "Save", "note": "Save the current Ozone project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存工程",
+      "note": "将工程另存为新文件（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存" },
+        "en": { "action": "Save Project As", "short": "Save As", "note": "Save the project under a new name" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyI",
+      "action": "导入音频文件",
+      "note": "导入待处理的音频文件（官方 Keyboard Shortcuts p.105；Ozone 9 App 文档一致）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "导入" },
+        "en": { "action": "Import Audio Files", "short": "Import", "note": "Import audio files into the project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyE",
+      "action": "导出音频文件",
+      "note": "导出处理后的音频文件（官方 Keyboard Shortcuts p.105；Ozone 9 App 文档一致）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "导出" },
+        "en": { "action": "Export Audio Files", "short": "Export", "note": "Export processed audio files" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyW",
+      "action": "关闭工程",
+      "note": "关闭当前工程（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "关闭" },
+        "en": { "action": "Close Project", "short": "Close", "note": "Close the current project" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyQ",
+      "action": "退出 Ozone",
+      "note": "退出独立版 Ozone 应用（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "退出" },
+        "en": { "action": "Quit Ozone", "short": "Quit", "note": "Quit the Ozone application" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "开始/停止播放",
+      "note": "切换播放与停止（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "播放" },
+        "en": { "action": "Start/Stop Playback", "short": "Play/Stop", "note": "Start or stop playback" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放头归零",
+      "note": "Return 键使播放头回到起点（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "归零" },
+        "en": { "action": "Return Playhead to Zero", "short": "Rewind", "note": "Return playhead to the start" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "上一轨",
+      "note": "跳到上一个已加载音频轨（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "上轨" },
+        "en": { "action": "Go To Previous Track", "short": "Prev Track", "note": "Jump to the previous track" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "下一轨",
+      "note": "跳到下一个已加载音频轨（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "下轨" },
+        "en": { "action": "Go To Next Track", "short": "Next Track", "note": "Jump to the next track" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "循环播放",
+      "note": "切换选区循环播放（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "循环" },
+        "en": { "action": "Toggle Loop Selection Playback", "short": "Loop", "note": "Toggle looped playback of the selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "播放头跟随",
+      "note": "切换播放头跟随播放位置（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "传输",
+      "i18n": {
+        "zh": { "short": "跟随" },
+        "en": { "action": "Toggle Playhead Follows Playback", "short": "Follow", "note": "Toggle playhead follows playback" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "选项窗口",
+      "note": "显示/隐藏 Options 窗口（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "工程设置",
+      "i18n": {
+        "zh": { "short": "选项" },
+        "en": { "action": "Toggle Options Window", "short": "Options", "note": "Toggle the Options window" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Comma",
+      "action": "工程设置",
+      "note": "打开 Project Settings 对话框（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "工程设置",
+      "i18n": {
+        "zh": { "short": "设置" },
+        "en": { "action": "Open Project Settings Dialog", "short": "Settings", "note": "Open project settings dialog" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Period",
+      "action": "音频设备设置",
+      "note": "打开 Audio Devices 对话框（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "工程设置",
+      "i18n": {
+        "zh": { "short": "设备" },
+        "en": { "action": "Open Audio Devices Dialog", "short": "Devices", "note": "Open audio devices dialog" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "历史列表",
+      "note": "显示/隐藏 Undo History 列表（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "工程设置",
+      "i18n": {
+        "zh": { "short": "历史" },
+        "en": { "action": "Toggle History List", "short": "History", "note": "Toggle the undo history list" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "启用抖动",
+      "note": "开关 Dither 处理（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "抖动" },
+        "en": { "action": "Toggle Dither Enable", "short": "Dither", "note": "Toggle dither processing" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "抖动面板",
+      "note": "显示/隐藏 Dither 面板（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "抖动面板" },
+        "en": { "action": "Toggle Dither Panel View", "short": "Dither Panel", "note": "Toggle the Dither panel view" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "编解码预览",
+      "note": "开关 Codec Preview 处理（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "编解码" },
+        "en": { "action": "Toggle Codec Preview Enable", "short": "Codec", "note": "Toggle codec preview" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyR",
+      "action": "编解码面板",
+      "note": "显示/隐藏 Codec Preview 面板（官方 Keyboard Shortcuts p.105，WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "编解码面板" },
+        "en": { "action": "Toggle Codec Preview Panel View", "short": "Codec Panel", "note": "Toggle the Codec Preview panel" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "全局旁通",
+      "note": "旁通全部 Ozone 处理（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "旁通" },
+        "en": { "action": "Toggle Global Bypass", "short": "Bypass", "note": "Toggle global bypass" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "增益自动匹配",
+      "note": "开关 Auto-Match Effective Gain（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "增益匹配" },
+        "en": { "action": "Toggle Auto-Match Effective Gain", "short": "Gain Match", "note": "Toggle auto-match effective gain" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "单声道试听",
+      "note": "将立体声输出合并为单声道（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "单声道" },
+        "en": { "action": "Toggle Sum to Mono", "short": "Mono", "note": "Toggle sum to mono" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "左右声道互换",
+      "note": "交换左右输出声道（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "试听",
+      "i18n": {
+        "zh": { "short": "换声道" },
+        "en": { "action": "Toggle Swap Left/Right", "short": "Swap L/R", "note": "Toggle swapping left and right channels" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "上一个预设",
+      "note": "载入预设列表中的上一个预设（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "预设",
+      "i18n": {
+        "zh": { "short": "上预设" },
+        "en": { "action": "Select Previous Preset", "short": "Prev Preset", "note": "Select the previous preset" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "下一个预设",
+      "note": "载入预设列表中的下一个预设（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "预设",
+      "i18n": {
+        "zh": { "short": "下预设" },
+        "en": { "action": "Select Next Preset", "short": "Next Preset", "note": "Select the next preset" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "预设管理器",
+      "note": "显示/隐藏 Preset Manager（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "预设",
+      "i18n": {
+        "zh": { "short": "预设" },
+        "en": { "action": "Toggle Preset Manager", "short": "Presets", "note": "Toggle the preset manager" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步参数修改（官方 Keyboard Shortcuts p.105；Ozone 7 Help p.103 一致）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo the last change" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的参数修改（官方 Keyboard Shortcuts p.105；Ozone 7 Help p.103 一致）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo the last undone change" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "帮助",
+      "note": "打开帮助文档（官方 Keyboard Shortcuts p.105，OSX + WIN）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "帮助" },
+        "en": { "action": "Help", "short": "Help", "note": "Open help documentation" }
       }
     }
   ],
@@ -87,11 +421,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 iZotope Ozone 官方文档整理（https://www.izotope.com/）。",
-    "sourceNoteEn": "Compiled from official iZotope Ozone docs (https://www.izotope.com/).",
+    "sourceNote": "核对 iZotope 官方 Ozone 7 Help Documentation（https://downloads.izotope.com/docs/izotope-ozone-7-help.pdf）p.105「Keyboard Shortcuts」WIN 列，并与 Ozone 9/12 在线文档 Ctrl+I/Ctrl+E 交叉验证；原有 Ctrl+Z 撤销、Ctrl+S 保存均属真实默认键位，予以保留并补齐至 32 条。",
+    "sourceNoteEn": "Verified from official Ozone 7 Help PDF (https://downloads.izotope.com/docs/izotope-ozone-7-help.pdf, p.105 Keyboard Shortcuts, WIN column), cross-checked with Ozone 9/12 online docs. Existing Ctrl+Z and Ctrl+S are genuine defaults; expanded to 32 bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

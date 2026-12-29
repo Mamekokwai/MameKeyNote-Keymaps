@@ -34,7 +34,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销当前操作",
+      "note": "撤销当前操作 (ed.undo)",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -49,11 +49,31 @@
     },
     {
       "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作 (ed.redo)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或文档",
+      "note": "保存当前工程文件 (wm.save_mainfile)",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +82,27 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or document"
+          "note": "Save current blend file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "另存工程文件 (wm.save_as_mainfile)",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save blend file as"
         }
       }
     },
@@ -70,18 +110,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
-      "category": "导航",
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开工程文件 (wm.open_mainfile)",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "打开"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Open",
+          "short": "Open",
+          "note": "Open blend file"
         }
       }
     },
@@ -89,7 +129,7 @@
       "mods": [],
       "code": "Escape",
       "action": "取消",
-      "note": "退出当前面板或模式",
+      "note": "取消或退出当前模态操作 (CANCEL)",
       "category": "视图",
       "i18n": {
         "zh": {
@@ -98,7 +138,667 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "note": "Cancel current modal operation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "切换选中所有笔划或控制点 (grease_pencil.select_all)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Toggle selection of all strokes or points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "取消选择",
+      "note": "取消选中所有笔划或控制点 (grease_pencil.select_all DESELECT)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Deselect all strokes or points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转当前选择 (grease_pencil.select_all INVERT)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert",
+          "short": "Invert",
+          "note": "Invert current selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选择相连",
+      "note": "选择相连的笔划或控制点 (grease_pencil.select_linked)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "连选"
+        },
+        "en": {
+          "action": "Select Linked",
+          "short": "Select Linked",
+          "note": "Select linked strokes or points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "选择相似",
+      "note": "按属性选择相似元素 (grease_pencil.select_similar)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "相似"
+        },
+        "en": {
+          "action": "Select Similar",
+          "short": "Select Similar",
+          "note": "Select similar elements by property"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "翻转颜色",
+      "note": "交换主色与辅色 (paint.brush_colors_flip)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "翻转色"
+        },
+        "en": {
+          "action": "Flip Colors",
+          "short": "Flip Colors",
+          "note": "Swap primary and secondary colors"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "取样颜色",
+      "note": "从画布取样颜色 (paint.sample_color)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取色"
+        },
+        "en": {
+          "action": "Sample Color",
+          "short": "Sample Color",
+          "note": "Sample color from canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "关键帧菜单",
+      "note": "打开蜡笔动画关键帧菜单 (VIEW3D_MT_edit_greasepencil_animation)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "关键帧"
+        },
+        "en": {
+          "action": "Keyframe Menu",
+          "short": "Keyframe Menu",
+          "note": "Open Grease Pencil animation menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "空白关键帧",
+      "note": "插入空白关键帧 (grease_pencil.insert_blank_frame)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "空帧"
+        },
+        "en": {
+          "action": "Blank Frame",
+          "short": "Blank Frame",
+          "note": "Insert blank keyframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "删除动画",
+      "note": "打开删除动画菜单 (GREASE_PENCIL_MT_draw_delete)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删动画"
+        },
+        "en": {
+          "action": "Delete Anim",
+          "short": "Delete Anim",
+          "note": "Open delete animation menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "删除全部帧",
+      "note": "删除当前图层全部活动帧 (grease_pencil.delete_frame)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删全帧"
+        },
+        "en": {
+          "action": "Delete Frames",
+          "short": "Delete Frames",
+          "note": "Delete all active frames"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "合并图层",
+      "note": "向下合并活动图层 (grease_pencil.layer_merge)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合层"
+        },
+        "en": {
+          "action": "Merge Layer",
+          "short": "Merge Layer",
+          "note": "Merge active layer down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选擦除",
+      "note": "框选或套索擦除笔划 (grease_pencil.erase_box)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "框擦"
+        },
+        "en": {
+          "action": "Box Erase",
+          "short": "Box Erase",
+          "note": "Box or lasso erase strokes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "笔刷大小",
+      "note": "径向调整笔刷大小 (wm.radial_control)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔刷大小"
+        },
+        "en": {
+          "action": "Brush Size",
+          "short": "Brush Size",
+          "note": "Radial control for brush size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "笔刷强度",
+      "note": "径向调整笔刷强度 (wm.radial_control)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "笔刷强度"
+        },
+        "en": {
+          "action": "Brush Strength",
+          "short": "Brush Strength",
+          "note": "Radial control for brush strength"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏图层",
+      "note": "隐藏活动图层 (grease_pencil.layer_hide)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide Layer",
+          "short": "Hide Layer",
+          "note": "Hide active layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示图层",
+      "note": "显示已隐藏图层 (grease_pencil.layer_reveal)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "显示"
+        },
+        "en": {
+          "action": "Reveal Layer",
+          "short": "Reveal Layer",
+          "note": "Reveal hidden layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "隐藏未选",
+      "note": "隐藏未选中的图层 (grease_pencil.layer_hide)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "隐未选"
+        },
+        "en": {
+          "action": "Hide Unselected",
+          "short": "Hide Unselected",
+          "note": "Hide unselected layers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "活动材质",
+      "note": "打开活动材质菜单 (VIEW3D_MT_greasepencil_material_active)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "活动材质"
+        },
+        "en": {
+          "action": "Active Material",
+          "short": "Active Material",
+          "note": "Open active material menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "活动图层",
+      "note": "打开活动图层菜单 (GREASE_PENCIL_MT_layer_active)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "活动图层"
+        },
+        "en": {
+          "action": "Active Layer",
+          "short": "Active Layer",
+          "note": "Open active layer menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "插值",
+      "note": "在关键帧间插值笔划 (grease_pencil.interpolate)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插值"
+        },
+        "en": {
+          "action": "Interpolate",
+          "short": "Interpolate",
+          "note": "Interpolate between keyframes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "插值序列",
+      "note": "生成插值序列 (grease_pencil.interpolate_sequence)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "插值序列"
+        },
+        "en": {
+          "action": "Interp Sequence",
+          "short": "Interp Sequence",
+          "note": "Interpolate sequence"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小笔刷",
+      "note": "缩小笔刷尺寸 (brush.scale_size)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩笔刷"
+        },
+        "en": {
+          "action": "Brush Smaller",
+          "short": "Brush Smaller",
+          "note": "Decrease brush size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷",
+      "note": "增大笔刷尺寸 (brush.scale_size)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "增笔刷"
+        },
+        "en": {
+          "action": "Brush Larger",
+          "short": "Brush Larger",
+          "note": "Increase brush size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "溶解",
+      "note": "溶解选中控制点 (grease_pencil.dissolve)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "溶解"
+        },
+        "en": {
+          "action": "Dissolve",
+          "short": "Dissolve",
+          "note": "Dissolve selected points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制笔划",
+      "note": "复制选中笔划 (grease_pencil.copy)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected strokes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴笔划",
+      "note": "粘贴笔划 (grease_pencil.paste)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste strokes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "原位粘贴",
+      "note": "粘贴回原位 (grease_pencil.paste)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "原位粘贴"
+        },
+        "en": {
+          "action": "Paste Back",
+          "short": "Paste Back",
+          "note": "Paste back to original position"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "吸附菜单",
+      "note": "打开吸附饼菜单 (GREASE_PENCIL_MT_snap_pie)",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Snap Menu",
+          "short": "Snap Menu",
+          "note": "Open snap pie menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "分离",
+      "note": "分离选中笔划 (grease_pencil.separate)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分离"
+        },
+        "en": {
+          "action": "Separate",
+          "short": "Separate",
+          "note": "Separate selected strokes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "挤出",
+      "note": "挤出并移动选中控制点 (grease_pencil.extrude_move)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "挤出"
+        },
+        "en": {
+          "action": "Extrude",
+          "short": "Extrude",
+          "note": "Extrude and move selected points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制移动",
+      "note": "复制并移动选中笔划 (grease_pencil.duplicate_move)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制移动"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate and move selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "分割笔划",
+      "note": "在选中点处分割笔划 (grease_pencil.stroke_split)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Split Stroke",
+          "short": "Split Stroke",
+          "note": "Split stroke at selected points"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "合并笔划",
+      "note": "合并选中笔划 (grease_pencil.join_selection)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Join Strokes",
+          "short": "Join Strokes",
+          "note": "Join selected strokes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "自动遮罩",
+      "note": "打开雕刻自动遮罩饼菜单 (VIEW3D_MT_grease_pencil_sculpt_automasking_pie)",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "自动遮罩"
+        },
+        "en": {
+          "action": "Automasking",
+          "short": "Automasking",
+          "note": "Open sculpt automasking pie"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "权重方向",
+      "note": "切换权重绘制加/减方向 (grease_pencil.weight_toggle_direction)",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "权重方向"
+        },
+        "en": {
+          "action": "Toggle Weight",
+          "short": "Toggle Weight",
+          "note": "Toggle weight add/subtract direction"
         }
       }
     }
@@ -135,11 +835,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Grease Pencil 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Grease Pencil docs.",
+    "sourceNote": "核对 Blender 4.5.2 LTS 实机默认键位及官方源码 https://raw.githubusercontent.com/blender/blender/v4.5.2/scripts/presets/keyconfig/keymap_data/blender_default.py（Grease Pencil Paint/Edit/Sculpt/Weight/Brush Stroke/Selection 与 Window/Screen）；原 Ctrl+Z 撤销、Ctrl+S 保存、Esc 取消属实，Ctrl+F 查找非 3D 视图默认键位已剔除，补齐 42 条官方默认键位。",
+    "sourceNoteEn": "Verified against Blender 4.5.2 LTS default keymap source blender_default.py (Grease Pencil Paint/Edit/Sculpt/Weight/Brush Stroke/Selection and Window/Screen). Ctrl+Z, Ctrl+S and Esc confirmed; template Ctrl+F Find removed; 42 official defaults included.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

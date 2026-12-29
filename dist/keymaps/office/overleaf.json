@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "查找与导航": "#0d9488",
+    "视图与审阅": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "查找与导航": {
+      "zh": "查找与导航",
+      "en": "Find & Navigate"
+    },
+    "视图与审阅": {
+      "zh": "视图与审阅",
+      "en": "View & Review"
     }
   },
   "bindings": [
@@ -18,17 +33,785 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "action": "编译 (Compile)",
+      "note": "编译工程（Overleaf 自动保存，Ctrl+S 实为触发编译）",
       "category": "文件",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "编译"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Compile",
+          "short": "Compile",
+          "note": "Compile the project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "编译 (Compile)",
+      "note": "编译工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编译"
+        },
+        "en": {
+          "action": "Compile",
+          "short": "Compile",
+          "note": "Compile the project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "编译 (Compile)",
+      "note": "触发编译",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "编译"
+        },
+        "en": {
+          "action": "Compile",
+          "short": "Compile",
+          "note": "Trigger compilation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销 (Undo)",
+      "note": "撤销修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做 (Redo)",
+      "note": "重做修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选 (Select All)",
+      "note": "选中全部内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切 (Cut)",
+      "note": "剪切选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制 (Copy)",
+      "note": "复制选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴 (Paste)",
+      "note": "粘贴已复制文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "切换注释 (Toggle Comment)",
+      "note": "对选中行添加或取消 % 注释",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "注释"
+        },
+        "en": {
+          "action": "Toggle Comment",
+          "short": "Comment",
+          "note": "Toggle % comment on selected lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除当前行 (Delete Line)",
+      "note": "删除光标所在行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Delete Line",
+          "note": "Delete the current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制选区 (Duplicate Selection)",
+      "note": "复制选中文本",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selected text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "增加缩进 (Indent)",
+      "note": "缩进选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩进"
+        },
+        "en": {
+          "action": "Indent",
+          "short": "Indent",
+          "note": "Indent the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "减少缩进 (Unindent)",
+      "note": "取消缩进选中内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "反缩进"
+        },
+        "en": {
+          "action": "Unindent",
+          "short": "Unindent",
+          "note": "Un-indent the selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "减少缩进 (Indent Less)",
+      "note": "缩进减少",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "减缩进"
+        },
+        "en": {
+          "action": "Indent Less",
+          "short": "Indent Less",
+          "note": "Indent less"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "增加缩进 (Indent More)",
+      "note": "缩进增加",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "加缩进"
+        },
+        "en": {
+          "action": "Indent More",
+          "short": "Indent More",
+          "note": "Indent more"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "转为大写 (Uppercase)",
+      "note": "将选中文本转为大写",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "大写"
+        },
+        "en": {
+          "action": "Uppercase",
+          "short": "Uppercase",
+          "note": "Change selected text to upper case"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "转为小写 (Lowercase)",
+      "note": "将选中文本转为小写",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "小写"
+        },
+        "en": {
+          "action": "Lowercase",
+          "short": "Lowercase",
+          "note": "Change selected text to lower case"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体 (Bold)",
+      "note": "插入 \\textbf{}",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Bold text (\\textbf)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体 (Italics)",
+      "note": "插入 \\textit{}",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italics",
+          "short": "Italics",
+          "note": "Italicise text (\\textit)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "自动补全 (Autocomplete)",
+      "note": "打开补全菜单；在 \\cite{...} 中搜索参考文献",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "补全"
+        },
+        "en": {
+          "action": "Autocomplete",
+          "short": "Autocomplete",
+          "note": "Open autocomplete menu or bibliography search"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移行 (Move Line Up)",
+      "note": "将当前行上移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move Up",
+          "note": "Move lines up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移行 (Move Line Down)",
+      "note": "将当前行下移",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move Down",
+          "note": "Move lines down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "向上复制行 (Copy Line Up)",
+      "note": "向上复制当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "上复制"
+        },
+        "en": {
+          "action": "Copy Up",
+          "short": "Copy Up",
+          "note": "Copy lines up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "向下复制行 (Copy Line Down)",
+      "note": "向下复制当前行",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "下复制"
+        },
+        "en": {
+          "action": "Copy Down",
+          "short": "Copy Down",
+          "note": "Copy lines down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找替换 (Find and Replace)",
+      "note": "打开查找与替换",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find and Replace",
+          "short": "Find/Replace",
+          "note": "Find and replace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个 (Find Next)",
+      "note": "跳转到下一处匹配",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "查找上一个 (Find Previous)",
+      "note": "跳转到上一处匹配",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "上一处"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find previous"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "跳转到行 (Go to Line)",
+      "note": "打开行号跳转对话框",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "跳行"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Goto Line",
+          "note": "Go to a specific line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "文档开头 (Document Start)",
+      "note": "跳到当前文件第一行",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "文首"
+        },
+        "en": {
+          "action": "Document Start",
+          "short": "Doc Start",
+          "note": "Go to first line of current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "文档末尾 (Document End)",
+      "note": "跳到当前文件最后一行",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "文末"
+        },
+        "en": {
+          "action": "Document End",
+          "short": "Doc End",
+          "note": "Go to last line of current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "行首 (Line Start)",
+      "note": "跳到行首",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Line Start",
+          "short": "Line Start",
+          "note": "Go to line start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "行尾 (Line End)",
+      "note": "跳到行尾",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "Line End",
+          "short": "Line End",
+          "note": "Go to line end"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上方加光标 (Add Cursor Above)",
+      "note": "在上方添加光标（多光标）",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "上加光标"
+        },
+        "en": {
+          "action": "Add Cursor Above",
+          "short": "Cursor Above",
+          "note": "Add cursor above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下方加光标 (Add Cursor Below)",
+      "note": "在下方添加光标（多光标）",
+      "category": "查找与导航",
+      "i18n": {
+        "zh": {
+          "short": "下加光标"
+        },
+        "en": {
+          "action": "Add Cursor Below",
+          "short": "Cursor Below",
+          "note": "Add cursor below"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "折叠切换 (Toggle Fold)",
+      "note": "折叠或展开当前环境",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "折叠"
+        },
+        "en": {
+          "action": "Toggle Fold",
+          "short": "Toggle Fold",
+          "note": "Toggle fold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "全部折叠 (Fold All)",
+      "note": "折叠所有环境",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "全折叠"
+        },
+        "en": {
+          "action": "Fold All",
+          "short": "Fold All",
+          "note": "Fold all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "全部展开 (Unfold All)",
+      "note": "展开所有环境",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "全展开"
+        },
+        "en": {
+          "action": "Unfold All",
+          "short": "Unfold All",
+          "note": "Unfold all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "审阅面板 (Review Panel)",
+      "note": "切换审阅面板",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "审阅"
+        },
+        "en": {
+          "action": "Review Panel",
+          "short": "Review Panel",
+          "note": "Toggle review panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "修订模式 (Track Changes)",
+      "note": "切换修订跟踪",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "修订"
+        },
+        "en": {
+          "action": "Track Changes",
+          "short": "Track Changes",
+          "note": "Toggle track changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "添加批注 (Add Comment)",
+      "note": "在审阅面板中添加批注",
+      "category": "视图与审阅",
+      "i18n": {
+        "zh": {
+          "short": "批注"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Add Comment",
+          "note": "Add comment in review panel"
         }
       }
     }
@@ -64,11 +847,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Overleaf 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Overleaf docs.",
+    "sourceNote": "依据 Overleaf 官方文档 https://docs.overleaf.com/navigating-in-the-editor/keyboard-shortcuts 与官方快捷键模板 PDF（2023-05-31 更新）https://www.overleaf.com/latex/templates/overleaf-keyboard-shortcuts/pphdnzrwmttk.pdf 核对：原 Ctrl+S「保存」实为「编译」，已更正并补齐 41 条官方默认键位。",
+    "sourceNoteEn": "Verified against official Overleaf keyboard shortcuts docs and the official shortcut template PDF (updated 2023-05-31); original Ctrl+S Save corrected to Compile; expanded to 41 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

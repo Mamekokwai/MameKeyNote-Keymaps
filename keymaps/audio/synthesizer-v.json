@@ -5,7 +5,8 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "编辑": "#2563eb",
-    "文件": "#7c3aed"
+    "文件": "#7c3aed",
+    "走带": "#059669"
   },
   "categoryLabels": {
     "编辑": {
@@ -15,45 +16,385 @@
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "走带": {
+      "zh": "走带",
+      "en": "走带"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销操作",
-      "category": "编辑",
+      "mods": ["Ctrl"],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "文件 > 新建（Ctrl/Command+N）",
+      "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "撤销"
-        },
-        "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo"
-        }
+        "zh": { "short": "新建" },
+        "en": { "action": "New", "short": "New", "note": "File > New" }
       }
     },
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
+      "mods": ["Ctrl"],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "文件 > 打开（Ctrl/Command+O）",
       "category": "文件",
       "i18n": {
-        "zh": {
-          "short": "保存"
-        },
-        "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
-        }
+        "zh": { "short": "打开" },
+        "en": { "action": "Open", "short": "Open", "note": "File > Open" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存工程（Ctrl/Command+S）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "保存" },
+        "en": { "action": "Save", "short": "Save", "note": "Save project" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "文件 > 另存为（Ctrl/Command+Shift+S）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "另存为" },
+        "en": { "action": "Save As", "short": "Save As", "note": "File > Save As" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyI",
+      "action": "导入",
+      "note": "文件 > 导入（Ctrl/Command+Shift+I）",
+      "category": "文件",
+      "i18n": {
+        "zh": { "short": "导入" },
+        "en": { "action": "Import", "short": "Import", "note": "File > Import" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销操作（Ctrl/Command+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "撤销" },
+        "en": { "action": "Undo", "short": "Undo", "note": "Undo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做操作（Ctrl/Command+Y）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo", "short": "Redo", "note": "Redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "KeyZ",
+      "action": "重做（备选）",
+      "note": "重做操作（Ctrl/Command+Shift+Z）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "重做" },
+        "en": { "action": "Redo Alt", "short": "Redo", "note": "Alternative Redo" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "复制" },
+        "en": { "action": "Copy", "short": "Copy", "note": "Copy selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切所选音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "剪切" },
+        "en": { "action": "Cut", "short": "Cut", "note": "Cut selection" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "粘贴" },
+        "en": { "action": "Paste", "short": "Paste", "note": "Paste notes" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyA",
+      "action": "全选音符",
+      "note": "选择当前音轨全部音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "全选" },
+        "en": { "action": "Select All", "short": "Select All", "note": "Select all notes" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除所选",
+      "note": "删除选中的音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "删除" },
+        "en": { "action": "Delete", "short": "Delete", "note": "Delete selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择",
+      "note": "取消当前选择或歌词编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "取消" },
+        "en": { "action": "Deselect", "short": "Deselect", "note": "Cancel selection" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一音符",
+      "note": "选择下一个音符或编辑下一个歌词",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "下个音符" },
+        "en": { "action": "Next Note", "short": "Next Note", "note": "Select next note" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Tab",
+      "action": "上一音符",
+      "note": "选择上一个音符或编辑上一个歌词",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "上个音符" },
+        "en": { "action": "Prev Note", "short": "Prev Note", "note": "Select previous note" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit1",
+      "action": "音符编辑模式",
+      "note": "切换音符编辑模式（Alt/Option+1）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "音符编辑" },
+        "en": { "action": "Edit Mode", "short": "Edit Mode", "note": "Note Editing Mode" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit2",
+      "action": "音符创建模式",
+      "note": "切换音符创建模式（Alt/Option+2）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "音符创建" },
+        "en": { "action": "Create Mode", "short": "Create Mode", "note": "Note Creation Mode" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit3",
+      "action": "音高控制点模式",
+      "note": "切换智能音高控制点模式（Alt/Option+3）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "控制点" },
+        "en": { "action": "Pitch Points", "short": "Pitch Points", "note": "Pitch Control Points Mode" }
+      }
+    },
+    {
+      "mods": ["Alt"],
+      "code": "Digit4",
+      "action": "音高控制曲线模式",
+      "note": "切换智能音高控制曲线模式（Alt/Option+4）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "控制曲线" },
+        "en": { "action": "Pitch Curves", "short": "Pitch Curves", "note": "Pitch Control Curves Mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "ArrowUp",
+      "action": "升高八度",
+      "note": "所选音符升高一个八度（Ctrl/Command+↑）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "升八度" },
+        "en": { "action": "Octave Up", "short": "Octave Up", "note": "Shift up by an octave" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyD",
+      "action": "降低八度",
+      "note": "所选音符降低一个八度（Ctrl/Command+D）",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "降八度" },
+        "en": { "action": "Octave Down", "short": "Octave Down", "note": "Shift down by an octave" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyT",
+      "action": "移调",
+      "note": "按半音数移调所选音符",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "移调" },
+        "en": { "action": "Transpose", "short": "Transpose", "note": "Transpose selected notes" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "对齐网格",
+      "note": "将所选音符边缘对齐最近网格点",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "对齐网格" },
+        "en": { "action": "Snap Grid", "short": "Snap Grid", "note": "Snap to Grid" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyL",
+      "action": "批量输入歌词",
+      "note": "为所选音符批量插入歌词",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "批量歌词" },
+        "en": { "action": "Insert Lyrics", "short": "Insert Lyrics", "note": "Batch lyrics input" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "ArrowRight",
+      "action": "歌词右移",
+      "note": "将所选音符歌词向右移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "歌词右移" },
+        "en": { "action": "Lyrics Right", "short": "Lyrics Right", "note": "Shift lyrics to the right" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "ArrowLeft",
+      "action": "歌词左移",
+      "note": "将所选音符歌词向左移动",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "歌词左移" },
+        "en": { "action": "Lyrics Left", "short": "Lyrics Left", "note": "Shift lyrics to the left" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认歌词",
+      "note": "确认歌词或音素编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "确认" },
+        "en": { "action": "Confirm", "short": "Confirm", "note": "Confirm lyric edit" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyM",
+      "action": "静音音符",
+      "note": "切换所选音符静音状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": { "short": "静音音符" },
+        "en": { "action": "Mute Note", "short": "Mute Note", "note": "Toggle mute note" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "开始播放或暂停播放",
+      "category": "走带",
+      "i18n": {
+        "zh": { "short": "播放暂停" },
+        "en": { "action": "Play Pause", "short": "Play Pause", "note": "Play or pause" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "停止",
+      "note": "停止播放并返回原始位置",
+      "category": "走带",
+      "i18n": {
+        "zh": { "short": "停止" },
+        "en": { "action": "Stop", "short": "Stop", "note": "Stop playback" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "End",
+      "action": "跳到结尾",
+      "note": "将走带移动到歌曲结尾",
+      "category": "走带",
+      "i18n": {
+        "zh": { "short": "到结尾" },
+        "en": { "action": "Seek End", "short": "Seek End", "note": "Seek to end of song" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "走带后退一小节",
+      "note": "将走带向后移动一小节",
+      "category": "走带",
+      "i18n": {
+        "zh": { "short": "后退小节" },
+        "en": { "action": "Seek Back", "short": "Seek Back", "note": "Move playhead backward" }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "走带前进一小节",
+      "note": "将走带向前移动一小节",
+      "category": "走带",
+      "i18n": {
+        "zh": { "short": "前进小节" },
+        "en": { "action": "Seek Fwd", "short": "Seek Fwd", "note": "Move playhead forward" }
       }
     }
   ],
@@ -89,11 +430,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Synthesizer V 官方文档整理（https://dreamtonics.com/）。",
-    "sourceNoteEn": "Compiled from official Synthesizer V docs (https://dreamtonics.com/).",
+    "sourceNote": "核验来源：https://sv2.docs.dreamtonics.com/zh/project、/en/pianoroll、/en/transport 及 https://sv1.docs.dreamtonics.com/en/synthv/basic-usage/basics。结论：原 Ctrl+Z、Ctrl+S 确为官方默认键位，保留并补全至 34 条。",
+    "sourceNoteEn": "Verified against official Dreamtonics manuals: https://sv2.docs.dreamtonics.com/zh/project, /en/pianoroll, /en/transport and https://sv1.docs.dreamtonics.com/en/synthv/basic-usage/basics. Original Ctrl+Z and Ctrl+S confirmed; expanded to 34 defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

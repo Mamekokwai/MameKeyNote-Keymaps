@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "画布与搜索": "#2563eb"
+    "画布与搜索": "#2563eb",
+    "编辑与对象": "#0d9488",
+    "图形与流程图": "#7c3aed",
+    "思维导图": "#059669"
   },
   "categoryLabels": {
     "画布与搜索": {
       "zh": "画布与搜索",
       "en": "Canvas & Search"
+    },
+    "编辑与对象": {
+      "zh": "编辑与对象",
+      "en": "Editing & Objects"
+    },
+    "图形与流程图": {
+      "zh": "图形与流程图",
+      "en": "Diagram & Flowchart"
+    },
+    "思维导图": {
+      "zh": "思维导图",
+      "en": "Mind Map"
     }
   },
   "bindings": [
@@ -18,17 +33,235 @@
         "Ctrl"
       ],
       "code": "KeyK",
-      "action": "快速搜索与创建",
-      "note": "搜索画板或插入元素",
+      "action": "打开命令菜单",
+      "note": "打开命令菜单（含搜索与插入元素）",
       "category": "画布与搜索",
       "i18n": {
         "zh": {
-          "short": "快速搜索"
+          "short": "命令菜单"
         },
         "en": {
-          "action": "Quick Search",
-          "short": "Quick Find",
-          "note": "Search or insert elements"
+          "action": "Open Command Menu",
+          "short": "Command Menu",
+          "note": "Open command menu (includes search)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索当前文件、文件夹或分区",
+      "note": "在当前打开的文件、文件夹或分区内搜索",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "当前搜索"
+        },
+        "en": {
+          "action": "Search Open Section",
+          "short": "Find",
+          "note": "Search the file, folder, or section open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "搜索工作区",
+      "note": "在工作区范围内搜索文件与内容",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "工作区搜索"
+        },
+        "en": {
+          "action": "Search Workspace",
+          "short": "Workspace",
+          "note": "Search your workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "打开/隐藏侧边栏",
+      "note": "切换侧边栏显示状态",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Open or hide sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "打开分享菜单",
+      "note": "获取可分享链接",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "分享"
+        },
+        "en": {
+          "action": "Open Share Menu",
+          "short": "Share",
+          "note": "Get a shareable link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "打开导出面板",
+      "note": "打开 Export 选项卡",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Open Export Tab",
+          "short": "Export",
+          "note": "Open the Export tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印画板或文档",
+      "note": "打印当前画板或文档",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print Board or Doc",
+          "short": "Print",
+          "note": "Print a board or doc"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大画布视图",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in on the board"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小画布视图",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out on the board"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "缩放至 100%",
+      "note": "将画布缩放重置为 100%",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "缩放100%"
+        },
+        "en": {
+          "action": "Zoom to 100%",
+          "short": "Zoom 100%",
+          "note": "Zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "缩放至内容",
+      "note": "缩放画布以适配全部内容",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "适配内容"
+        },
+        "en": {
+          "action": "Zoom to Content",
+          "short": "Content",
+          "note": "Zoom to content"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "缩放至选区",
+      "note": "缩放画布以适配当前选中对象",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "适配选区"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Selection",
+          "note": "Zoom to selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择",
+      "note": "取消当前选中对象或关闭弹出层",
+      "category": "画布与搜索",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect",
+          "short": "Deselect",
+          "note": "Deselect current items"
         }
       }
     },
@@ -39,7 +272,7 @@
       "code": "KeyZ",
       "action": "撤销",
       "note": "撤销画布编辑",
-      "category": "画布与搜索",
+      "category": "编辑与对象",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -48,6 +281,567 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的画布编辑",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中对象",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的对象或样式",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects or style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制副本",
+      "note": "创建选中对象的副本",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "创建副本"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选（不含锁定对象）",
+      "note": "选中画布上所有未锁定的对象",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all excluding locked objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组选中对象",
+      "note": "将多个选中对象组合为一组",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group Objects",
+          "short": "Group",
+          "note": "Group selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "解散选中对象的编组",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Objects",
+          "short": "Ungroup",
+          "note": "Ungroup selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "锁定对象",
+      "note": "锁定选中对象防止误移动",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock Object",
+          "short": "Lock",
+          "note": "Lock selected object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "置于顶层",
+      "note": "将选中对象移到最前",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "置于顶层"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "To Front",
+          "note": "Bring object to front"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "置于底层",
+      "note": "将选中对象移到最后",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "置于底层"
+        },
+        "en": {
+          "action": "Send to Back",
+          "short": "To Back",
+          "note": "Send object to back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "上移一层",
+      "note": "将选中对象向前移一层",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "上移一层"
+        },
+        "en": {
+          "action": "Bring Forward",
+          "short": "Forward",
+          "note": "Bring object forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "下移一层",
+      "note": "将选中对象向后移一层",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "下移一层"
+        },
+        "en": {
+          "action": "Send Backward",
+          "short": "Backward",
+          "note": "Send object backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑文本",
+      "note": "进入选中对象的文本编辑状态",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "编辑文本"
+        },
+        "en": {
+          "action": "Edit Text",
+          "short": "Edit Text",
+          "note": "Edit text in object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "添加评论",
+      "note": "在画布上插入评论",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "评论"
+        },
+        "en": {
+          "action": "Comment",
+          "short": "Comment",
+          "note": "Add a comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制样式",
+      "note": "复制选中对象的样式（可用 Ctrl+V 粘贴样式）",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制样式"
+        },
+        "en": {
+          "action": "Copy Style",
+          "short": "Copy Style",
+          "note": "Copy style of object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制为图片",
+      "note": "将选中内容以图片形式复制",
+      "category": "编辑与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制图片"
+        },
+        "en": {
+          "action": "Copy as Image",
+          "short": "Copy Image",
+          "note": "Copy selection as image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形",
+      "note": "插入矩形图形",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Rectangle",
+          "short": "Rectangle",
+          "note": "Insert rectangle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "胶囊形",
+      "note": "插入胶囊（Pill）图形",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "胶囊形"
+        },
+        "en": {
+          "action": "Pill",
+          "short": "Pill",
+          "note": "Insert pill shape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "圆形",
+      "note": "插入圆形/椭圆形",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "圆形"
+        },
+        "en": {
+          "action": "Oval",
+          "short": "Oval",
+          "note": "Insert oval (circle)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "菱形",
+      "note": "插入菱形（判断节点）",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "菱形"
+        },
+        "en": {
+          "action": "Diamond",
+          "short": "Diamond",
+          "note": "Insert diamond"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "梯形",
+      "note": "插入梯形图形",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "梯形"
+        },
+        "en": {
+          "action": "Trapezoid",
+          "short": "Trapezoid",
+          "note": "Insert trapezoid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "三角形",
+      "note": "插入三角形图形",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "三角形"
+        },
+        "en": {
+          "action": "Triangle",
+          "short": "Triangle",
+          "note": "Insert triangle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "文本",
+      "note": "插入文本框",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "文本"
+        },
+        "en": {
+          "action": "Text",
+          "short": "Text",
+          "note": "Insert text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "连接线",
+      "note": "绘制流程图连接线（C 或 L）",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "连接线"
+        },
+        "en": {
+          "action": "Connector",
+          "short": "Connector",
+          "note": "Draw connector (C or L)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "表格",
+      "note": "插入表格",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "表格"
+        },
+        "en": {
+          "action": "Table",
+          "short": "Table",
+          "note": "Insert table"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "添加便利贴",
+      "note": "在所有画板模式下均可添加便利贴",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "便利贴"
+        },
+        "en": {
+          "action": "Add Sticky Note",
+          "short": "Sticky Note",
+          "note": "Add sticky note in any board mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换线框图模式",
+      "note": "将画板切换为 Wireframe 模式",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "线框模式"
+        },
+        "en": {
+          "action": "Wireframe Mode",
+          "short": "Wireframe",
+          "note": "Change board mode to Wireframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "分区",
+      "note": "插入分区（Section）",
+      "category": "图形与流程图",
+      "i18n": {
+        "zh": {
+          "short": "分区"
+        },
+        "en": {
+          "action": "Section",
+          "short": "Section",
+          "note": "Insert section"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加根节点",
+      "note": "在思维导图中添加根节点",
+      "category": "思维导图",
+      "i18n": {
+        "zh": {
+          "short": "根节点"
+        },
+        "en": {
+          "action": "Add Root Node",
+          "short": "Root Node",
+          "note": "Add root node in mind map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "添加子节点",
+      "note": "为当前节点添加子节点",
+      "category": "思维导图",
+      "i18n": {
+        "zh": {
+          "short": "子节点"
+        },
+        "en": {
+          "action": "Add Child",
+          "short": "Add Child",
+          "note": "Add child node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "折叠/展开节点",
+      "note": "折叠或展开当前思维导图节点",
+      "category": "思维导图",
+      "i18n": {
+        "zh": {
+          "short": "折叠展开"
+        },
+        "en": {
+          "action": "Collapse/Expand Node",
+          "short": "Collapse",
+          "note": "Collapse or expand node"
         }
       }
     }
@@ -92,11 +886,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Whimsical 官方快捷键说明（https://whimsical.com/）整理。",
-    "sourceNoteEn": "Compiled from official Whimsical shortcuts guide (https://whimsical.com/).",
+    "sourceNote": "依据 Whimsical 官方快捷键文档 https://help.whimsical.co/shortcuts/pc （Windows/PC）逐条核验：原有 Ctrl+K（命令菜单，含搜索）与 Ctrl+Z（撤销）均为真实默认键位，已修正 Ctrl+K 动作描述并补齐画布、编辑、图形与思维导图核心默认键位；鼠标拖拽等非纯键盘组合未收录。",
+    "sourceNoteEn": "Verified against official Whimsical Windows shortcuts (https://help.whimsical.co/shortcuts/pc); Ctrl+K (command menu) and Ctrl+Z (undo) confirmed, expanded with core official default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

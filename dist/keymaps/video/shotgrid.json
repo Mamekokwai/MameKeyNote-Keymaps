@@ -4,31 +4,525 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "文件": "#2563eb"
+    "文件": "#2563eb",
+    "全局": "#7c3aed",
+    "审片回放": "#0d9488",
+    "批注": "#db2777"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "全局": {
+      "zh": "全局",
+      "en": "System"
+    },
+    "审片回放": {
+      "zh": "审片回放",
+      "en": "Review"
+    },
+    "批注": {
+      "zh": "批注",
+      "en": "Annotation"
     }
   },
   "bindings": [
     {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "聚焦搜索框",
+      "note": "在 Flow Production Tracking 任意位置将光标置于搜索字段",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Focus Search",
+          "short": "Search",
+          "note": "Place cursor in the global search field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "显示快捷键表",
+      "note": "审片室 Web 应用按 / 或 ? 显示全部可用快捷键",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Show Shortcuts",
+          "short": "Shortcuts",
+          "note": "Show keyboard shortcut cheat sheet in Screening Room"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "右移单元格",
+      "note": "编辑结果页单元格时移动到右侧单元格",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "右移格"
+        },
+        "en": {
+          "action": "Next Cell",
+          "short": "Next Cell",
+          "note": "Move to the cell on the right while editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "左移单元格",
+      "note": "编辑结果页单元格时移动到左侧单元格",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "左移格"
+        },
+        "en": {
+          "action": "Previous Cell",
+          "short": "Prev Cell",
+          "note": "Move to the cell on the left while editing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出或取消",
+      "note": "退出单元格编辑、关闭悬浮播放器或取消文本输入",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Cancel",
+          "short": "Cancel",
+          "note": "Exit cell edit, close overlay player or cancel input"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "ShotGrid Create 切换全屏（Mac 为 Cmd+F）",
+      "category": "全局",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen in ShotGrid Create"
+        }
+      }
+    },
+    {
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyD",
+      "action": "切换侧边栏",
+      "note": "ShotGrid Create 显示或隐藏侧边面板（Mac 为 Cmd+D）",
+      "category": "全局",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "侧栏"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Toggle Side Panel",
+          "short": "Side Panel",
+          "note": "Show or hide the side panel in ShotGrid Create"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "切换播放控件",
+      "note": "ShotGrid Create 显示或隐藏播放器控件（Mac 为 Cmd+H）",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "控件"
+        },
+        "en": {
+          "action": "Toggle Player Controls",
+          "short": "Controls",
+          "note": "Show or hide player controls in ShotGrid Create"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放或暂停",
+      "note": "审片室和悬浮播放器中播放或暂停已加载版本",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play/Pause",
+          "short": "Play/Pause",
+          "note": "Play or pause the loaded version"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "审片室和悬浮播放器中视频后退一帧",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "前帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "审片室和悬浮播放器中视频前进一帧",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "后帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上一个媒体",
+      "note": "ShotGrid Create 切换到上一个媒体",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "上媒体"
+        },
+        "en": {
+          "action": "Previous Media",
+          "short": "Prev Media",
+          "note": "Switch to previous media"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下一个媒体",
+      "note": "ShotGrid Create 切换到下一个媒体",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "下媒体"
+        },
+        "en": {
+          "action": "Next Media",
+          "short": "Next Media",
+          "note": "Switch to next media"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上一个版本",
+      "note": "ShotGrid Create 切换到上一个版本",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "上版本"
+        },
+        "en": {
+          "action": "Previous Version",
+          "short": "Prev Version",
+          "note": "Switch to previous version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下一个版本",
+      "note": "ShotGrid Create 切换到下一个版本",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "下版本"
+        },
+        "en": {
+          "action": "Next Version",
+          "short": "Next Version",
+          "note": "Switch to next version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳到开头",
+      "note": "ShotGrid Create 跳到片段开头",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "开头"
+        },
+        "en": {
+          "action": "Go to Start",
+          "short": "Go Start",
+          "note": "Go to the beginning"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "跳到结尾",
+      "note": "ShotGrid Create 跳到片段结尾",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "结尾"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "Go End",
+          "note": "Go to the end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一版本",
+      "note": "悬浮播放器中播放下一个版本；也可用于激活新建菜单",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "下版本"
+        },
+        "en": {
+          "action": "Next Version",
+          "short": "Next Version",
+          "note": "Play next version in overlay player"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一版本",
+      "note": "悬浮播放器中播放上一个版本",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "上版本"
+        },
+        "en": {
+          "action": "Previous Version",
+          "short": "Prev Version",
+          "note": "Play previous version in overlay player"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "开始 jog",
+      "note": "ShotGrid Create 启动 jog 播放",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "Jog"
+        },
+        "en": {
+          "action": "Start Jog",
+          "short": "Start Jog",
+          "note": "Start jog playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换循环",
+      "note": "ShotGrid Create 切换循环播放",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle Loop",
+          "short": "Loop",
+          "note": "Toggle loop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换比较模式",
+      "note": "ShotGrid Create 循环切换比较模式",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "比较"
+        },
+        "en": {
+          "action": "Cycle Compare Mode",
+          "short": "Compare Mode",
+          "note": "Cycle through compare modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置视图",
+      "note": "ShotGrid Create 重置缩放与平移视图",
+      "category": "审片回放",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset View",
+          "short": "Reset View",
+          "note": "Reset zoom and pan"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一批注",
+      "note": "ShotGrid Create 跳到上一个批注（Mac 为 Cmd+左箭头）",
+      "category": "批注",
+      "i18n": {
+        "zh": {
+          "short": "上批注"
+        },
+        "en": {
+          "action": "Previous Annotation",
+          "short": "Prev Note",
+          "note": "Go to previous annotation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "下一批注",
+      "note": "ShotGrid Create 跳到下一个批注（Mac 为 Cmd+右箭头）",
+      "category": "批注",
+      "i18n": {
+        "zh": {
+          "short": "下批注"
+        },
+        "en": {
+          "action": "Next Annotation",
+          "short": "Next Note",
+          "note": "Go to next annotation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "切换批注显隐",
+      "note": "ShotGrid Create 切换批注可见性",
+      "category": "批注",
+      "i18n": {
+        "zh": {
+          "short": "批注显隐"
+        },
+        "en": {
+          "action": "Toggle Annotations",
+          "short": "Notes Visibility",
+          "note": "Toggle annotation visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销批注",
+      "note": "ShotGrid Create 撤销批注（Mac 为 Cmd+Z）",
+      "category": "批注",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo Annotation",
+          "short": "Undo Note",
+          "note": "Undo annotation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做批注",
+      "note": "ShotGrid Create 重做批注（Windows；Linux 为 Ctrl+Shift+Z）",
+      "category": "批注",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo Annotation",
+          "short": "Redo Note",
+          "note": "Redo annotation (Windows)"
         }
       }
     }
@@ -59,16 +553,16 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyS"
+      "Ctrl::KeyD"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 ShotGrid 官方文档整理。",
-    "sourceNoteEn": "Compiled from official ShotGrid docs.",
+    "sourceNote": "核验官方帮助 https://help.autodesk.com/view/SGSUB/CHS/?guid=SG_Tutorials_tu_modifier_keys_html 及社区实测表 https://community.shotgridsoftware.com/t/shotgun-create-hotkeys/137；无 Ctrl+S 保存工程默认键位，已剔除模板条目，按 Web 审片器与 ShotGrid Create 默认键位补齐 28 条。",
+    "sourceNoteEn": "Verified against Autodesk official help (SG_Tutorials_tu_modifier_keys_html) and ShotGrid community-tested Create hotkeys; removed the unfounded Ctrl+S save template and added 28 documented defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:20:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

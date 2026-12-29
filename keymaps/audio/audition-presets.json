@@ -5,7 +5,11 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "编辑": "#2563eb",
-    "文件": "#7c3aed"
+    "文件": "#7c3aed",
+    "走带": "#0284c7",
+    "视图与缩放": "#0d9488",
+    "标记": "#ea580c",
+    "多轨": "#db2777"
   },
   "categoryLabels": {
     "编辑": {
@@ -15,9 +19,355 @@
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "走带": {
+      "zh": "走带",
+      "en": "Transport"
+    },
+    "视图与缩放": {
+      "zh": "视图与缩放",
+      "en": "View & Zoom"
+    },
+    "标记": {
+      "zh": "标记",
+      "en": "Markers"
+    },
+    "多轨": {
+      "zh": "多轨",
+      "en": "Multitrack"
     }
   },
   "bindings": [
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "在波形与多轨编辑器之间切换",
+      "note": "切换波形编辑器与多轨编辑器视图",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "切换编辑器"
+        },
+        "en": {
+          "action": "Toggle Waveform / Multitrack Editor",
+          "short": "Toggle View",
+          "note": "Toggle between Waveform and Multitrack Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "启动和停止播放",
+      "note": "开始或停止音频播放",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "播放停止"
+        },
+        "en": {
+          "action": "Start and Stop Playback",
+          "short": "Play/Stop",
+          "note": "Start and stop playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "将当前时间指示器移到时间轴起始点",
+      "note": "将 CTI 定位到时间轴开头",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "时间轴起点"
+        },
+        "en": {
+          "action": "Move CTI to Timeline Start",
+          "short": "Timeline Start",
+          "note": "Move current-time indicator to beginning of timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "将当前时间指示器移到时间轴终止点",
+      "note": "将 CTI 定位到时间轴末尾",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "时间轴终点"
+        },
+        "en": {
+          "action": "Move CTI to Timeline End",
+          "short": "Timeline End",
+          "note": "Move current-time indicator to end of timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "将当前时间指示器移到上一个标记、剪辑或选区边缘",
+      "note": "按边界向左定位 CTI",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "上一边缘"
+        },
+        "en": {
+          "action": "Move CTI to Previous Marker, Clip, or Selection Edge",
+          "short": "Prev Edge",
+          "note": "Move CTI to previous marker, clip, or selection edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "将当前时间指示器移到下一个标记、剪辑或选区边缘",
+      "note": "按边界向右定位 CTI",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "下一边缘"
+        },
+        "en": {
+          "action": "Move CTI to Next Marker, Clip, or Selection Edge",
+          "short": "Next Edge",
+          "note": "Move CTI to next marker, clip, or selection edge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "切换停止时返回 CTI 至起动位置的首选项",
+      "note": "切换 Return CTI To Start Position On Stop 首选项",
+      "category": "走带",
+      "i18n": {
+        "zh": {
+          "short": "CTI 复位"
+        },
+        "en": {
+          "action": "Toggle Return CTI To Start Position On Stop",
+          "short": "CTI Reset",
+          "note": "Toggle preference for returning CTI to start position on stop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "水平放大",
+      "note": "沿时间轴方向放大显示",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "水平放大"
+        },
+        "en": {
+          "action": "Zoom In Horizontally",
+          "short": "Zoom In",
+          "note": "Zoom in horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "垂直放大",
+      "note": "沿振幅方向放大显示",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "垂直放大"
+        },
+        "en": {
+          "action": "Zoom In Vertically",
+          "short": "Vert In",
+          "note": "Zoom in vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "水平缩小",
+      "note": "沿时间轴方向缩小显示",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "水平缩小"
+        },
+        "en": {
+          "action": "Zoom Out Horizontally",
+          "short": "Zoom Out",
+          "note": "Zoom out horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "垂直缩小",
+      "note": "沿振幅方向缩小显示",
+      "category": "视图与缩放",
+      "i18n": {
+        "zh": {
+          "short": "垂直缩小"
+        },
+        "en": {
+          "action": "Zoom Out Vertically",
+          "short": "Vert Out",
+          "note": "Zoom out vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加标记",
+      "note": "在 CTI 位置添加标记（也可用 * 键）",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "添加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Add Marker",
+          "note": "Add marker at current-time indicator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "移到上一个标记",
+      "note": "将 CTI 定位到前一个标记",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "上一标记"
+        },
+        "en": {
+          "action": "Move to Previous Marker",
+          "short": "Prev Marker",
+          "note": "Move to the previous marker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "移到下一个标记",
+      "note": "将 CTI 定位到后一个标记",
+      "category": "标记",
+      "i18n": {
+        "zh": {
+          "short": "下一标记"
+        },
+        "en": {
+          "action": "Move to Next Marker",
+          "short": "Next Marker",
+          "note": "Move to the next marker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "将所选剪辑向左微移",
+      "note": "按较小步长左移所选多轨剪辑",
+      "category": "多轨",
+      "i18n": {
+        "zh": {
+          "short": "左微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Left",
+          "short": "Nudge Left",
+          "note": "Nudge the selected clip to the left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "将所选剪辑向右微移",
+      "note": "按较小步长右移所选多轨剪辑",
+      "category": "多轨",
+      "i18n": {
+        "zh": {
+          "short": "右微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Right",
+          "short": "Nudge Right",
+          "note": "Nudge the selected clip to the right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "将所选剪辑向上微移",
+      "note": "将所选多轨剪辑上移到相邻轨道",
+      "category": "多轨",
+      "i18n": {
+        "zh": {
+          "short": "上微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Up",
+          "short": "Nudge Up",
+          "note": "Nudge the selected clip up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "将所选剪辑向下微移",
+      "note": "将所选多轨剪辑下移到相邻轨道",
+      "category": "多轨",
+      "i18n": {
+        "zh": {
+          "short": "下微移"
+        },
+        "en": {
+          "action": "Nudge Selected Clip Down",
+          "short": "Nudge Down",
+          "note": "Nudge the selected clip down"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
@@ -88,11 +438,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Audition 多轨 官方文档整理（https://www.adobe.com/）。",
-    "sourceNoteEn": "Compiled from official Audition 多轨 docs (https://www.adobe.com/).",
+    "sourceNote": "核验结论：原 Ctrl+Z 撤销、Ctrl+S 保存属 Audition 真实默认键位，予以保留。据 Adobe 官方默认快捷键文档 https://helpx.adobe.com/audition/using/default-keyboard-shortcuts.html 补齐 18 条播放/缩放/标记/多轨微移键位（US ANSI），共 20 条。",
+    "sourceNoteEn": "Verified: Ctrl+Z Undo and Ctrl+S Save are genuine Audition defaults and kept. Added 18 official playback/zoom/marker/multitrack-nudge bindings from https://helpx.adobe.com/audition/using/default-keyboard-shortcuts.html (US ANSI); 20 total.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

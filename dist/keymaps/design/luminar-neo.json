@@ -4,9 +4,24 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
+    "目录与浏览": "#7c3aed",
+    "编辑与图像": "#0d9488",
+    "工具与蒙版": "#059669",
     "调色与导出": "#2563eb"
   },
   "categoryLabels": {
+    "目录与浏览": {
+      "zh": "目录与浏览",
+      "en": "Catalog & View"
+    },
+    "编辑与图像": {
+      "zh": "编辑与图像",
+      "en": "Edit & Image"
+    },
+    "工具与蒙版": {
+      "zh": "工具与蒙版",
+      "en": "Tools & Mask"
+    },
     "调色与导出": {
       "zh": "调色与导出",
       "en": "Edit & Export"
@@ -19,8 +34,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销上一步修图",
-      "category": "调色与导出",
+      "note": "撤销上一步修图操作",
+      "category": "目录与浏览",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -28,7 +43,455 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo edit"
+          "note": "Undo the previous action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo the previous action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "按住显示修图前后对比",
+      "note": "按住 / 显示原图，松开恢复增强后画面",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "前后对比"
+        },
+        "en": {
+          "action": "Before/After Comparison",
+          "short": "Before/After",
+          "note": "Hold to show original image"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "对比模式",
+      "note": "切换照片对比视图",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "对比"
+        },
+        "en": {
+          "action": "Compare",
+          "short": "Compare",
+          "note": "Compare photos"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换视图 / 缩放",
+      "note": "目录模式切换单图与图库；编辑模式切换适应屏幕与 100% 放大",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "切换视图"
+        },
+        "en": {
+          "action": "Switch View / Zoom",
+          "short": "Switch View",
+          "note": "Toggle view or fit/100% zoom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张照片",
+      "note": "切换到目录中的下一张照片",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Next Photo",
+          "short": "Next Photo",
+          "note": "Go to next photo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张照片",
+      "note": "切换到目录中的上一张照片",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Previous Photo",
+          "short": "Prev Photo",
+          "note": "Go to previous photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索目录",
+      "note": "在目录视图中调出搜索",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "搜索目录"
+        },
+        "en": {
+          "action": "Search Catalog",
+          "short": "Search",
+          "note": "Search in Catalog view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "显示/隐藏高光溢出警告",
+      "note": "标记过曝裁切区域",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "溢出警告"
+        },
+        "en": {
+          "action": "Show/Hide Clipping",
+          "short": "Clipping",
+          "note": "Toggle clipping indication"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换到目录面板",
+      "note": "打开 Catalog 目录视图",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "目录面板"
+        },
+        "en": {
+          "action": "Switch to the Catalog",
+          "short": "Catalog",
+          "note": "Open Catalog panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换到预设面板",
+      "note": "打开 Presets 预设标签",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "预设面板"
+        },
+        "en": {
+          "action": "Switch to the Presets tab",
+          "short": "Presets",
+          "note": "Open Presets tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "切换到工具面板",
+      "note": "打开 Tools 修图工具标签",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "工具面板"
+        },
+        "en": {
+          "action": "Switch to the Tools tab",
+          "short": "Tools",
+          "note": "Open Tools tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "缩放至 100%",
+      "note": "按原始像素 1:1 查看细节",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "100%视图"
+        },
+        "en": {
+          "action": "Zoom to 100%",
+          "short": "100% Zoom",
+          "note": "View at 100% magnification"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适应屏幕显示",
+      "note": "整张照片缩放至窗口大小",
+      "category": "目录与浏览",
+      "i18n": {
+        "zh": {
+          "short": "适应屏幕"
+        },
+        "en": {
+          "action": "Fit Image to Window",
+          "short": "Fit Screen",
+          "note": "Fit whole image in window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "添加含照片的文件夹",
+      "note": "将本地文件夹及其图片加入目录",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "添加文件夹"
+        },
+        "en": {
+          "action": "Add Folder with Images",
+          "short": "Add Folder",
+          "note": "Add a folder of images"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建相册",
+      "note": "在目录中创建新相册",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "新建相册"
+        },
+        "en": {
+          "action": "New Album",
+          "short": "New Album",
+          "note": "Create a new album"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开图片进入单张编辑",
+      "note": "选择单张照片直接打开编辑",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "打开单张"
+        },
+        "en": {
+          "action": "Open Images for Single Edit",
+          "short": "Open Image",
+          "note": "Open single image for editing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "标记为精选",
+      "note": "给照片打上收藏标记",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "标记精选"
+        },
+        "en": {
+          "action": "Favorite",
+          "short": "Favorite",
+          "note": "Flag photo as favorite"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "标记为弃片",
+      "note": "给照片打上拒绝标记",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "标记弃片"
+        },
+        "en": {
+          "action": "Rejected",
+          "short": "Rejected",
+          "note": "Flag photo as rejected"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "取消标记",
+      "note": "清除精选或弃片标记",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "取消标记"
+        },
+        "en": {
+          "action": "Unflagged",
+          "short": "Unflag",
+          "note": "Remove pick flag"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "评定星级（1–5 星，0 清除）",
+      "note": "按 1–5 键赋予 1 至 5 星评级，按 0 清除",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "星级评分"
+        },
+        "en": {
+          "action": "Assign a Star Rating",
+          "short": "1 Star",
+          "note": "Keys 1–5 rate, 0 clears"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "向左旋转",
+      "note": "将所选照片逆时针旋转",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "左旋转"
+        },
+        "en": {
+          "action": "Rotate Left",
+          "short": "Rotate Left",
+          "note": "Rotate photo counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "向右旋转",
+      "note": "将所选照片顺时针旋转",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "右旋转"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rotate Right",
+          "note": "Rotate photo clockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Delete",
+      "action": "移至 Luminar 回收站",
+      "note": "将照片移入 Luminar Trash",
+      "category": "编辑与图像",
+      "i18n": {
+        "zh": {
+          "short": "移至回收站"
+        },
+        "en": {
+          "action": "Move to Luminar Trash",
+          "short": "To Trash",
+          "note": "Move photo to Luminar Trash"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "裁剪工具",
+      "note": "切换到 Crop 裁剪工具",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "裁剪工具"
+        },
+        "en": {
+          "action": "Crop tool",
+          "short": "Crop",
+          "note": "Activate Crop tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "仿制/图章工具",
+      "note": "启动 Clone 仿制工具",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "仿制工具"
+        },
+        "en": {
+          "action": "Clone tool",
+          "short": "Clone",
+          "note": "Activate Clone tool"
         }
       }
     },
@@ -37,17 +500,261 @@
         "Ctrl"
       ],
       "code": "KeyE",
+      "action": "擦除工具",
+      "note": "激活 Erase 擦除工具（注意：导出为 Ctrl+Shift+E）",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "擦除工具"
+        },
+        "en": {
+          "action": "Erase tool",
+          "short": "Erase",
+          "note": "Activate Erase tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "吸管工具",
+      "note": "在 Develop > Color 打开时取色",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "吸管工具"
+        },
+        "en": {
+          "action": "Eyedropper tool",
+          "short": "Eyedropper",
+          "note": "Color picker in Develop > Color"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开 AI 助手",
+      "note": "呼出 AI Assistant 面板",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "AI助手"
+        },
+        "en": {
+          "action": "Open AI Assistant",
+          "short": "AI Assistant",
+          "note": "Open AI Assistant"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反转图层蒙版",
+      "note": "反相当前图层蒙版",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "反转蒙版"
+        },
+        "en": {
+          "action": "Invert the layer mask",
+          "short": "Invert Mask",
+          "note": "Invert current layer mask"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "减小笔刷半径",
+      "note": "缩小蒙版笔刷尺寸",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "笔刷减小"
+        },
+        "en": {
+          "action": "Decrease the brush radius",
+          "short": "Brush Smaller",
+          "note": "Shrink brush radius"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "增大笔刷半径",
+      "note": "放大蒙版笔刷尺寸",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "笔刷增大"
+        },
+        "en": {
+          "action": "Increase the brush radius",
+          "short": "Brush Larger",
+          "note": "Enlarge brush radius"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "降低笔刷柔和度",
+      "note": "使蒙版笔刷边缘更硬",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "降低柔和"
+        },
+        "en": {
+          "action": "Decrease the brush softness",
+          "short": "Softness -",
+          "note": "Reduce brush softness"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "提高笔刷柔和度",
+      "note": "使蒙版笔刷边缘更柔和",
+      "category": "工具与蒙版",
+      "i18n": {
+        "zh": {
+          "short": "提高柔和"
+        },
+        "en": {
+          "action": "Increase the brush softness",
+          "short": "Softness +",
+          "note": "Increase brush softness"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
       "action": "导出照片",
-      "note": "输出成品图像",
+      "note": "输出成品图像（官方 Windows 导出键位）",
       "category": "调色与导出",
       "i18n": {
         "zh": {
           "short": "导出"
         },
         "en": {
-          "action": "Export Image",
+          "action": "Export",
           "short": "Export",
           "note": "Export edited photo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "同步调整",
+      "note": "将调整同步至其他所选照片",
+      "category": "调色与导出",
+      "i18n": {
+        "zh": {
+          "short": "同步调整"
+        },
+        "en": {
+          "action": "Sync Adjustments",
+          "short": "Sync",
+          "note": "Sync adjustments across photos"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "还原原始 / 重置调整",
+      "note": "将照片恢复原始状态或重置全部调整",
+      "category": "调色与导出",
+      "i18n": {
+        "zh": {
+          "short": "还原原始"
+        },
+        "en": {
+          "action": "Revert to Original / Reset Adjustments",
+          "short": "Revert",
+          "note": "Revert photo or reset adjustments"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制调整",
+      "note": "复制当前照片的调整设置",
+      "category": "调色与导出",
+      "i18n": {
+        "zh": {
+          "short": "复制调整"
+        },
+        "en": {
+          "action": "Copy Adjustments",
+          "short": "Copy",
+          "note": "Copy photo adjustments"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴调整",
+      "note": "将已复制的调整粘贴到照片",
+      "category": "调色与导出",
+      "i18n": {
+        "zh": {
+          "short": "粘贴调整"
+        },
+        "en": {
+          "action": "Paste Adjustments",
+          "short": "Paste",
+          "note": "Paste photo adjustments"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前照片",
+      "category": "调色与导出",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print photo"
         }
       }
     }
@@ -86,16 +793,22 @@
     "basePlatform": "win",
     "macEquivalents": [
       "Ctrl::KeyZ",
-      "Ctrl::KeyE"
+      "Ctrl::KeyY",
+      "Ctrl::KeyF",
+      "Ctrl::KeyO",
+      "Ctrl::KeyP",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyI"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Skylum Luminar Neo 官方快捷键表（https://skylum.com/luminar）整理。",
-    "sourceNoteEn": "Compiled from official Luminar Neo shortcuts (https://skylum.com/luminar).",
+    "sourceNote": "依据 Skylum 官方帮助中心 Keyboard Shortcut Keys（https://support.skylum.com/something-useful/keyboard-shortcut-keys）Windows 默认键位表逐条核对；原 Ctrl+E 导出为模板误写（实为擦除工具，导出应为 Ctrl+Shift+E），已剔除并补齐 40 条官方默认键位。",
+    "sourceNoteEn": "Verified against Skylum's official Keyboard Shortcut Keys (https://support.skylum.com/something-useful/keyboard-shortcut-keys) Windows table; removed the incorrect Ctrl+E Export entry and added 40 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

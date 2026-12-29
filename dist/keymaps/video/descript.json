@@ -19,12 +19,10 @@
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
       "code": "Space",
       "action": "播放 / 暂停",
-      "note": "在光标处启停音视频预览",
+      "note": "脚本工具未激活时启停播放",
       "category": "播放与剪辑",
       "i18n": {
         "zh": {
@@ -39,20 +37,596 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyE",
-      "action": "导出音视频",
-      "note": "打开导出面板渲染成片",
-      "category": "导出与撤销",
+      "code": "Space",
+      "action": "从光标播放",
+      "note": "从播放头位置开始播放",
+      "category": "播放与剪辑",
       "i18n": {
         "zh": {
-          "short": "导出"
+          "short": "光标播放"
         },
         "en": {
-          "action": "Export Media",
-          "short": "Export",
-          "note": "Export video or audio"
+          "action": "Play from cursor",
+          "short": "Play Cursor",
+          "note": "Play from playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "试听选区",
+      "note": "Spot audition 试听所选片段",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "试听"
+        },
+        "en": {
+          "action": "Spot audition",
+          "short": "Spot Audition",
+          "note": "Audition selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "播放头移至开头",
+      "note": "将播放头移到项目起始处",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "回到开头"
+        },
+        "en": {
+          "action": "Move playhead to beginning",
+          "short": "Start",
+          "note": "Go to project start"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "下一标记",
+      "note": "跳转到下一个标记",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "下标记"
+        },
+        "en": {
+          "action": "Next marker",
+          "short": "Next Marker",
+          "note": "Jump to next marker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "上一标记",
+      "note": "跳转到上一个标记",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "上标记"
+        },
+        "en": {
+          "action": "Previous marker",
+          "short": "Prev Marker",
+          "note": "Jump to previous marker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "下一场景",
+      "note": "跳转到下一个场景",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "下场景"
+        },
+        "en": {
+          "action": "Next scene",
+          "short": "Next Scene",
+          "note": "Jump to next scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "上一场景",
+      "note": "跳转到上一个场景",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "上场景"
+        },
+        "en": {
+          "action": "Previous scene",
+          "short": "Prev Scene",
+          "note": "Jump to previous scene"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进一帧",
+      "note": "播放头向前移动一帧",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "前一帧"
+        },
+        "en": {
+          "action": "Step forward by a frame",
+          "short": "Step Forward",
+          "note": "Move one frame forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退一帧",
+      "note": "播放头向后移动一帧",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "后一帧"
+        },
+        "en": {
+          "action": "Step backward by a frame",
+          "short": "Step Back",
+          "note": "Move one frame backward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "降低播放速度",
+      "note": "减慢预览播放速度",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Decrease playback speed",
+          "short": "Slower",
+          "note": "Slow down playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "重置播放速度",
+      "note": "恢复 1 倍速播放",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "原速"
+        },
+        "en": {
+          "action": "Reset playback speed",
+          "short": "Normal Speed",
+          "note": "Reset to normal speed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "提高播放速度",
+      "note": "加快预览播放速度",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Increase playback speed",
+          "short": "Faster",
+          "note": "Speed up playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "自动滚动",
+      "note": "切换播放时自动滚动",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "自动滚动"
+        },
+        "en": {
+          "action": "Autoscroll",
+          "short": "Autoscroll",
+          "note": "Toggle autoscroll"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "选择工具",
+      "note": "选中或按住 A 启用选择工具",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select tool",
+          "short": "Select Tool",
+          "note": "Select tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "范围工具",
+      "note": "选中或按住 R 启用范围工具",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "范围"
+        },
+        "en": {
+          "action": "Range tool",
+          "short": "Range Tool",
+          "note": "Range tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "刀片工具",
+      "note": "选中或按住 B 启用刀片工具",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "刀片"
+        },
+        "en": {
+          "action": "Blade tool",
+          "short": "Blade Tool",
+          "note": "Blade tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "抓手工具",
+      "note": "选中或按住 H 启用抓手工具",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "抓手"
+        },
+        "en": {
+          "action": "Hand tool",
+          "short": "Hand Tool",
+          "note": "Hand tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "滑移工具",
+      "note": "选中或按住 Y 启用滑移工具",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "滑移"
+        },
+        "en": {
+          "action": "Slip tool",
+          "short": "Slip Tool",
+          "note": "Slip tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大时间轴",
+      "note": "放大时间轴视图（Ctrl + =）",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom In",
+          "note": "Zoom in timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小时间轴",
+      "note": "缩小时间轴视图（Ctrl + -）",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom Out",
+          "note": "Zoom out timeline"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "缩放至播放头",
+      "note": "以播放头为中心缩放时间轴",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "播放头缩放"
+        },
+        "en": {
+          "action": "Zoom to playhead",
+          "short": "Zoom Playhead",
+          "note": "Zoom to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "分割片段",
+      "note": "在播放头添加剪辑边界（split clip）",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "分割"
+        },
+        "en": {
+          "action": "Add clip boundary",
+          "short": "Split Clip",
+          "note": "Split clip at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "替换为素材",
+      "note": "用所选素材替换选中片段",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace with",
+          "short": "Replace With",
+          "note": "Replace visual selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "切换时间轴",
+      "note": "显示或隐藏时间轴",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "时间轴"
+        },
+        "en": {
+          "action": "Toggle timeline",
+          "short": "Toggle Timeline",
+          "note": "Show/hide timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "静音/隐藏图层",
+      "note": "静音所选音频层或隐藏所选视觉层",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "静音隐藏"
+        },
+        "en": {
+          "action": "Mute or hide layer",
+          "short": "Mute/Hide",
+          "note": "Mute audio or hide visual layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "搜索操作",
+      "note": "打开操作栏搜索工具与命令",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "搜索操作"
+        },
+        "en": {
+          "action": "Search actions",
+          "short": "Search Actions",
+          "note": "Open action bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "校正文本模式",
+      "note": "切换校正逐字稿文字模式",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "校正模式"
+        },
+        "en": {
+          "action": "Toggle correct text mode",
+          "short": "Correct Mode",
+          "note": "Toggle Correct mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backspace",
+      "action": "忽略文本",
+      "note": "忽略所选逐字稿文本（Ctrl + Backspace）",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "忽略"
+        },
+        "en": {
+          "action": "Ignore",
+          "short": "Ignore",
+          "note": "Ignore selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "高亮",
+      "note": "高亮所选文本",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Highlight",
+          "short": "Highlight",
+          "note": "Highlight selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制所选文本或片段",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Duplicate selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "说话人标签",
+      "note": "插入 @ 说话人标签",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "说话人"
+        },
+        "en": {
+          "action": "Speaker label",
+          "short": "Speaker Tag",
+          "note": "Insert @ label"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "插入标记",
+      "note": "插入 # 标记（校正工具未激活时）",
+      "category": "播放与剪辑",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Marker",
+          "short": "Insert Marker",
+          "note": "Insert # marker"
         }
       }
     },
@@ -72,6 +646,201 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做上一次撤销的操作",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "本地导出",
+      "note": "导出到本地文件（Local export）",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "本地导出"
+        },
+        "en": {
+          "action": "Local export",
+          "short": "Local Export",
+          "note": "Export to local file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "导出分享页",
+      "note": "导出到 Descript 分享页面",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "分享导出"
+        },
+        "en": {
+          "action": "Export to Descript share page",
+          "short": "Share Export",
+          "note": "Export to share page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "切换写作模式",
+      "note": "开关脚本写作模式（并非导出）",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "写作模式"
+        },
+        "en": {
+          "action": "Toggle write mode",
+          "short": "Write Mode",
+          "note": "Toggle Write mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "创建新的 Descript 项目",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New Project",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部文本或片段",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "Select All",
+          "note": "Select everything"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找",
+      "note": "在逐字稿中查找文本",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳到下一处查找结果",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "下一处"
+        },
+        "en": {
+          "action": "Find next",
+          "short": "Find Next",
+          "note": "Next match"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "恢复已移除媒体",
+      "note": "恢复被移除的媒体片段",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "恢复媒体"
+        },
+        "en": {
+          "action": "Restore removed media",
+          "short": "Restore Media",
+          "note": "Restore removed media"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "启停屏幕录制",
+      "note": "开始或停止屏幕录制",
+      "category": "导出与撤销",
+      "i18n": {
+        "zh": {
+          "short": "录屏"
+        },
+        "en": {
+          "action": "Start/stop Screen Recorder",
+          "short": "Screen Record",
+          "note": "Toggle screen recorder"
         }
       }
     }
@@ -115,11 +884,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Descript 官方帮助中心快捷键说明（https://www.descript.com/）整理。",
-    "sourceNoteEn": "Compiled from official Descript Help shortcuts (https://www.descript.com/).",
+    "sourceNote": "核对结论：原 Ctrl+Space 播放暂停、Ctrl+E 导出为模板误配已剔除，仅 Ctrl+Z 撤销属实。现依据 Descript 官方帮助中心快捷键表 https://help.descript.com/descript-tour/keyboard-shortcuts 逐条核补 Windows 默认键位。",
+    "sourceNoteEn": "Verified against official Descript Help keyboard shortcuts (https://help.descript.com/descript-tour/keyboard-shortcuts); removed templated misbindings Ctrl+Space and Ctrl+E export, kept Ctrl+Z Undo.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

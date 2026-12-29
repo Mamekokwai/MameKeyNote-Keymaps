@@ -4,32 +4,42 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "录制控制": "#2563eb"
+    "录制控制": "#2563eb",
+    "截图与工具": "#0891b2",
+    "播放控制": "#7c3aed"
   },
   "categoryLabels": {
     "录制控制": {
       "zh": "录制控制",
       "en": "Recording"
+    },
+    "截图与工具": {
+      "zh": "截图与工具",
+      "en": "Capture & Tools"
+    },
+    "播放控制": {
+      "zh": "播放控制",
+      "en": "Playback"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Alt",
+        "Ctrl",
         "Shift"
       ],
       "code": "KeyL",
       "action": "开始 / 停止录屏",
-      "note": "快速发起或结束屏幕录制",
+      "note": "Windows 桌面端开始或停止录制",
       "category": "录制控制",
       "i18n": {
         "zh": {
           "short": "开始录屏"
         },
         "en": {
-          "action": "Start / Stop Recording",
+          "action": "Start & Stop Recording",
           "short": "Record",
-          "note": "Start or stop screen recording"
+          "note": "Start or stop recording (Windows desktop)"
         }
       }
     },
@@ -40,16 +50,16 @@
       ],
       "code": "KeyP",
       "action": "暂停 / 恢复录屏",
-      "note": "临时暂停当前录制",
+      "note": "Windows 桌面端暂停或继续当前录制",
       "category": "录制控制",
       "i18n": {
         "zh": {
           "short": "暂停录屏"
         },
         "en": {
-          "action": "Pause Recording",
+          "action": "Pause & Resume Recording",
           "short": "Pause",
-          "note": "Pause or resume recording"
+          "note": "Pause or resume recording (Windows desktop)"
         }
       }
     },
@@ -60,7 +70,7 @@
       ],
       "code": "KeyC",
       "action": "取消当前录制",
-      "note": "放弃本次录屏",
+      "note": "放弃本次录制（桌面端与 Chrome 扩展通用）",
       "category": "录制控制",
       "i18n": {
         "zh": {
@@ -70,6 +80,353 @@
           "action": "Cancel Recording",
           "short": "Cancel",
           "note": "Cancel active recording"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "快速重新开始录制",
+      "note": "Windows 桌面端快速重开一段录制",
+      "category": "录制控制",
+      "i18n": {
+        "zh": {
+          "short": "快速重录"
+        },
+        "en": {
+          "action": "Quick Restart",
+          "short": "Restart",
+          "note": "Quick restart recording (Windows desktop)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "激活 Chrome 扩展",
+      "note": "Windows 版 Chrome 扩展唤起录制",
+      "category": "录制控制",
+      "i18n": {
+        "zh": {
+          "short": "激活扩展"
+        },
+        "en": {
+          "action": "Activate Extension",
+          "short": "Activate",
+          "note": "Activate Loom Chrome extension on Windows"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "扩展暂停 / 恢复录屏",
+      "note": "Windows 版 Chrome 扩展暂停或继续录制",
+      "category": "录制控制",
+      "i18n": {
+        "zh": {
+          "short": "扩展暂停"
+        },
+        "en": {
+          "action": "Extension Pause & Resume",
+          "short": "Ext Pause",
+          "note": "Pause or resume recording (Windows extension)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "扩展快速重录",
+      "note": "Windows 版 Chrome 扩展快速重新开始录制",
+      "category": "录制控制",
+      "i18n": {
+        "zh": {
+          "short": "扩展重录"
+        },
+        "en": {
+          "action": "Extension Quick Restart",
+          "short": "Ext Restart",
+          "note": "Quick restart (Windows extension)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "全屏截图",
+      "note": "Windows 桌面端截取整个屏幕",
+      "category": "截图与工具",
+      "i18n": {
+        "zh": {
+          "short": "全屏截图"
+        },
+        "en": {
+          "action": "Full-Screen Screenshot",
+          "short": "Full Shot",
+          "note": "Capture full screen (Windows desktop)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "自定义尺寸截图",
+      "note": "Windows 桌面端截取选定区域",
+      "category": "截图与工具",
+      "i18n": {
+        "zh": {
+          "short": "区域截图"
+        },
+        "en": {
+          "action": "Custom Size Screenshot",
+          "short": "Crop Shot",
+          "note": "Capture custom size area (Windows desktop)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "绘制标注",
+      "note": "录制时在画面上绘制",
+      "category": "截图与工具",
+      "i18n": {
+        "zh": {
+          "short": "绘制"
+        },
+        "en": {
+          "action": "Draw",
+          "short": "Draw",
+          "note": "Draw on screen while recording"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "撒花特效",
+      "note": "录制时触发彩带特效",
+      "category": "截图与工具",
+      "i18n": {
+        "zh": {
+          "short": "撒花"
+        },
+        "en": {
+          "action": "Confetti",
+          "short": "Confetti",
+          "note": "Trigger confetti effect while recording"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "后退播放 6 秒（快进）",
+      "note": "观看 Loom 视频时向前跳转 6 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Jump Forward 6 Seconds",
+          "short": "Fwd 6s",
+          "note": "Jump forward 6 seconds in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "前进播放 6 秒（L 键）",
+      "note": "观看 Loom 视频时向前跳转 6 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "快进 L"
+        },
+        "en": {
+          "action": "Jump Forward 6 Seconds (L)",
+          "short": "Fwd 6s",
+          "note": "Jump forward 6 seconds in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退 6 秒",
+      "note": "观看 Loom 视频时向后跳转 6 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Jump Back 6 Seconds",
+          "short": "Back 6s",
+          "note": "Jump back 6 seconds in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "后退 6 秒（J 键）",
+      "note": "观看 Loom 视频时向后跳转 6 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "后退 J"
+        },
+        "en": {
+          "action": "Jump Back 6 Seconds (J)",
+          "short": "Back 6s",
+          "note": "Jump back 6 seconds in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "逐帧前进 1 秒",
+      "note": "观看 Loom 视频时向前步进 1 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "前进 1 秒"
+        },
+        "en": {
+          "action": "Step Forward 1 Second",
+          "short": "Step +1s",
+          "note": "Step forward 1 second in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "逐帧后退 1 秒",
+      "note": "观看 Loom 视频时向后步进 1 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "后退 1 秒"
+        },
+        "en": {
+          "action": "Step Back 1 Second",
+          "short": "Step -1s",
+          "note": "Step back 1 second in video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "播放 / 暂停（K 键）",
+      "note": "观看 Loom 视频时播放或暂停",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play or Pause Playback (K)",
+          "short": "Play/Pause",
+          "note": "Play or pause video playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放 / 暂停（空格）",
+      "note": "观看 Loom 视频时播放或暂停",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "播放暂停"
+        },
+        "en": {
+          "action": "Play or Pause Playback (Space)",
+          "short": "Play/Pause",
+          "note": "Play or pause video playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "观看 Loom 视频时切换全屏模式",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Fullscreen",
+          "note": "Toggle full screen playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "观看 Loom 视频时提高音量",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "音量加"
+        },
+        "en": {
+          "action": "Volume Up",
+          "short": "Vol Up",
+          "note": "Increase playback volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "观看 Loom 视频时降低音量",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "音量减"
+        },
+        "en": {
+          "action": "Volume Down",
+          "short": "Vol Down",
+          "note": "Decrease playback volume"
         }
       }
     }
@@ -109,11 +466,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Loom 官方快捷键指南（https://www.loom.com/）整理。",
-    "sourceNoteEn": "Compiled from official Loom shortcuts guide (https://www.loom.com/).",
+    "sourceNote": "核验来源：Loom 官方快捷键指南 https://support.loom.com/hc/en-us/articles/360002235818-How-to-use-Loom-s-keyboard-shortcuts 。原 Alt+Shift+L 非官方录屏键位，已更正为 Ctrl+Shift+L；Alt+Shift+P/C 核实无误。按 Windows 桌面端、Chrome 扩展与视频播放默认键位补齐。",
+    "sourceNoteEn": "Verified against Loom's official shortcuts guide (https://support.loom.com/hc/en-us/articles/360002235818-How-to-use-Loom-s-keyboard-shortcuts): corrected non-official Alt+Shift+L to Ctrl+Shift+L, confirmed Alt+Shift+P/C, and added Windows desktop, Chrome extension and playback defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

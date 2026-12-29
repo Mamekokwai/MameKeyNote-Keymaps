@@ -5,7 +5,9 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "编辑": "#2563eb",
-    "文件": "#7c3aed"
+    "文件": "#7c3aed",
+    "视图": "#0d9488",
+    "模块": "#db2777"
   },
   "categoryLabels": {
     "编辑": {
@@ -15,9 +17,133 @@
     "文件": {
       "zh": "文件",
       "en": "文件"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "模块": {
+      "zh": "模块",
+      "en": "Modules"
     }
   },
   "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建模板工程",
+      "note": "加载空白模板工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New",
+          "short": "New",
+          "note": "Load blank template patch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工程",
+      "note": "打开 .vcv 工程文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open",
+          "short": "Open",
+          "note": "Open patch file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "恢复工程",
+      "note": "还原到上次保存的状态",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "恢复"
+        },
+        "en": {
+          "action": "Revert",
+          "short": "Revert",
+          "note": "Revert patch to last saved state"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存",
+      "note": "保存工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save",
+          "short": "Save",
+          "note": "Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "以新文件名保存工程",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save patch as new file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出程序",
+      "note": "关闭 VCV Rack 窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Close VCV Rack window"
+        }
+      }
+    },
     {
       "mods": [
         "Ctrl"
@@ -39,20 +165,474 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程",
-      "category": "文件",
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "保存"
+          "short": "重做"
         },
         "en": {
-          "action": "Save",
-          "short": "Save",
-          "note": "Save"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中机架内所有模块",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消所有模块选中状态",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中",
+      "note": "复制选中的模块与连线到剪贴板",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected modules and cables"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板中的模块选区",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中",
+      "note": "删除选中的模块与连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected modules and cables"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除选中",
+      "note": "删除选中的模块与连线",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected modules and cables"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "以 2 的幂次缩小机架缩放",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom rack out"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大视图",
+      "note": "以 2 的幂次放大机架缩放",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom rack in"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "将机架缩放重置为 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zoom",
+          "note": "Reset rack zoom to 100%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开手册",
+      "note": "在浏览器打开 VCV Rack 官方手册",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "手册"
+        },
+        "en": {
+          "action": "Manual",
+          "short": "Manual",
+          "note": "Open VCV Rack manual in browser"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "切换 CPU 表",
+      "note": "显示或隐藏 CPU 使用率表",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "CPU 表"
+        },
+        "en": {
+          "action": "CPU Meter",
+          "short": "CPU Meter",
+          "note": "Toggle CPU meter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "适配模块",
+      "note": "缩放机架以适配所有模块",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配模块"
+        },
+        "en": {
+          "action": "Zoom Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom rack to fit modules"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "在全屏与窗口模式间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Fullscreen",
+          "note": "Toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏",
+      "note": "全屏状态下返回窗口模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "退出全屏"
+        },
+        "en": {
+          "action": "Exit Fullscreen",
+          "short": "Exit Full",
+          "note": "Exit fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "向左滚动",
+      "note": "向左平移机架视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "左滚动"
+        },
+        "en": {
+          "action": "Scroll Left",
+          "short": "Scroll Left",
+          "note": "Scroll rack left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "向右滚动",
+      "note": "向右平移机架视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "右滚动"
+        },
+        "en": {
+          "action": "Scroll Right",
+          "short": "Scroll Right",
+          "note": "Scroll rack right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上滚动",
+      "note": "向上平移机架视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "上滚动"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "Scroll rack up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下滚动",
+      "note": "向下平移机架视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "下滚动"
+        },
+        "en": {
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "Scroll rack down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "重置选中",
+      "note": "将选中模块参数恢复默认",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset",
+          "short": "Reset",
+          "note": "Reset selected modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "随机化选中",
+      "note": "随机化选中模块的参数",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "随机化"
+        },
+        "en": {
+          "action": "Randomize",
+          "short": "Randomize",
+          "note": "Randomize selected modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "断开选中连线",
+      "note": "断开选中模块的所有连线",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "断线"
+        },
+        "en": {
+          "action": "Disconnect",
+          "short": "Disconnect",
+          "note": "Disconnect selected modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "旁路选中",
+      "note": "切换选中模块的旁路状态",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "旁路"
+        },
+        "en": {
+          "action": "Bypass",
+          "short": "Bypass",
+          "note": "Toggle bypass on selected modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "克隆选中",
+      "note": "复制选中模块（不含连线）",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "克隆"
+        },
+        "en": {
+          "action": "Duplicate",
+          "short": "Duplicate",
+          "note": "Clone selected modules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "克隆含连线",
+      "note": "复制选中模块并保留连线",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "克隆含线"
+        },
+        "en": {
+          "action": "Clone With Cables",
+          "short": "Clone Cables",
+          "note": "Clone selected modules with cables"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "模块浏览器",
+      "note": "打开模块浏览器",
+      "category": "模块",
+      "i18n": {
+        "zh": {
+          "short": "浏览器"
+        },
+        "en": {
+          "action": "Module Browser",
+          "short": "Browser",
+          "note": "Open module browser"
         }
       }
     }
@@ -89,11 +669,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 VCV Rack 官方文档整理（https://vcvrack.com/）。",
-    "sourceNoteEn": "Compiled from official VCV Rack docs (https://vcvrack.com/).",
+    "sourceNote": "逐条核对官方源码 VCV Rack v2 src/app/Scene.cpp 与 MenuBar.cpp（https://github.com/VCVRack/Rack/blob/v2/src/app/Scene.cpp）：原 Ctrl+Z 撤销、Ctrl+S 保存均属真实默认键位，予以保留并补齐核心默认快捷键。",
+    "sourceNoteEn": "Verified against official VCV Rack v2 source src/app/Scene.cpp and MenuBar.cpp (https://github.com/VCVRack/Rack/blob/v2/src/app/Scene.cpp); original Ctrl+Z Undo and Ctrl+S Save are genuine defaults, retained and expanded.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

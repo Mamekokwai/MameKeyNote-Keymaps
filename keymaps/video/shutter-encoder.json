@@ -5,7 +5,9 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "播放": "#2563eb",
-    "编辑": "#7c3aed"
+    "编辑": "#7c3aed",
+    "字幕": "#d97706",
+    "文件": "#0d9488"
   },
   "categoryLabels": {
     "播放": {
@@ -15,23 +17,434 @@
     "编辑": {
       "zh": "编辑",
       "en": "编辑"
+    },
+    "字幕": {
+      "zh": "字幕",
+      "en": "字幕"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "文件"
     }
   },
   "bindings": [
     {
       "mods": [],
       "code": "Space",
-      "action": "暂停",
-      "note": "切换暂停",
+      "action": "播放/暂停",
+      "note": "切换播放与暂停",
       "category": "播放",
       "i18n": {
         "zh": {
-          "short": "暂停"
+          "short": "播放"
         },
         "en": {
-          "action": "Pause",
-          "short": "Pause",
-          "note": "Toggle"
+          "action": "Play/Pause",
+          "short": "Play/Pause",
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "播放/暂停",
+      "note": "切换播放与暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play/Pause",
+          "short": "Play/Pause",
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "后退 10 帧",
+      "note": "播放器后退 10 帧并暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Backward 10 Frames",
+          "short": "Rewind",
+          "note": "Step back 10 frames"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "前进 10 帧",
+      "note": "播放器前进 10 帧并暂停",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forward 10 Frames",
+          "short": "Forward",
+          "note": "Step forward 10 frames"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳到开头",
+      "note": "跳至首帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "开头"
+        },
+        "en": {
+          "action": "Go to Start",
+          "short": "Start",
+          "note": "Jump to first frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳到结尾",
+      "note": "跳至末帧",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "结尾"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "End",
+          "note": "Jump to last frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "播放器逐帧后退",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frame",
+          "note": "Step back one frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "播放器逐帧前进",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frame",
+          "note": "Step forward one frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退 1 秒",
+      "note": "播放器后退 1 秒",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退 1 秒"
+        },
+        "en": {
+          "action": "Back 1 Second",
+          "short": "Back 1s",
+          "note": "Step back 1 second"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "前进 1 秒",
+      "note": "播放器前进 1 秒",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "进 1 秒"
+        },
+        "en": {
+          "action": "Forward 1 Second",
+          "short": "Fwd 1s",
+          "note": "Step forward 1 second"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退 10 秒",
+      "note": "播放器后退 10 秒",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退 10 秒"
+        },
+        "en": {
+          "action": "Back 10 Seconds",
+          "short": "Back 10s",
+          "note": "Step back 10 seconds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进 10 秒",
+      "note": "播放器前进 10 秒",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "进 10 秒"
+        },
+        "en": {
+          "action": "Forward 10 Seconds",
+          "short": "Fwd 10s",
+          "note": "Step forward 10 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "跳到出点",
+      "note": "跳转到出点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到出点"
+        },
+        "en": {
+          "action": "Go to Out Point",
+          "short": "Go Out",
+          "note": "Jump to out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "跳到入点",
+      "note": "跳转到入点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到入点"
+        },
+        "en": {
+          "action": "Go to In Point",
+          "short": "Go In",
+          "note": "Jump to in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "跳到入点",
+      "note": "跳转到入点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到入点"
+        },
+        "en": {
+          "action": "Go to In Point",
+          "short": "Go In",
+          "note": "Jump to in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "跳到出点",
+      "note": "跳转到出点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "到出点"
+        },
+        "en": {
+          "action": "Go to Out Point",
+          "short": "Go Out",
+          "note": "Jump to out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出全屏",
+      "note": "退出全屏播放器或释放 FFplay 焦点",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "退全屏"
+        },
+        "en": {
+          "action": "Exit Fullscreen",
+          "short": "Fullscreen",
+          "note": "Leave fullscreen player"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "标记入点",
+      "note": "设置入点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "入点"
+        },
+        "en": {
+          "action": "Mark In Point",
+          "short": "Mark In",
+          "note": "Set in point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "跳到入点",
+      "note": "跳转到入点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "到入点"
+        },
+        "en": {
+          "action": "Go to In Point",
+          "short": "Go In",
+          "note": "Jump to in point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标记出点",
+      "note": "设置出点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Mark Out Point",
+          "short": "Mark Out",
+          "note": "Set out point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "跳到出点",
+      "note": "跳转到出点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "到出点"
+        },
+        "en": {
+          "action": "Go to Out Point",
+          "short": "Go Out",
+          "note": "Jump to out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "剪切片段",
+      "note": "在剪切模式下切分片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Segment",
+          "short": "Cut",
+          "note": "Cut at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "添加片段",
+      "note": "在添加模式下加入片段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "添加"
+        },
+        "en": {
+          "action": "Add Segment",
+          "short": "Add",
+          "note": "Add segment"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重置剪切",
+      "note": "重置播放器剪切点",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重置"
+        },
+        "en": {
+          "action": "Reset Cuts",
+          "short": "Reset",
+          "note": "Reset cuts"
         }
       }
     },
@@ -41,7 +454,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销操作",
+      "note": "撤销多段剪切或字幕编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -50,7 +463,171 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo"
+          "note": "Undo cut or subtitle edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做多段剪切或字幕编辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo cut or subtitle edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除当前剪切段、字幕或所选文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "删除",
+      "note": "删除当前剪切段、字幕或所选文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "添加字幕",
+      "note": "字幕时间轴在播放头处新增字幕",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "加字幕"
+        },
+        "en": {
+          "action": "Add Subtitle Cue",
+          "short": "Add Cue",
+          "note": "Insert cue at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换字幕面板",
+      "note": "在时间轴与文本间切换",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "切换"
+        },
+        "en": {
+          "action": "Switch Timeline/Text",
+          "short": "Switch",
+          "note": "Toggle timeline and text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "粗体",
+      "note": "字幕文本粗体",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "粗体"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Bold subtitle text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存设置",
+      "note": "保存当前功能为预设/设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Preset",
+          "short": "Save",
+          "note": "Save settings as preset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "开始功能",
+      "note": "执行所选功能或加入渲染队列",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "开始"
+        },
+        "en": {
+          "action": "Start Function",
+          "short": "Start",
+          "note": "Launch selected function"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "文件信息",
+      "note": "查看所选文件详细信息",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "信息"
+        },
+        "en": {
+          "action": "File Information",
+          "short": "Info",
+          "note": "Show file information"
         }
       }
     }
@@ -86,11 +663,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Shutter Encoder 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Shutter Encoder docs.",
+    "sourceNote": "核验官方开源仓库 https://github.com/paulpacifico/shutter-encoder 源码（HardwareListener.java、VideoPlayerUI.java、VideoPlayerSubtitles.java）、Languages/en.properties 内置快捷键说明及官网 https://www.shutterencoder.com/；原 Space 与 Ctrl+Z 属实，已据源码补全。",
+    "sourceNoteEn": "Verified against official source https://github.com/paulpacifico/shutter-encoder (HardwareListener.java, VideoPlayerUI.java, VideoPlayerSubtitles.java, Languages/en.properties) and https://www.shutterencoder.com/; original Space and Ctrl+Z confirmed, expanded from source.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:55:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

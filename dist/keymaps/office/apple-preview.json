@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "缩放与批注": "#2563eb"
+    "文件与编辑": "#7c3aed",
+    "缩放与批注": "#2563eb",
+    "导航与滚动": "#0d9488",
+    "3D 模型": "#059669"
   },
   "categoryLabels": {
+    "文件与编辑": {
+      "zh": "文件与编辑",
+      "en": "File & Edit"
+    },
     "缩放与批注": {
       "zh": "缩放与批注",
       "en": "View & Markup"
+    },
+    "导航与滚动": {
+      "zh": "导航与滚动",
+      "en": "Navigation"
+    },
+    "3D 模型": {
+      "zh": "3D 模型",
+      "en": "3D Files"
     }
   },
   "bindings": [
@@ -17,9 +32,163 @@
       "mods": [
         "Meta"
       ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前 PDF 或图像",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save the current file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyP",
+      "action": "打印当前 PDF 或图像",
+      "note": "打开打印对话框",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print the current PDF or image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "拷贝所选文本或区域",
+      "note": "将所选文本或区域拷贝到剪贴板",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "拷贝"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text or area to the Clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "剪切所选项目",
+      "note": "剪切所选项目并拷贝到剪贴板",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut the selected item to the Clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "粘贴到图像",
+      "note": "将剪贴板内容粘贴到图像中",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste Clipboard contents into an image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "前往下一个标签页",
+      "note": "切换到下一个打开的标签页",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "下个标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Go to next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "前往上一个标签页",
+      "note": "切换到上一个打开的标签页",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "上个标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Go to previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "进入全屏幕",
+      "note": "以全屏幕模式显示当前窗口",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Full Screen",
+          "short": "Fullscreen",
+          "note": "Enter full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
       "code": "Equal",
       "action": "放大",
-      "note": "放大文档或图片",
+      "note": "放大当前文档或图片",
       "category": "缩放与批注",
       "i18n": {
         "zh": {
@@ -38,7 +207,7 @@
       ],
       "code": "Minus",
       "action": "缩小",
-      "note": "缩小文档或图片",
+      "note": "缩小当前文档或图片",
       "category": "缩放与批注",
       "i18n": {
         "zh": {
@@ -54,11 +223,91 @@
     {
       "mods": [
         "Meta",
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "放大所有图像",
+      "note": "放大窗口中的所有图像",
+      "category": "缩放与批注",
+      "i18n": {
+        "zh": {
+          "short": "全部放大"
+        },
+        "en": {
+          "action": "Zoom All In",
+          "short": "All In",
+          "note": "Zoom all images in"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "缩小所有图像",
+      "note": "缩小窗口中的所有图像",
+      "category": "缩放与批注",
+      "i18n": {
+        "zh": {
+          "short": "全部缩小"
+        },
+        "en": {
+          "action": "Zoom All Out",
+          "short": "All Out",
+          "note": "Zoom all images out"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "将所有图像缩放到实际大小",
+      "note": "以 100% 实际大小显示所有图像",
+      "category": "缩放与批注",
+      "i18n": {
+        "zh": {
+          "short": "实际大小"
+        },
+        "en": {
+          "action": "Actual Size",
+          "short": "Actual Size",
+          "note": "Zoom all images to actual size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "缩放所有图像以适合",
+      "note": "缩放所有图像以适合窗口大小",
+      "category": "缩放与批注",
+      "i18n": {
+        "zh": {
+          "short": "适合窗口"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom all images to fit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
         "Shift"
       ],
       "code": "KeyA",
       "action": "显示 / 隐藏批注工具栏",
-      "note": "切换 Markup 标注工具",
+      "note": "切换 Markup 标注工具栏",
       "category": "缩放与批注",
       "i18n": {
         "zh": {
@@ -68,6 +317,264 @@
           "action": "Toggle Markup Toolbar",
           "short": "Markup",
           "note": "Toggle Markup toolbar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "移除背景",
+      "note": "移除图像的背景",
+      "category": "缩放与批注",
+      "i18n": {
+        "zh": {
+          "short": "移除背景"
+        },
+        "en": {
+          "action": "Remove Background",
+          "short": "Remove Background",
+          "note": "Remove the background"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向下滚动一行",
+      "note": "向下滚动文稿一行至边栏下一个项目或下一条高亮与备注",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "下滚一行"
+        },
+        "en": {
+          "action": "Scroll Down",
+          "short": "Scroll Down",
+          "note": "Scroll down a line in a document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向上滚动一行",
+      "note": "向上滚动文稿一行至边栏上一个项目或上一条高亮与备注",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "上滚一行"
+        },
+        "en": {
+          "action": "Scroll Up",
+          "short": "Scroll Up",
+          "note": "Scroll up a line in a document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "向下滚动一整屏",
+      "note": "一次向下滚动一整屏或查看窗口中的下一个图像",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "下滚一屏"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "Page Down",
+          "note": "Scroll down one screen at a time"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "向上滚动一整屏",
+      "note": "一次向上滚动一整屏或查看窗口中的上一个图像",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "上滚一屏"
+        },
+        "en": {
+          "action": "Scroll Page Up",
+          "short": "Page Up",
+          "note": "Scroll up one screen at a time"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "PageDown",
+      "action": "移到窗口中的下一个文稿",
+      "note": "切换到窗口中打开的下一个文稿",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "下个文稿"
+        },
+        "en": {
+          "action": "Next Document",
+          "short": "Next Doc",
+          "note": "Move to next document in the window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "PageUp",
+      "action": "移到窗口中的上一个文稿",
+      "note": "切换到窗口中打开的上一个文稿",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "上个文稿"
+        },
+        "en": {
+          "action": "Previous Document",
+          "short": "Prev Doc",
+          "note": "Move to previous document in the window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "移到下一页",
+      "note": "跳转到 PDF 的下一页",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Page",
+          "note": "Move to next page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "移到上一页",
+      "note": "跳转到 PDF 的上一页",
+      "category": "导航与滚动",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Page",
+          "short": "Prev Page",
+          "note": "Move to previous page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "缩放到 3D 所选范围",
+      "note": "缩放到 3D 场景中所选对象，未选择时适配整个场景",
+      "category": "3D 模型",
+      "i18n": {
+        "zh": {
+          "short": "3D 缩放"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom to selection in a 3D scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "选择“移动”工具",
+      "note": "在 3D 场景中选取移动工具",
+      "category": "3D 模型",
+      "i18n": {
+        "zh": {
+          "short": "移动工具"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move Tool",
+          "note": "Select the Move tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "选择“旋转”工具",
+      "note": "在 3D 场景中选取旋转工具",
+      "category": "3D 模型",
+      "i18n": {
+        "zh": {
+          "short": "旋转工具"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Select the Rotate tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "选择“缩放”工具",
+      "note": "在 3D 场景中选取缩放工具",
+      "category": "3D 模型",
+      "i18n": {
+        "zh": {
+          "short": "缩放工具"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale Tool",
+          "note": "Select the Scale tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放或暂停动画",
+      "note": "播放或暂停 3D 场景动画",
+      "category": "3D 模型",
+      "i18n": {
+        "zh": {
+          "short": "播放/暂停"
+        },
+        "en": {
+          "action": "Play or Pause",
+          "short": "Play/Pause",
+          "note": "Play or pause an animation"
         }
       }
     }
@@ -107,11 +614,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Apple Support《Preview User Guide - Keyboard shortcuts》（https://support.apple.com/）整理。",
-    "sourceNoteEn": "Compiled from official Apple Support Preview shortcuts (https://support.apple.com/).",
+    "sourceNote": "依据 Apple 官方《Keyboard shortcuts in Preview on Mac》(https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac) 核验通用与 3D 键位；⌘+/⌘− 缩放与 ⇧⌘A 批注栏经 Apple StackExchange 实测(apple.stackexchange.com/questions/168639/)证实。原有 3 条均属真实默认键位，予以保留。",
+    "sourceNoteEn": "Verified against Apple's official Preview keyboard shortcuts (https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac); Cmd+Plus/Cmd+Minus zoom and Shift-Cmd-A Markup toolbar confirmed via apple.stackexchange.com/questions/168639/. All 3 original entries are valid.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

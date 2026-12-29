@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "播放控制": "#2563eb"
+    "播放控制": "#2563eb",
+    "视频": "#7c3aed",
+    "音频": "#059669",
+    "字幕": "#db2777"
   },
   "categoryLabels": {
     "播放控制": {
       "zh": "播放控制",
       "en": "Playback"
+    },
+    "视频": {
+      "zh": "视频",
+      "en": "Video"
+    },
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
+    },
+    "字幕": {
+      "zh": "字幕",
+      "en": "Subtitles"
     }
   },
   "bindings": [
@@ -32,21 +47,342 @@
     },
     {
       "mods": [
-        "Meta",
         "Shift"
       ],
-      "code": "KeyF",
-      "action": "全屏切换",
-      "note": "切换全屏播放模式",
+      "code": "ArrowRight",
+      "action": "下一个视频",
+      "note": "播放下一个视频",
       "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "下个视频"
+        },
+        "en": {
+          "action": "Next Video",
+          "short": "Next Video",
+          "note": "Play next video"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一个视频",
+      "note": "播放上一个视频",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "上个视频"
+        },
+        "en": {
+          "action": "Previous Video",
+          "short": "Prev Video",
+          "note": "Play previous video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进 15 秒",
+      "note": "向前跳过 15 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "前进15秒"
+        },
+        "en": {
+          "action": "Forward 15 sec",
+          "short": "Fwd 15s",
+          "note": "Skip forward 15 seconds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退 15 秒",
+      "note": "向后跳过 15 秒",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "后退15秒"
+        },
+        "en": {
+          "action": "Backward 15 sec",
+          "short": "Back 15s",
+          "note": "Skip backward 15 seconds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "下一章",
+      "note": "跳转到下一章节",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "下一章"
+        },
+        "en": {
+          "action": "Next Chapter",
+          "short": "Next Chap",
+          "note": "Jump to next chapter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "上一章",
+      "note": "跳转到上一章节",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "上一章"
+        },
+        "en": {
+          "action": "Previous Chapter",
+          "short": "Prev Chap",
+          "note": "Jump to previous chapter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "高级选项",
+      "note": "打开高级播放选项",
+      "category": "播放控制",
+      "i18n": {
+        "zh": {
+          "short": "高级选项"
+        },
+        "en": {
+          "action": "Advanced Options",
+          "short": "Options",
+          "note": "Open advanced playback options"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "切换全屏播放模式",
+      "category": "视频",
       "i18n": {
         "zh": {
           "short": "全屏"
         },
         "en": {
-          "action": "Toggle Full Screen",
+          "action": "Toggle Fullscreen",
           "short": "Full Scr",
           "note": "Toggle full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyP",
+      "action": "切换画中画",
+      "note": "开启或关闭画中画（PiP）",
+      "category": "视频",
+      "i18n": {
+        "zh": {
+          "short": "画中画"
+        },
+        "en": {
+          "action": "Toggle PiP",
+          "short": "PiP",
+          "note": "Toggle picture-in-picture"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "加速",
+      "note": "提高播放速度",
+      "category": "视频",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Speed up",
+          "short": "Speed Up",
+          "note": "Increase playback speed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "减速",
+      "note": "降低播放速度",
+      "category": "视频",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Speed down",
+          "short": "Slow Down",
+          "note": "Decrease playback speed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "正常速度",
+      "note": "恢复默认播放速度",
+      "category": "视频",
+      "i18n": {
+        "zh": {
+          "short": "正常速度"
+        },
+        "en": {
+          "action": "Normal speed",
+          "short": "Norm Speed",
+          "note": "Reset playback speed to normal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量加"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol Up",
+          "note": "Increase volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量减"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol Down",
+          "note": "Decrease volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Meta"
+      ],
+      "code": "ArrowDown",
+      "action": "静音",
+      "note": "静音或恢复音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute",
+          "short": "Mute",
+          "note": "Toggle mute"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "切换音轨",
+      "note": "循环切换到下一条音轨",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音轨"
+        },
+        "en": {
+          "action": "Cycle Audio Track",
+          "short": "Audio Trk",
+          "note": "Cycle to next audio track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "切换字幕轨",
+      "note": "循环切换到下一条字幕轨",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕轨"
+        },
+        "en": {
+          "action": "Cycle Subtitles Track",
+          "short": "Sub Trk",
+          "note": "Cycle to next subtitles track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "开关字幕",
+      "note": "显示或隐藏字幕",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "字幕开关"
+        },
+        "en": {
+          "action": "Toggle Subtitles",
+          "short": "Subtitles",
+          "note": "Show or hide subtitles"
         }
       }
     }
@@ -85,11 +421,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Firecore Infuse 官方快捷键说明（https://firecore.com/infuse）整理。",
-    "sourceNoteEn": "Compiled from official Firecore Infuse shortcuts guide (https://firecore.com/infuse).",
+    "sourceNote": "依据 Firecore 官方支持文档 Playback Controls（https://support.firecore.com/hc/en-us/articles/215090987-Playback-Controls）Mac 节核对，共 19 条官方默认键位；原 Meta+Shift+F 全屏条目与官方 ^⌘F 不符，已剔除并按官方修正。",
+    "sourceNoteEn": "Verified against Firecore official support article 'Playback Controls' (https://support.firecore.com/hc/en-us/articles/215090987-Playback-Controls) Mac section: 19 official default shortcuts; the original Meta+Shift+F fullscreen entry was incorrect (official: Ctrl+Cmd+F) and replaced.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

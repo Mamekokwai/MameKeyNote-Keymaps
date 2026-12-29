@@ -6,7 +6,9 @@
   "categoryColors": {
     "编辑": "#2563eb",
     "文件": "#7c3aed",
-    "视图": "#0d9488"
+    "视图": "#0d9488",
+    "选择": "#db2777",
+    "变换": "#d97706"
   },
   "categoryLabels": {
     "编辑": {
@@ -20,6 +22,14 @@
     "视图": {
       "zh": "视图",
       "en": "视图"
+    },
+    "选择": {
+      "zh": "选择",
+      "en": "选择"
+    },
+    "变换": {
+      "zh": "变换",
+      "en": "变换"
     }
   },
   "bindings": [
@@ -44,11 +54,31 @@
     },
     {
       "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做操作（Screen: ed.redo）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undone action"
+        }
+      }
+    },
+    {
+      "mods": [
         "Ctrl"
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程",
+      "note": "保存工程（Window: wm.save_mainfile）",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -57,24 +87,26 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save"
+          "note": "Save current blend file"
         }
       }
     },
     {
-      "mods": [],
-      "code": "KeyF",
-      "action": "适配",
-      "note": "居中显示",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开",
+      "note": "打开工程文件（Window: wm.open_mainfile）",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "适配"
+          "short": "打开"
         },
         "en": {
-          "action": "Fit View",
-          "short": "Fit",
-          "note": "Fit"
+          "action": "Open",
+          "short": "Open",
+          "note": "Open a blend file"
         }
       }
     },
@@ -91,7 +123,654 @@
         "en": {
           "action": "Cancel",
           "short": "Cancel",
-          "note": "Cancel"
+          "note": "Cancel current operator"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "适配视图",
+      "note": "显示全部内容（Image: image.view_all）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适配"
+        },
+        "en": {
+          "action": "View All",
+          "short": "View All",
+          "note": "Fit image in view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "上下文菜单",
+      "note": "UV 右键菜单（IMAGE_MT_uvs_context_menu）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "菜单"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Menu",
+          "note": "Open UV context menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "叠加层",
+      "note": "显示/隐藏叠加层（space_data.overlay.show_overlays）",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "叠加层"
+        },
+        "en": {
+          "action": "Overlays",
+          "short": "Overlays",
+          "note": "Toggle overlays"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "全选/取消",
+      "note": "切换全选状态（uv.select_all TOGGLE）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Toggle",
+          "short": "Select All",
+          "note": "Toggle selection of all UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "取消全选",
+      "note": "取消全部选择（uv.select_all DESELECT）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "取消选"
+        },
+        "en": {
+          "action": "Deselect All",
+          "short": "Deselect",
+          "note": "Deselect all UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "反选",
+      "note": "反转选择（uv.select_all INVERT）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "反选"
+        },
+        "en": {
+          "action": "Invert Selection",
+          "short": "Invert",
+          "note": "Invert UV selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选",
+      "note": "框选 UV（uv.select_box）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Box Select",
+          "short": "Box",
+          "note": "Box select UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "圆环选择",
+      "note": "圆形区域选择（uv.select_circle）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "圆选"
+        },
+        "en": {
+          "action": "Circle Select",
+          "short": "Circle",
+          "note": "Circle select UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "拆分选择",
+      "note": "按选择拆分 UV（uv.select_split）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "拆分选"
+        },
+        "en": {
+          "action": "Split Selection",
+          "short": "Split",
+          "note": "Split selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "选择相连",
+      "note": "选择相连 UV（uv.select_linked）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "相连"
+        },
+        "en": {
+          "action": "Select Linked",
+          "short": "Linked",
+          "note": "Select linked UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "选择相似",
+      "note": "选择相似 UV（uv.select_similar）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "相似"
+        },
+        "en": {
+          "action": "Select Similar",
+          "short": "Similar",
+          "note": "Select similar UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "选择已固定",
+      "note": "选中已固定的 UV（uv.select_pinned）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "已固定"
+        },
+        "en": {
+          "action": "Select Pinned",
+          "short": "Pinned",
+          "note": "Select pinned UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "顶点模式",
+      "note": "UV 顶点选择模式（uv.select_mode VERTEX）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "顶点"
+        },
+        "en": {
+          "action": "Vertex Mode",
+          "short": "Vertex",
+          "note": "UV vertex select mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "边模式",
+      "note": "UV 边选择模式（uv.select_mode EDGE）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "边"
+        },
+        "en": {
+          "action": "Edge Mode",
+          "short": "Edge",
+          "note": "UV edge select mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "面模式",
+      "note": "UV 面选择模式（uv.select_mode FACE）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "面"
+        },
+        "en": {
+          "action": "Face Mode",
+          "short": "Face",
+          "note": "UV face select mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "岛模式",
+      "note": "UV 岛选择模式（uv.select_mode ISLAND）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "岛"
+        },
+        "en": {
+          "action": "Island Mode",
+          "short": "Island",
+          "note": "UV island select mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "选择模式菜单",
+      "note": "切换 UV 选择模式菜单（IMAGE_MT_uvs_select_mode）",
+      "category": "选择",
+      "i18n": {
+        "zh": {
+          "short": "模式"
+        },
+        "en": {
+          "action": "Select Mode Menu",
+          "short": "Mode",
+          "note": "Open UV select mode menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "标记接缝",
+      "note": "标记 UV 接缝（uv.mark_seam）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "接缝"
+        },
+        "en": {
+          "action": "Mark Seam",
+          "short": "Seam",
+          "note": "Mark UV seams"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "撕裂移动",
+      "note": "撕裂并移动 UV（uv.rip_move）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撕裂"
+        },
+        "en": {
+          "action": "Rip Move",
+          "short": "Rip",
+          "note": "Rip and move UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "缝合",
+      "note": "缝合 UV（uv.stitch）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "缝合"
+        },
+        "en": {
+          "action": "Stitch",
+          "short": "Stitch",
+          "note": "Stitch UVs together"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "固定 UV",
+      "note": "固定选中 UV（uv.pin）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "固定"
+        },
+        "en": {
+          "action": "Pin UV",
+          "short": "Pin",
+          "note": "Pin selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "取消固定",
+      "note": "取消固定 UV（uv.pin clear）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "解固定"
+        },
+        "en": {
+          "action": "Unpin UV",
+          "short": "Unpin",
+          "note": "Clear pinned UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "合并菜单",
+      "note": "UV 合并菜单（IMAGE_MT_uvs_merge）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Merge Menu",
+          "short": "Merge",
+          "note": "Open UV merge menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "拆分菜单",
+      "note": "UV 拆分菜单（IMAGE_MT_uvs_split）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "拆分"
+        },
+        "en": {
+          "action": "Split Menu",
+          "short": "Split",
+          "note": "Open UV split menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "对齐菜单",
+      "note": "UV 对齐菜单（IMAGE_MT_uvs_align）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "对齐"
+        },
+        "en": {
+          "action": "Align Menu",
+          "short": "Align",
+          "note": "Open UV align menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "展开菜单",
+      "note": "UV 展开菜单（IMAGE_MT_uvs_unwrap）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "展开"
+        },
+        "en": {
+          "action": "Unwrap Menu",
+          "short": "Unwrap",
+          "note": "Open UV unwrap menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "吸附饼菜单",
+      "note": "UV 吸附饼菜单（IMAGE_MT_uvs_snap_pie）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "吸附"
+        },
+        "en": {
+          "action": "Snap Pie",
+          "short": "Snap",
+          "note": "Open UV snap pie menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制 UV",
+      "note": "复制选中 UV（uv.copy）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy UV",
+          "short": "Copy",
+          "note": "Copy selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴 UV",
+      "note": "粘贴 UV（uv.paste）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste UV",
+          "short": "Paste",
+          "note": "Paste UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏",
+      "note": "隐藏选中 UV（uv.hide）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide",
+          "short": "Hide",
+          "note": "Hide selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示隐藏",
+      "note": "显示已隐藏 UV（uv.reveal）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "显示"
+        },
+        "en": {
+          "action": "Reveal",
+          "short": "Reveal",
+          "note": "Reveal hidden UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "比例编辑",
+      "note": "切换比例编辑（use_proportional_edit）",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "比例"
+        },
+        "en": {
+          "action": "Proportional",
+          "short": "Proportional",
+          "note": "Toggle proportional editing"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "移动",
+      "note": "移动选中 UV（transform.translate）",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move",
+          "short": "Move",
+          "note": "Grab and move UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "旋转",
+      "note": "旋转选中 UV（transform.rotate）",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate",
+          "short": "Rotate",
+          "note": "Rotate selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "缩放",
+      "note": "缩放选中 UV（transform.resize）",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale",
+          "short": "Scale",
+          "note": "Resize selected UVs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "镜像",
+      "note": "镜像选中 UV（transform.mirror）",
+      "category": "变换",
+      "i18n": {
+        "zh": {
+          "short": "镜像"
+        },
+        "en": {
+          "action": "Mirror",
+          "short": "Mirror",
+          "note": "Mirror selected UVs"
         }
       }
     }
@@ -128,11 +807,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Blender UV 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Blender UV docs.",
+    "sourceNote": "核对官方源码 https://github.com/blender/blender/blob/v4.5.2/scripts/presets/keyconfig/keymap_data/blender_default.py（UV Editor/Image/Window/Screen）：原 Ctrl+Z、Ctrl+S、Esc 属实，F 适配非默认（实为 Home）已剔除；补齐至 41 条官方默认键位。",
+    "sourceNoteEn": "Verified against official Blender 4.5.2 default keymap source blender_default.py (UV Editor/Image/Window/Screen). Ctrl+Z, Ctrl+S, Esc confirmed; F 'Fit View' is not default (Home is) and removed; 41 official defaults included.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:06:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

@@ -15,11 +15,12 @@
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyN",
+      "code": "KeyI",
       "action": "新建笔记",
-      "note": "创建空白纯文本/Markdown 笔记",
+      "note": "创建一条空白笔记（Electron 菜单 File > New Note）",
       "category": "笔记操作",
       "i18n": {
         "zh": {
@@ -34,11 +35,12 @@
     },
     {
       "mods": [
-        "Ctrl"
+        "Ctrl",
+        "Shift"
       ],
-      "code": "KeyF",
+      "code": "KeyS",
       "action": "搜索笔记",
-      "note": "过滤笔记列表或页内查找",
+      "note": "将焦点移至搜索框以过滤笔记列表",
       "category": "笔记操作",
       "i18n": {
         "zh": {
@@ -47,7 +49,7 @@
         "en": {
           "action": "Search Notes",
           "short": "Search",
-          "note": "Search notes"
+          "note": "Focus the search field to filter notes"
         }
       }
     },
@@ -55,9 +57,66 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
+      "action": "页内查找",
+      "note": "在当前笔记内容中查找文本（Edit > Find in Note）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "页内查找"
+        },
+        "en": {
+          "action": "Find in Note",
+          "short": "Find",
+          "note": "Find text within the current note"
+        }
+      },
+      "code": "KeyF"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "跳转下一匹配",
+      "note": "跳至当前笔记中的下一个查找匹配项",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "下一匹配"
+        },
+        "en": {
+          "action": "Next Match",
+          "short": "Next Match",
+          "note": "Jump to next match in note"
+        }
+      },
+      "code": "KeyG"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "跳转上一匹配",
+      "note": "跳至当前笔记中的上一个查找匹配项",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "上一匹配"
+        },
+        "en": {
+          "action": "Previous Match",
+          "short": "Prev Match",
+          "note": "Jump to previous match in note"
+        }
+      },
+      "code": "KeyG"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "action": "撤销",
-      "note": "撤销上一步修改",
+      "note": "撤销上一步编辑（Edit > Undo）",
       "category": "笔记操作",
       "i18n": {
         "zh": {
@@ -67,6 +126,376 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo edit"
+        }
+      },
+      "code": "KeyZ"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "重做",
+      "note": "重做已撤销的编辑（Edit > Redo）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      },
+      "code": "KeyZ"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "全选",
+      "note": "选中当前笔记中的全部文本",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all text in the note"
+        }
+      },
+      "code": "KeyA"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "插入清单项",
+      "note": "在当前行插入一个待办复选框（Format > Insert Checklist）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "清单项"
+        },
+        "en": {
+          "action": "Insert Checklist",
+          "short": "Checklist",
+          "note": "Insert a checklist item"
+        }
+      },
+      "code": "KeyC"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "切换 Markdown 预览",
+      "note": "在编辑与 Markdown 渲染预览之间切换",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "Markdown 预览"
+        },
+        "en": {
+          "action": "Markdown Preview",
+          "short": "Preview",
+          "note": "Toggle Markdown preview"
+        }
+      },
+      "code": "KeyP"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "切换正文与标签编辑",
+      "note": "在笔记正文与标签编辑区域之间切换焦点",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "编辑标签"
+        },
+        "en": {
+          "action": "Toggle Content/Tags",
+          "short": "Edit Tags",
+          "note": "Toggle editing note content or tags"
+        }
+      },
+      "code": "KeyY"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "打开上一笔记",
+      "note": "在笔记列表中切换到当前笔记上方的笔记",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "上一笔记"
+        },
+        "en": {
+          "action": "Previous Note",
+          "short": "Prev Note",
+          "note": "Open note above current one"
+        }
+      },
+      "code": "KeyK"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "打开下一笔记",
+      "note": "在笔记列表中切换到当前笔记下方的笔记",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "下一笔记"
+        },
+        "en": {
+          "action": "Next Note",
+          "short": "Next Note",
+          "note": "Open note below current one"
+        }
+      },
+      "code": "KeyJ"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "显示命令面板",
+      "note": "打开内置命令面板（Command Palette）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Palette",
+          "note": "Show command palette"
+        }
+      },
+      "code": "KeyK"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "显示快捷键列表",
+      "note": "打开应用内 Keyboard Shortcuts 对话框",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "快捷键"
+        },
+        "en": {
+          "action": "Keyboard Shortcuts",
+          "short": "Shortcuts",
+          "note": "Show keyboard shortcuts dialog"
+        }
+      },
+      "code": "Slash"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "切换专注模式",
+      "note": "隐藏界面元素以专注编辑当前笔记",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "专注模式"
+        },
+        "en": {
+          "action": "Focus Mode",
+          "short": "Focus Mode",
+          "note": "Toggle focus mode"
+        }
+      },
+      "code": "KeyF"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "切换标签列表",
+      "note": "显示或隐藏侧边栏标签列表",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "标签列表"
+        },
+        "en": {
+          "action": "Toggle Tag List",
+          "short": "Tag List",
+          "note": "Toggle tag list"
+        }
+      },
+      "code": "KeyU"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "切换笔记列表",
+      "note": "在窄屏下显示或隐藏笔记列表",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "笔记列表"
+        },
+        "en": {
+          "action": "Toggle Note List",
+          "short": "Note List",
+          "note": "Toggle note list on narrow screens"
+        }
+      },
+      "code": "KeyL"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "增大字号",
+      "note": "放大笔记显示字号（View > Zoom In）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "增大字号"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Zoom In",
+          "note": "Increase font size"
+        }
+      },
+      "code": "Equal"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "减小字号",
+      "note": "缩小笔记显示字号（View > Zoom Out）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "减小字号"
+        },
+        "en": {
+          "action": "Decrease Font Size",
+          "short": "Zoom Out",
+          "note": "Decrease font size"
+        }
+      },
+      "code": "Minus"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "重置字号",
+      "note": "将显示字号恢复为默认值",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "重置字号"
+        },
+        "en": {
+          "action": "Reset Font Size",
+          "short": "Reset Zoom",
+          "note": "Reset font size to default"
+        }
+      },
+      "code": "Digit0"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "打印笔记",
+      "note": "打印当前打开的笔记（File > Print）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print Note",
+          "short": "Print",
+          "note": "Print the current note"
+        }
+      },
+      "code": "KeyP"
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "action": "导出全部笔记",
+      "note": "将全部笔记与标签导出为压缩包（File > Export Notes）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export Notes",
+          "short": "Export",
+          "note": "Export all notes"
+        }
+      },
+      "code": "KeyE"
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "action": "打开偏好设置",
+      "note": "打开应用设置对话框（File > Preferences）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "偏好设置"
+        },
+        "en": {
+          "action": "Preferences",
+          "short": "Preferences",
+          "note": "Open app preferences"
+        }
+      },
+      "code": "Comma"
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "在全屏与窗口模式之间切换（Windows/Linux）",
+      "category": "笔记操作",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Full Screen",
+          "note": "Toggle full screen mode"
         }
       }
     }
@@ -105,18 +534,21 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
-      "Ctrl::KeyN",
+      "Ctrl::KeyZ",
       "Ctrl::KeyF",
-      "Ctrl::KeyZ"
+      "Ctrl::KeyA",
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyI",
+      "Ctrl+Shift::KeyS"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Simplenote 官方快捷键说明（https://simplenote.com/）整理。",
-    "sourceNoteEn": "Compiled from official Simplenote shortcuts guide (https://simplenote.com/).",
+    "sourceNote": "核验来源：https://github.com/Automattic/simplenote-electron（lib/dialogs/keybindings/index.tsx 与 desktop/menus/*.js）及 https://simplenote.com/help/ 。结论：原 Ctrl+N 非 Win/Linux 默认已剔除；Ctrl+F 实为页内查找、Ctrl+Z 属实保留；补齐至 25 条官方默认键位。",
+    "sourceNoteEn": "Verified against official Automattic/simplenote-electron keyboard shortcuts dialog and desktop menu accelerators plus https://simplenote.com/help/ . Removed non-default Ctrl+N, corrected Ctrl+F to Find in Note, kept Ctrl+Z Undo; completed 25 official defaults (Win/Linux).",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

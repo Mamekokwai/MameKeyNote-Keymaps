@@ -4,19 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "任务与搜索": "#2563eb"
+    "任务与搜索": "#2563eb",
+    "选择与移动": "#059669",
+    "日期与排期": "#0891b2",
+    "导航与窗口": "#7c3aed",
+    "标签与筛选": "#db2777"
   },
   "categoryLabels": {
     "任务与搜索": {
       "zh": "任务与搜索",
       "en": "Tasks & Search"
+    },
+    "选择与移动": {
+      "zh": "选择与移动",
+      "en": "Select & Move"
+    },
+    "日期与排期": {
+      "zh": "日期与排期",
+      "en": "Dates & Scheduling"
+    },
+    "导航与窗口": {
+      "zh": "导航与窗口",
+      "en": "Navigation & Windows"
+    },
+    "标签与筛选": {
+      "zh": "标签与筛选",
+      "en": "Tags & Filter"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Meta"],
       "code": "KeyN",
       "action": "新建待办",
       "note": "在当前列表创建任务",
@@ -27,15 +45,13 @@
         },
         "en": {
           "action": "New To-Do",
-          "short": "New Task",
+          "short": "New To-Do",
           "note": "Create new to-do"
         }
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Meta"],
       "code": "KeyF",
       "action": "快速查找",
       "note": "全局搜索任务与项目",
@@ -52,13 +68,334 @@
       }
     },
     {
-      "mods": [
-        "Meta"
-      ],
+      "mods": ["Alt", "Meta"],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "创建新项目",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建项目"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New Project",
+          "note": "Create new project"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyN",
+      "action": "新建标题",
+      "note": "在项目内创建新标题",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建标题"
+        },
+        "en": {
+          "action": "New Heading",
+          "short": "New Heading",
+          "note": "Create new heading"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyC",
+      "action": "新建检查清单",
+      "note": "在打开的待办中新建清单",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新建清单"
+        },
+        "en": {
+          "action": "New Checklist",
+          "short": "Checklist",
+          "note": "New checklist in open to-do"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Space",
+      "action": "打开快速录入",
+      "note": "打开 Quick Entry 快速录入窗口",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "快速录入"
+        },
+        "en": {
+          "action": "Open Quick Entry",
+          "short": "Quick Entry",
+          "note": "Open Quick Entry"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Space",
+      "action": "自动填充快速录入",
+      "note": "带自动填充打开快速录入",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "自动录入"
+        },
+        "en": {
+          "action": "Quick Entry with Autofill",
+          "short": "Autofill",
+          "note": "Open Quick Entry with autofill"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Enter",
+      "action": "保存并关闭",
+      "note": "保存当前待办并关闭编辑",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "保存关闭"
+        },
+        "en": {
+          "action": "Save and Close Item",
+          "short": "Save",
+          "note": "Save and close open item"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyD",
+      "action": "复制待办",
+      "note": "复制选中的待办或项目",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Duplicate Item",
+          "short": "Duplicate",
+          "note": "Duplicate selected item"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyC",
+      "action": "复制项目",
+      "note": "复制待办或项目到剪贴板",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Item",
+          "short": "Copy",
+          "note": "Copy to-do or project"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyV",
+      "action": "粘贴待办",
+      "note": "从剪贴板粘贴待办或项目",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Item",
+          "short": "Paste",
+          "note": "Paste to-do or project"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyK",
+      "action": "完成待办",
+      "note": "将选中待办标记为完成",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "完成"
+        },
+        "en": {
+          "action": "Complete Item",
+          "short": "Complete",
+          "note": "Complete selected item"
+        }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyK",
+      "action": "取消待办",
+      "note": "取消选中的待办",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel Item",
+          "short": "Cancel",
+          "note": "Cancel selected item"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyY",
+      "action": "移入日志",
+      "note": "将已完成项移入 Logbook",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "移入日志"
+        },
+        "en": {
+          "action": "Move to Logbook",
+          "short": "Logbook",
+          "note": "Move completed to Logbook"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyF",
+      "action": "查找文本",
+      "note": "在当前文本中查找",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "查找文本"
+        },
+        "en": {
+          "action": "Find in Text",
+          "short": "Find Text",
+          "note": "Find in text"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyG",
+      "action": "查找下一个",
+      "note": "跳至下一处文本匹配",
+      "category": "任务与搜索",
+      "i18n": {
+        "zh": {
+          "short": "下一个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next in text"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中当前列表全部条目",
+      "category": "选择与移动",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyM",
+      "action": "移至列表",
+      "note": "将选中项移至其他列表",
+      "category": "选择与移动",
+      "i18n": {
+        "zh": {
+          "short": "移至列表"
+        },
+        "en": {
+          "action": "Move to Another List",
+          "short": "Move List",
+          "note": "Move item to another list"
+        }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyV",
+      "action": "移动至此",
+      "note": "将已复制条目移动到这里",
+      "category": "选择与移动",
+      "i18n": {
+        "zh": {
+          "short": "移动至此"
+        },
+        "en": {
+          "action": "Move Copied Item Here",
+          "short": "Move Here",
+          "note": "Move copied item to here"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "ArrowUp",
+      "action": "上移条目",
+      "note": "将选中项在列表中上移",
+      "category": "选择与移动",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Item Up",
+          "short": "Move Up",
+          "note": "Move item up"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "ArrowDown",
+      "action": "下移条目",
+      "note": "将选中项在列表中下移",
+      "category": "选择与移动",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Item Down",
+          "short": "Move Down",
+          "note": "Move item down"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
       "code": "KeyT",
       "action": "排期到今天",
       "note": "将选中任务移入今天",
-      "category": "任务与搜索",
+      "category": "日期与排期",
       "i18n": {
         "zh": {
           "short": "今天"
@@ -67,6 +404,312 @@
           "action": "Move to Today",
           "short": "Today",
           "note": "Schedule task for today"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyS",
+      "action": "显示日期",
+      "note": "显示或编辑 When 开始日期",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "开始日期"
+        },
+        "en": {
+          "action": "Show When",
+          "short": "Show When",
+          "note": "Show When date popover"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyE",
+      "action": "今天晚上",
+      "note": "将开始日期设为今晚",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "今晚"
+        },
+        "en": {
+          "action": "Start This Evening",
+          "short": "This Evening",
+          "note": "Start this evening"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyR",
+      "action": "任意时间",
+      "note": "将开始日期设为 Anytime",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "任意时间"
+        },
+        "en": {
+          "action": "Start Anytime",
+          "short": "Anytime",
+          "note": "Start anytime"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyO",
+      "action": "某一天",
+      "note": "将开始日期设为 Someday",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "某一天"
+        },
+        "en": {
+          "action": "Start Someday",
+          "short": "Someday",
+          "note": "Start someday"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "BracketRight",
+      "action": "开始日期加一天",
+      "note": "将开始日期推迟一天",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "日期+1天"
+        },
+        "en": {
+          "action": "Start Date +1 Day",
+          "short": "Date +1",
+          "note": "Increase start date by one day"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "BracketLeft",
+      "action": "开始日期减一天",
+      "note": "将开始日期提前一天",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "日期-1天"
+        },
+        "en": {
+          "action": "Start Date -1 Day",
+          "short": "Date -1",
+          "note": "Decrease start date by one day"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyD",
+      "action": "添加截止日期",
+      "note": "为选中待办设置 Deadline",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "截止日期"
+        },
+        "en": {
+          "action": "Add a Deadline",
+          "short": "Deadline",
+          "note": "Add a deadline"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyR",
+      "action": "添加重复",
+      "note": "为选中待办设置重复计划",
+      "category": "日期与排期",
+      "i18n": {
+        "zh": {
+          "short": "重复计划"
+        },
+        "en": {
+          "action": "Add Repetition Schedule",
+          "short": "Repeat",
+          "note": "Add repetition schedule"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开新的 Things 窗口",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "Open New Window",
+          "short": "New Window",
+          "note": "Open a new window"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Slash",
+      "action": "切换侧边栏",
+      "note": "显示或隐藏侧边栏",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Show/Hide Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide sidebar"
+        }
+      }
+    },
+    {
+      "mods": ["Alt", "Meta"],
+      "code": "KeyT",
+      "action": "切换工具栏",
+      "note": "显示或隐藏工具栏",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Show/Hide Toolbar",
+          "short": "Toolbar",
+          "note": "Show or hide toolbar"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyO",
+      "action": "导航弹窗",
+      "note": "显示快速导航弹窗",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "导航弹窗"
+        },
+        "en": {
+          "action": "Show Navigation Popover",
+          "short": "Navigation",
+          "note": "Show navigation popover"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit1",
+      "action": "前往收件箱",
+      "note": "跳转至 Inbox 列表",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "收件箱"
+        },
+        "en": {
+          "action": "Go to Inbox",
+          "short": "Inbox",
+          "note": "Go to Inbox"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit2",
+      "action": "前往今天",
+      "note": "跳转至 Today 列表",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "今天"
+        },
+        "en": {
+          "action": "Go to Today",
+          "short": "Today",
+          "note": "Go to Today"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "Digit3",
+      "action": "前往即将到来",
+      "note": "跳转至 Upcoming 列表",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "即将到来"
+        },
+        "en": {
+          "action": "Go to Upcoming",
+          "short": "Upcoming",
+          "note": "Go to Upcoming"
+        }
+      }
+    },
+    {
+      "mods": ["Meta"],
+      "code": "KeyL",
+      "action": "显示父列表",
+      "note": "在父列表中显示选中项",
+      "category": "导航与窗口",
+      "i18n": {
+        "zh": {
+          "short": "父列表"
+        },
+        "en": {
+          "action": "Show in Parent List",
+          "short": "Parent List",
+          "note": "Show in parent list"
+        }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Meta"],
+      "code": "KeyT",
+      "action": "标签窗口",
+      "note": "打开标签管理窗口",
+      "category": "标签与筛选",
+      "i18n": {
+        "zh": {
+          "short": "标签窗口"
+        },
+        "en": {
+          "action": "Open Tag Window",
+          "short": "Tag Window",
+          "note": "Open tag window"
+        }
+      }
+    },
+    {
+      "mods": ["Shift", "Meta"],
+      "code": "KeyT",
+      "action": "编辑标签",
+      "note": "编辑选中项的标签",
+      "category": "标签与筛选",
+      "i18n": {
+        "zh": {
+          "short": "编辑标签"
+        },
+        "en": {
+          "action": "Edit Tags",
+          "short": "Edit Tags",
+          "note": "Edit tags for selected item"
         }
       }
     }
@@ -105,11 +748,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Cultured Code Things 3 官方快捷键表（https://culturedcode.com/things/）整理。",
-    "sourceNoteEn": "Compiled from official Cultured Code Things 3 shortcuts (https://culturedcode.com/things/).",
+    "sourceNote": "核对 Cultured Code 官方 Mac 快捷键表（https://culturedcode.com/things/help/keyboard-shortcuts-mac）：原有 ⌘N/⌘F/⌘T 确为默认键位予以保留，其余按官方表补齐核心默认键位共 40 条。",
+    "sourceNoteEn": "Verified against the official Cultured Code Things 3 Mac shortcuts (https://culturedcode.com/things/help/keyboard-shortcuts-mac). Existing Cmd+N/Cmd+F/Cmd+T confirmed; expanded to 40 official defaults.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T00:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

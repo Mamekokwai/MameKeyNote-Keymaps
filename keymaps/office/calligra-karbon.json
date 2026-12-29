@@ -6,25 +6,25 @@
   "categoryColors": {
     "文件": "#2563eb",
     "编辑": "#7c3aed",
-    "导航": "#0d9488",
+    "对象": "#0d9488",
     "视图": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "对象": {
+      "zh": "对象",
+      "en": "Objects"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
@@ -32,18 +32,113 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建文档",
+      "note": "创建新的矢量绘图文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New document",
+          "short": "New",
+          "note": "Create a new vector document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开本地 SVG/ODG 矢量文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open document",
+          "short": "Open",
+          "note": "Open an existing vector file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档",
+      "action": "保存文档",
+      "note": "保存当前矢量工程",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save document",
           "short": "Save",
-          "note": "Save document"
+          "note": "Save current drawing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印设置对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open print dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭文档",
+      "note": "关闭当前绘图窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close document",
+          "short": "Close",
+          "note": "Close current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Calligra Karbon",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Calligra Karbon"
         }
       }
     },
@@ -53,7 +148,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销上一步矢量编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +157,27 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
         }
       }
     },
@@ -70,35 +185,188 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "查找内容",
-      "category": "导航",
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中矢量对象",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "剪切"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find content"
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中矢量对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板矢量对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中画布全部矢量对象",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all objects on canvas"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
+      "code": "Delete",
+      "action": "删除对象",
+      "note": "删除选中的矢量图形",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selection",
+          "short": "Delete",
+          "note": "Delete selected shapes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组对象",
+      "note": "将多个选中矢量图形编组",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group objects",
+          "short": "Group",
+          "note": "Group selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "拆散选中的矢量对象编组",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup objects",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "增大画布缩放倍率",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "减小画布缩放倍率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out of canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "适配页面",
+      "note": "重置缩放以适配整页画布",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适页"
+        },
+        "en": {
+          "action": "Fit page",
+          "short": "Fit",
+          "note": "Fit page to window"
         }
       }
     }
@@ -129,18 +397,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 calligra-karbon 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from calligra-karbon open-source docs.",
+    "sourceNote": "依据 KDE Calligra Karbon 官方手册与 KDE KStandardShortcut 标准快捷键核验整理。",
+    "sourceNoteEn": "Verified against KDE Calligra Karbon handbook and KDE KStandardShortcut default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

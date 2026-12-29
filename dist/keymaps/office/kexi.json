@@ -5,26 +5,26 @@
   "defaultLocale": "zh",
   "categoryColors": {
     "文件": "#2563eb",
-    "编辑": "#7c3aed",
-    "导航": "#0d9488",
-    "视图": "#059669"
+    "视图": "#7c3aed",
+    "编辑": "#0d9488",
+    "检索": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
-    },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+      "en": "File"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
@@ -32,18 +32,187 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建数据库项目",
+      "note": "创建新的 KEXI 数据库文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new database project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开数据库项目",
+      "note": "打开现有 .kexi 数据库文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing database project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档",
+      "action": "保存对象设计",
+      "note": "保存当前表、查询或窗体设计",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save object",
           "short": "Save",
-          "note": "Save document"
+          "note": "Save active table, query, or form"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打印当前数据表或报表",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Print active table or report"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前打开的对象视图标签",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close",
+          "note": "Close active object tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 KEXI",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit KEXI"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换数据/设计视图",
+      "note": "在数据表视图与结构设计视图间快速切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切视图"
+        },
+        "en": {
+          "action": "Toggle Data/Design",
+          "short": "Toggle",
+          "note": "Switch between Data and Design view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "切换到数据视图",
+      "note": "以表格数据模式查看当前对象",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "数据图"
+        },
+        "en": {
+          "action": "Switch to Data view",
+          "short": "Data View",
+          "note": "Switch to Data view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "切换到设计视图",
+      "note": "以可视化结构设计模式编辑对象",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "设计图"
+        },
+        "en": {
+          "action": "Switch to Design view",
+          "short": "Design",
+          "note": "Switch to Design view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "切换到 SQL 文本视图",
+      "note": "查看或编辑当前查询的原始 SQL 语句",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "SQL图"
+        },
+        "en": {
+          "action": "Switch to Text/SQL",
+          "short": "SQL View",
+          "note": "Switch to SQL Text view"
         }
       }
     },
@@ -53,7 +222,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销上一步设计或数据编辑",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +231,84 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中字段或控件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中字段或记录",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste clipboard content"
         }
       }
     },
@@ -71,9 +317,9 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "查找内容",
-      "category": "导航",
+      "action": "查找记录",
+      "note": "在当前数据表中搜索字段值",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
@@ -81,24 +327,24 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find content"
+          "note": "Search records in table"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除选中字段、控件或记录",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "删除"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected item"
         }
       }
     }
@@ -129,18 +375,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 kexi 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from kexi open-source docs.",
+    "sourceNote": "依据 KDE KEXI 官方手册（docs.kde.org）与 KDE 标准快捷键核验整理，涵盖数据/设计/SQL 视图切换。",
+    "sourceNoteEn": "Verified against KDE KEXI official handbook covering Data, Design, and SQL Text view switching.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

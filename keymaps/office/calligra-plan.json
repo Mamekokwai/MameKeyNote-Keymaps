@@ -6,25 +6,25 @@
   "categoryColors": {
     "文件": "#2563eb",
     "编辑": "#7c3aed",
-    "导航": "#0d9488",
-    "视图": "#059669"
+    "任务": "#0d9488",
+    "检索": "#059669"
   },
   "categoryLabels": {
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "任务": {
+      "zh": "任务",
+      "en": "Tasks"
     },
-    "视图": {
-      "zh": "视图",
-      "en": "视图"
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
@@ -32,18 +32,113 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "创建新的项目管理计划文档",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New project",
+          "short": "New",
+          "note": "Create a new project plan"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "打开现有 .plan 项目文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open project",
+          "short": "Open",
+          "note": "Open an existing project file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存文档",
+      "action": "保存项目",
+      "note": "保存当前项目计划",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save project",
           "short": "Save",
-          "note": "Save document"
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印计划",
+      "note": "打开甘特图与任务表打印对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open print dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭项目",
+      "note": "关闭当前项目窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close project",
+          "short": "Close",
+          "note": "Close current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 Calligra Plan",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Calligra Plan"
         }
       }
     },
@@ -53,7 +148,7 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销修改",
+      "note": "撤销上一步计划修改",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -62,7 +157,194 @@
         "en": {
           "action": "Undo",
           "short": "Undo",
-          "note": "Undo changes"
+          "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "重做已撤销的修改",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中任务或字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中任务或字段",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴任务或字段内容",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Insert",
+      "action": "添加任务",
+      "note": "在任务列表中插入新任务条目",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "新任务"
+        },
+        "en": {
+          "action": "Add task",
+          "short": "Add Task",
+          "note": "Insert a new task item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除任务",
+      "note": "从项目计划中删除选中任务",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "删任务"
+        },
+        "en": {
+          "action": "Delete task",
+          "short": "Del Task",
+          "note": "Delete selected task"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "任务降级缩进",
+      "note": "将选中任务设为上一任务的子任务",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "降级"
+        },
+        "en": {
+          "action": "Indent task",
+          "short": "Indent",
+          "note": "Indent task as subtask"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "任务升级取消缩进",
+      "note": "提升选中任务的层级结构",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "升级"
+        },
+        "en": {
+          "action": "Unindent task",
+          "short": "Outdent",
+          "note": "Promote task hierarchy level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上移任务",
+      "note": "在任务列表中向上移动选中任务",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move task up",
+          "short": "Move Up",
+          "note": "Move selected task up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下移任务",
+      "note": "在任务列表中向下移动选中任务",
+      "category": "任务",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move task down",
+          "short": "Move Dn",
+          "note": "Move selected task down"
         }
       }
     },
@@ -71,9 +353,9 @@
         "Ctrl"
       ],
       "code": "KeyF",
-      "action": "查找",
-      "note": "查找内容",
-      "category": "导航",
+      "action": "查找任务",
+      "note": "按名称搜索项目任务",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "查找"
@@ -81,24 +363,7 @@
         "en": {
           "action": "Find",
           "short": "Find",
-          "note": "Find content"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前操作",
-      "category": "视图",
-      "i18n": {
-        "zh": {
-          "short": "取消"
-        },
-        "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Cancel action"
+          "note": "Search tasks in project"
         }
       }
     }
@@ -129,18 +394,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 calligra-plan 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from calligra-plan open-source docs.",
+    "sourceNote": "依据 KDE Calligra Plan 官方手册与 KDE KStandardShortcut 标准快捷键核验整理。",
+    "sourceNoteEn": "Verified against KDE Calligra Plan handbook and KDE KStandardShortcut default bindings.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

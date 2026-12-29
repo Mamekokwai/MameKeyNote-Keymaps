@@ -4,27 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed",
-    "导航": "#0d9488",
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "对象": "#0d9488",
     "视图": "#059669"
   },
   "categoryLabels": {
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
-    },
     "文件": {
       "zh": "文件",
-      "en": "文件"
+      "en": "File"
     },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "对象": {
+      "zh": "对象",
+      "en": "Objects"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
     }
   },
   "bindings": [
@@ -32,18 +32,37 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyN",
+      "action": "新建原型文档",
+      "note": "创建新的空白 UI 原型文档",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "新建"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo action"
+          "action": "New document",
+          "short": "New",
+          "note": "Create a new prototype document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文档",
+      "note": "打开本地 .ep/.epgz 原型文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open document",
+          "short": "Open",
+          "note": "Open an existing prototype file"
         }
       }
     },
@@ -52,17 +71,37 @@
         "Ctrl"
       ],
       "code": "KeyS",
-      "action": "保存",
-      "note": "保存工程或素材",
+      "action": "保存文档",
+      "note": "保存当前原型文档",
       "category": "文件",
       "i18n": {
         "zh": {
           "short": "保存"
         },
         "en": {
-          "action": "Save",
+          "action": "Save document",
           "short": "Save",
-          "note": "Save project or asset"
+          "note": "Save current prototype"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将原型文档另存为新文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save as",
+          "short": "Save As",
+          "note": "Save prototype under a new name"
         }
       }
     },
@@ -70,35 +109,262 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索图层或节点",
-      "category": "导航",
+      "code": "KeyE",
+      "action": "导出文档",
+      "note": "将原型页面导出为 PNG/PDF/HTML",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "导出"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Find layer or node"
+          "action": "Export document",
+          "short": "Export",
+          "note": "Export prototype pages"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步画布操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last canvas action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切组件",
+      "note": "剪切选中的原型组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected stencils"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制组件",
+      "note": "复制选中的原型组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected stencils"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴组件",
+      "note": "在当前页面粘贴原型组件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste stencils onto page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选组件",
+      "note": "选中当前页面上的全部元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all elements on page"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前工具",
+      "code": "Delete",
+      "action": "删除组件",
+      "note": "删除选中的原型元素",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected elements"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "编辑组件文本",
+      "note": "就地编辑选中 UI 组件的标签文本",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "编文本"
+        },
+        "en": {
+          "action": "Edit text",
+          "short": "Edit Txt",
+          "note": "Edit text of selected stencil"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组组件",
+      "note": "将多个选中组件合并为一组",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group",
+          "short": "Group",
+          "note": "Group selected elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "拆散选中的组件编组",
+      "category": "对象",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "增大原型页面缩放倍率",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "放大"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit tool"
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "减小原型页面缩放倍率",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out of canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置 100% 缩放",
+      "note": "将画布缩放复位为 100%",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Reset zoom",
+          "short": "100%",
+          "note": "Reset canvas zoom to 100%"
         }
       }
     }
@@ -130,17 +396,31 @@
     ],
     "basePlatform": "win",
     "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyE",
       "Ctrl::KeyZ",
-      "Ctrl::KeyS"
+      "Ctrl::KeyY",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyA",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0"
     ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 pencil 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from pencil open-source docs.",
+    "sourceNote": "依据 Evolus Pencil Project 官方桌面原型工具默认菜单快捷键整理，覆盖组件编组、导出、文本编辑与缩放。",
+    "sourceNoteEn": "Verified against Evolus Pencil Project desktop prototyping tool default menu shortcuts covering grouping, export, and zoom.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T12:30:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

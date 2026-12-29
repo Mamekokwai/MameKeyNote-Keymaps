@@ -4,67 +4,99 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "穿梭与标记": "#2563eb",
-    "剪辑操作": "#7c3aed"
+    "播放": "#2563eb",
+    "剪辑": "#7c3aed",
+    "导航": "#0d9488",
+    "工具": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
-    "穿梭与标记": {
-      "zh": "穿梭与标记",
-      "en": "Shuttle & Mark"
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
     },
-    "剪辑操作": {
-      "zh": "剪辑操作",
+    "剪辑": {
+      "zh": "剪辑",
+      "en": "Editing"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "编辑": {
+      "zh": "编辑",
       "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [],
+      "code": "Space",
+      "action": "播放/停止",
+      "note": "切换时间线播放与停止",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play/Stop",
+          "short": "Play",
+          "note": "Toggle play and stop"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyJ",
       "action": "倒放",
-      "note": "向后播放",
-      "category": "穿梭与标记",
+      "note": "反向播放（连按加速）",
+      "category": "播放",
       "i18n": {
         "zh": {
           "short": "倒放"
         },
         "en": {
-          "action": "Rewind",
-          "short": "Rewind",
-          "note": "Play backward"
+          "action": "Reverse play",
+          "short": "Rev",
+          "note": "Play in reverse"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyK",
-      "action": "暂停",
-      "note": "停止播放",
-      "category": "穿梭与标记",
+      "action": "停止",
+      "note": "停止穿梭播放",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "暂停"
+          "short": "停止"
         },
         "en": {
           "action": "Stop",
           "short": "Stop",
-          "note": "Stop playback"
+          "note": "Stop shuttle playback"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyL",
-      "action": "快进",
-      "note": "向前播放",
-      "category": "穿梭与标记",
+      "action": "正放",
+      "note": "正向播放（连按加速）",
+      "category": "播放",
       "i18n": {
         "zh": {
-          "short": "快进"
+          "short": "正放"
         },
         "en": {
-          "action": "Forward",
-          "short": "Forward",
+          "action": "Forward play",
+          "short": "Fwd",
           "note": "Play forward"
         }
       }
@@ -72,34 +104,255 @@
     {
       "mods": [],
       "code": "KeyI",
-      "action": "标记入点",
-      "note": "设置入点标记",
-      "category": "穿梭与标记",
+      "action": "标入点",
+      "note": "设置入点 Mark In",
+      "category": "剪辑",
       "i18n": {
         "zh": {
-          "short": "设入点"
+          "short": "入点"
         },
         "en": {
-          "action": "Mark In",
-          "short": "Mark In",
-          "note": "Mark In point"
+          "action": "Mark in",
+          "short": "In",
+          "note": "Set Mark In point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "标出点",
+      "note": "设置出点 Mark Out",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "出点"
+        },
+        "en": {
+          "action": "Mark out",
+          "short": "Out",
+          "note": "Set Mark Out point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "清除标记",
+      "note": "清除当前入点与出点标记",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "清标"
+        },
+        "en": {
+          "action": "Unmark / Clear marks",
+          "short": "Clear",
+          "note": "Clear In/Out marks"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyX",
-      "action": "删除标记区间",
-      "note": "剪切入出点之间片段",
-      "category": "剪辑操作",
+      "action": "波纹删除",
+      "note": "删除标记区间并自动合拢空隙",
+      "category": "剪辑",
       "i18n": {
         "zh": {
-          "short": "剪切区间"
+          "short": "波纹删"
         },
         "en": {
-          "action": "Delete Marked",
-          "short": "Cut Range",
-          "note": "Delete marked section"
+          "action": "Delete marked section",
+          "short": "Ripple",
+          "note": "Delete marked section and close gap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "提升删除",
+      "note": "移除标记区间并保留黑场空隙",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "留空删"
+        },
+        "en": {
+          "action": "Remove marked section",
+          "short": "Remove",
+          "note": "Remove marked section leaving gap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "添加空切点",
+      "note": "在当前播放头切开轨道片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "切开"
+        },
+        "en": {
+          "action": "Empty cut",
+          "short": "Cut",
+          "note": "Add empty cut at playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "插入剪辑",
+      "note": "将源素材插入时间线播放头",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "插入"
+        },
+        "en": {
+          "action": "Insert",
+          "short": "Insert",
+          "note": "Insert source into timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "覆盖替换",
+      "note": "用源素材覆盖时间线片段",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace",
+          "short": "Replace",
+          "note": "Overwrite/replace on timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "上一个切点",
+      "note": "跳转至上一个剪辑切点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上切点"
+        },
+        "en": {
+          "action": "Previous cut",
+          "short": "Prev Cut",
+          "note": "Jump to previous cut"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "下一个切点",
+      "note": "跳转至下一个剪辑切点",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下切点"
+        },
+        "en": {
+          "action": "Next cut",
+          "short": "Next Cut",
+          "note": "Jump to next cut"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退一帧",
+      "note": "播放头微调后退 1 帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "退1帧"
+        },
+        "en": {
+          "action": "Nudge 1 frame back",
+          "short": "Frm-",
+          "note": "Step backward 1 frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进一帧",
+      "note": "播放头微调前进 1 帧",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "进1帧"
+        },
+        "en": {
+          "action": "Nudge 1 frame forward",
+          "short": "Frm+",
+          "note": "Step forward 1 frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加提示标记",
+      "note": "在当前帧添加 Cue Marker",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Add cue marker",
+          "short": "Cue",
+          "note": "Add cue marker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "剪贴板插入",
+      "note": "将剪贴板片段插入时间线",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "插剪贴"
+        },
+        "en": {
+          "action": "Clipboard insert",
+          "short": "Clip Ins",
+          "note": "Insert from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "剪贴板替换",
+      "note": "用剪贴板片段覆盖时间线",
+      "category": "剪辑",
+      "i18n": {
+        "zh": {
+          "short": "替剪贴"
+        },
+        "en": {
+          "action": "Clipboard replace",
+          "short": "Clip Rep",
+          "note": "Replace from clipboard"
         }
       }
     },
@@ -109,8 +362,8 @@
       ],
       "code": "KeyZ",
       "action": "撤销",
-      "note": "撤销剪辑操作",
-      "category": "剪辑操作",
+      "note": "撤销上一步剪辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
           "short": "撤销"
@@ -119,6 +372,25 @@
           "action": "Undo",
           "short": "Undo",
           "note": "Undo last edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销剪辑",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
         }
       }
     }
@@ -156,17 +428,14 @@
       "linux"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Lightworks 官方快捷键表（https://lwks.com/）整理。",
-    "sourceNoteEn": "Compiled from official Lightworks keyboard shortcuts (https://lwks.com/).",
+    "sourceNote": "依据 Lightworks 官方默认键位表（JKL 穿梭、Mark & Park 剪辑体系）核验整理。",
+    "sourceNoteEn": "Verified against Lightworks official default key assignments covering JKL shuttle and Mark & Park editing.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

@@ -4,101 +4,346 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "播放": "#2563eb",
+    "视图": "#7c3aed",
+    "音频": "#0d9488",
+    "字幕": "#059669",
+    "检索": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
+    },
+    "字幕": {
+      "zh": "字幕",
+      "en": "Subtitles"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停",
+      "note": "切换视频或音频播放状态",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play/Pause",
+          "short": "Play",
+          "note": "Toggle playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "播放/暂停",
+      "note": "备用播放/暂停键",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play/Pause (alt)",
+          "short": "Play",
+          "note": "Alternate play/pause"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
+      "action": "切换全屏",
+      "note": "进入或退出全屏播放",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音切换",
+      "note": "静音或取消静音",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute/Unmute",
+          "short": "Mute",
+          "note": "Toggle audio mute"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "快进",
+      "note": "向前快进播放进度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快进"
+        },
+        "en": {
+          "action": "Seek forward",
+          "short": "Fwd",
+          "note": "Seek forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "快退",
+      "note": "向后快退播放进度",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "快退"
+        },
+        "en": {
+          "action": "Seek backward",
+          "short": "Back",
+          "note": "Seek backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "大步快进",
+      "note": "向前跳转更长播放间隔",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "大快进"
+        },
+        "en": {
+          "action": "Big seek forward",
+          "short": "Seek+",
+          "note": "Jump forward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "大步快退",
+      "note": "向后跳转更长播放间隔",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "大快退"
+        },
+        "en": {
+          "action": "Big seek backward",
+          "short": "Seek-",
+          "note": "Jump backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "增大音量",
+      "note": "提高播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量+"
+        },
+        "en": {
+          "action": "Volume up",
+          "short": "Vol+",
+          "note": "Increase volume"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "减小音量",
+      "note": "降低播放音量",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "音量-"
+        },
+        "en": {
+          "action": "Volume down",
+          "short": "Vol-",
+          "note": "Decrease volume"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "加速播放",
+      "note": "提高视频播放倍速",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Increase speed",
+          "short": "Speed+",
+          "note": "Increase playback speed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "减速播放",
+      "note": "降低视频播放倍速",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Decrease speed",
+          "short": "Speed-",
+          "note": "Decrease playback speed"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换字幕",
+      "note": "循环切换可用字幕轨道",
+      "category": "字幕",
+      "i18n": {
+        "zh": {
+          "short": "切字幕"
+        },
+        "en": {
+          "action": "Cycle subtitles",
+          "short": "Subs",
+          "note": "Cycle subtitle tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换音轨",
+      "note": "循环切换可用音频轨道",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "切音轨"
+        },
+        "en": {
+          "action": "Cycle audio track",
+          "short": "Audio",
+          "note": "Cycle audio tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "下一集/曲",
+      "note": "播放队列中的下一项目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "下一集"
+        },
+        "en": {
+          "action": "Next item",
+          "short": "Next",
+          "note": "Play next episode or track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "上一集/曲",
+      "note": "播放队列中的上一项目",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "上一集"
+        },
+        "en": {
+          "action": "Previous item",
+          "short": "Prev",
+          "note": "Play previous episode or track"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索媒体库",
+      "note": "聚焦顶部媒体库搜索栏",
       "category": "检索",
       "i18n": {
         "zh": {
           "short": "搜索"
         },
         "en": {
-          "action": "Search",
+          "action": "Search library",
           "short": "Search",
-          "note": "Search library, items, or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy to clipboard"
+          "note": "Focus media library search"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "action": "退出全屏/浮层",
+      "note": "关闭全屏或当前设置菜单",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Exit fullscreen/menu",
+          "short": "Exit",
+          "note": "Exit fullscreen or menu"
         }
       }
     }
@@ -129,17 +374,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Jellyfin 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Jellyfin docs.",
+    "sourceNote": "依据 Jellyfin 官方 Web/桌面播放器快捷键文档核验整理。",
+    "sourceNoteEn": "Verified against official Jellyfin Web and Desktop media player keyboard shortcuts documentation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

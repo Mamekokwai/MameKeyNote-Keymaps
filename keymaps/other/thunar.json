@@ -4,27 +4,42 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "窗口": "#2563eb",
+    "文件": "#7c3aed",
+    "视图": "#0d9488",
+    "导航": "#059669",
+    "检索": "#d97706",
+    "编辑": "#dc2626",
+    "面板": "#2563eb"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "窗口": {
+      "zh": "窗口",
+      "en": "Window"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
+    },
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
     }
   },
   "bindings": [
@@ -32,9 +47,143 @@
       "mods": [
         "Ctrl"
       ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开新的 Thunar 窗口",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New window",
+          "short": "New Win",
+          "note": "Open new Thunar window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前窗口新建标签页",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New tab",
+          "short": "New Tab",
+          "note": "Open new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭标签页",
+      "note": "关闭当前标签页",
+      "category": "窗口",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close tab",
+          "short": "Close Tab",
+          "note": "Close current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "关闭所有 Thunar 窗口",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Thunar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建文件夹",
+      "note": "在当前目录创建新文件夹",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "建目录"
+        },
+        "en": {
+          "action": "Create folder",
+          "short": "New Dir",
+          "note": "Create new folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示隐藏文件",
+      "note": "切换隐藏文件可见性",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "隐藏项"
+        },
+        "en": {
+          "action": "Show hidden files",
+          "short": "Hidden",
+          "note": "Toggle hidden files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "聚焦地址栏",
+      "note": "打开并聚焦路径输入框",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "地址栏"
+        },
+        "en": {
+          "action": "Open location",
+          "short": "Location",
+          "note": "Focus path bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
       "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
+      "action": "搜索文件",
+      "note": "在当前位置搜索文件",
       "category": "检索",
       "i18n": {
         "zh": {
@@ -43,7 +192,7 @@
         "en": {
           "action": "Search",
           "short": "Search",
-          "note": "Search library or tasks"
+          "note": "Search files"
         }
       }
     },
@@ -53,16 +202,238 @@
       ],
       "code": "KeyR",
       "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "note": "重新加载当前目录",
+      "category": "视图",
       "i18n": {
         "zh": {
           "short": "刷新"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Reload",
+          "short": "Reload",
+          "note": "Reload current folder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名",
+      "note": "重命名选中项",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换侧边栏",
+      "note": "显示或隐藏左侧边栏",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle side pane",
+          "short": "Sidebar",
+          "note": "Show or hide side pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "返回上一浏览目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Back",
+          "short": "Back",
+          "note": "Go back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "前往下一历史目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Forward",
+          "note": "Go forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上级目录",
+      "note": "打开父级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Open parent",
+          "short": "Up",
+          "note": "Go to parent folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Home",
+      "action": "主目录",
+      "note": "打开用户主目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "主目录"
+        },
+        "en": {
+          "action": "Home",
+          "short": "Home",
+          "note": "Open home folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "属性",
+      "note": "打开文件属性对话框",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "属性"
+        },
+        "en": {
+          "action": "Properties",
+          "short": "Props",
+          "note": "Open properties"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至回收站",
+      "note": "移入回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "回收站"
+        },
+        "en": {
+          "action": "Move to trash",
+          "short": "Trash",
+          "note": "Move to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "永久删除",
+      "note": "永久删除选中项",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "永删"
+        },
+        "en": {
+          "action": "Delete permanently",
+          "short": "Perm Del",
+          "note": "Delete permanently"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "图标视图",
+      "note": "切换图标视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图标"
+        },
+        "en": {
+          "action": "Icon view",
+          "short": "Icons",
+          "note": "Switch to icon view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "详细列表视图",
+      "note": "切换详细列表视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "列表"
+        },
+        "en": {
+          "action": "Detailed list",
+          "short": "List",
+          "note": "Switch to detailed list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "紧凑视图",
+      "note": "切换紧凑列表视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "紧凑"
+        },
+        "en": {
+          "action": "Compact view",
+          "short": "Compact",
+          "note": "Switch to compact view"
         }
       }
     },
@@ -72,7 +443,7 @@
       ],
       "code": "KeyC",
       "action": "复制",
-      "note": "复制选中内容",
+      "note": "复制选中文件",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -86,19 +457,59 @@
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中文件",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "剪切"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items"
         }
       }
     }
@@ -129,17 +540,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 thunar 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from thunar open-source docs.",
+    "sourceNote": "依据 Xfce Thunar 官方文档默认快捷键整理，覆盖标签、侧边栏、导航与视图切换。",
+    "sourceNoteEn": "Verified against Xfce Thunar official documentation default shortcuts covering tabs, side pane, navigation, and views.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

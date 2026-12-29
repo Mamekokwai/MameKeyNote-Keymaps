@@ -4,46 +4,301 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "编辑": "#2563eb",
-    "文件": "#7c3aed",
+    "工具": "#2563eb",
+    "视图": "#7c3aed",
     "导航": "#0d9488",
-    "视图": "#059669"
+    "文件": "#059669",
+    "编辑": "#d97706"
   },
   "categoryLabels": {
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
-    },
-    "文件": {
-      "zh": "文件",
-      "en": "文件"
-    },
-    "导航": {
-      "zh": "导航",
-      "en": "导航"
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "编辑": {
+      "zh": "编辑",
+      "en": "Edit"
     }
   },
   "bindings": [
     {
       "mods": [
-        "Ctrl"
+        "Alt",
+        "Shift"
       ],
-      "code": "KeyZ",
-      "action": "撤销",
-      "note": "撤销当前操作",
-      "category": "编辑",
+      "code": "KeyK",
+      "action": "预览邮件合并",
+      "note": "切换邮件合并结果预览",
+      "category": "工具",
       "i18n": {
         "zh": {
-          "short": "撤销"
+          "short": "预览合并"
         },
         "en": {
-          "action": "Undo",
-          "short": "Undo",
-          "note": "Undo current action"
+          "action": "Preview mail merge",
+          "short": "Preview",
+          "note": "Toggle mail merge preview"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "合并到新文档",
+      "note": "执行合并并输出到新文档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "合并文档"
+        },
+        "en": {
+          "action": "Merge to new document",
+          "short": "To Doc",
+          "note": "Merge records into a new document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "打印合并文档",
+      "note": "直接打印合并后的文档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "打印合并"
+        },
+        "en": {
+          "action": "Print merged document",
+          "short": "Print Mrg",
+          "note": "Print the merged document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "编辑数据源",
+      "note": "编辑邮件合并数据源文档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "编数据源"
+        },
+        "en": {
+          "action": "Edit data document",
+          "short": "Edit Data",
+          "note": "Edit mail merge data source"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "插入合并域",
+      "note": "打开插入合并域对话框",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "插合并域"
+        },
+        "en": {
+          "action": "Insert merge field",
+          "short": "Ins Field",
+          "note": "Insert a mail merge field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F9",
+      "action": "切换全部域代码",
+      "note": "在域代码与域结果间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全切域码"
+        },
+        "en": {
+          "action": "Toggle all field codes",
+          "short": "All Fields",
+          "note": "Switch between all field codes and results"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F9",
+      "action": "切换选中域代码",
+      "note": "切换当前选中域的代码显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "切选中域"
+        },
+        "en": {
+          "action": "Toggle selected field",
+          "short": "Sel Field",
+          "note": "Toggle code for selected field"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "更新选中域",
+      "note": "刷新选中邮件合并域的值",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "更新域"
+        },
+        "en": {
+          "action": "Update selected fields",
+          "short": "Update",
+          "note": "Update selected field values"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F9",
+      "action": "插入空域",
+      "note": "插入一对空白域花括号",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "插空域"
+        },
+        "en": {
+          "action": "Insert empty field",
+          "short": "New Field",
+          "note": "Insert an empty field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F9",
+      "action": "取消域链接",
+      "note": "将选中域转为纯静态文本",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "转静态"
+        },
+        "en": {
+          "action": "Unlink field",
+          "short": "Unlink",
+          "note": "Convert field to static text"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "下一个域",
+      "note": "跳转到文档中下一个域",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下个域"
+        },
+        "en": {
+          "action": "Next field",
+          "short": "Next Fld",
+          "note": "Jump to next field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F11",
+      "action": "上一个域",
+      "note": "跳转到文档中上一个域",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上个域"
+        },
+        "en": {
+          "action": "Previous field",
+          "short": "Prev Fld",
+          "note": "Jump to previous field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F11",
+      "action": "锁定域",
+      "note": "防止选中域被自动更新",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "锁定域"
+        },
+        "en": {
+          "action": "Lock field",
+          "short": "Lock",
+          "note": "Lock selected field"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F11",
+      "action": "解锁域",
+      "note": "允许选中域重新更新",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "解锁域"
+        },
+        "en": {
+          "action": "Unlock field",
+          "short": "Unlock",
+          "note": "Unlock selected field"
         }
       }
     },
@@ -53,7 +308,7 @@
       ],
       "code": "KeyS",
       "action": "保存",
-      "note": "保存工程或文档",
+      "note": "保存主文档",
       "category": "文件",
       "i18n": {
         "zh": {
@@ -62,7 +317,7 @@
         "en": {
           "action": "Save",
           "short": "Save",
-          "note": "Save project or document"
+          "note": "Save main document"
         }
       }
     },
@@ -70,35 +325,56 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "查找",
-      "note": "检索当前视图",
-      "category": "导航",
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "查找"
+          "short": "撤销"
         },
         "en": {
-          "action": "Find",
-          "short": "Find",
-          "note": "Search current view"
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo edit"
         }
       }
     },
     {
-      "mods": [],
-      "code": "Escape",
-      "action": "取消",
-      "note": "退出当前面板或模式",
-      "category": "视图",
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做编辑",
+      "category": "编辑",
       "i18n": {
         "zh": {
-          "short": "取消"
+          "short": "重做"
         },
         "en": {
-          "action": "Cancel",
-          "short": "Cancel",
-          "note": "Exit current panel or mode"
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印",
+      "note": "打开打印设置",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打印"
+        },
+        "en": {
+          "action": "Print",
+          "short": "Print",
+          "note": "Open print dialog"
         }
       }
     }
@@ -127,18 +403,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyZ",
-      "Ctrl::KeyS"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Word Mail Merge 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Word Mail Merge docs.",
+    "sourceNote": "依据 Microsoft Word 官方邮件合并与域代码快捷键文档整理。",
+    "sourceNoteEn": "Verified against official Microsoft Word Mail Merge and Field Codes keyboard shortcuts documentation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:10:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

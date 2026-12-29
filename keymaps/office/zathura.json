@@ -4,12 +4,27 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "阅读与缩放": "#2563eb"
+    "导航": "#2563eb",
+    "视图": "#7c3aed",
+    "检索": "#0d9488",
+    "文件": "#059669"
   },
   "categoryLabels": {
-    "阅读与缩放": {
-      "zh": "阅读与缩放",
-      "en": "Reading"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
+    },
+    "视图": {
+      "zh": "视图",
+      "en": "View"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     }
   },
   "bindings": [
@@ -17,16 +32,16 @@
       "mods": [],
       "code": "KeyJ",
       "action": "向下滚动",
-      "note": "向下翻阅页面",
-      "category": "阅读与缩放",
+      "note": "向下滚动页面",
+      "category": "导航",
       "i18n": {
         "zh": {
           "short": "下滚"
         },
         "en": {
-          "action": "Scroll Down",
-          "short": "Scroll Down",
-          "note": "Scroll down"
+          "action": "Scroll down",
+          "short": "Down",
+          "note": "Scroll page down"
         }
       }
     },
@@ -34,50 +49,459 @@
       "mods": [],
       "code": "KeyK",
       "action": "向上滚动",
-      "note": "向上翻阅页面",
-      "category": "阅读与缩放",
+      "note": "向上滚动页面",
+      "category": "导航",
       "i18n": {
         "zh": {
           "short": "上滚"
         },
         "en": {
-          "action": "Scroll Up",
-          "short": "Scroll Up",
-          "note": "Scroll up"
+          "action": "Scroll up",
+          "short": "Up",
+          "note": "Scroll page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "向左滚动",
+      "note": "向左滚动页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "左滚"
+        },
+        "en": {
+          "action": "Scroll left",
+          "short": "Left",
+          "note": "Scroll page left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "向右滚动",
+      "note": "向右滚动页面",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "右滚"
+        },
+        "en": {
+          "action": "Scroll right",
+          "short": "Right",
+          "note": "Scroll page right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下半页",
+      "note": "向下滚动半页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下半页"
+        },
+        "en": {
+          "action": "Half page down",
+          "short": "Half Dn",
+          "note": "Scroll half page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "向上半页",
+      "note": "向上滚动半页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上半页"
+        },
+        "en": {
+          "action": "Half page up",
+          "short": "Half Up",
+          "note": "Scroll half page up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "向下翻页",
+      "note": "向下滚动整页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下页"
+        },
+        "en": {
+          "action": "Page down",
+          "short": "PgDn",
+          "note": "Scroll full page down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "向上翻页",
+      "note": "向上滚动整页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上页"
+        },
+        "en": {
+          "action": "Page up",
+          "short": "PgUp",
+          "note": "Scroll full page up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "下一页",
+      "note": "跳转至下一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next page",
+          "short": "Next Pg",
+          "note": "Jump to next page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "上一页",
+      "note": "跳转至上一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous page",
+          "short": "Prev Pg",
+          "note": "Jump to previous page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳至末页",
+      "note": "跳转到文档最后一页",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "末页"
+        },
+        "en": {
+          "action": "Go to last page",
+          "short": "Last Pg",
+          "note": "Jump to last page"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大",
+      "note": "放大文档视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom in",
+          "short": "Zoom+",
+          "note": "Zoom in document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小",
+      "note": "缩小文档视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom out",
+          "short": "Zoom-",
+          "note": "Zoom out document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "适配最佳大小",
+      "note": "调整缩放以适配整页",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适页"
+        },
+        "en": {
+          "action": "Best fit",
+          "short": "Fit",
+          "note": "Adjust zoom to best fit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "适配页面宽度",
+      "note": "调整缩放以适配宽度",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "适宽"
+        },
+        "en": {
+          "action": "Fit width",
+          "short": "Width",
+          "note": "Adjust zoom to page width"
         }
       }
     },
     {
       "mods": [],
       "code": "KeyR",
-      "action": "旋转页面",
-      "note": "顺时针旋转 90 度",
-      "category": "阅读与缩放",
+      "action": "顺时针旋转",
+      "note": "将页面顺时针旋转 90 度",
+      "category": "视图",
       "i18n": {
         "zh": {
           "short": "旋转"
         },
         "en": {
-          "action": "Rotate Page",
+          "action": "Rotate",
           "short": "Rotate",
-          "note": "Rotate page"
+          "note": "Rotate page 90 degrees clockwise"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "双页模式",
+      "note": "切换单页/双页并排视图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "双页"
+        },
+        "en": {
+          "action": "Dual page mode",
+          "short": "Dual",
+          "note": "Toggle dual page view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反色模式",
+      "note": "切换夜间/反色渲染",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "反色"
+        },
+        "en": {
+          "action": "Recolor",
+          "short": "Invert",
+          "note": "Toggle recolor mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换目录索引",
+      "note": "打开或关闭文档目录视图",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "目录"
+        },
+        "en": {
+          "action": "Toggle index",
+          "short": "Index",
+          "note": "Toggle table of contents"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "跟随链接",
+      "note": "高亮并按编号跳转页面链接",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "链接"
+        },
+        "en": {
+          "action": "Follow link",
+          "short": "Link",
+          "note": "Highlight and follow links"
         }
       }
     },
     {
       "mods": [],
       "code": "Slash",
-      "action": "搜索文本",
-      "note": "在文档中查找关键词",
-      "category": "阅读与缩放",
+      "action": "向前搜索",
+      "note": "打开向前搜索输入栏",
+      "category": "检索",
       "i18n": {
         "zh": {
           "short": "搜索"
         },
         "en": {
-          "action": "Search Text",
+          "action": "Search forward",
           "short": "Search",
-          "note": "Search document text"
+          "note": "Search forward in document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "向后搜索",
+      "note": "打开向后搜索输入栏",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "反搜"
+        },
+        "en": {
+          "action": "Search backward",
+          "short": "Back Srch",
+          "note": "Search backward in document"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一个匹配",
+      "note": "跳至下一个搜索结果",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "下个"
+        },
+        "en": {
+          "action": "Next match",
+          "short": "Next",
+          "note": "Jump to next search result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "上一个匹配",
+      "note": "跳至上一个搜索结果",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "上个"
+        },
+        "en": {
+          "action": "Previous match",
+          "short": "Prev",
+          "note": "Jump to previous search result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "演示模式",
+      "note": "切换幻灯片演示模式",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "演示"
+        },
+        "en": {
+          "action": "Presentation mode",
+          "short": "Present",
+          "note": "Toggle presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "全屏模式",
+      "note": "切换全屏显示",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen",
+          "short": "Full",
+          "note": "Toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "关闭 Zathura",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit Zathura"
         }
       }
     }
@@ -117,11 +541,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Zathura 官方手册（https://pwmt.org/projects/zathura/）整理。",
-    "sourceNoteEn": "Compiled from official Zathura manual (https://pwmt.org/projects/zathura/).",
+    "sourceNote": "依据 Zathura 官方手册（man zathura）默认键位整理，剔除无依据的模板快捷键。",
+    "sourceNoteEn": "Verified against official Zathura manual (man zathura) default bindings; removed templated placeholders.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T02:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "键位位置以 US ANSI 键盘布局为基准",
     "license": "CC-BY-4.0"
   }

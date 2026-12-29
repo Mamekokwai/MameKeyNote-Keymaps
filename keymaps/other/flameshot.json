@@ -4,27 +4,32 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "编辑": "#7c3aed",
+    "视图": "#0d9488",
+    "选区": "#059669",
+    "标注": "#d97706"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "标注": {
+      "zh": "标注",
+      "en": "Annotate"
     }
   },
   "bindings": [
@@ -32,73 +37,390 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
-      "category": "检索",
-      "i18n": {
-        "zh": {
-          "short": "搜索"
-        },
-        "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library, items, or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
       "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
-      "category": "编辑",
+      "action": "复制到剪贴板",
+      "note": "复制截图并退出捕获模式",
+      "category": "文件",
       "i18n": {
         "zh": {
           "short": "复制"
         },
         "en": {
-          "action": "Copy",
+          "action": "Copy to clipboard",
           "short": "Copy",
-          "note": "Copy to clipboard"
+          "note": "Copy capture to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存截图",
+      "note": "将截图保存到本地文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save capture",
+          "short": "Save",
+          "note": "Save capture to file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销标注",
+      "note": "撤销上一步标注操作",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last annotation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做标注",
+      "note": "重做已撤销的标注",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone annotation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换侧边栏",
+      "note": "显示或隐藏颜色与粗细侧栏",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle side panel",
+          "short": "Panel",
+          "note": "Toggle color and thickness panel"
         }
       }
     },
     {
       "mods": [],
       "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "action": "退出截图",
+      "note": "取消当前截图会话",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "退出"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Quit capture",
+          "short": "Quit",
+          "note": "Cancel and exit capture"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "上移选区",
+      "note": "将截图选区向上微调 1px",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move selection up",
+          "short": "Up",
+          "note": "Move selection up 1px"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "下移选区",
+      "note": "将截图选区向下微调 1px",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move selection down",
+          "short": "Down",
+          "note": "Move selection down 1px"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移选区",
+      "note": "将截图选区向左微调 1px",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move selection left",
+          "short": "Left",
+          "note": "Move selection left 1px"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移选区",
+      "note": "将截图选区向右微调 1px",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move selection right",
+          "short": "Right",
+          "note": "Move selection right 1px"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "纵向缩小选区",
+      "note": "按像素调整选区高度",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "缩高"
+        },
+        "en": {
+          "action": "Resize height up",
+          "short": "H-",
+          "note": "Resize selection height"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "纵向扩大选区",
+      "note": "按像素增加选区高度",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "增高"
+        },
+        "en": {
+          "action": "Resize height down",
+          "short": "H+",
+          "note": "Increase selection height"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowLeft",
+      "action": "横向缩小选区",
+      "note": "按像素减小选区宽度",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "缩宽"
+        },
+        "en": {
+          "action": "Resize width left",
+          "short": "W-",
+          "note": "Decrease selection width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "ArrowRight",
+      "action": "横向扩大选区",
+      "note": "按像素增加选区宽度",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "增宽"
+        },
+        "en": {
+          "action": "Resize width right",
+          "short": "W+",
+          "note": "Increase selection width"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "画笔工具",
+      "note": "选择自由画笔标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "画笔"
+        },
+        "en": {
+          "action": "Pencil tool",
+          "short": "Pencil",
+          "note": "Select freehand pencil"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "直线工具",
+      "note": "选择直线标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "直线"
+        },
+        "en": {
+          "action": "Line tool",
+          "short": "Line",
+          "note": "Select straight line"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "箭头工具",
+      "note": "选择箭头标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "箭头"
+        },
+        "en": {
+          "action": "Arrow tool",
+          "short": "Arrow",
+          "note": "Select arrow tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形工具",
+      "note": "选择矩形框标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Rectangle tool",
+          "short": "Rect",
+          "note": "Select rectangle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "椭圆工具",
+      "note": "选择圆形/椭圆标注",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "圆形"
+        },
+        "en": {
+          "action": "Circle tool",
+          "short": "Circle",
+          "note": "Select circle tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "荧光笔",
+      "note": "选择半透明高亮标记",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "高亮"
+        },
+        "en": {
+          "action": "Marker tool",
+          "short": "Marker",
+          "note": "Select highlighter marker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "马赛克/模糊",
+      "note": "选择像素化遮挡工具",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "模糊"
+        },
+        "en": {
+          "action": "Pixelate tool",
+          "short": "Blur",
+          "note": "Select pixelate/blur tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "文字工具",
+      "note": "在截图上添加文字说明",
+      "category": "标注",
+      "i18n": {
+        "zh": {
+          "short": "文字"
+        },
+        "en": {
+          "action": "Text tool",
+          "short": "Text",
+          "note": "Add text annotation"
         }
       }
     }
@@ -132,11 +454,11 @@
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Flameshot 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Flameshot docs.",
+    "sourceNote": "依据 Flameshot 官方文档（flameshot.org/docs/guide/key-bindings）核验整理截图与标注快捷键。",
+    "sourceNoteEn": "Verified against official Flameshot documentation (flameshot.org/docs/guide/key-bindings) for capture and annotation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

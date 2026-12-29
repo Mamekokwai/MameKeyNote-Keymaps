@@ -4,101 +4,311 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#2563eb",
+    "文件": "#7c3aed",
+    "选区": "#0d9488",
+    "排序": "#059669",
+    "视图": "#d97706",
+    "同步": "#dc2626"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+    "文件": {
+      "zh": "文件",
+      "en": "File"
     },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "选区": {
+      "zh": "选区",
+      "en": "Selection"
+    },
+    "排序": {
+      "zh": "排序",
+      "en": "Sort"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "同步": {
+      "zh": "同步",
+      "en": "Sync"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索条目或任务",
-      "category": "检索",
+      "mods": [],
+      "code": "KeyK",
+      "action": "向上移动",
+      "note": "将光标移至上一条目",
+      "category": "导航",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "上移"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search items or tasks"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制选中内容",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy selection"
+          "action": "Move up",
+          "short": "Up",
+          "note": "Move cursor up"
         }
       }
     },
     {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
+      "code": "KeyJ",
+      "action": "向下移动",
+      "note": "将光标移至下一条目",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move down",
+          "short": "Down",
+          "note": "Move cursor down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "进入目录",
+      "note": "打开选中的子目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "进入"
+        },
+        "en": {
+          "action": "Open directory",
+          "short": "Open",
+          "note": "Enter selected directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "返回上级",
+      "note": "返回父级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent directory",
+          "short": "Parent",
+          "note": "Go to parent directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "删除选中项",
+      "note": "删除选中的文件或目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete selected",
+          "short": "Delete",
+          "note": "Delete selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "清空目录",
+      "note": "清空选中目录内的所有文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "清空"
+        },
+        "en": {
+          "action": "Empty directory",
+          "short": "Empty",
+          "note": "Empty selected directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "标记条目",
+      "note": "标记当前项以批量删除",
+      "category": "选区",
+      "i18n": {
+        "zh": {
+          "short": "标记"
+        },
+        "en": {
+          "action": "Mark item",
+          "short": "Mark",
+          "note": "Mark item for batch action"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "按名称排序",
+      "note": "按文件名排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按名排"
+        },
+        "en": {
+          "action": "Sort by name",
+          "short": "Name",
+          "note": "Sort by name"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "按大小排序",
+      "note": "按占用大小排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按大小"
+        },
+        "en": {
+          "action": "Sort by size",
+          "short": "Size",
+          "note": "Sort by size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "按条目数排序",
+      "note": "按子项数量排序",
+      "category": "排序",
+      "i18n": {
+        "zh": {
+          "short": "按数量"
+        },
+        "en": {
+          "action": "Sort by items",
+          "short": "Count",
+          "note": "Sort by item count"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "切换表观大小",
+      "note": "在磁盘占用与表观大小间切换",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "表观"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Toggle apparent size",
+          "short": "Apparent",
+          "note": "Toggle apparent vs disk size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "显示/隐藏图表",
+      "note": "切换占用比例条形图",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "图表"
+        },
+        "en": {
+          "action": "Toggle graph",
+          "short": "Graph",
+          "note": "Show or hide usage graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "查看详情",
+      "note": "显示选中项元数据信息",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Show info",
+          "short": "Info",
+          "note": "Show item information"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重新扫描",
+      "note": "重新统计当前目录",
+      "category": "同步",
+      "i18n": {
+        "zh": {
+          "short": "重扫"
+        },
+        "en": {
+          "action": "Rescan directory",
+          "short": "Rescan",
+          "note": "Rescan current directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "帮助",
+      "note": "打开按键帮助弹窗",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help",
+          "short": "Help",
+          "note": "Show help dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 gdu",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit gdu"
         }
       }
     }
@@ -129,17 +339,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 gdu 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from gdu open-source docs.",
+    "sourceNote": "依据 gdu 官方仓库文档（github.com/dundee/gdu）核验交互式磁盘分析快捷键。",
+    "sourceNoteEn": "Verified against official gdu documentation (github.com/dundee/gdu) for interactive disk usage shortcuts.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:30:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

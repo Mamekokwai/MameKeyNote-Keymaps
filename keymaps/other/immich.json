@@ -4,37 +4,278 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "导航": "#2563eb",
+    "视图": "#7c3aed",
+    "工具": "#0d9488",
+    "面板": "#059669",
+    "文件": "#d97706",
+    "播放": "#dc2626",
+    "音频": "#2563eb",
+    "检索": "#7c3aed"
   },
   "categoryLabels": {
-    "检索": {
-      "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
-    },
-    "编辑": {
-      "zh": "编辑",
-      "en": "编辑"
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
+    "面板": {
+      "zh": "面板",
+      "en": "Panels"
+    },
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "播放": {
+      "zh": "播放",
+      "en": "Playback"
+    },
+    "音频": {
+      "zh": "音频",
+      "en": "Audio"
+    },
+    "检索": {
+      "zh": "检索",
+      "en": "Search"
     }
   },
   "bindings": [
     {
-      "mods": [
-        "Ctrl"
-      ],
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张",
+      "note": "浏览下一张照片或视频",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "下张"
+        },
+        "en": {
+          "action": "Next asset",
+          "short": "Next",
+          "note": "View next photo or video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张",
+      "note": "浏览上一张照片或视频",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上张"
+        },
+        "en": {
+          "action": "Previous asset",
+          "short": "Prev",
+          "note": "View previous photo or video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭预览/取消选择",
+      "note": "退出大图预览或清空多选",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭"
+        },
+        "en": {
+          "action": "Close / Deselect",
+          "short": "Close",
+          "note": "Close viewer or clear selection"
+        }
+      }
+    },
+    {
+      "mods": [],
       "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库、条目或任务",
+      "action": "收藏/取消收藏",
+      "note": "切换当前照片的收藏星标",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "收藏"
+        },
+        "en": {
+          "action": "Toggle favorite",
+          "short": "Fav",
+          "note": "Favorite or unfavorite asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "详情面板",
+      "note": "打开或关闭 EXIF 信息侧栏",
+      "category": "面板",
+      "i18n": {
+        "zh": {
+          "short": "详情"
+        },
+        "en": {
+          "action": "Toggle info panel",
+          "short": "Info",
+          "note": "Toggle EXIF info panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "归档",
+      "note": "将当前照片移入或移出归档",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "归档"
+        },
+        "en": {
+          "action": "Toggle archive",
+          "short": "Archive",
+          "note": "Archive or unarchive asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至回收站",
+      "note": "将当前或选中照片移至回收站",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Move to trash",
+          "short": "Trash",
+          "note": "Move asset to trash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "下载原图",
+      "note": "下载当前照片或视频原文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "下载"
+        },
+        "en": {
+          "action": "Download asset",
+          "short": "Down",
+          "note": "Download original asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停视频",
+      "note": "控制视频预览播放状态",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play/Pause video",
+          "short": "Play",
+          "note": "Play or pause video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "静音视频",
+      "note": "切换视频预览静音状态",
+      "category": "音频",
+      "i18n": {
+        "zh": {
+          "short": "静音"
+        },
+        "en": {
+          "action": "Mute video",
+          "short": "Mute",
+          "note": "Mute or unmute video"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "循环播放",
+      "note": "切换视频循环播放",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "循环"
+        },
+        "en": {
+          "action": "Toggle loop",
+          "short": "Loop",
+          "note": "Toggle video loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩放切换",
+      "note": "在适配视图与 100% 缩放间切换",
+      "category": "视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Toggle zoom",
+          "short": "Zoom",
+          "note": "Toggle fit and 100% zoom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "幻灯片播放",
+      "note": "开始或停止幻灯片轮播",
+      "category": "播放",
+      "i18n": {
+        "zh": {
+          "short": "幻灯片"
+        },
+        "en": {
+          "action": "Slideshow",
+          "short": "Slide",
+          "note": "Start or stop slideshow"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索照片",
+      "note": "聚焦顶部搜索栏",
       "category": "检索",
       "i18n": {
         "zh": {
@@ -43,62 +284,26 @@
         "en": {
           "action": "Search",
           "short": "Search",
-          "note": "Search library, items, or tasks"
+          "note": "Focus search bar"
         }
       }
     },
     {
       "mods": [
-        "Ctrl"
+        "Shift"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新扫描或同步状态",
-      "category": "同步",
-      "i18n": {
-        "zh": {
-          "short": "刷新"
-        },
-        "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Rescan or sync state"
-        }
-      }
-    },
-    {
-      "mods": [
-        "Ctrl"
-      ],
-      "code": "KeyC",
-      "action": "复制",
-      "note": "复制到剪贴板",
-      "category": "编辑",
-      "i18n": {
-        "zh": {
-          "short": "复制"
-        },
-        "en": {
-          "action": "Copy",
-          "short": "Copy",
-          "note": "Copy to clipboard"
-        }
-      }
-    },
-    {
-      "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "退出当前窗口或预览",
+      "code": "Slash",
+      "action": "快捷键帮助",
+      "note": "显示 Immich 快捷键列表",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "帮助"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close current window or preview"
+          "action": "Shortcuts help",
+          "short": "Help",
+          "note": "Show keyboard shortcuts"
         }
       }
     }
@@ -129,17 +334,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 Immich 官方文档整理。",
-    "sourceNoteEn": "Compiled from official Immich docs.",
+    "sourceNote": "依据 Immich 官方 Web 端快捷键弹窗核验整理照片浏览、收藏、归档与播放键位。",
+    "sourceNoteEn": "Verified against official Immich Web keyboard shortcuts dialog for photo browsing, favorites, archive, and playback.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:25:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

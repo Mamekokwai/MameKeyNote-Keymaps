@@ -4,27 +4,37 @@
   "layout": "ansi-87",
   "defaultLocale": "zh",
   "categoryColors": {
-    "检索": "#2563eb",
-    "同步": "#7c3aed",
-    "编辑": "#0d9488",
-    "视图": "#059669"
+    "文件": "#2563eb",
+    "工具": "#7c3aed",
+    "检索": "#0d9488",
+    "编辑": "#059669",
+    "视图": "#d97706",
+    "导航": "#dc2626"
   },
   "categoryLabels": {
+    "文件": {
+      "zh": "文件",
+      "en": "File"
+    },
+    "工具": {
+      "zh": "工具",
+      "en": "Tools"
+    },
     "检索": {
       "zh": "检索",
-      "en": "检索"
-    },
-    "同步": {
-      "zh": "同步",
-      "en": "同步"
+      "en": "Search"
     },
     "编辑": {
       "zh": "编辑",
-      "en": "编辑"
+      "en": "Edit"
     },
     "视图": {
       "zh": "视图",
-      "en": "视图"
+      "en": "View"
+    },
+    "导航": {
+      "zh": "导航",
+      "en": "Navigation"
     }
   },
   "bindings": [
@@ -32,18 +42,18 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyF",
-      "action": "搜索",
-      "note": "检索库或任务",
-      "category": "检索",
+      "code": "KeyN",
+      "action": "新建压缩包",
+      "note": "将选中文件添加到新压缩包",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "搜索"
+          "short": "压缩"
         },
         "en": {
-          "action": "Search",
-          "short": "Search",
-          "note": "Search library or tasks"
+          "action": "Add to archive",
+          "short": "Add",
+          "note": "Create new archive from selection"
         }
       }
     },
@@ -51,18 +61,114 @@
       "mods": [
         "Ctrl"
       ],
-      "code": "KeyR",
-      "action": "刷新",
-      "note": "重新同步状态",
-      "category": "同步",
+      "code": "KeyE",
+      "action": "解压",
+      "note": "打开解压目标设置对话框",
+      "category": "文件",
       "i18n": {
         "zh": {
-          "short": "刷新"
+          "short": "解压"
         },
         "en": {
-          "action": "Refresh",
-          "short": "Refresh",
-          "note": "Resync state"
+          "action": "Extract",
+          "short": "Extract",
+          "note": "Open extract dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "解压到此处",
+      "note": "直接解压到当前目录",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "解到此"
+        },
+        "en": {
+          "action": "Extract here",
+          "short": "Ext Here",
+          "note": "Extract archive to current folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "测试归档",
+      "note": "校验压缩包完整性",
+      "category": "工具",
+      "i18n": {
+        "zh": {
+          "short": "测试"
+        },
+        "en": {
+          "action": "Test archive",
+          "short": "Test",
+          "note": "Test archive integrity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开归档",
+      "note": "打开现有压缩文件",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open archive",
+          "short": "Open",
+          "note": "Open archive file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找文件",
+      "note": "在当前目录或归档内检索",
+      "category": "检索",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Find files in folder or archive"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中全部条目",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select all",
+          "short": "All",
+          "note": "Select all items"
         }
       }
     },
@@ -72,7 +178,7 @@
       ],
       "code": "KeyC",
       "action": "复制",
-      "note": "复制选中内容",
+      "note": "复制选中文件",
       "category": "编辑",
       "i18n": {
         "zh": {
@@ -86,19 +192,203 @@
       }
     },
     {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste files"
+        }
+      }
+    },
+    {
       "mods": [],
-      "code": "Escape",
-      "action": "关闭",
-      "note": "关闭当前窗口",
+      "code": "F2",
+      "action": "重命名",
+      "note": "重命名选中文件",
+      "category": "编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename",
+          "short": "Rename",
+          "note": "Rename selected item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新",
+      "note": "刷新当前视图",
       "category": "视图",
       "i18n": {
         "zh": {
-          "short": "关闭"
+          "short": "刷新"
         },
         "en": {
-          "action": "Close",
-          "short": "Close",
-          "note": "Close window"
+          "action": "Refresh",
+          "short": "Refresh",
+          "note": "Refresh view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除",
+      "note": "删除选中条目",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "上级目录",
+      "note": "返回父级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上级"
+        },
+        "en": {
+          "action": "Parent directory",
+          "short": "Parent",
+          "note": "Go to parent directory"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退",
+      "note": "返回上一历史路径",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Back",
+          "short": "Back",
+          "note": "Navigate back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "前进",
+      "note": "前往下一历史路径",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Forward",
+          "short": "Forward",
+          "note": "Navigate forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "向上一级",
+      "note": "进入上一级目录",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "上层"
+        },
+        "en": {
+          "action": "Up one level",
+          "short": "Up",
+          "note": "Go up one level"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "聚焦地址栏",
+      "note": "选中地址栏输入路径",
+      "category": "导航",
+      "i18n": {
+        "zh": {
+          "short": "地址栏"
+        },
+        "en": {
+          "action": "Focus address bar",
+          "short": "Path",
+          "note": "Focus address bar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出",
+      "note": "退出 PeaZip",
+      "category": "文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Quit PeaZip"
         }
       }
     }
@@ -129,17 +419,14 @@
       "mac"
     ],
     "basePlatform": "win",
-    "macEquivalents": [
-      "Ctrl::KeyF"
-    ],
     "presetType": "official_default",
     "sourceType": "official_docs",
     "maintainerType": "maintainer",
-    "sourceNote": "依据 peazip 开源项目文档整理。",
-    "sourceNoteEn": "Compiled from peazip open-source docs.",
+    "sourceNote": "依据 PeaZip 官方文档整理归档压缩、解压、测试与文件浏览快捷键。",
+    "sourceNoteEn": "Verified against PeaZip official documentation for archive creation, extraction, testing, and navigation.",
     "author": "Hunyuan Hy",
-    "revision": 1,
-    "updatedAt": "2026-12-29T03:35:00Z",
+    "revision": 2,
+    "updatedAt": "2026-12-29T09:00:00Z",
     "keyboardLayoutNote": "US ANSI",
     "license": "CC-BY-4.0"
   }

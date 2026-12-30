@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **138** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -65,6 +65,7 @@
 | [k9s Plugins 键位](../../keymaps/dev/k9s-plugins.json) | 0.32+ | [`keymaps/dev/k9s-plugins.json`](../../keymaps/dev/k9s-plugins.json) | 官方默认 |
 | [k9s 键位](../../keymaps/dev/k9s-tui.json) | OSS | [`keymaps/dev/k9s-tui.json`](../../keymaps/dev/k9s-tui.json) | 官方默认 |
 | [Keil µVision5 / µVision4 默认键位](../../keymaps/dev/keil-uvision.json) | 5 / 4 | [`keymaps/dev/keil-uvision.json`](../../keymaps/dev/keil-uvision.json) | 官方默认 |
+| [Kiro IDE 默认键位](../../keymaps/dev/kiro.json) | 1.x | [`keymaps/dev/kiro.json`](../../keymaps/dev/kiro.json) | 官方默认 |
 | [kitty 键位](../../keymaps/dev/kitty.json) | 0.37+ | [`keymaps/dev/kitty.json`](../../keymaps/dev/kitty.json) | 官方默认 |
 | [konsole 键位](../../keymaps/dev/konsole.json) | OSS | [`keymaps/dev/konsole.json`](../../keymaps/dev/konsole.json) | 官方默认 |
 | [Lapce 键位](../../keymaps/dev/lapce.json) | 0.4+ | [`keymaps/dev/lapce.json`](../../keymaps/dev/lapce.json) | 官方默认 |
@@ -75,6 +76,7 @@
 | [lazygit 键位](../../keymaps/dev/lazygit-tui.json) | OSS | [`keymaps/dev/lazygit-tui.json`](../../keymaps/dev/lazygit-tui.json) | 官方默认 |
 | [lf 键位](../../keymaps/dev/lf.json) | r33+ | [`keymaps/dev/lf.json`](../../keymaps/dev/lf.json) | 官方默认 |
 | [locust 键位](../../keymaps/dev/locust.json) | OSS | [`keymaps/dev/locust.json`](../../keymaps/dev/locust.json) | 官方默认 |
+| [MATLAB 桌面默认键位](../../keymaps/dev/matlab.json) | R2025a / R2026b | [`keymaps/dev/matlab.json`](../../keymaps/dev/matlab.json) | 官方默认 |
 | [mitmproxy 键位](../../keymaps/dev/mitmproxy.json) | OSS | [`keymaps/dev/mitmproxy.json`](../../keymaps/dev/mitmproxy.json) | 官方默认 |
 | [MSYS2 默认键位](../../keymaps/dev/msys2.json) | Mintty / Bash 环境 | [`keymaps/dev/msys2.json`](../../keymaps/dev/msys2.json) | 官方默认 |
 | [mtr-cli 键位](../../keymaps/dev/mtr-cli.json) | OSS | [`keymaps/dev/mtr-cli.json`](../../keymaps/dev/mtr-cli.json) | 官方默认 |
@@ -89,6 +91,8 @@
 | [Nushell 键位](../../keymaps/dev/nushell.json) | 0.99+ | [`keymaps/dev/nushell.json`](../../keymaps/dev/nushell.json) | 官方默认 |
 | [nvtop 键位](../../keymaps/dev/nvtop.json) | OSS | [`keymaps/dev/nvtop.json`](../../keymaps/dev/nvtop.json) | 官方默认 |
 | [Ollama 键位](../../keymaps/dev/ollama.json) | Current | [`keymaps/dev/ollama.json`](../../keymaps/dev/ollama.json) | 官方默认 |
+| [OpenAI Codex (CLI & 桌面端)](../../keymaps/dev/openai-codex.json) | 2026 | [`keymaps/dev/openai-codex.json`](../../keymaps/dev/openai-codex.json) | 官方默认 |
+| [OpenCode 终端 AI 助手](../../keymaps/dev/opencode.json) | 1.x | [`keymaps/dev/opencode.json`](../../keymaps/dev/opencode.json) | 官方默认 |
 | [perf-tools 键位](../../keymaps/dev/perf-tools.json) | OSS | [`keymaps/dev/perf-tools.json`](../../keymaps/dev/perf-tools.json) | 官方默认 |
 | [pgAdmin 4 键位](../../keymaps/dev/pgadmin.json) | 8.x | [`keymaps/dev/pgadmin.json`](../../keymaps/dev/pgadmin.json) | 官方默认 |
 | [PhpStorm 默认键位](../../keymaps/dev/phpstorm.json) | 2024.x / 2025.x | [`keymaps/dev/phpstorm.json`](../../keymaps/dev/phpstorm.json) | 官方默认 |
@@ -122,6 +126,7 @@
 | [tilix 键位](../../keymaps/dev/tilix.json) | OSS | [`keymaps/dev/tilix.json`](../../keymaps/dev/tilix.json) | 官方默认 |
 | [Tilt 键位](../../keymaps/dev/tilt.json) | 0.33+ | [`keymaps/dev/tilt.json`](../../keymaps/dev/tilt.json) | 官方默认 |
 | [tmux](../../keymaps/dev/tmux.json) | 3.x | [`keymaps/dev/tmux.json`](../../keymaps/dev/tmux.json) | 官方默认 |
+| [TRAE IDE 默认键位](../../keymaps/dev/trae.json) | 2.x | [`keymaps/dev/trae.json`](../../keymaps/dev/trae.json) | 官方默认 |
 | [vegeta 键位](../../keymaps/dev/vegeta.json) | OSS | [`keymaps/dev/vegeta.json`](../../keymaps/dev/vegeta.json) | 官方默认 |
 | [Vim / Neovim 默认键位](../../keymaps/dev/vim-neovim.json) | Vim 9 / Neovim 0.10+ | [`keymaps/dev/vim-neovim.json`](../../keymaps/dev/vim-neovim.json) | 官方默认 |
 | [Visual Studio 默认键位](../../keymaps/dev/visual-studio.json) | 2022 | [`keymaps/dev/visual-studio.json`](../../keymaps/dev/visual-studio.json) | 官方默认 |

@@ -1,0 +1,499 @@
+{
+  "version": 1,
+  "app": "OpenAI Codex",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "CLI 终端控制": "#2563eb",
+    "桌面端与视图": "#7c3aed"
+  },
+  "categoryLabels": {
+    "CLI 终端控制": {
+      "zh": "CLI 终端控制",
+      "en": "CLI Controls"
+    },
+    "桌面端与视图": {
+      "zh": "桌面端与视图",
+      "en": "Desktop & View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开斜杠命令菜单",
+      "note": "在 CLI 会话中输入 / 呼出 /model、/plan、/diff、/compact 等命令",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "命令菜单"
+        },
+        "en": {
+          "action": "Open Slash Menu",
+          "short": "Slash Cmd",
+          "note": "Open slash-command menu (/model, /plan, /diff)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "中断当前回合",
+      "note": "中止 Codex 正在执行的生成或工具调用",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "中断"
+        },
+        "en": {
+          "action": "Interrupt Turn",
+          "short": "Interrupt",
+          "note": "Interrupt current Codex turn"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "退出 Codex (EOF)",
+      "note": "结束当前 Codex CLI 会话",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit Codex",
+          "short": "Exit",
+          "note": "Exit Codex CLI session (EOF)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "清屏并保留对话",
+      "note": "空闲时清空终端屏幕显示同时保留上下文",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "清屏"
+        },
+        "en": {
+          "action": "Clear Terminal View",
+          "short": "Clear",
+          "note": "Clear terminal view while keeping chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "复制最新完整输出",
+      "note": "一键复制 Codex 最近一次完成的回复或方案",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "复制回复"
+        },
+        "en": {
+          "action": "Copy Latest Output",
+          "short": "Copy Out",
+          "note": "Copy latest completed Codex output"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "在外部编辑器中编辑提示",
+      "note": "调用 $EDITOR / $VISUAL 编写长提示词",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "外编提示"
+        },
+        "en": {
+          "action": "Edit Prompt Externally",
+          "short": "Ext Edit",
+          "note": "Open prompt in $EDITOR / $VISUAL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "反向搜索提示历史",
+      "note": "在 CLI 历史提示词中检索并回车复用",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "历史搜索"
+        },
+        "en": {
+          "action": "Search Prompt History",
+          "short": "History",
+          "note": "Search prompt history interactively"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "切换原始回滚模式",
+      "note": "以纯文本回滚显示便于选中复制长输出",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "原始回滚"
+        },
+        "en": {
+          "action": "Toggle Raw Scrollback",
+          "short": "Raw View",
+          "note": "Toggle raw scrollback for easier copying"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "批准请求/提交",
+      "note": "在权限确认提示中批准执行或提交输入",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "批准/提交"
+        },
+        "en": {
+          "action": "Approve / Submit",
+          "short": "Approve",
+          "note": "Approve request or submit prompt"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "拒绝请求/关闭浮层",
+      "note": "在权限确认中拒绝操作或关闭弹窗",
+      "category": "CLI 终端控制",
+      "i18n": {
+        "zh": {
+          "short": "拒绝/关"
+        },
+        "en": {
+          "action": "Decline / Dismiss",
+          "short": "Decline",
+          "note": "Decline request or dismiss dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "当前对话内查找",
+      "note": "在当前打开的 Codex 对话中搜索文本",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "对话查找"
+        },
+        "en": {
+          "action": "Find in Chat",
+          "short": "Find Chat",
+          "note": "Find text in current chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "快速搜索文件",
+      "note": "在 Codex 工作区中按名称查找文件",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索文件"
+        },
+        "en": {
+          "action": "Search Files",
+          "short": "Files",
+          "note": "Search files in Codex workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "打开命令菜单",
+      "note": "呼出 Codex 桌面端全局命令菜单",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "命令菜单"
+        },
+        "en": {
+          "action": "Open Command Menu",
+          "short": "Commands",
+          "note": "Open desktop command menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "切换文件树",
+      "note": "展开或收起 Codex 项目文件树面板",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "文件树"
+        },
+        "en": {
+          "action": "Toggle File Tree",
+          "short": "File Tree",
+          "note": "Toggle project file tree"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "切换内置终端",
+      "note": "显示或隐藏 Codex 内置终端（macOS 同为 Ctrl+`）",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "内置终端"
+        },
+        "en": {
+          "action": "Toggle Terminal",
+          "short": "Terminal",
+          "note": "Toggle Codex terminal panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "切换侧边栏",
+      "note": "显示或隐藏左侧会话与导航边栏",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Toggle Sidebar",
+          "short": "Sidebar",
+          "note": "Toggle left sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建对话",
+      "note": "开启全新的 Codex 任务对话",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "新对话"
+        },
+        "en": {
+          "action": "New Chat",
+          "short": "New Chat",
+          "note": "Start a new Codex chat"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 Codex 偏好与快捷键设置",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open Codex settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "后退",
+      "note": "返回上一个浏览视图或会话",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Go Back",
+          "short": "Back",
+          "note": "Navigate back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "前进",
+      "note": "前进到下一个浏览视图或会话",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Go Forward",
+          "short": "Forward",
+          "note": "Navigate forward"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "打开模型选择器",
+      "note": "在桌面端快速切换模型与推理强度",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "切模型"
+        },
+        "en": {
+          "action": "Open Model Picker",
+          "short": "Models",
+          "note": "Open model picker"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "开始语音听写",
+      "note": "在桌面端输入框启动语音转文字听写",
+      "category": "桌面端与视图",
+      "i18n": {
+        "zh": {
+          "short": "语音听写"
+        },
+        "en": {
+          "action": "Start Dictation",
+          "short": "Dictate",
+          "note": "Start voice dictation"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "openai-codex",
+    "appId": "openai-codex",
+    "appVersion": "2026",
+    "name": "OpenAI Codex (CLI & 桌面端)",
+    "nameEn": "OpenAI Codex (CLI & App)",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://developers.openai.com/codex",
+    "matchProcesses": [
+      "codex.exe",
+      "codex"
+    ],
+    "aliases": [
+      "Codex",
+      "Codex CLI",
+      "Codex App"
+    ],
+    "tags": [
+      "AI Coding",
+      "OpenAI",
+      "Agent",
+      "终端"
+    ],
+    "tagsEn": [
+      "AI Coding",
+      "OpenAI",
+      "Agent",
+      "Terminal"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyF",
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyP",
+      "Ctrl+Shift::KeyE",
+      "Ctrl::KeyB",
+      "Ctrl::KeyN",
+      "Ctrl::Comma",
+      "Ctrl::BracketLeft",
+      "Ctrl::BracketRight"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 OpenAI Codex CLI 与桌面端快捷键指南核验整理，涵盖 CLI TUI 控制与 Codex 桌面工作区快捷键。",
+    "sourceNoteEn": "Verified against OpenAI Codex CLI TUI and desktop workspace keyboard shortcuts guide.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T07:00:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

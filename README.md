@@ -7,15 +7,15 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **1038 款**软件快捷键配置，覆盖 **8 个分类**（点击分类链接查看对应清单，由 `node scripts/build-index.mjs` 自动同步）：
+目前已收录 **1045 款**软件快捷键配置，覆盖 **8 个分类**（点击分类链接查看对应清单，由 `node scripts/build-index.mjs` 自动同步）：
 
 | 分类 | 标识 | 数量 | 详情清单 |
 | --- | --- | ---: | --- |
 | 视频剪辑与后期 | `video` | 94 款 | [查看清单](docs/keymaps/video.md) |
-| 平面设计、UI 与绘画 | `design` | 144 款 | [查看清单](docs/keymaps/design.md) |
+| 平面设计、UI 与绘画 | `design` | 145 款 | [查看清单](docs/keymaps/design.md) |
 | 三维建模与工业 CAD | `3d-cad` | 144 款 | [查看清单](docs/keymaps/3d-cad.md) |
-| 代码编辑器与终端开发工具 | `dev` | 138 款 | [查看清单](docs/keymaps/dev.md) |
-| 笔记与知识管理 | `notes` | 139 款 | [查看清单](docs/keymaps/notes.md) |
+| 代码编辑器与终端开发工具 | `dev` | 143 款 | [查看清单](docs/keymaps/dev.md) |
+| 笔记与知识管理 | `notes` | 140 款 | [查看清单](docs/keymaps/notes.md) |
 | 办公套件与表格 | `office` | 117 款 | [查看清单](docs/keymaps/office.md) |
 | 音频编曲与宿主 | `audio` | 128 款 | [查看清单](docs/keymaps/audio.md) |
 | 其他效率软件 | `other` | 134 款 | [查看清单](docs/keymaps/other.md) |

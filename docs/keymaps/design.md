@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **145** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -140,6 +140,7 @@
 | [Spline 3D 设计默认键位](../../keymaps/design/spline.json) | Web / Desktop | [`keymaps/design/spline.json`](../../keymaps/design/spline.json) | 官方默认 |
 | [Spline 进阶 键位](../../keymaps/design/spline-advanced.json) | Web | [`keymaps/design/spline-advanced.json`](../../keymaps/design/spline-advanced.json) | 官方默认 |
 | [synfig-studio 键位](../../keymaps/design/synfig-studio.json) | OSS | [`keymaps/design/synfig-studio.json`](../../keymaps/design/synfig-studio.json) | 官方默认 |
+| [tldraw 无限画布白板](../../keymaps/design/tldraw.json) | 3.x / 4.x | [`keymaps/design/tldraw.json`](../../keymaps/design/tldraw.json) | 官方默认 |
 | [tldraw-oss 键位](../../keymaps/design/tldraw-oss.json) | OSS | [`keymaps/design/tldraw-oss.json`](../../keymaps/design/tldraw-oss.json) | 官方默认 |
 | [trufont 键位](../../keymaps/design/trufont.json) | OSS | [`keymaps/design/trufont.json`](../../keymaps/design/trufont.json) | 官方默认 |
 | [tupi-tube 键位](../../keymaps/design/tupi-tube.json) | OSS | [`keymaps/design/tupi-tube.json`](../../keymaps/design/tupi-tube.json) | 官方默认 |

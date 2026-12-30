@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **145** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -38,6 +38,7 @@
 | [Autodesk Civil 3D 2026 默认键位](../../keymaps/3d-cad/civil-3d.json) | 2026 | [`keymaps/3d-cad/civil-3d.json`](../../keymaps/3d-cad/civil-3d.json) | 官方默认 |
 | [CLO 3D 服装仿真默认键位](../../keymaps/3d-cad/clo-3d.json) | 2024+ | [`keymaps/3d-cad/clo-3d.json`](../../keymaps/3d-cad/clo-3d.json) | 官方默认 |
 | [CloudCompare 点云默认键位](../../keymaps/3d-cad/cloudcompare.json) | 2.13+ | [`keymaps/3d-cad/cloudcompare.json`](../../keymaps/3d-cad/cloudcompare.json) | 官方默认 |
+| [COMSOL Multiphysics 默认键位](../../keymaps/3d-cad/comsol.json) | 6.4 / 2027 | [`keymaps/3d-cad/comsol.json`](../../keymaps/3d-cad/comsol.json) | 官方默认 |
 | [PTC Creo Parametric 默认键位](../../keymaps/3d-cad/creo.json) | 10 / 11 | [`keymaps/3d-cad/creo.json`](../../keymaps/3d-cad/creo.json) | 官方默认 |
 | [UltiMaker Cura 默认键位](../../keymaps/3d-cad/cura.json) | 5.x | [`keymaps/3d-cad/cura.json`](../../keymaps/3d-cad/cura.json) | 官方默认 |
 | [curv-cad 键位](../../keymaps/3d-cad/curv-cad.json) | OSS | [`keymaps/3d-cad/curv-cad.json`](../../keymaps/3d-cad/curv-cad.json) | 官方默认 |

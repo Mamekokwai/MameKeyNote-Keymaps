@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "app": "Proxyman",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "标签与视图": "#2563eb",
+    "抓包与流控": "#7c3aed",
+    "调试工具": "#0d9488"
+  },
+  "categoryLabels": {
+    "标签与视图": {
+      "zh": "标签与视图",
+      "en": "Tabs & View"
+    },
+    "抓包与流控": {
+      "zh": "抓包与流控",
+      "en": "Flows & Capture"
+    },
+    "调试工具": {
+      "zh": "调试工具",
+      "en": "Debug Tools"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "新建抓包标签页",
+      "note": "在主流量窗口打开新的独立标签页",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "Open New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab in main traffic window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭主流量窗口中的活动标签页",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Close current tab in main traffic window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "切换到第 1 个标签页",
+      "note": "快速跳转第 1 个标签（⌘⇧1..9 对应第 1..9 个标签）",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "标签 1"
+        },
+        "en": {
+          "action": "Select Tab 1 (1-9)",
+          "short": "Tab 1",
+          "note": "Select 1st through 9th tab via Cmd+Shift+1..9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "显示全部标签页概览",
+      "note": "展开查看当前窗口所有已打开标签页",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "全标签"
+        },
+        "en": {
+          "action": "Show All Tabs",
+          "short": "All Tabs",
+          "note": "Show overview of all current tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "切换到下一个标签页",
+      "note": "向右切换下一个抓包标签页",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Select Next Tab",
+          "short": "Next Tab",
+          "note": "Select next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "切换到上一个标签页",
+      "note": "向左切换上一个抓包标签页",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Select Previous Tab",
+          "short": "Prev Tab",
+          "note": "Select previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "切换左侧源列表面板",
+      "note": "展开或收起左侧 App/域名源列表",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "源列表"
+        },
+        "en": {
+          "action": "Toggle Source List",
+          "short": "Sources",
+          "note": "Toggle Source list panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "切换右侧流量详情面板",
+      "note": "展开或收起右侧 Request/Response 详情面板",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "详情面板"
+        },
+        "en": {
+          "action": "Toggle Flow Content",
+          "short": "Content",
+          "note": "Toggle Flow content panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "显示/隐藏工具栏",
+      "note": "切换主窗口顶部工具栏显隐",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "工具栏"
+        },
+        "en": {
+          "action": "Hide / Show Toolbar",
+          "short": "Toolbar",
+          "note": "Toggle window toolbar visibility"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "进入/退出全屏",
+      "note": "切换 macOS 全屏抓包调试视图",
+      "category": "标签与视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Full Scr",
+          "note": "Enter or exit full screen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "重放选中请求 (Repeat)",
+      "note": "立即重新发送当前选中的 HTTP/HTTPS 请求",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "重放请求"
+        },
+        "en": {
+          "action": "Repeat Selected Request",
+          "short": "Repeat",
+          "note": "Repeat a selected request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "编辑并重放请求",
+      "note": "修改参数/Header 后重新发送选中请求",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "改后重放"
+        },
+        "en": {
+          "action": "Edit & Repeat Request",
+          "short": "Edit Rep",
+          "note": "Edit and repeat a selected request"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中流量记录",
+      "note": "从当前列表删除选中的抓包流",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "删流量"
+        },
+        "en": {
+          "action": "Delete Selected Flows",
+          "short": "Delete",
+          "note": "Delete selected flow(s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "清空当前工作区全部流量",
+      "note": "一键清除当前工作区所有抓包记录",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "清空流量"
+        },
+        "en": {
+          "action": "Delete All Flows",
+          "short": "Clear All",
+          "note": "Delete all flows on current workspace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索指定应用/域名",
+      "note": "在项目中按 App 名称或域名检索流量",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "搜域名"
+        },
+        "en": {
+          "action": "Search Apps / Domains",
+          "short": "Search",
+          "note": "Search for specific apps or domains"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "添加应用/域名到项目",
+      "note": "将新的目标应用或域名加入当前项目固定列表",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "加项目"
+        },
+        "en": {
+          "action": "Add App/Domain to Project",
+          "short": "Add App",
+          "note": "Add new apps/domains into your project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "复制 URL / cURL",
+      "note": "复制选中请求的链接或格式化内容",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy URL / cURL",
+          "short": "Copy",
+          "note": "Copy URL, Copy cURL, or Copy as"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "全选流量记录",
+      "note": "选中当前列表中的所有抓包条目",
+      "category": "抓包与流控",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Items",
+          "short": "Select All",
+          "note": "Select all items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "构造新请求 (Compose)",
+      "note": "打开 Compose 窗口手动发起自定义 HTTP 请求",
+      "category": "调试工具",
+      "i18n": {
+        "zh": {
+          "short": "构造请求"
+        },
+        "en": {
+          "action": "Compose New Request",
+          "short": "Compose",
+          "note": "Compose a new HTTP/HTTPS request"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "打开 Map Local 工具",
+      "note": "使用本地文件映射替换远程接口响应",
+      "category": "调试工具",
+      "i18n": {
+        "zh": {
+          "short": "MapLocal"
+        },
+        "en": {
+          "action": "Open Map Local Tool",
+          "short": "Map Local",
+          "note": "Open Map Local tool to manipulate responses"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "打开 No Caching 工具",
+      "note": "禁用缓存以获取最新服务器响应",
+      "category": "调试工具",
+      "i18n": {
+        "zh": {
+          "short": "禁缓存"
+        },
+        "en": {
+          "action": "Toggle No Caching",
+          "short": "No Cache",
+          "note": "Open No Caching tool"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "打开 SSL Proxying 设置",
+      "note": "配置 HTTPS 解密域名与 SSL 代理规则",
+      "category": "调试工具",
+      "i18n": {
+        "zh": {
+          "short": "SSL代理"
+        },
+        "en": {
+          "action": "Open SSL Proxying",
+          "short": "SSL Proxy",
+          "note": "Open SSL Proxying settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt",
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "清除缓存",
+      "note": "清空 Proxyman 本地缓存",
+      "category": "调试工具",
+      "i18n": {
+        "zh": {
+          "short": "清缓存"
+        },
+        "en": {
+          "action": "Clear Cache",
+          "short": "Clr Cache",
+          "note": "Clear cache"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "proxyman",
+    "appId": "proxyman",
+    "appVersion": "5.x / 6.x",
+    "name": "Proxyman 抓包调试默认键位",
+    "nameEn": "Proxyman Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://proxyman.com/docs/basic-features/multiple-tabs",
+    "matchProcesses": [
+      "Proxyman"
+    ],
+    "aliases": [
+      "Proxyman macOS"
+    ],
+    "tags": [
+      "抓包",
+      "HTTP代理",
+      "网络调试",
+      "macOS"
+    ],
+    "tagsEn": [
+      "Web Debugging",
+      "HTTP Proxy",
+      "Network",
+      "macOS"
+    ],
+    "platforms": [
+      "mac"
+    ],
+    "basePlatform": "mac",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Proxyman 官方博客《Useful Proxyman Keyboard Shortcuts》与官方文档《Tab View》(proxyman.com/docs/basic-features/multiple-tabs，2026-10 更新) 核验整理。",
+    "sourceNoteEn": "Verified against official Proxyman shortcuts guide and Tab View documentation (proxyman.com/docs/basic-features/multiple-tabs, Oct 2026).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T11:35:00Z",
+    "keyboardLayoutNote": "US ANSI (macOS Command = Meta, Option = Alt)",
+    "license": "CC-BY-4.0"
+  }
+}

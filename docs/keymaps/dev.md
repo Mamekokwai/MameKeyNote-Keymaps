@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **147** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -32,6 +32,7 @@
 | [DataGrip 默认键位](../../keymaps/dev/datagrip.json) | 2024.x / 2025.x | [`keymaps/dev/datagrip.json`](../../keymaps/dev/datagrip.json) | 官方默认 |
 | [DBeaver 默认键位](../../keymaps/dev/dbeaver.json) | 24.x / 25.x | [`keymaps/dev/dbeaver.json`](../../keymaps/dev/dbeaver.json) | 官方默认 |
 | [DBeaver ERD 键位](../../keymaps/dev/dbeaver-erd.json) | 24.x | [`keymaps/dev/dbeaver-erd.json`](../../keymaps/dev/dbeaver-erd.json) | 官方默认 |
+| [Dify 工作流画布默认键位](../../keymaps/dev/dify.json) | 1.x | [`keymaps/dev/dify.json`](../../keymaps/dev/dify.json) | 官方默认 |
 | [Compose CLI 键位](../../keymaps/dev/docker-compose.json) | 2.x | [`keymaps/dev/docker-compose.json`](../../keymaps/dev/docker-compose.json) | 官方默认 |
 | [Docker Desktop 默认键位](../../keymaps/dev/docker-desktop.json) | Desktop | [`keymaps/dev/docker-desktop.json`](../../keymaps/dev/docker-desktop.json) | 官方默认 |
 | [GNU Emacs](../../keymaps/dev/emacs.json) | 29.x | [`keymaps/dev/emacs.json`](../../keymaps/dev/emacs.json) | 官方默认 |
@@ -80,6 +81,7 @@
 | [mitmproxy 键位](../../keymaps/dev/mitmproxy.json) | OSS | [`keymaps/dev/mitmproxy.json`](../../keymaps/dev/mitmproxy.json) | 官方默认 |
 | [MSYS2 默认键位](../../keymaps/dev/msys2.json) | Mintty / Bash 环境 | [`keymaps/dev/msys2.json`](../../keymaps/dev/msys2.json) | 官方默认 |
 | [mtr-cli 键位](../../keymaps/dev/mtr-cli.json) | OSS | [`keymaps/dev/mtr-cli.json`](../../keymaps/dev/mtr-cli.json) | 官方默认 |
+| [n8n 工作流自动化默认键位](../../keymaps/dev/n8n.json) | 1.x / 2.x | [`keymaps/dev/n8n.json`](../../keymaps/dev/n8n.json) | 官方默认 |
 | [GNU nano 终端编辑器默认键位](../../keymaps/dev/nano.json) | 8.x | [`keymaps/dev/nano.json`](../../keymaps/dev/nano.json) | 官方默认 |
 | [Navicat Premium 默认键位](../../keymaps/dev/navicat.json) | 17.x | [`keymaps/dev/navicat.json`](../../keymaps/dev/navicat.json) | 官方默认 |
 | [Neovim DAP 键位](../../keymaps/dev/neovim-dap.json) | 0.10+ | [`keymaps/dev/neovim-dap.json`](../../keymaps/dev/neovim-dap.json) | 官方默认 |
@@ -100,6 +102,7 @@
 | [posting 键位](../../keymaps/dev/posting.json) | OSS | [`keymaps/dev/posting.json`](../../keymaps/dev/posting.json) | 官方默认 |
 | [Postman 默认键位](../../keymaps/dev/postman.json) | 11.x | [`keymaps/dev/postman.json`](../../keymaps/dev/postman.json) | 官方默认 |
 | [Postman Flows 键位](../../keymaps/dev/postman-flows.json) | 11.x | [`keymaps/dev/postman-flows.json`](../../keymaps/dev/postman-flows.json) | 官方默认 |
+| [Proxyman 抓包调试默认键位](../../keymaps/dev/proxyman.json) | 5.x / 6.x | [`keymaps/dev/proxyman.json`](../../keymaps/dev/proxyman.json) | 官方默认 |
 | [PyCharm 默认键位](../../keymaps/dev/pycharm.json) | 2024.x / 2025.x | [`keymaps/dev/pycharm.json`](../../keymaps/dev/pycharm.json) | 官方默认 |
 | [Python IDLE 默认键位](../../keymaps/dev/python-idle.json) | 3.12+ | [`keymaps/dev/python-idle.json`](../../keymaps/dev/python-idle.json) | 官方默认 |
 | [QMK MSYS 默认键位](../../keymaps/dev/qmk-msys.json) | 1.12.0 | [`keymaps/dev/qmk-msys.json`](../../keymaps/dev/qmk-msys.json) | 官方默认 |
@@ -142,6 +145,7 @@
 | [Windsurf AI 键位](../../keymaps/dev/windsurf-cascade.json) | 1.x | [`keymaps/dev/windsurf-cascade.json`](../../keymaps/dev/windsurf-cascade.json) | 官方默认 |
 | [Wireshark 默认键位](../../keymaps/dev/wireshark.json) | 4.x | [`keymaps/dev/wireshark.json`](../../keymaps/dev/wireshark.json) | 官方默认 |
 | [Xcode 默认键位](../../keymaps/dev/xcode.json) | 15 / 16 | [`keymaps/dev/xcode.json`](../../keymaps/dev/xcode.json) | 官方默认 |
+| [Yaak API 客户端默认键位](../../keymaps/dev/yaak.json) | 2026.x | [`keymaps/dev/yaak.json`](../../keymaps/dev/yaak.json) | 官方默认 |
 | [Yazi 键位](../../keymaps/dev/yazi.json) | 0.4+ | [`keymaps/dev/yazi.json`](../../keymaps/dev/yazi.json) | 官方默认 |
 | [Yazi 键位](../../keymaps/dev/yazi-fm.json) | OSS | [`keymaps/dev/yazi-fm.json`](../../keymaps/dev/yazi-fm.json) | 官方默认 |
 | [Zed 编辑器默认键位](../../keymaps/dev/zed.json) | 0.17x | [`keymaps/dev/zed.json`](../../keymaps/dev/zed.json) | 官方默认 |

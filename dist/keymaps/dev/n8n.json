@@ -1,0 +1,694 @@
+{
+  "version": 1,
+  "app": "n8n",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "工作流控制": "#2563eb",
+    "画布缩放": "#7c3aed",
+    "节点与分组": "#0d9488",
+    "节点面板": "#059669"
+  },
+  "categoryLabels": {
+    "工作流控制": {
+      "zh": "工作流控制",
+      "en": "Workflow"
+    },
+    "画布缩放": {
+      "zh": "画布缩放",
+      "en": "Canvas Zoom"
+    },
+    "节点与分组": {
+      "zh": "节点与分组",
+      "en": "Nodes & Groups"
+    },
+    "节点面板": {
+      "zh": "节点面板",
+      "en": "Nodes Panel"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建工作流",
+      "note": "创建一个全新的空白工作流",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "新建流"
+        },
+        "en": {
+          "action": "Create New Workflow",
+          "short": "New Flow",
+          "note": "Create a new workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开工作流",
+      "note": "打开已有工作流列表",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "打开流"
+        },
+        "en": {
+          "action": "Open Workflow",
+          "short": "Open Flow",
+          "note": "Open an existing workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存当前工作流",
+      "note": "保存当前工作流修改",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Workflow",
+          "short": "Save",
+          "note": "Save the current workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步画布操作",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last canvas action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的画布操作",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "执行工作流",
+      "note": "立即运行测试当前工作流",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "执行流"
+        },
+        "en": {
+          "action": "Execute Workflow",
+          "short": "Execute",
+          "note": "Execute the active workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开命令栏 (Command Bar)",
+      "note": "快速执行工作流操作、切换凭据/模板与导航",
+      "category": "工作流控制",
+      "i18n": {
+        "zh": {
+          "short": "命令栏"
+        },
+        "en": {
+          "action": "Open Command Bar",
+          "short": "Cmd Bar",
+          "note": "Open n8n Command Bar for actions and navigation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大画布",
+      "note": "增大工作流画布缩放比例 (+ 或 =)",
+      "category": "画布缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In Canvas",
+          "short": "Zoom In",
+          "note": "Zoom in on workflow canvas (+ or =)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小画布",
+      "note": "减小工作流画布缩放比例 (- 或 _)",
+      "category": "画布缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out Canvas",
+          "short": "Zoom Out",
+          "note": "Zoom out of workflow canvas (- or _)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "重置画布缩放",
+      "note": "将画布缩放复位至默认比例",
+      "category": "画布缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置缩"
+        },
+        "en": {
+          "action": "Reset Zoom Level",
+          "short": "Reset",
+          "note": "Reset canvas zoom level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "适配整个工作流",
+      "note": "自动缩放以完整显示全部节点",
+      "category": "画布缩放",
+      "i18n": {
+        "zh": {
+          "short": "适全流"
+        },
+        "en": {
+          "action": "Zoom to Fit Workflow",
+          "short": "Fit Flow",
+          "note": "Zoom canvas to fit entire workflow"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选节点",
+      "note": "选中画布上的全部节点",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Nodes",
+          "short": "Select All",
+          "note": "Select all nodes on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中节点",
+      "note": "将选中的节点复制到剪贴板",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Nodes",
+          "short": "Copy",
+          "note": "Copy selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中节点",
+      "note": "剪切选中的节点",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Nodes",
+          "short": "Cut",
+          "note": "Cut selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "将剪贴板中的节点粘贴到画布",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes",
+          "short": "Paste",
+          "note": "Paste nodes onto canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "添加便签 (Sticky Note)",
+      "note": "在画布上插入说明便签",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "加便签"
+        },
+        "en": {
+          "action": "Add Sticky Note",
+          "short": "Sticky",
+          "note": "Add a sticky note on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组选中节点",
+      "note": "将多个选中节点合并为一个分组",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group Selected Nodes",
+          "short": "Group",
+          "note": "Group selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消节点编组",
+      "note": "拆散选中的节点分组",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup Nodes",
+          "short": "Ungroup",
+          "note": "Ungroup selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "展开分组",
+      "note": "展开全部或选中的节点分组",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "展分组"
+        },
+        "en": {
+          "action": "Expand Groups",
+          "short": "Expand",
+          "note": "Expand all or selected node groups"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "折叠分组",
+      "note": "折叠全部或选中的节点分组",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "折分组"
+        },
+        "en": {
+          "action": "Collapse Groups",
+          "short": "Collapse",
+          "note": "Collapse all or selected node groups"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "禁用/启用节点",
+      "note": "停用或重新启用当前选中的节点",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "禁/启"
+        },
+        "en": {
+          "action": "Deactivate Node",
+          "short": "Disable",
+          "note": "Deactivate or reactivate selected node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "固定节点数据 (Pin Data)",
+      "note": "将当前节点输出数据固定用于调试复用",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "固定数据"
+        },
+        "en": {
+          "action": "Pin Data in Node",
+          "short": "Pin Data",
+          "note": "Pin output data in selected node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名节点",
+      "note": "修改当前选中节点的名称",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Node",
+          "short": "Rename",
+          "note": "Rename selected node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "重命名选中分组 / 拖动画布",
+      "note": "选中分组时重命名分组；按住拖拽可平移画布",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "平移/改名"
+        },
+        "en": {
+          "action": "Rename Group / Pan",
+          "short": "Pan/Ren",
+          "note": "Rename selected group or hold+drag to pan canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中节点",
+      "note": "从画布删除当前选中的节点或连线",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "新标签打开子工作流",
+      "note": "选中子工作流节点时在新标签页打开该子工作流",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "开子流"
+        },
+        "en": {
+          "action": "Open Sub-Workflow",
+          "short": "Sub-Flow",
+          "note": "Open selected sub-workflow node in a new tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "选中左侧节点",
+      "note": "将焦点移至左侧相连节点（Shift+← 选中左侧全部）",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "选左节点"
+        },
+        "en": {
+          "action": "Select Node Left",
+          "short": "Node Left",
+          "note": "Select node to the left (Shift+Left for all left)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "选中右侧节点",
+      "note": "将焦点移至右侧相连节点（Shift+→ 选中右侧全部）",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "选右节点"
+        },
+        "en": {
+          "action": "Select Node Right",
+          "short": "Node Right",
+          "note": "Select node to the right (Shift+Right for all right)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "选中上方同级节点",
+      "note": "将焦点移至上方同级节点",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "选上节点"
+        },
+        "en": {
+          "action": "Select Sibling Above",
+          "short": "Node Up",
+          "note": "Select sibling node above current one"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "选中下方同级节点",
+      "note": "将焦点移至下方同级节点",
+      "category": "节点与分组",
+      "i18n": {
+        "zh": {
+          "short": "选下节点"
+        },
+        "en": {
+          "action": "Select Sibling Below",
+          "short": "Node Down",
+          "note": "Select sibling node below current one"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "打开节点面板",
+      "note": "展开右侧 Nodes 节点选择面板",
+      "category": "节点面板",
+      "i18n": {
+        "zh": {
+          "short": "节点面板"
+        },
+        "en": {
+          "action": "Open Nodes Panel",
+          "short": "Nodes",
+          "note": "Open the Nodes panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开节点 / 插入节点",
+      "note": "画布中打开选中节点详情；面板中插入节点或展开分类",
+      "category": "节点面板",
+      "i18n": {
+        "zh": {
+          "short": "打开/插入"
+        },
+        "en": {
+          "action": "Open / Insert Node",
+          "short": "Open",
+          "note": "Open selected node or insert from Nodes panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭节点面板",
+      "note": "收起 Nodes 节点选择面板",
+      "category": "节点面板",
+      "i18n": {
+        "zh": {
+          "short": "关面板"
+        },
+        "en": {
+          "action": "Close Nodes Panel",
+          "short": "Close",
+          "note": "Close the Nodes panel"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "n8n",
+    "appId": "n8n",
+    "appVersion": "1.x / 2.x",
+    "name": "n8n 工作流自动化默认键位",
+    "nameEn": "n8n Workflow Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev",
+      "other"
+    ],
+    "homepage": "https://docs.n8n.io/build/keyboard-shortcuts",
+    "aliases": [
+      "n8n.io",
+      "n8n Workflow"
+    ],
+    "tags": [
+      "工作流",
+      "自动化",
+      "AI Agent",
+      "开源"
+    ],
+    "tagsEn": [
+      "Workflow",
+      "Automation",
+      "AI Agent",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Alt::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Enter",
+      "Ctrl::KeyK",
+      "Ctrl::KeyA",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyO"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 n8n 官方文档仓库 (github.com/n8n-io/n8n-docs docs/build/keyboard-shortcuts.md，2026-10 更新) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official n8n docs (n8n-io/n8n-docs docs/build/keyboard-shortcuts.md, Oct 2026).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T11:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

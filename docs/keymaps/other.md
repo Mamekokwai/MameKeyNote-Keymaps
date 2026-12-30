@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **138** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **139** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -44,6 +44,7 @@
 | [Everything 默认键位](../../keymaps/other/everything.json) | 1.4.1 | [`keymaps/other/everything.json`](../../keymaps/other/everything.json) | 官方默认 |
 | [飞书客户端 默认键位](../../keymaps/other/feishu.json) | 7.x | [`keymaps/other/feishu.json`](../../keymaps/other/feishu.json) | 官方默认 |
 | [file-roller 键位](../../keymaps/other/file-roller.json) | OSS | [`keymaps/other/file-roller.json`](../../keymaps/other/file-roller.json) | 官方默认 |
+| [Files 文件管理器默认键位](../../keymaps/other/files-app.json) | 3.x / 4.x | [`keymaps/other/files-app.json`](../../keymaps/other/files-app.json) | 官方默认 |
 | [FileZilla FTP/SFTP 默认键位](../../keymaps/other/filezilla.json) | 3.67+ | [`keymaps/other/filezilla.json`](../../keymaps/other/filezilla.json) | 官方默认 |
 | [Mozilla Firefox](../../keymaps/other/firefox.json) | 13x | [`keymaps/other/firefox.json`](../../keymaps/other/firefox.json) | 官方默认 |
 | [Flameshot 键位](../../keymaps/other/flameshot.json) | 12.x | [`keymaps/other/flameshot.json`](../../keymaps/other/flameshot.json) | 官方默认 |

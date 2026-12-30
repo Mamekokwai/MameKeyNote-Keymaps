@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **154** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -51,6 +51,7 @@
 | [GitHub Desktop 默认键位](../../keymaps/dev/github-desktop.json) | 3.4+ | [`keymaps/dev/github-desktop.json`](../../keymaps/dev/github-desktop.json) | 官方默认 |
 | [GitHub 网页端默认键位](../../keymaps/dev/github-web.json) | 2026 | [`keymaps/dev/github-web.json`](../../keymaps/dev/github-web.json) | 官方默认 |
 | [GitKraken Git 客户端默认键位](../../keymaps/dev/gitkraken.json) | 10.x | [`keymaps/dev/gitkraken.json`](../../keymaps/dev/gitkraken.json) | 官方默认 |
+| [GitLab 网页端默认键位](../../keymaps/dev/gitlab-web.json) | 17.x / 18.x | [`keymaps/dev/gitlab-web.json`](../../keymaps/dev/gitlab-web.json) | 官方默认 |
 | [glances 键位](../../keymaps/dev/glances.json) | OSS | [`keymaps/dev/glances.json`](../../keymaps/dev/glances.json) | 官方默认 |
 | [gnome-terminal 键位](../../keymaps/dev/gnome-terminal.json) | OSS | [`keymaps/dev/gnome-terminal.json`](../../keymaps/dev/gnome-terminal.json) | 官方默认 |
 | [GoLand 默认键位](../../keymaps/dev/goland.json) | 2024.x / 2025.x | [`keymaps/dev/goland.json`](../../keymaps/dev/goland.json) | 官方默认 |
@@ -119,10 +120,13 @@
 | [Rider 默认键位](../../keymaps/dev/rider.json) | 2024.x / 2025.x | [`keymaps/dev/rider.json`](../../keymaps/dev/rider.json) | 官方默认 |
 | [rio 键位](../../keymaps/dev/rio.json) | OSS | [`keymaps/dev/rio.json`](../../keymaps/dev/rio.json) | 官方默认 |
 | [rio-term 键位](../../keymaps/dev/rio-term.json) | OSS | [`keymaps/dev/rio-term.json`](../../keymaps/dev/rio-term.json) | 官方默认 |
+| [RStudio 默认键位](../../keymaps/dev/rstudio.json) | 2025 / 2026 | [`keymaps/dev/rstudio.json`](../../keymaps/dev/rstudio.json) | 官方默认 |
 | [RustRover 默认键位](../../keymaps/dev/rustrover.json) | 2024.x / 2025.x | [`keymaps/dev/rustrover.json`](../../keymaps/dev/rustrover.json) | 官方默认 |
 | [sccache 键位](../../keymaps/dev/sccache.json) | OSS | [`keymaps/dev/sccache.json`](../../keymaps/dev/sccache.json) | 官方默认 |
 | [semgrep 键位](../../keymaps/dev/semgrep.json) | OSS | [`keymaps/dev/semgrep.json`](../../keymaps/dev/semgrep.json) | 官方默认 |
 | [Sourcetree 默认键位](../../keymaps/dev/sourcetree.json) | 3.4.x | [`keymaps/dev/sourcetree.json`](../../keymaps/dev/sourcetree.json) | 官方默认 |
+| [IBM SPSS Statistics 默认键位](../../keymaps/dev/spss.json) | 29 – 32 | [`keymaps/dev/spss.json`](../../keymaps/dev/spss.json) | 官方默认 |
+| [Spyder Python 科研 IDE 默认键位](../../keymaps/dev/spyder.json) | 6.x | [`keymaps/dev/spyder.json`](../../keymaps/dev/spyder.json) | 官方默认 |
 | [Sublime Text 4 默认键位](../../keymaps/dev/sublime-text.json) | 4 | [`keymaps/dev/sublime-text.json`](../../keymaps/dev/sublime-text.json) | 官方默认 |
 | [sysdig 键位](../../keymaps/dev/sysdig.json) | OSS | [`keymaps/dev/sysdig.json`](../../keymaps/dev/sysdig.json) | 官方默认 |
 | [tabby 键位](../../keymaps/dev/tabby.json) | OSS | [`keymaps/dev/tabby.json`](../../keymaps/dev/tabby.json) | 官方默认 |
@@ -151,6 +155,7 @@
 | [Windsurf AI 键位](../../keymaps/dev/windsurf-cascade.json) | 1.x | [`keymaps/dev/windsurf-cascade.json`](../../keymaps/dev/windsurf-cascade.json) | 官方默认 |
 | [WinMerge 对比合并默认键位](../../keymaps/dev/winmerge.json) | 2.16+ | [`keymaps/dev/winmerge.json`](../../keymaps/dev/winmerge.json) | 官方默认 |
 | [Wireshark 默认键位](../../keymaps/dev/wireshark.json) | 4.x | [`keymaps/dev/wireshark.json`](../../keymaps/dev/wireshark.json) | 官方默认 |
+| [WordPress 区块编辑器默认键位](../../keymaps/dev/wordpress-gutenberg.json) | 6.x (Gutenberg) | [`keymaps/dev/wordpress-gutenberg.json`](../../keymaps/dev/wordpress-gutenberg.json) | 官方默认 |
 | [Xcode 默认键位](../../keymaps/dev/xcode.json) | 15 / 16 | [`keymaps/dev/xcode.json`](../../keymaps/dev/xcode.json) | 官方默认 |
 | [Yaak API 客户端默认键位](../../keymaps/dev/yaak.json) | 2026.x | [`keymaps/dev/yaak.json`](../../keymaps/dev/yaak.json) | 官方默认 |
 | [Yazi 键位](../../keymaps/dev/yazi.json) | 0.4+ | [`keymaps/dev/yazi.json`](../../keymaps/dev/yazi.json) | 官方默认 |

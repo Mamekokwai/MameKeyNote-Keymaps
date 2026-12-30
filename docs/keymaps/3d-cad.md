@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **152** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **157** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -28,6 +28,7 @@
 | [Geo Nodes 键位](../../keymaps/3d-cad/blender-geometry-nodes.json) | 4.x | [`keymaps/3d-cad/blender-geometry-nodes.json`](../../keymaps/3d-cad/blender-geometry-nodes.json) | 官方默认 |
 | [Grease Pencil 键位](../../keymaps/3d-cad/blender-grease-pencil.json) | 4.x | [`keymaps/3d-cad/blender-grease-pencil.json`](../../keymaps/3d-cad/blender-grease-pencil.json) | 官方默认 |
 | [Blender UV 键位](../../keymaps/3d-cad/blender-uv.json) | 4.x | [`keymaps/3d-cad/blender-uv.json`](../../keymaps/3d-cad/blender-uv.json) | 官方默认 |
+| [BricsCAD 默认键位](../../keymaps/3d-cad/bricscad.json) | V24 – V26 | [`keymaps/3d-cad/bricscad.json`](../../keymaps/3d-cad/bricscad.json) | 官方默认 |
 | [BricsCAD 键位](../../keymaps/3d-cad/bricsys-bricscad.json) | 25.x | [`keymaps/3d-cad/bricsys-bricscad.json`](../../keymaps/3d-cad/bricsys-bricscad.json) | 官方默认 |
 | [cad-js 键位](../../keymaps/3d-cad/cad-js.json) | OSS | [`keymaps/3d-cad/cad-js.json`](../../keymaps/3d-cad/cad-js.json) | 官方默认 |
 | [calculix 键位](../../keymaps/3d-cad/calculix.json) | OSS | [`keymaps/3d-cad/calculix.json`](../../keymaps/3d-cad/calculix.json) | 官方默认 |
@@ -41,6 +42,7 @@
 | [CLO 3D 服装仿真默认键位](../../keymaps/3d-cad/clo-3d.json) | 2024+ | [`keymaps/3d-cad/clo-3d.json`](../../keymaps/3d-cad/clo-3d.json) | 官方默认 |
 | [CloudCompare 点云默认键位](../../keymaps/3d-cad/cloudcompare.json) | 2.13+ | [`keymaps/3d-cad/cloudcompare.json`](../../keymaps/3d-cad/cloudcompare.json) | 官方默认 |
 | [COMSOL Multiphysics 默认键位](../../keymaps/3d-cad/comsol.json) | 6.4 / 2027 | [`keymaps/3d-cad/comsol.json`](../../keymaps/3d-cad/comsol.json) | 官方默认 |
+| [Construct 3 游戏引擎默认键位](../../keymaps/3d-cad/construct-3.json) | r400+ | [`keymaps/3d-cad/construct-3.json`](../../keymaps/3d-cad/construct-3.json) | 官方默认 |
 | [PTC Creo Parametric 默认键位](../../keymaps/3d-cad/creo.json) | 10 / 11 | [`keymaps/3d-cad/creo.json`](../../keymaps/3d-cad/creo.json) | 官方默认 |
 | [UltiMaker Cura 默认键位](../../keymaps/3d-cad/cura.json) | 5.x | [`keymaps/3d-cad/cura.json`](../../keymaps/3d-cad/cura.json) | 官方默认 |
 | [curv-cad 键位](../../keymaps/3d-cad/curv-cad.json) | OSS | [`keymaps/3d-cad/curv-cad.json`](../../keymaps/3d-cad/curv-cad.json) | 官方默认 |
@@ -101,6 +103,7 @@
 | [MeshLab 三角网格默认键位](../../keymaps/3d-cad/meshlab.json) | 2023+ | [`keymaps/3d-cad/meshlab.json`](../../keymaps/3d-cad/meshlab.json) | 官方默认 |
 | [MoI 3D 键位](../../keymaps/3d-cad/moi3d.json) | 5.x | [`keymaps/3d-cad/moi3d.json`](../../keymaps/3d-cad/moi3d.json) | 官方默认 |
 | [nanoCAD 键位](../../keymaps/3d-cad/nano-cad.json) | 24.x | [`keymaps/3d-cad/nano-cad.json`](../../keymaps/3d-cad/nano-cad.json) | 官方默认 |
+| [Autodesk Navisworks 默认键位](../../keymaps/3d-cad/navisworks.json) | 2025 / 2027 | [`keymaps/3d-cad/navisworks.json`](../../keymaps/3d-cad/navisworks.json) | 官方默认 |
 | [netgen 键位](../../keymaps/3d-cad/netgen.json) | OSS | [`keymaps/3d-cad/netgen.json`](../../keymaps/3d-cad/netgen.json) | 官方默认 |
 | [NI Multisim 14.3 / Ultiboard 14.3 默认键位](../../keymaps/3d-cad/ni-multisim.json) | 14.3 | [`keymaps/3d-cad/ni-multisim.json`](../../keymaps/3d-cad/ni-multisim.json) | 官方默认 |
 | [NX CAM 键位](../../keymaps/3d-cad/nx-cam.json) | 2412 | [`keymaps/3d-cad/nx-cam.json`](../../keymaps/3d-cad/nx-cam.json) | 官方默认 |
@@ -136,6 +139,7 @@
 | [salome 键位](../../keymaps/3d-cad/salome.json) | OSS | [`keymaps/3d-cad/salome.json`](../../keymaps/3d-cad/salome.json) | 官方默认 |
 | [Shapr3D 工业建模默认键位](../../keymaps/3d-cad/shapr3d.json) | 5.x | [`keymaps/3d-cad/shapr3d.json`](../../keymaps/3d-cad/shapr3d.json) | 官方默认 |
 | [Siemens NX (UG) 默认键位](../../keymaps/3d-cad/siemens-nx.json) | 2406+ | [`keymaps/3d-cad/siemens-nx.json`](../../keymaps/3d-cad/siemens-nx.json) | 官方默认 |
+| [Simulink 建模仿真默认键位](../../keymaps/3d-cad/simulink.json) | R2024b – R2026b | [`keymaps/3d-cad/simulink.json`](../../keymaps/3d-cad/simulink.json) | 官方默认 |
 | [SketchUp 默认键位](../../keymaps/3d-cad/sketchup.json) | 2024 | [`keymaps/3d-cad/sketchup.json`](../../keymaps/3d-cad/sketchup.json) | 官方默认 |
 | [SOLIDWORKS 默认键位](../../keymaps/3d-cad/solidworks.json) | 2024 / 2025 | [`keymaps/3d-cad/solidworks.json`](../../keymaps/3d-cad/solidworks.json) | 官方默认 |
 | [SW Drawings 键位](../../keymaps/3d-cad/solidworks-drawings.json) | 2025 | [`keymaps/3d-cad/solidworks-drawings.json`](../../keymaps/3d-cad/solidworks-drawings.json) | 官方默认 |
@@ -148,6 +152,7 @@
 | [Substance 3D Painter 默认键位](../../keymaps/3d-cad/substance-3d-painter.json) | 9.x / 10.x | [`keymaps/3d-cad/substance-3d-painter.json`](../../keymaps/3d-cad/substance-3d-painter.json) | 官方默认 |
 | [Substance Sampler 键位](../../keymaps/3d-cad/substance-3d-sampler.json) | 4.x | [`keymaps/3d-cad/substance-3d-sampler.json`](../../keymaps/3d-cad/substance-3d-sampler.json) | 官方默认 |
 | [superslicer 键位](../../keymaps/3d-cad/superslicer.json) | OSS | [`keymaps/3d-cad/superslicer.json`](../../keymaps/3d-cad/superslicer.json) | 官方默认 |
+| [Tekla Structures 钢结构 BIM 默认键位](../../keymaps/3d-cad/tekla-structures.json) | 2024 / 2025 | [`keymaps/3d-cad/tekla-structures.json`](../../keymaps/3d-cad/tekla-structures.json) | 官方默认 |
 | [Tiled 地图编辑器默认键位](../../keymaps/3d-cad/tiled.json) | 1.12+ | [`keymaps/3d-cad/tiled.json`](../../keymaps/3d-cad/tiled.json) | 官方默认 |
 | [Tinkercad 键位](../../keymaps/3d-cad/tinkercad.json) | Web | [`keymaps/3d-cad/tinkercad.json`](../../keymaps/3d-cad/tinkercad.json) | 官方默认 |
 | [Twinmotion 实时渲染默认键位](../../keymaps/3d-cad/twinmotion.json) | 2024 / 2025 | [`keymaps/3d-cad/twinmotion.json`](../../keymaps/3d-cad/twinmotion.json) | 官方默认 |

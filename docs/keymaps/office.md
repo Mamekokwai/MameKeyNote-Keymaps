@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **126** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **129** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -55,6 +55,7 @@
 | [Google Calendar 默认键位](../../keymaps/office/google-calendar.json) | Web | [`keymaps/office/google-calendar.json`](../../keymaps/office/google-calendar.json) | 官方默认 |
 | [Google Docs](../../keymaps/office/google-docs.json) | Web | [`keymaps/office/google-docs.json`](../../keymaps/office/google-docs.json) | 官方默认 |
 | [Docs AI 键位](../../keymaps/office/google-docs-ai.json) | Web | [`keymaps/office/google-docs-ai.json`](../../keymaps/office/google-docs-ai.json) | 官方默认 |
+| [Google Drive 云盘默认键位](../../keymaps/office/google-drive.json) | Web 2026 | [`keymaps/office/google-drive.json`](../../keymaps/office/google-drive.json) | 官方默认 |
 | [Google Keep 键位](../../keymaps/office/google-keep.json) | Web | [`keymaps/office/google-keep.json`](../../keymaps/office/google-keep.json) | 官方默认 |
 | [Google Sheets 默认键位](../../keymaps/office/google-sheets.json) | Web | [`keymaps/office/google-sheets.json`](../../keymaps/office/google-sheets.json) | 官方默认 |
 | [Apps Script 键位](../../keymaps/office/google-sheets-appscript.json) | Web | [`keymaps/office/google-sheets-appscript.json`](../../keymaps/office/google-sheets-appscript.json) | 官方默认 |
@@ -79,8 +80,9 @@
 | [mendeley-oss 键位](../../keymaps/office/mendeley-oss.json) | OSS | [`keymaps/office/mendeley-oss.json`](../../keymaps/office/mendeley-oss.json) | 官方默认 |
 | [Microsoft Loop 键位](../../keymaps/office/microsoft-loop.json) | 365 | [`keymaps/office/microsoft-loop.json`](../../keymaps/office/microsoft-loop.json) | 官方默认 |
 | [MS Planner 键位](../../keymaps/office/microsoft-planner.json) | 365 | [`keymaps/office/microsoft-planner.json`](../../keymaps/office/microsoft-planner.json) | 官方默认 |
+| [Microsoft Project 默认键位](../../keymaps/office/microsoft-project.json) | 2021 / Online | [`keymaps/office/microsoft-project.json`](../../keymaps/office/microsoft-project.json) | 官方默认 |
 | [Microsoft Visio 绘图默认键位](../../keymaps/office/microsoft-visio.json) | 2021 / Plan 2 | [`keymaps/office/microsoft-visio.json`](../../keymaps/office/microsoft-visio.json) | 官方默认 |
-| [monday.com 协作默认键位](../../keymaps/office/monday-com.json) | Web | [`keymaps/office/monday-com.json`](../../keymaps/office/monday-com.json) | 官方默认 |
+| [monday.com 协作看板默认键位](../../keymaps/office/monday-com.json) | 2026 | [`keymaps/office/monday-com.json`](../../keymaps/office/monday-com.json) | 官方默认 |
 | [mutool 键位](../../keymaps/office/mutool.json) | OSS | [`keymaps/office/mutool.json`](../../keymaps/office/mutool.json) | 官方默认 |
 | [nocodb 键位](../../keymaps/office/nocodb.json) | OSS | [`keymaps/office/nocodb.json`](../../keymaps/office/nocodb.json) | 官方默认 |
 | [Notion Calendar 默认键位](../../keymaps/office/notion-calendar.json) | Web / Desktop | [`keymaps/office/notion-calendar.json`](../../keymaps/office/notion-calendar.json) | 官方默认 |
@@ -91,6 +93,7 @@
 | [Apple Numbers](../../keymaps/office/numbers.json) | 14.x | [`keymaps/office/numbers.json`](../../keymaps/office/numbers.json) | 官方默认 |
 | [Okular 多格式阅读器默认键位](../../keymaps/office/okular.json) | 24.x | [`keymaps/office/okular.json`](../../keymaps/office/okular.json) | 官方默认 |
 | [OmniFocus 任务管理默认键位](../../keymaps/office/omnifocus.json) | 4.x | [`keymaps/office/omnifocus.json`](../../keymaps/office/omnifocus.json) | 官方默认 |
+| [OneDrive 云盘默认键位](../../keymaps/office/onedrive.json) | Web / 365 | [`keymaps/office/onedrive.json`](../../keymaps/office/onedrive.json) | 官方默认 |
 | [ONLYOFFICE 办公套件默认键位](../../keymaps/office/onlyoffice.json) | 8.x | [`keymaps/office/onlyoffice.json`](../../keymaps/office/onlyoffice.json) | 官方默认 |
 | [onlyoffice-desktop 键位](../../keymaps/office/onlyoffice-desktop.json) | OSS | [`keymaps/office/onlyoffice-desktop.json`](../../keymaps/office/onlyoffice-desktop.json) | 官方默认 |
 | [ONLYOFFICE 键位](../../keymaps/office/onlyoffice-doc.json) | OSS | [`keymaps/office/onlyoffice-doc.json`](../../keymaps/office/onlyoffice-doc.json) | 官方默认 |

@@ -1,0 +1,621 @@
+{
+  "version": 1,
+  "app": "WordPress Block Editor",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "全局与视图": "#2563eb",
+    "区块操作": "#7c3aed",
+    "文本格式": "#0d9488"
+  },
+  "categoryLabels": {
+    "全局与视图": {
+      "zh": "全局与视图",
+      "en": "Global & View"
+    },
+    "区块操作": {
+      "zh": "区块操作",
+      "en": "Block Ops"
+    },
+    "文本格式": {
+      "zh": "文本格式",
+      "en": "Formatting"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开命令面板 / 插入链接",
+      "note": "打开全局 Command Palette 命令面板；选中文字时插入超链接",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "命令/链接"
+        },
+        "en": {
+          "action": "Command Palette / Link",
+          "short": "Palette",
+          "note": "Open Editor Command Palette or insert link on text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存草稿/更改",
+      "note": "立即保存当前文章或页面修改",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Changes",
+          "short": "Save",
+          "note": "Save your changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑（Ctrl+Shift+Z 重做）",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last changes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑操作",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo last undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "切换可视化/代码编辑器",
+      "note": "在 Visual Block Editor 与 HTML Code Editor 间切换",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "切代码编"
+        },
+        "en": {
+          "action": "Visual / Code Editor",
+          "short": "Code Ed",
+          "note": "Switch between visual and code editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏编辑模式",
+      "note": "隐藏 WordPress 后台左侧管理菜单进入全屏写作",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "全屏模式"
+        },
+        "en": {
+          "action": "Toggle Fullscreen Mode",
+          "short": "Full Scr",
+          "note": "Toggle fullscreen writing mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "打开区块列表大纲",
+      "note": "展开左侧 Block List View 查看嵌套区块结构（macOS 为 ⌃⌥O）",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "区块大纲"
+        },
+        "en": {
+          "action": "Open Block List View",
+          "short": "List View",
+          "note": "Open block list overview (Ctrl+Opt+O on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "显隐右侧设置边栏",
+      "note": "展开或收起文章与区块属性设置面板",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "设置边栏"
+        },
+        "en": {
+          "action": "Toggle Settings Sidebar",
+          "short": "Sidebar",
+          "note": "Show or hide settings sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "切换缩小全局视图 (Zoom Out)",
+      "note": "缩放画布以便整体编排页面样板与区块",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "缩小概览"
+        },
+        "en": {
+          "action": "Toggle Zoom Out",
+          "short": "Zoom Out",
+          "note": "Toggle zoom-out overview mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backquote",
+      "action": "跳至编辑器下一区域",
+      "note": "在顶栏、正文与侧栏间向前跳转（亦支持 Shift+Alt+N）",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "下一区域"
+        },
+        "en": {
+          "action": "Next Editor Part",
+          "short": "Next Part",
+          "note": "Navigate to next part of editor (also Shift+Alt+N)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backquote",
+      "action": "跳至编辑器上一区域",
+      "note": "在编辑器各区域间向后跳转（亦支持 Shift+Alt+P）",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "上一区域"
+        },
+        "en": {
+          "action": "Previous Editor Part",
+          "short": "Prev Part",
+          "note": "Navigate to previous part of editor (also Shift+Alt+P)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F10",
+      "action": "聚焦最近工具栏",
+      "note": "将键盘焦点直接移动到当前区块的浮动工具栏",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "聚焦工具栏"
+        },
+        "en": {
+          "action": "Focus Nearest Toolbar",
+          "short": "Toolbar",
+          "note": "Navigate to nearest block toolbar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "移出编辑区 / 取消选块",
+      "note": "退出编辑焦点；连按两次取消选中的区块",
+      "category": "全局与视图",
+      "i18n": {
+        "zh": {
+          "short": "退编辑区"
+        },
+        "en": {
+          "action": "Unfocus / Unselect Block",
+          "short": "Unfocus",
+          "note": "Move focus out of editing area or unselect block"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制当前选中区块",
+      "note": "在下方立即创建当前区块的完整副本",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "复制区块"
+        },
+        "en": {
+          "action": "Duplicate Selected Block",
+          "short": "Duplicate",
+          "note": "Duplicate selected block(s) underneath"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "移除当前选中区块",
+      "note": "删除当前光标所在的区块（macOS 为 ⌃⌥Z）",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "删除区块"
+        },
+        "en": {
+          "action": "Remove Selected Block",
+          "short": "Del Block",
+          "note": "Remove selected block(s) (Ctrl+Opt+Z on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "在上方插入新区块",
+      "note": "在当前选中区块之前插入空白区块",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "上方插块"
+        },
+        "en": {
+          "action": "Insert Block Before",
+          "short": "Ins Bef",
+          "note": "Insert a new block before selected block(s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "在下方插入新区块",
+      "note": "在当前选中区块之后插入空白区块",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "下方插块"
+        },
+        "en": {
+          "action": "Insert Block After",
+          "short": "Ins Aft",
+          "note": "Insert a new block after selected block(s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "向上移动选中区块",
+      "note": "将当前区块在文档结构中上移一位",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "上移区块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Move Up",
+          "note": "Move selected block(s) up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "向下移动选中区块",
+      "note": "将当前区块在文档结构中下移一位",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "下移区块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Move Dn",
+          "note": "Move selected block(s) down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "将多选区块编为组块",
+      "note": "把选中的多个区块合并包裹进一个 Group 组块",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "编组区块"
+        },
+        "en": {
+          "action": "Create Group Block",
+          "short": "Group",
+          "note": "Create a group block from multiple selected blocks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴区块样式",
+      "note": "将复制的区块外观样式应用到目标区块",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "贴块样式"
+        },
+        "en": {
+          "action": "Paste Block Styles",
+          "short": "Paste Sty",
+          "note": "Paste styles after copying styles from a block"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "快速插入/切换区块 (/)",
+      "note": "在新段落输入 / 呼出区块插入器搜索任意区块类型",
+      "category": "区块操作",
+      "i18n": {
+        "zh": {
+          "short": "插入区块"
+        },
+        "en": {
+          "action": "Insert / Change Block (/)",
+          "short": "Block /",
+          "note": "Change or insert block type after adding paragraph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗",
+      "note": "为选中文本切换粗体",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体",
+      "note": "为选中文本切换斜体",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "下划线",
+      "note": "为选中文本切换下划线",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "下划线"
+        },
+        "en": {
+          "action": "Underline",
+          "short": "Underline",
+          "note": "Toggle underline text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "选中块内文本 / 全选区块",
+      "note": "首次按选中当前区块全文，再按一次全选整篇文章全部区块",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select Block / All Blocks",
+          "short": "Select All",
+          "note": "Select text in block; press again to select all blocks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "选中文本转行内代码 (`)",
+      "note": "选中文本后按反引号直接转为 Inline Code",
+      "category": "文本格式",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Turn into Inline Code",
+          "short": "Code",
+          "note": "Turn selected text into inline code"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "wordpress-gutenberg",
+    "appId": "wordpress-gutenberg",
+    "appVersion": "6.x (Gutenberg)",
+    "name": "WordPress 区块编辑器默认键位",
+    "nameEn": "WordPress Block Editor Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev",
+      "notes",
+      "office"
+    ],
+    "homepage": "https://wordpress.org/",
+    "aliases": [
+      "Gutenberg",
+      "WordPress Gutenberg",
+      "WordPress Editor"
+    ],
+    "tags": [
+      "CMS",
+      "博客",
+      "富文本编辑器",
+      "开源"
+    ],
+    "tagsEn": [
+      "CMS",
+      "Blogging",
+      "Block Editor",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyK",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl+Shift::Comma",
+      "Ctrl+Shift::Digit0",
+      "Ctrl+Shift::KeyD",
+      "Ctrl+Alt::KeyT",
+      "Ctrl+Alt::KeyY",
+      "Ctrl+Shift+Alt::KeyT",
+      "Ctrl+Shift+Alt::KeyY",
+      "Ctrl::KeyG",
+      "Ctrl+Alt::KeyV",
+      "Ctrl+Shift+Alt::KeyM",
+      "Ctrl+Shift+Alt::KeyF",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyU",
+      "Ctrl::KeyA"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 WordPress.org 官方文档《Use keyboard shortcuts (Block Editor)》与《WordPress Block Editor》完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official WordPress.org Documentation 'Use keyboard shortcuts (Block Editor)'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T15:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

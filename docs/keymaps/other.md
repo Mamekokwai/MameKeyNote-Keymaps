@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **147** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -43,6 +43,7 @@
 | [Element 键位](../../keymaps/other/element-desktop.json) | OSS | [`keymaps/other/element-desktop.json`](../../keymaps/other/element-desktop.json) | 官方默认 |
 | [eM Client 邮件客户端默认键位](../../keymaps/other/em-client.json) | 10.x | [`keymaps/other/em-client.json`](../../keymaps/other/em-client.json) | 官方默认 |
 | [Everything 默认键位](../../keymaps/other/everything.json) | 1.4.1 | [`keymaps/other/everything.json`](../../keymaps/other/everything.json) | 官方默认 |
+| [Fastmail 邮箱默认键位](../../keymaps/other/fastmail.json) | Web 2026 | [`keymaps/other/fastmail.json`](../../keymaps/other/fastmail.json) | 官方默认 |
 | [飞书客户端 默认键位](../../keymaps/other/feishu.json) | 7.x | [`keymaps/other/feishu.json`](../../keymaps/other/feishu.json) | 官方默认 |
 | [file-roller 键位](../../keymaps/other/file-roller.json) | OSS | [`keymaps/other/file-roller.json`](../../keymaps/other/file-roller.json) | 官方默认 |
 | [Files 文件管理器默认键位](../../keymaps/other/files-app.json) | 3.x / 4.x | [`keymaps/other/files-app.json`](../../keymaps/other/files-app.json) | 官方默认 |

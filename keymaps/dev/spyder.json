@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "app": "Spyder IDE",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "应用与窗格": "#2563eb",
+    "运行与调试": "#7c3aed",
+    "编辑器操作": "#0d9488",
+    "控制台与查找": "#059669"
+  },
+  "categoryLabels": {
+    "应用与窗格": {
+      "zh": "应用与窗格",
+      "en": "App & Panes"
+    },
+    "运行与调试": {
+      "zh": "运行与调试",
+      "en": "Run & Debug"
+    },
+    "编辑器操作": {
+      "zh": "编辑器操作",
+      "en": "Editor Ops"
+    },
+    "控制台与查找": {
+      "zh": "控制台与查找",
+      "en": "Console & Find"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打开文件切换器",
+      "note": "快速模糊检索并切换到已打开或项目内文件",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "切文件"
+        },
+        "en": {
+          "action": "File Switcher",
+          "short": "Files",
+          "note": "Open file switcher"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "打开符号查找器",
+      "note": "按类、函数名快速跳转至对应代码定义",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "找符号"
+        },
+        "en": {
+          "action": "Symbol Finder",
+          "short": "Symbols",
+          "note": "Open symbol finder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "最大化/还原当前窗格",
+      "note": "将当前焦点的编辑器、控制台或变量浏览器最大化",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "最大窗格"
+        },
+        "en": {
+          "action": "Maximize Active Pane",
+          "short": "Max Pane",
+          "note": "Maximize or restore current pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏模式",
+      "note": "进入或退出 Spyder 窗口全屏模式",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Full Scr",
+          "note": "Toggle fullscreen mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "切换到调试器窗格",
+      "note": "聚焦 Debugger 面板（Ctrl+Shift+C 切 Pylint，Ctrl+Shift+R 切 Profiler）",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "调试窗格"
+        },
+        "en": {
+          "action": "Switch to Debugger Pane",
+          "short": "Debugger",
+          "note": "Switch to Debugger pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "重启 Spyder",
+      "note": "保存状态并重新启动 Spyder IDE",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "重启IDE"
+        },
+        "en": {
+          "action": "Restart Spyder",
+          "short": "Restart",
+          "note": "Restart Spyder application"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "重新打开上次关闭文件",
+      "note": "恢复最近关闭的脚本标签页",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "恢复标签"
+        },
+        "en": {
+          "action": "Open Last Closed File",
+          "short": "Reopen",
+          "note": "Reopen last closed file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "保存全部文件",
+      "note": "一次性保存所有已修改的打开脚本",
+      "category": "应用与窗格",
+      "i18n": {
+        "zh": {
+          "short": "全保存"
+        },
+        "en": {
+          "action": "Save All Files",
+          "short": "Save All",
+          "note": "Save all open files"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "运行当前脚本 (Run)",
+      "note": "运行活动 Python 文件（Ctrl+F6 配置运行参数，F6 重跑上次）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "运行脚本"
+        },
+        "en": {
+          "action": "Run Active File",
+          "short": "Run",
+          "note": "Run current file (Ctrl+F6 configure, F6 re-run)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "重新运行上次脚本",
+      "note": "使用上次配置再次执行脚本",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "重跑脚本"
+        },
+        "en": {
+          "action": "Re-run Last Script",
+          "short": "Re-Run",
+          "note": "Re-run last executed script"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "运行选中代码/当前行",
+      "note": "执行高亮代码或当前行并下移（Shift+F9 跑至本行，Alt+F9 本行至末）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "跑选中行"
+        },
+        "en": {
+          "action": "Run Selection / Line",
+          "short": "Run Sel",
+          "note": "Run selection/line and advance (Shift/Alt+F9 range)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "运行当前代码单元 (Cell)",
+      "note": "执行以 #%% 分隔的当前 Cell（Shift+Enter 运行并跳下一单元）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "跑单元格"
+        },
+        "en": {
+          "action": "Run Current Cell",
+          "short": "Run Cell",
+          "note": "Run current #%% cell (Shift+Enter advance)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "运行单元并跳至下一单元",
+      "note": "执行当前 Cell 后自动聚焦到下一个 Cell",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "跑并下跳"
+        },
+        "en": {
+          "action": "Run Cell & Advance",
+          "short": "Cell Next",
+          "note": "Run current cell and advance to next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "重新运行当前单元",
+      "note": "再次执行当前 Cell 代码",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "重跑单元"
+        },
+        "en": {
+          "action": "Re-run Current Cell",
+          "short": "Re-Cell",
+          "note": "Re-run current cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "在调试器中运行文件",
+      "note": "以 pdb 调试模式启动当前 Python 文件",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "调试运行"
+        },
+        "en": {
+          "action": "Run File in Debugger",
+          "short": "Debug Run",
+          "note": "Run current file in debugger"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "切换断点",
+      "note": "在当前行添加或移除调试断点（Shift+F12 条件断点）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "切断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint",
+          "short": "Breakpt",
+          "note": "Toggle breakpoint (Shift+F12 conditional)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F10",
+      "action": "调试单步跳过 (Next)",
+      "note": "调试器中执行当前行并跳至下一行",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "单步跳过"
+        },
+        "en": {
+          "action": "Debug Step Over",
+          "short": "Step Over",
+          "note": "Debug current line (step over)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F11",
+      "action": "调试单步步入 (Step In)",
+      "note": "步入函数内部（Ctrl+Shift+F11 步出函数）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "单步步入"
+        },
+        "en": {
+          "action": "Debug Step Into",
+          "short": "Step In",
+          "note": "Step into function (Ctrl+Shift+F11 return)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F12",
+      "action": "调试继续运行 (Continue)",
+      "note": "继续运行至下一断点（Ctrl+Shift+F12 停止调试）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "继续调试"
+        },
+        "en": {
+          "action": "Debug Continue",
+          "short": "Continue",
+          "note": "Continue debugging (Ctrl+Shift+F12 stop)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "运行 Pylint 代码检查",
+      "note": "对当前文件执行静态代码分析",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "代码检查"
+        },
+        "en": {
+          "action": "Run Pylint Analysis",
+          "short": "Pylint",
+          "note": "Run current file in Pylint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "运行性能分析 (Profiler)",
+      "note": "对当前文件进行耗时 Profiler 分析（Alt+F10 分析当前 Cell）",
+      "category": "运行与调试",
+      "i18n": {
+        "zh": {
+          "short": "性能分析"
+        },
+        "en": {
+          "action": "Run File in Profiler",
+          "short": "Profiler",
+          "note": "Run current file in Profiler (Alt+F10 cell)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "触发代码自动补全",
+      "note": "唤起 LSP 智能补全建议列表",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "代码补全"
+        },
+        "en": {
+          "action": "Code Completion",
+          "short": "Complete",
+          "note": "Trigger code completion"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "切换行注释 (#)",
+      "note": "注释或取消注释当前行或选区",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "行注释"
+        },
+        "en": {
+          "action": "Toggle Line Comment",
+          "short": "Comment",
+          "note": "Toggle # comment on line/selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "创建新代码单元 (#%%)",
+      "note": "在当前位置插入 #%% 分隔符创建新 Cell",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "新建单元"
+        },
+        "en": {
+          "action": "Create New Cell (#%%)",
+          "short": "New Cell",
+          "note": "Insert #%% to create new cell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "添加块注释",
+      "note": "为选中代码添加块注释（Ctrl+5 取消块注释）",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "块注释"
+        },
+        "en": {
+          "action": "Add Block Comment",
+          "short": "Blk Cmt",
+          "note": "Add block comment (Ctrl+5 unblock)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除当前行",
+      "note": "删除光标所在的整行代码",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Del Line",
+          "note": "Delete current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到定义",
+      "note": "跳转到符号定义处（macOS 为 F3）",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "跳定义"
+        },
+        "en": {
+          "action": "Go to Definition",
+          "short": "Go Def",
+          "note": "Go to symbol definition (F3 on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "检查对象帮助文档",
+      "note": "在 Help 窗格显示光标处对象的 docstring 文档",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "查对象助"
+        },
+        "en": {
+          "action": "Inspect Current Object",
+          "short": "Inspect",
+          "note": "Inspect object documentation in Help pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "跳至行号 / 清空控制台",
+      "note": "编辑器中跳转指定行号；IPython 控制台清屏",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "跳行/清屏"
+        },
+        "en": {
+          "action": "Go to Line / Clear Shell",
+          "short": "Line/Clr",
+          "note": "Go to line in editor or clear IPython shell"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "自动格式化代码",
+      "note": "使用配置的代码格式化工具整理当前文件",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "自动格式"
+        },
+        "en": {
+          "action": "Autoformat Code",
+          "short": "Format",
+          "note": "Autoformat current Python file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "折叠/展开当前代码区",
+      "note": "收起或展开当前函数/类（Ctrl+J 全折叠，Ctrl+K 全展开）",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "折叠区域"
+        },
+        "en": {
+          "action": "Fold / Unfold Region",
+          "short": "Fold",
+          "note": "Fold/unfold region (Ctrl+J all, Ctrl+K unfold all)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前行",
+      "note": "向上移动代码行（Alt+↓ 下移，Alt+Shift+↑/↓ 多光标）",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "Move line up (Alt+Down down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "切换自动换行",
+      "note": "开启或关闭长代码行自动折行显示",
+      "category": "编辑器操作",
+      "i18n": {
+        "zh": {
+          "short": "自动换行"
+        },
+        "en": {
+          "action": "Toggle Wrap Lines",
+          "short": "Wrap",
+          "note": "Toggle line wrapping in editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建 IPython 控制台标签",
+      "note": "在 IPython 控制台窗格开启新的独立内核标签",
+      "category": "控制台与查找",
+      "i18n": {
+        "zh": {
+          "short": "新控制台"
+        },
+        "en": {
+          "action": "New IPython Console Tab",
+          "short": "New Tab",
+          "note": "Open a new IPython console tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "重启 IPython 内核",
+      "note": "重启当前控制台的 Python 内核进程",
+      "category": "控制台与查找",
+      "i18n": {
+        "zh": {
+          "short": "重启内核"
+        },
+        "en": {
+          "action": "Restart IPython Kernel",
+          "short": "Restart K",
+          "note": "Restart active IPython kernel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "重置命名空间变量",
+      "note": "清空当前 IPython 控制台全部内存变量",
+      "category": "控制台与查找",
+      "i18n": {
+        "zh": {
+          "short": "清命名空"
+        },
+        "en": {
+          "action": "Reset Namespace",
+          "short": "Reset Var",
+          "note": "Clear all variables in IPython namespace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "当前文件查找",
+      "note": "打开查找栏（F3 下一个，Ctrl+R 替换，Alt+Shift+F 跨文件查找）",
+      "category": "控制台与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Text",
+          "short": "Find",
+          "note": "Find in file (Ctrl+R replace, Alt+Shift+F in files)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "跨文件全局查找",
+      "note": "在项目目录所有文件中搜索文本",
+      "category": "控制台与查找",
+      "i18n": {
+        "zh": {
+          "short": "跨档查找"
+        },
+        "en": {
+          "action": "Find in Files",
+          "short": "Find All",
+          "note": "Search text across files in project"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "spyder",
+    "appId": "spyder",
+    "appVersion": "6.x",
+    "name": "Spyder Python 科研 IDE 默认键位",
+    "nameEn": "Spyder IDE Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.spyder-ide.org/",
+    "matchProcesses": [
+      "spyder.exe",
+      "pythonw.exe"
+    ],
+    "aliases": [
+      "Spyder",
+      "Spyder Python"
+    ],
+    "tags": [
+      "Python",
+      "科学计算",
+      "数据分析",
+      "IDE",
+      "开源"
+    ],
+    "tagsEn": [
+      "Python",
+      "Scientific",
+      "Data Science",
+      "IDE",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Shift::KeyT",
+      "Ctrl::KeyP",
+      "Ctrl+Alt::KeyP",
+      "Ctrl::KeyF",
+      "Ctrl::KeyD",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Digit4",
+      "Ctrl::KeyI",
+      "Ctrl::KeyL",
+      "Ctrl::Enter",
+      "Ctrl::KeyH",
+      "Ctrl::KeyT",
+      "Ctrl+Alt::KeyR",
+      "Ctrl::Period"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Spyder 官方开源仓库源码 (spyder-ide/spyder spyder/config/main.py CONF_DEFAULTS shortcuts 表) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Spyder source code (spyder-ide/spyder spyder/config/main.py shortcuts defaults).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T15:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

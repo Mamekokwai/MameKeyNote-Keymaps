@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "app": "VMware Workstation Pro",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "输入控制": "#2563eb",
+    "全屏与切换": "#7c3aed",
+    "系统指令": "#0d9488"
+  },
+  "categoryLabels": {
+    "输入控制": { "zh": "输入控制", "en": "Input Control" },
+    "全屏与切换": { "zh": "全屏与切换", "en": "Fullscreen & Tabs" },
+    "系统指令": { "zh": "系统指令", "en": "Guest System" }
+  },
+  "bindings": [
+    {
+      "mods": ["Ctrl"],
+      "code": "KeyG",
+      "action": "捕获键鼠输入到虚拟机",
+      "note": "将键盘与鼠标控制权移交给当前虚拟机",
+      "category": "输入控制",
+      "i18n": {
+        "zh": { "short": "捕获输入" },
+        "en": { "action": "Grab Keyboard & Mouse Input", "short": "Grab Input", "note": "Grab input from keyboard and mouse into VM" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Space",
+      "action": "向虚拟机透传组合键",
+      "note": "按住 Ctrl+Alt 点按空格，保持 Ctrl+Alt 再按目标键将其直接发给虚拟机",
+      "category": "输入控制",
+      "i18n": {
+        "zh": { "short": "透传组合" },
+        "en": { "action": "Send Command to VM", "short": "Pass Key", "note": "Hold Ctrl+Alt, tap Space, then press next key for VM" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Enter",
+      "action": "进入/退出全屏模式",
+      "note": "切换当前虚拟机的全屏显示模式",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "全屏切换" },
+        "en": { "action": "Toggle Full Screen Mode", "short": "Full Scr", "note": "Enter or exit full screen mode" }
+      }
+    },
+    {
+      "mods": ["Ctrl"],
+      "code": "Tab",
+      "action": "切换下一个虚拟机标签",
+      "note": "Windows 宿主机在打开的虚拟机标签页间向前切换",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "下个标签" },
+        "en": { "action": "Next VM Tab", "short": "Next Tab", "note": "Switch to next VM tab (Windows host)" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Shift"],
+      "code": "Tab",
+      "action": "切换上一个虚拟机标签",
+      "note": "Windows 宿主机在打开的虚拟机标签页间向后切换",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "上个标签" },
+        "en": { "action": "Previous VM Tab", "short": "Prev Tab", "note": "Switch to previous VM tab (Windows host)" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "ArrowRight",
+      "action": "全屏切至下一运行虚拟机",
+      "note": "全屏模式下切换到下一个已开机的虚拟机",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "下运行机" },
+        "en": { "action": "Next Powered-On VM", "short": "Next VM", "note": "In full screen mode, switch to next powered-on VM" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "ArrowLeft",
+      "action": "全屏切至上一运行虚拟机",
+      "note": "全屏模式下切换到上一个已开机的虚拟机",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "上运行机" },
+        "en": { "action": "Prev Powered-On VM", "short": "Prev VM", "note": "In full screen mode, switch to previous powered-on VM" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "KeyM",
+      "action": "打开多显示器布局菜单",
+      "note": "全屏模式下呼出显示器拓扑与多屏切换菜单",
+      "category": "全屏与切换",
+      "i18n": {
+        "zh": { "short": "多屏布局" },
+        "en": { "action": "Monitor Layout Menu", "short": "Monitors", "note": "In full screen mode, open monitor layout menu" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Insert",
+      "action": "向客户机发送 Ctrl+Alt+Del",
+      "note": "仅由虚拟机接收，用于解锁、注销或重启客户机操作系统",
+      "category": "系统指令",
+      "i18n": {
+        "zh": { "short": "发CAD键" },
+        "en": { "action": "Send Ctrl+Alt+Del to Guest", "short": "Guest CAD", "note": "Received solely by VM to lock/reboot/log out guest OS" }
+      }
+    },
+    {
+      "mods": ["Ctrl", "Alt"],
+      "code": "Delete",
+      "action": "向宿主机与客户机发 CAD",
+      "note": "Windows 宿主机与虚拟机均会接收，需从宿主机界面取消后返回虚拟机",
+      "category": "系统指令",
+      "i18n": {
+        "zh": { "short": "双端CAD" },
+        "en": { "action": "Host & Guest Ctrl+Alt+Del", "short": "Both CAD", "note": "Received by both Windows host and VM" }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "vmware-workstation",
+    "appId": "vmware-workstation",
+    "appVersion": "17 / 25H2",
+    "name": "VMware Workstation Pro 默认热键",
+    "nameEn": "VMware Workstation Pro Default",
+    "category": "dev",
+    "categoryTags": ["dev", "other"],
+    "homepage": "https://www.vmware.com/",
+    "matchProcesses": ["vmware.exe"],
+    "aliases": ["VMware", "Workstation Pro"],
+    "tags": ["虚拟机", "虚拟化", "系统运维", "开发工具"],
+    "tagsEn": ["Virtual Machine", "Hypervisor", "DevOps", "Virtualization"],
+    "platforms": ["win", "linux"],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Broadcom TechDocs 官方文档《Default Hot-Key Combinations - VMware Workstation Pro 17/25H2》整理；释放鼠标指针的纯双修饰键组合 Ctrl+Alt 详见说明。",
+    "sourceNoteEn": "Verified verbatim against official Broadcom TechDocs Default Hot-Key Combinations (VMware Workstation Pro 17/25H2).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T15:10:00Z",
+    "keyboardLayoutNote": "US ANSI (Ctrl+Alt releases cursor)",
+    "license": "CC-BY-4.0"
+  }
+}

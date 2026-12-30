@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **159** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **160** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -143,6 +143,7 @@
 | [vegeta 键位](../../keymaps/dev/vegeta.json) | OSS | [`keymaps/dev/vegeta.json`](../../keymaps/dev/vegeta.json) | 官方默认 |
 | [Vim / Neovim 默认键位](../../keymaps/dev/vim-neovim.json) | Vim 9 / Neovim 0.10+ | [`keymaps/dev/vim-neovim.json`](../../keymaps/dev/vim-neovim.json) | 官方默认 |
 | [Visual Studio 默认键位](../../keymaps/dev/visual-studio.json) | 2022 | [`keymaps/dev/visual-studio.json`](../../keymaps/dev/visual-studio.json) | 官方默认 |
+| [VMware Workstation Pro 默认热键](../../keymaps/dev/vmware-workstation.json) | 17 / 25H2 | [`keymaps/dev/vmware-workstation.json`](../../keymaps/dev/vmware-workstation.json) | 官方默认 |
 | [VS Code 默认键位](../../keymaps/dev/vscode.json) | 1.9x | [`keymaps/dev/vscode.json`](../../keymaps/dev/vscode.json) | 官方默认 |
 | [VS Code Tasks 键位](../../keymaps/dev/vscode-tasks.json) | 1.x | [`keymaps/dev/vscode-tasks.json`](../../keymaps/dev/vscode-tasks.json) | 官方默认 |
 | [Warp 终端默认键位](../../keymaps/dev/warp.json) | 0.2025+ | [`keymaps/dev/warp.json`](../../keymaps/dev/warp.json) | 官方默认 |

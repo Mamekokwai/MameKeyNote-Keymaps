@@ -82,7 +82,7 @@
 | [MS Planner 键位](../../keymaps/office/microsoft-planner.json) | 365 | [`keymaps/office/microsoft-planner.json`](../../keymaps/office/microsoft-planner.json) | 官方默认 |
 | [Microsoft Project 默认键位](../../keymaps/office/microsoft-project.json) | 2021 / Online | [`keymaps/office/microsoft-project.json`](../../keymaps/office/microsoft-project.json) | 官方默认 |
 | [Microsoft Visio 绘图默认键位](../../keymaps/office/microsoft-visio.json) | 2021 / Plan 2 | [`keymaps/office/microsoft-visio.json`](../../keymaps/office/microsoft-visio.json) | 官方默认 |
-| [monday.com 协作看板默认键位](../../keymaps/office/monday-com.json) | 2026 | [`keymaps/office/monday-com.json`](../../keymaps/office/monday-com.json) | 官方默认 |
+| [monday.com 协作默认键位](../../keymaps/office/monday-com.json) | Web | [`keymaps/office/monday-com.json`](../../keymaps/office/monday-com.json) | 官方默认 |
 | [mutool 键位](../../keymaps/office/mutool.json) | OSS | [`keymaps/office/mutool.json`](../../keymaps/office/mutool.json) | 官方默认 |
 | [nocodb 键位](../../keymaps/office/nocodb.json) | OSS | [`keymaps/office/nocodb.json`](../../keymaps/office/nocodb.json) | 官方默认 |
 | [Notion Calendar 默认键位](../../keymaps/office/notion-calendar.json) | Web / Desktop | [`keymaps/office/notion-calendar.json`](../../keymaps/office/notion-calendar.json) | 官方默认 |

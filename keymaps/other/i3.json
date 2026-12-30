@@ -1,0 +1,898 @@
+{
+  "version": 1,
+  "app": "i3 (i3wm)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "基础与控制": "#2563eb",
+    "窗口聚焦与移动": "#7c3aed",
+    "布局与浮动": "#0d9488",
+    "工作区切换": "#059669",
+    "移动至工作区": "#d97706"
+  },
+  "categoryLabels": {
+    "基础与控制": {
+      "zh": "基础与控制",
+      "en": "Basics & Control"
+    },
+    "窗口聚焦与移动": {
+      "zh": "窗口聚焦与移动",
+      "en": "Focus & Move"
+    },
+    "布局与浮动": {
+      "zh": "布局与浮动",
+      "en": "Layout & Float"
+    },
+    "工作区切换": {
+      "zh": "工作区切换",
+      "en": "Workspaces"
+    },
+    "移动至工作区": {
+      "zh": "移动至工作区",
+      "en": "Move to WS"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "启动终端",
+      "note": "运行 i3-sensible-terminal 打开终端",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open Terminal",
+          "short": "Terminal",
+          "note": "exec i3-sensible-terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "关闭当前窗口",
+      "note": "终止并关闭当前获得焦点的窗口 (kill)",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Kill Focused Window",
+          "short": "Kill Win",
+          "note": "kill focused window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "启动程序启动器 (dmenu)",
+      "note": "运行 dmenu_run 搜索并启动程序",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "启动器"
+        },
+        "en": {
+          "action": "Launch dmenu",
+          "short": "Launcher",
+          "note": "exec dmenu_run"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "重载配置文件",
+      "note": "热重载 ~/.config/i3/config 配置",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "重载配置"
+        },
+        "en": {
+          "action": "Reload Config",
+          "short": "Reload",
+          "note": "reload i3 configuration file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "原地重启 i3",
+      "note": "保留当前布局与会话就地重启 i3",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "重启i3"
+        },
+        "en": {
+          "action": "Restart i3 Inplace",
+          "short": "Restart",
+          "note": "restart i3 inplace preserving layout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "退出 i3 会话",
+      "note": "弹出 i3-nagbar 确认退出 X 会话",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "退出i3"
+        },
+        "en": {
+          "action": "Exit i3 Session",
+          "short": "Exit i3",
+          "note": "prompt to exit i3 X session"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "进入缩放模式 (Resize)",
+      "note": "进入 resize 模式用 J/K/L/; 或方向键调整窗口大小，Enter/Esc 退出",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "缩放模式"
+        },
+        "en": {
+          "action": "Enter Resize Mode",
+          "short": "Resize",
+          "note": "enter resize mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦左侧窗口",
+      "note": "默认 $left=j（亦支持 Alt+←）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左"
+        },
+        "en": {
+          "action": "Focus Left",
+          "short": "Focus L",
+          "note": "focus left (also Alt+Left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "聚焦下方窗口",
+      "note": "默认 $down=k（亦支持 Alt+↓）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下"
+        },
+        "en": {
+          "action": "Focus Down",
+          "short": "Focus D",
+          "note": "focus down (also Alt+Down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "聚焦上方窗口",
+      "note": "默认 $up=l（亦支持 Alt+↑）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上"
+        },
+        "en": {
+          "action": "Focus Up",
+          "short": "Focus U",
+          "note": "focus up (also Alt+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Semicolon",
+      "action": "聚焦右侧窗口",
+      "note": "默认 $right=;（亦支持 Alt+→）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右"
+        },
+        "en": {
+          "action": "Focus Right",
+          "short": "Focus R",
+          "note": "focus right (also Alt+Right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "向左移动窗口",
+      "note": "向左移动当前窗口（亦支持 Alt+Shift+←）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "左移窗"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move L",
+          "note": "move left (also Alt+Shift+Left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "向下移动窗口",
+      "note": "向下移动当前窗口（亦支持 Alt+Shift+↓）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "下移窗"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move D",
+          "note": "move down (also Alt+Shift+Down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "向上移动窗口",
+      "note": "向上移动当前窗口（亦支持 Alt+Shift+↑）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "上移窗"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move U",
+          "note": "move up (also Alt+Shift+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "向右移动窗口",
+      "note": "向右移动当前窗口（亦支持 Alt+Shift+→）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "右移窗"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move R",
+          "note": "move right (also Alt+Shift+Right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "水平方向分割",
+      "note": "将后续新窗口按水平方向切分 (split h)",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "水平分割"
+        },
+        "en": {
+          "action": "Split Horizontally",
+          "short": "Split H",
+          "note": "split in horizontal orientation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "垂直方向分割",
+      "note": "将后续新窗口按垂直方向切分 (split v)",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "垂直分割"
+        },
+        "en": {
+          "action": "Split Vertically",
+          "short": "Split V",
+          "note": "split in vertical orientation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "对当前聚焦容器开启或退出全屏",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Full Scr",
+          "note": "fullscreen toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "堆叠布局 (Stacking)",
+      "note": "将当前容器切换为堆叠标题栏布局",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "堆叠布局"
+        },
+        "en": {
+          "action": "Stacking Layout",
+          "short": "Stacking",
+          "note": "layout stacking"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "标签页布局 (Tabbed)",
+      "note": "将当前容器切换为顶部标签页布局",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "标签布局"
+        },
+        "en": {
+          "action": "Tabbed Layout",
+          "short": "Tabbed",
+          "note": "layout tabbed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "切换水平/垂直分屏",
+      "note": "在水平与垂直分屏布局间来回切换",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "切分屏"
+        },
+        "en": {
+          "action": "Toggle Split Layout",
+          "short": "Split",
+          "note": "layout toggle split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换平铺/浮动",
+      "note": "将当前窗口在平铺与浮动模式间切换",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "浮动切换"
+        },
+        "en": {
+          "action": "Toggle Floating",
+          "short": "Float",
+          "note": "floating toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "在平铺与浮动间切焦点",
+      "note": "在平铺层与浮动窗口层之间切换焦点",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "切焦点层"
+        },
+        "en": {
+          "action": "Toggle Focus Mode",
+          "short": "Focus Flt",
+          "note": "focus mode_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "聚焦父级容器",
+      "note": "选中包含当前窗口的父容器以便整体操作",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "父容器"
+        },
+        "en": {
+          "action": "Focus Parent Container",
+          "short": "Parent",
+          "note": "focus parent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "移入便签暂存区 (Scratchpad)",
+      "note": "将当前窗口隐藏收进 Scratchpad 暂存区",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "入暂存区"
+        },
+        "en": {
+          "action": "Move to Scratchpad",
+          "short": "To Scrtch",
+          "note": "move scratchpad"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Minus",
+      "action": "显示/轮换暂存区窗口",
+      "note": "呼出或隐藏 Scratchpad 中的浮动窗口",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "显暂存区"
+        },
+        "en": {
+          "action": "Show Scratchpad",
+          "short": "Scratch",
+          "note": "scratchpad show"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换到工作区 1",
+      "note": "跳转到 1 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区1"
+        },
+        "en": {
+          "action": "Workspace 1",
+          "short": "WS 1",
+          "note": "workspace number 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "切换到工作区 2",
+      "note": "跳转到 2 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区2"
+        },
+        "en": {
+          "action": "Workspace 2",
+          "short": "WS 2",
+          "note": "workspace number 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit3",
+      "action": "切换到工作区 3",
+      "note": "跳转到 3 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区3"
+        },
+        "en": {
+          "action": "Workspace 3",
+          "short": "WS 3",
+          "note": "workspace number 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit4",
+      "action": "切换到工作区 4",
+      "note": "跳转到 4 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区4"
+        },
+        "en": {
+          "action": "Workspace 4",
+          "short": "WS 4",
+          "note": "workspace number 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit5",
+      "action": "切换到工作区 5",
+      "note": "跳转到 5 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区5"
+        },
+        "en": {
+          "action": "Workspace 5",
+          "short": "WS 5",
+          "note": "workspace number 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit6",
+      "action": "切换到工作区 6",
+      "note": "跳转到 6 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区6"
+        },
+        "en": {
+          "action": "Workspace 6",
+          "short": "WS 6",
+          "note": "workspace number 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit7",
+      "action": "切换到工作区 7",
+      "note": "跳转到 7 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区7"
+        },
+        "en": {
+          "action": "Workspace 7",
+          "short": "WS 7",
+          "note": "workspace number 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit8",
+      "action": "切换到工作区 8",
+      "note": "跳转到 8 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区8"
+        },
+        "en": {
+          "action": "Workspace 8",
+          "short": "WS 8",
+          "note": "workspace number 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit9",
+      "action": "切换到工作区 9",
+      "note": "跳转到 9 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区9"
+        },
+        "en": {
+          "action": "Workspace 9",
+          "short": "WS 9",
+          "note": "workspace number 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "切换到工作区 10",
+      "note": "跳转到 10 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区10"
+        },
+        "en": {
+          "action": "Workspace 10",
+          "short": "WS 10",
+          "note": "workspace number 10"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "移至工作区 1",
+      "note": "将当前容器移到工作区 1（Alt+Shift+1..9/0 对应 1..10）",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区1"
+        },
+        "en": {
+          "action": "Move to WS 1",
+          "short": "Move WS1",
+          "note": "move container to workspace number 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "移至工作区 2",
+      "note": "将当前容器移到工作区 2",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区2"
+        },
+        "en": {
+          "action": "Move to WS 2",
+          "short": "Move WS2",
+          "note": "move container to workspace number 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "移至工作区 3",
+      "note": "将当前容器移到工作区 3",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区3"
+        },
+        "en": {
+          "action": "Move to WS 3",
+          "short": "Move WS3",
+          "note": "move container to workspace number 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "移至工作区 4",
+      "note": "将当前容器移到工作区 4",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区4"
+        },
+        "en": {
+          "action": "Move to WS 4",
+          "short": "Move WS4",
+          "note": "move container to workspace number 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "移至工作区 5",
+      "note": "将当前容器移到工作区 5",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区5"
+        },
+        "en": {
+          "action": "Move to WS 5",
+          "short": "Move WS5",
+          "note": "move container to workspace number 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "移至工作区 10",
+      "note": "将当前容器移到工作区 10",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区10"
+        },
+        "en": {
+          "action": "Move to WS 10",
+          "short": "Move WS10",
+          "note": "move container to workspace number 10"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "i3",
+    "appId": "i3",
+    "appVersion": "4.x",
+    "name": "i3 平铺窗口管理器默认键位",
+    "nameEn": "i3wm Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://i3wm.org/docs/userguide.html",
+    "matchProcesses": [
+      "i3"
+    ],
+    "aliases": [
+      "i3wm",
+      "i3 Window Manager"
+    ],
+    "tags": [
+      "平铺窗口",
+      "Linux",
+      "X11",
+      "开源"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "Linux",
+      "X11",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 i3 官方仓库默认配置文件 (github.com/i3/i3 etc/config) 逐条核验整理，默认 $mod 为 Mod1 (Alt)。",
+    "sourceNoteEn": "Verified verbatim against official i3 default config (i3/i3 etc/config; default $mod = Mod1 / Alt).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T12:00:00Z",
+    "keyboardLayoutNote": "US ANSI (默认 $mod = Mod1 / Alt，也可在向导中设为 Super/Meta)",
+    "license": "CC-BY-4.0"
+  }
+}

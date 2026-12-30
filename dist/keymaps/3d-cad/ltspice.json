@@ -1,0 +1,810 @@
+{
+  "version": 1,
+  "app": "LTspice",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "放置器件": "#2563eb",
+    "常规编辑": "#7c3aed",
+    "波形查看": "#0d9488",
+    "仿真与选项": "#059669"
+  },
+  "categoryLabels": {
+    "放置器件": {
+      "zh": "放置器件",
+      "en": "Place Parts"
+    },
+    "常规编辑": {
+      "zh": "常规编辑",
+      "en": "General Edit"
+    },
+    "波形查看": {
+      "zh": "波形查看",
+      "en": "Waveform"
+    },
+    "仿真与选项": {
+      "zh": "仿真与选项",
+      "en": "Simulator"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "绘制导线 (Wire)",
+      "note": "在原理图中绘制电气连接导线",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "导线"
+        },
+        "en": {
+          "action": "Draw Wire",
+          "short": "Wire",
+          "note": "Place electrical wire in schematic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "放置接地符号 (Ground)",
+      "note": "在原理图中放置参考地 GND",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "接地"
+        },
+        "en": {
+          "action": "Place Ground",
+          "short": "Ground",
+          "note": "Place reference ground symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "放置公共端 (Com)",
+      "note": "放置 COM 公共参考节点符号",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "公共端"
+        },
+        "en": {
+          "action": "Place Com Node",
+          "short": "Com Node",
+          "note": "Place common reference symbol"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "放置电压源 (Voltage)",
+      "note": "快速放置独立电压源元件",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "电压源"
+        },
+        "en": {
+          "action": "Place Voltage Source",
+          "short": "Voltage",
+          "note": "Place a voltage source"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "放置电阻 (Resistor)",
+      "note": "快速放置电阻元件",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "电阻"
+        },
+        "en": {
+          "action": "Place Resistor",
+          "short": "Resistor",
+          "note": "Place a resistor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "放置电容 / 波形游标",
+      "note": "原理图放置电容；波形窗口添加测量游标",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "电容/游标"
+        },
+        "en": {
+          "action": "Capacitor / Cursor",
+          "short": "Cap/Curs",
+          "note": "Place capacitor in schematic or add cursor in waveform"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "放置电感 / 标注游标",
+      "note": "原理图放置电感；波形窗口标注当前游标位置",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "电感/标注"
+        },
+        "en": {
+          "action": "Inductor / Label Cursor",
+          "short": "Ind/Lbl",
+          "note": "Place inductor or label waveform cursor position"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "放置二极管 / 下移波形格",
+      "note": "原理图放置二极管；波形窗口下移当前波形窗格",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "二极管"
+        },
+        "en": {
+          "action": "Diode / Move Pane Down",
+          "short": "Diode",
+          "note": "Place diode in schematic or move active pane down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "打开元件库 / 上方加波形格",
+      "note": "原理图打开元件选择框；波形窗口在上方新增窗格",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "元件库"
+        },
+        "en": {
+          "action": "Component / Pane Above",
+          "short": "Component",
+          "note": "Open component dialog or add waveform pane above"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "放置网络标号 (Label Net)",
+      "note": "为原理图导线指定网络节点名称",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "网络标号"
+        },
+        "en": {
+          "action": "Label Net",
+          "short": "Net Lbl",
+          "note": "Place net label on wire"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "放置文本注释",
+      "note": "在原理图中添加说明文本或注释",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "文本注释"
+        },
+        "en": {
+          "action": "Place Text / Comment",
+          "short": "Text",
+          "note": "Place text or comment in schematic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "输入 SPICE 指令 (.)",
+      "note": "打开 SPICE 仿真指令输入框（右键可呼出编辑助手）",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "SPICE指令"
+        },
+        "en": {
+          "action": "SPICE Directive (.)",
+          "short": "Directive",
+          "note": "Place SPICE directive (right-click for Help me Edit)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "总线分支 / 下方加波形格",
+      "note": "原理图放置 Bus Tap；波形窗口在下方新增窗格",
+      "category": "放置器件",
+      "i18n": {
+        "zh": {
+          "short": "总线分支"
+        },
+        "en": {
+          "action": "Bus Tap / Pane Below",
+          "short": "Bus Tap",
+          "note": "Place bus tap or add waveform pane below"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动元件 (Move)",
+      "note": "先选模式再点选器件进行断线移动",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Components",
+          "short": "Move",
+          "note": "Enter Move mode to move selected components"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "拉伸移动 (Stretch)",
+      "note": "保持导线连接的同时拉伸移动器件锚点",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "拉伸"
+        },
+        "en": {
+          "action": "Stretch / Drag",
+          "short": "Stretch",
+          "note": "Select anchor points to move while keeping wires attached"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "旋转元件 (Rotate)",
+      "note": "放置或移动元件时顺时针旋转 90°",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Component",
+          "short": "Rotate",
+          "note": "Rotate selected component"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "镜像翻转 (Mirror)",
+      "note": "水平镜像翻转当前放置或移动的元件",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "镜像"
+        },
+        "en": {
+          "action": "Mirror Component",
+          "short": "Mirror",
+          "note": "Mirror selected component"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制/复用元件",
+      "note": "复制选中的原理图元件或模块",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy / Duplicate",
+          "short": "Copy",
+          "note": "Copy or duplicate components"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "删除/剪刀模式",
+      "note": "进入删除模式移除元件或导线（也支持 Delete / Backspace）",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Mode",
+          "short": "Delete",
+          "note": "Delete components or wires (also Del / Backspace)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除工具",
+      "note": "进入剪刀删除模式移除选中元素",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Enter delete mode to remove elements"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步原理图编辑",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last schematic edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑操作",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "框选放大区域",
+      "note": "原理图点击放大或框选区域缩放；波形窗口默认框选缩放",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "框选放大"
+        },
+        "en": {
+          "action": "Zoom Area / In",
+          "short": "Zoom In",
+          "note": "Zoom area (drag) or zoom in (click)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "缩小视图",
+      "note": "缩小当前原理图或波形视图",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out schematic or waveform view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "适配全部视图 (Zoom Fit)",
+      "note": "一键缩放以完整显示全部电路或波形",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "适配全图"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom to fit extents"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "显示/隐藏网格",
+      "note": "切换原理图背景对齐网格点显示",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Toggle Grid",
+          "short": "Grid",
+          "note": "Show or hide schematic grid"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出当前模式 / 清游标",
+      "note": "退出元件放置或编辑模式；波形窗口清除所有游标",
+      "category": "常规编辑",
+      "i18n": {
+        "zh": {
+          "short": "退出模式"
+        },
+        "en": {
+          "action": "Exit Mode / Clear Cursors",
+          "short": "Exit Mode",
+          "note": "Exit active editing mode or clear waveform cursors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "配置仿真分析 / 添加波形",
+      "note": "原理图打开 Configure Analysis；波形窗口添加新曲线 (Add Trace)",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "分析/加线"
+        },
+        "en": {
+          "action": "Analysis / Add Trace",
+          "short": "Add Trace",
+          "note": "Configure analysis in schematic or Add Trace in waveform"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "清除全部波形游标",
+      "note": "一键移除波形窗口中的所有测量游标",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "清游标"
+        },
+        "en": {
+          "action": "Clear All Cursors",
+          "short": "Clr Curs",
+          "note": "Remove all waveform measurement cursors"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "上移当前波形窗格",
+      "note": "在波形窗口中将当前活动窗格上移一层",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "上移窗格"
+        },
+        "en": {
+          "action": "Move Pane Up",
+          "short": "Pane Up",
+          "note": "Move active waveform pane up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "选择参数扫描步进 (Steps)",
+      "note": "在波形窗口中筛选显示指定 .step 仿真曲线",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "选步进"
+        },
+        "en": {
+          "action": "Select Simulation Steps",
+          "short": "Steps",
+          "note": "Select which .step traces to display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "左移视图 / 游标前一点",
+      "note": "无游标时左移；有游标时吸附至前一采样点（Ctrl/Shift 步进 10 点）",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "左移/前点"
+        },
+        "en": {
+          "action": "Pan Left / Prev Point",
+          "short": "Prev Pt",
+          "note": "Pan left or snap cursor to previous data point"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "右移视图 / 游标后一点",
+      "note": "无游标时右移；有游标时吸附至后一采样点（Ctrl+Shift 步进 100 点）",
+      "category": "波形查看",
+      "i18n": {
+        "zh": {
+          "short": "右移/后点"
+        },
+        "en": {
+          "action": "Pan Right / Next Point",
+          "short": "Next Pt",
+          "note": "Pan right or snap cursor to next data point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "运行/暂停仿真",
+      "note": "启动或暂停当前电路的 SPICE 仿真",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "运行仿真"
+        },
+        "en": {
+          "action": "Run / Pause Simulation",
+          "short": "Run Sim",
+          "note": "Start or pause SPICE simulation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "停止仿真",
+      "note": "立即中止正在运行的 SPICE 仿真",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "停止仿真"
+        },
+        "en": {
+          "action": "Stop Simulation",
+          "short": "Stop Sim",
+          "note": "Stop running simulation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "查看 SPICE 日志",
+      "note": "打开 SPICE Error Log 查看工作点、.meas 测量结果与告警",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "SPICE日志"
+        },
+        "en": {
+          "action": "View SPICE Log",
+          "short": "SPICE Log",
+          "note": "Open SPICE error and measurement log"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "重置仿真波形 T=0",
+      "note": "将运行中的瞬态仿真波形横轴重置为 T=0",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "重置T=0"
+        },
+        "en": {
+          "action": "Reset Waveform T=0",
+          "short": "Reset T0",
+          "note": "Reset simulation waveform time to T=0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "显隐未连接引脚标记",
+      "note": "切换原理图悬空/未连接节点标记显示",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "悬空标记"
+        },
+        "en": {
+          "action": "Toggle Unconnected Marks",
+          "short": "Unconn",
+          "note": "Show or hide unconnected pin marks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "显隐文本锚点标记",
+      "note": "切换原理图文本锚点对齐标记显示",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "文本锚点"
+        },
+        "en": {
+          "action": "Toggle Text Anchor Marks",
+          "short": "Anchors",
+          "note": "Show or hide text anchor marks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "显示隐藏属性文本",
+      "note": "显示元件隐藏参数（如电容/电感的串联等效电阻 Rser）",
+      "category": "仿真与选项",
+      "i18n": {
+        "zh": {
+          "short": "隐藏参数"
+        },
+        "en": {
+          "action": "Show Hidden Text",
+          "short": "Hidden Txt",
+          "note": "Show hidden component attributes such as Rser"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "ltspice",
+    "appId": "ltspice",
+    "appVersion": "24+ / 26+",
+    "name": "LTspice 电路仿真默认键位",
+    "nameEn": "LTspice 24+ Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "dev"
+    ],
+    "homepage": "https://github.com/analogdevicesinc/ltspice-reference/blob/main/ai_ref/LTSPICE-KEYBOARD-SHORTCUTS.md",
+    "matchProcesses": [
+      "ltspice.exe",
+      "LTspice"
+    ],
+    "aliases": [
+      "LTspice 24",
+      "ADI LTspice"
+    ],
+    "tags": [
+      "电路仿真",
+      "SPICE",
+      "模拟电路",
+      "EDA"
+    ],
+    "tagsEn": [
+      "Circuit Sim",
+      "SPICE",
+      "Analog",
+      "EDA"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyR",
+      "Ctrl::KeyE",
+      "Ctrl::KeyG",
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyL",
+      "Ctrl::KeyU",
+      "Ctrl::KeyA"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Analog Devices 官方仓库 LTspice 24+ 快捷键参考 (analogdevicesinc/ltspice-reference/ai_ref/LTSPICE-KEYBOARD-SHORTCUTS.md，2026-05 更新) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against Analog Devices official LTspice 24+ reference (analogdevicesinc/ltspice-reference, May 2026).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T12:00:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

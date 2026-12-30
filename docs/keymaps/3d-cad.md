@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **148** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -42,7 +42,7 @@
 | [PTC Creo Parametric 默认键位](../../keymaps/3d-cad/creo.json) | 10 / 11 | [`keymaps/3d-cad/creo.json`](../../keymaps/3d-cad/creo.json) | 官方默认 |
 | [UltiMaker Cura 默认键位](../../keymaps/3d-cad/cura.json) | 5.x | [`keymaps/3d-cad/cura.json`](../../keymaps/3d-cad/cura.json) | 官方默认 |
 | [curv-cad 键位](../../keymaps/3d-cad/curv-cad.json) | OSS | [`keymaps/3d-cad/curv-cad.json`](../../keymaps/3d-cad/curv-cad.json) | 官方默认 |
-| [D5 Render 实时渲染默认键位](../../keymaps/3d-cad/d5-render.json) | 2.8+ | [`keymaps/3d-cad/d5-render.json`](../../keymaps/3d-cad/d5-render.json) | 官方默认 |
+| [D5 渲染器默认键位](../../keymaps/3d-cad/d5-render.json) | 2.x / 3.x | [`keymaps/3d-cad/d5-render.json`](../../keymaps/3d-cad/d5-render.json) | 官方默认 |
 | [DraftSight 键位](../../keymaps/3d-cad/draftsight.json) | 2025 | [`keymaps/3d-cad/draftsight.json`](../../keymaps/3d-cad/draftsight.json) | 官方默认 |
 | [立创EDA / EasyEDA 默认键位](../../keymaps/3d-cad/easyeda.json) | Std / Pro | [`keymaps/3d-cad/easyeda.json`](../../keymaps/3d-cad/easyeda.json) | 官方默认 |
 | [eeschema 键位](../../keymaps/3d-cad/eeschema.json) | OSS | [`keymaps/3d-cad/eeschema.json`](../../keymaps/3d-cad/eeschema.json) | 官方默认 |
@@ -88,6 +88,7 @@
 | [LibreCAD 2D 制图默认键位](../../keymaps/3d-cad/librecad.json) | 2.2+ | [`keymaps/3d-cad/librecad.json`](../../keymaps/3d-cad/librecad.json) | 官方默认 |
 | [librecad-cli 键位](../../keymaps/3d-cad/librecad-cli.json) | OSS | [`keymaps/3d-cad/librecad-cli.json`](../../keymaps/3d-cad/librecad-cli.json) | 官方默认 |
 | [LibrePCB 键位](../../keymaps/3d-cad/librepcb.json) | OSS | [`keymaps/3d-cad/librepcb.json`](../../keymaps/3d-cad/librepcb.json) | 官方默认 |
+| [LTspice 电路仿真默认键位](../../keymaps/3d-cad/ltspice.json) | 24+ / 26+ | [`keymaps/3d-cad/ltspice.json`](../../keymaps/3d-cad/ltspice.json) | 官方默认 |
 | [luxcorerender 键位](../../keymaps/3d-cad/luxcorerender.json) | OSS | [`keymaps/3d-cad/luxcorerender.json`](../../keymaps/3d-cad/luxcorerender.json) | 官方默认 |
 | [Lychee Slicer 切片默认键位](../../keymaps/3d-cad/lychee-slicer.json) | 6.x | [`keymaps/3d-cad/lychee-slicer.json`](../../keymaps/3d-cad/lychee-slicer.json) | 官方默认 |
 | [mainsail 键位](../../keymaps/3d-cad/mainsail.json) | OSS | [`keymaps/3d-cad/mainsail.json`](../../keymaps/3d-cad/mainsail.json) | 官方默认 |
@@ -145,6 +146,7 @@
 | [Substance Sampler 键位](../../keymaps/3d-cad/substance-3d-sampler.json) | 4.x | [`keymaps/3d-cad/substance-3d-sampler.json`](../../keymaps/3d-cad/substance-3d-sampler.json) | 官方默认 |
 | [superslicer 键位](../../keymaps/3d-cad/superslicer.json) | OSS | [`keymaps/3d-cad/superslicer.json`](../../keymaps/3d-cad/superslicer.json) | 官方默认 |
 | [Tinkercad 键位](../../keymaps/3d-cad/tinkercad.json) | Web | [`keymaps/3d-cad/tinkercad.json`](../../keymaps/3d-cad/tinkercad.json) | 官方默认 |
+| [Twinmotion 实时渲染默认键位](../../keymaps/3d-cad/twinmotion.json) | 2024 / 2025 | [`keymaps/3d-cad/twinmotion.json`](../../keymaps/3d-cad/twinmotion.json) | 官方默认 |
 | [Unity Editor 默认键位](../../keymaps/3d-cad/unity.json) | 2022 / Unity 6 | [`keymaps/3d-cad/unity.json`](../../keymaps/3d-cad/unity.json) | 官方默认 |
 | [Unreal Engine 5 默认键位](../../keymaps/3d-cad/unreal-engine-5.json) | 5.x | [`keymaps/3d-cad/unreal-engine-5.json`](../../keymaps/3d-cad/unreal-engine-5.json) | 官方默认 |
 | [Vectorworks BIM/CAD 默认键位](../../keymaps/3d-cad/vectorworks.json) | 2025 | [`keymaps/3d-cad/vectorworks.json`](../../keymaps/3d-cad/vectorworks.json) | 官方默认 |

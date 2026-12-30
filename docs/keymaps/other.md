@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **139** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **142** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -58,6 +58,7 @@
 | [glow-md 键位](../../keymaps/other/glow-md.json) | OSS | [`keymaps/other/glow-md.json`](../../keymaps/other/glow-md.json) | 官方默认 |
 | [gparted 键位](../../keymaps/other/gparted.json) | OSS | [`keymaps/other/gparted.json`](../../keymaps/other/gparted.json) | 官方默认 |
 | [Greenshot 键位](../../keymaps/other/greenshot.json) | 1.2+ | [`keymaps/other/greenshot.json`](../../keymaps/other/greenshot.json) | 官方默认 |
+| [i3 平铺窗口管理器默认键位](../../keymaps/other/i3.json) | 4.x | [`keymaps/other/i3.json`](../../keymaps/other/i3.json) | 官方默认 |
 | [Immich 键位](../../keymaps/other/immich.json) | 1.x | [`keymaps/other/immich.json`](../../keymaps/other/immich.json) | 官方默认 |
 | [JabRef 键位](../../keymaps/other/jabref.json) | 5.x | [`keymaps/other/jabref.json`](../../keymaps/other/jabref.json) | 官方默认 |
 | [Jami 键位](../../keymaps/other/jami.json) | OSS | [`keymaps/other/jami.json`](../../keymaps/other/jami.json) | 官方默认 |
@@ -101,6 +102,7 @@
 | [Raycast 默认键位](../../keymaps/other/raycast.json) | 1.9x | [`keymaps/other/raycast.json`](../../keymaps/other/raycast.json) | 官方默认 |
 | [Raycast AI 键位](../../keymaps/other/raycast-ai.json) | 1.x | [`keymaps/other/raycast-ai.json`](../../keymaps/other/raycast-ai.json) | 官方默认 |
 | [Raycast Scripts 键位](../../keymaps/other/raycast-scripts.json) | 1.x | [`keymaps/other/raycast-scripts.json`](../../keymaps/other/raycast-scripts.json) | 官方默认 |
+| [Rectangle 窗口分屏默认键位](../../keymaps/other/rectangle.json) | 0.95+ | [`keymaps/other/rectangle.json`](../../keymaps/other/rectangle.json) | 官方默认 |
 | [Rhine Lab · Analysis OS 默认键位](../../keymaps/other/rhine-lab-analysis-os.json) | 1.0.0 | [`keymaps/other/rhine-lab-analysis-os.json`](../../keymaps/other/rhine-lab-analysis-os.json) | 官方默认 |
 | [Safari 浏览器默认键位](../../keymaps/other/safari.json) | 18.x | [`keymaps/other/safari.json`](../../keymaps/other/safari.json) | 官方默认 |
 | [SageThumbs 2K 默认键位](../../keymaps/other/sagethumbs-2k.json) | 2.x | [`keymaps/other/sagethumbs-2k.json`](../../keymaps/other/sagethumbs-2k.json) | 官方默认 |
@@ -114,6 +116,7 @@
 | [spacefm 键位](../../keymaps/other/spacefm.json) | OSS | [`keymaps/other/spacefm.json`](../../keymaps/other/spacefm.json) | 官方默认 |
 | [SpaceSniffer 默认键位](../../keymaps/other/spacesniffer.json) | 2.x | [`keymaps/other/spacesniffer.json`](../../keymaps/other/spacesniffer.json) | 官方默认 |
 | [Steam 键位](../../keymaps/other/steam.json) | Current | [`keymaps/other/steam.json`](../../keymaps/other/steam.json) | 官方默认 |
+| [Sway Wayland 平铺窗口管理器](../../keymaps/other/sway.json) | 1.10+ | [`keymaps/other/sway.json`](../../keymaps/other/sway.json) | 官方默认 |
 | [Telegram Desktop 默认键位](../../keymaps/other/telegram-desktop.json) | Desktop | [`keymaps/other/telegram-desktop.json`](../../keymaps/other/telegram-desktop.json) | 官方默认 |
 | [腾讯会议 默认键位](../../keymaps/other/tencent-meeting.json) | 3.x | [`keymaps/other/tencent-meeting.json`](../../keymaps/other/tencent-meeting.json) | 官方默认 |
 | [testdisk 键位](../../keymaps/other/testdisk.json) | OSS | [`keymaps/other/testdisk.json`](../../keymaps/other/testdisk.json) | 官方默认 |

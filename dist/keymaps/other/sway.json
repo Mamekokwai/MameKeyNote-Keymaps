@@ -1,0 +1,897 @@
+{
+  "version": 1,
+  "app": "Sway",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "基础与控制": "#2563eb",
+    "窗口聚焦与移动": "#7c3aed",
+    "布局与浮动": "#0d9488",
+    "工作区切换": "#059669",
+    "移动至工作区": "#d97706"
+  },
+  "categoryLabels": {
+    "基础与控制": {
+      "zh": "基础与控制",
+      "en": "Basics & Control"
+    },
+    "窗口聚焦与移动": {
+      "zh": "窗口聚焦与移动",
+      "en": "Focus & Move"
+    },
+    "布局与浮动": {
+      "zh": "布局与浮动",
+      "en": "Layout & Float"
+    },
+    "工作区切换": {
+      "zh": "工作区切换",
+      "en": "Workspaces"
+    },
+    "移动至工作区": {
+      "zh": "移动至工作区",
+      "en": "Move to WS"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "启动默认终端 (foot)",
+      "note": "启动 $term 终端模拟器",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open Terminal",
+          "short": "Terminal",
+          "note": "exec $term (default: foot)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "关闭当前窗口",
+      "note": "终止并关闭当前焦点窗口 (kill)",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Kill Focused Window",
+          "short": "Kill Win",
+          "note": "kill focused window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "启动应用启动器 (wmenu-run)",
+      "note": "运行 $menu 启动应用程序",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "启动器"
+        },
+        "en": {
+          "action": "Launch App Menu",
+          "short": "Launcher",
+          "note": "exec $menu (default: wmenu-run)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "重载 Sway 配置",
+      "note": "热重载 ~/.config/sway/config 配置文件",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "重载配置"
+        },
+        "en": {
+          "action": "Reload Config",
+          "short": "Reload",
+          "note": "reload sway configuration"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "退出 Sway 会话",
+      "note": "弹出 swaynag 提示确认退出 Wayland 会话",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "退出Sway"
+        },
+        "en": {
+          "action": "Exit Sway Session",
+          "short": "Exit Sway",
+          "note": "prompt via swaynag to exit sway"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "进入缩放模式 (Resize)",
+      "note": "用 HJKL 或方向键按 10px 调整容器宽高，Enter/Esc 退出",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "缩放模式"
+        },
+        "en": {
+          "action": "Enter Resize Mode",
+          "short": "Resize",
+          "note": "enter resize mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PrintScreen",
+      "action": "截屏 (grim)",
+      "note": "调用 grim 截取当前屏幕画面",
+      "category": "基础与控制",
+      "i18n": {
+        "zh": {
+          "short": "截屏"
+        },
+        "en": {
+          "action": "Take Screenshot",
+          "short": "Shot",
+          "note": "exec grim screenshot"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyH",
+      "action": "聚焦左侧窗口",
+      "note": "Vim 风格聚焦左侧（亦支持 Super+←）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左"
+        },
+        "en": {
+          "action": "Focus Left",
+          "short": "Focus L",
+          "note": "focus left (also Super+Left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下方窗口",
+      "note": "Vim 风格聚焦下方（亦支持 Super+↓）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下"
+        },
+        "en": {
+          "action": "Focus Down",
+          "short": "Focus D",
+          "note": "focus down (also Super+Down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上方窗口",
+      "note": "Vim 风格聚焦上方（亦支持 Super+↑）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上"
+        },
+        "en": {
+          "action": "Focus Up",
+          "short": "Focus U",
+          "note": "focus up (also Super+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyL",
+      "action": "聚焦右侧窗口",
+      "note": "Vim 风格聚焦右侧（亦支持 Super+→）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右"
+        },
+        "en": {
+          "action": "Focus Right",
+          "short": "Focus R",
+          "note": "focus right (also Super+Right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "向左移动窗口",
+      "note": "向左移动当前窗口（亦支持 Super+Shift+←）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "左移窗"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move L",
+          "note": "move left (also Super+Shift+Left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "向下移动窗口",
+      "note": "向下移动当前窗口（亦支持 Super+Shift+↓）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "下移窗"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Move D",
+          "note": "move down (also Super+Shift+Down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "向上移动窗口",
+      "note": "向上移动当前窗口（亦支持 Super+Shift+↑）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "上移窗"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Move U",
+          "note": "move up (also Super+Shift+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "向右移动窗口",
+      "note": "向右移动当前窗口（亦支持 Super+Shift+→）",
+      "category": "窗口聚焦与移动",
+      "i18n": {
+        "zh": {
+          "short": "右移窗"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move R",
+          "note": "move right (also Super+Shift+Right)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyB",
+      "action": "水平方向分割 (splith)",
+      "note": "注意 Sway 因 H 用于左移，默认以 Super+B 水平分割",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "水平分割"
+        },
+        "en": {
+          "action": "Split Horizontally",
+          "short": "Split H",
+          "note": "splith (uses B since H is focus left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "垂直方向分割 (splitv)",
+      "note": "将后续新窗口按垂直方向切分",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "垂直分割"
+        },
+        "en": {
+          "action": "Split Vertically",
+          "short": "Split V",
+          "note": "splitv"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "将当前聚焦窗口切换为全屏",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Full Scr",
+          "note": "fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "堆叠布局 (Stacking)",
+      "note": "将当前容器切换为堆叠布局",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "堆叠布局"
+        },
+        "en": {
+          "action": "Stacking Layout",
+          "short": "Stacking",
+          "note": "layout stacking"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "标签页布局 (Tabbed)",
+      "note": "将当前容器切换为标签页布局",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "标签布局"
+        },
+        "en": {
+          "action": "Tabbed Layout",
+          "short": "Tabbed",
+          "note": "layout tabbed"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyE",
+      "action": "切换分屏方向",
+      "note": "在水平与垂直分屏布局间切换",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "切分屏"
+        },
+        "en": {
+          "action": "Toggle Split Layout",
+          "short": "Split",
+          "note": "layout toggle split"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "切换平铺/浮动",
+      "note": "切换当前窗口的平铺与浮动状态",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "浮动切换"
+        },
+        "en": {
+          "action": "Toggle Floating",
+          "short": "Float",
+          "note": "floating toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Space",
+      "action": "在平铺与浮动间切焦点",
+      "note": "在平铺区与浮动窗口间切换焦点",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "切焦点层"
+        },
+        "en": {
+          "action": "Toggle Focus Mode",
+          "short": "Focus Flt",
+          "note": "focus mode_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyA",
+      "action": "聚焦父级容器",
+      "note": "将焦点移至父级容器",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "父容器"
+        },
+        "en": {
+          "action": "Focus Parent",
+          "short": "Parent",
+          "note": "focus parent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Minus",
+      "action": "移入暂存区 (Scratchpad)",
+      "note": "将当前窗口收入 Scratchpad 暂存区",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "入暂存区"
+        },
+        "en": {
+          "action": "Move to Scratchpad",
+          "short": "To Scrtch",
+          "note": "move scratchpad"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Minus",
+      "action": "显示/隐藏暂存区窗口",
+      "note": "呼出或循环隐藏 Scratchpad 浮动窗口",
+      "category": "布局与浮动",
+      "i18n": {
+        "zh": {
+          "short": "显暂存区"
+        },
+        "en": {
+          "action": "Show Scratchpad",
+          "short": "Scratch",
+          "note": "scratchpad show"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "切换到工作区 1",
+      "note": "跳转到 1 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区1"
+        },
+        "en": {
+          "action": "Workspace 1",
+          "short": "WS 1",
+          "note": "workspace number 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit2",
+      "action": "切换到工作区 2",
+      "note": "跳转到 2 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区2"
+        },
+        "en": {
+          "action": "Workspace 2",
+          "short": "WS 2",
+          "note": "workspace number 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit3",
+      "action": "切换到工作区 3",
+      "note": "跳转到 3 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区3"
+        },
+        "en": {
+          "action": "Workspace 3",
+          "short": "WS 3",
+          "note": "workspace number 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit4",
+      "action": "切换到工作区 4",
+      "note": "跳转到 4 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区4"
+        },
+        "en": {
+          "action": "Workspace 4",
+          "short": "WS 4",
+          "note": "workspace number 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit5",
+      "action": "切换到工作区 5",
+      "note": "跳转到 5 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区5"
+        },
+        "en": {
+          "action": "Workspace 5",
+          "short": "WS 5",
+          "note": "workspace number 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit6",
+      "action": "切换到工作区 6",
+      "note": "跳转到 6 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区6"
+        },
+        "en": {
+          "action": "Workspace 6",
+          "short": "WS 6",
+          "note": "workspace number 6"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit7",
+      "action": "切换到工作区 7",
+      "note": "跳转到 7 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区7"
+        },
+        "en": {
+          "action": "Workspace 7",
+          "short": "WS 7",
+          "note": "workspace number 7"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit8",
+      "action": "切换到工作区 8",
+      "note": "跳转到 8 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区8"
+        },
+        "en": {
+          "action": "Workspace 8",
+          "short": "WS 8",
+          "note": "workspace number 8"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit9",
+      "action": "切换到工作区 9",
+      "note": "跳转到 9 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区9"
+        },
+        "en": {
+          "action": "Workspace 9",
+          "short": "WS 9",
+          "note": "workspace number 9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit0",
+      "action": "切换到工作区 10",
+      "note": "跳转到 10 号工作区",
+      "category": "工作区切换",
+      "i18n": {
+        "zh": {
+          "short": "工作区10"
+        },
+        "en": {
+          "action": "Workspace 10",
+          "short": "WS 10",
+          "note": "workspace number 10"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "移至工作区 1",
+      "note": "将当前容器移至工作区 1（Super+Shift+1..9/0 对应 1..10）",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区1"
+        },
+        "en": {
+          "action": "Move to WS 1",
+          "short": "Move WS1",
+          "note": "move container to workspace number 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "移至工作区 2",
+      "note": "将当前容器移至工作区 2",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区2"
+        },
+        "en": {
+          "action": "Move to WS 2",
+          "short": "Move WS2",
+          "note": "move container to workspace number 2"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "移至工作区 3",
+      "note": "将当前容器移至工作区 3",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区3"
+        },
+        "en": {
+          "action": "Move to WS 3",
+          "short": "Move WS3",
+          "note": "move container to workspace number 3"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "移至工作区 4",
+      "note": "将当前容器移至工作区 4",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区4"
+        },
+        "en": {
+          "action": "Move to WS 4",
+          "short": "Move WS4",
+          "note": "move container to workspace number 4"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "移至工作区 5",
+      "note": "将当前容器移至工作区 5",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区5"
+        },
+        "en": {
+          "action": "Move to WS 5",
+          "short": "Move WS5",
+          "note": "move container to workspace number 5"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "移至工作区 10",
+      "note": "将当前容器移至工作区 10",
+      "category": "移动至工作区",
+      "i18n": {
+        "zh": {
+          "short": "移至区10"
+        },
+        "en": {
+          "action": "Move to WS 10",
+          "short": "Move WS10",
+          "note": "move container to workspace number 10"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "sway",
+    "appId": "sway",
+    "appVersion": "1.10+",
+    "name": "Sway Wayland 平铺窗口管理器",
+    "nameEn": "Sway Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://swaywm.org/",
+    "matchProcesses": [
+      "sway"
+    ],
+    "aliases": [
+      "SwayWM",
+      "Sway Wayland"
+    ],
+    "tags": [
+      "平铺窗口",
+      "Wayland",
+      "Linux",
+      "开源",
+      "i3"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "Wayland",
+      "Linux",
+      "Open Source",
+      "i3"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Sway 官方仓库默认配置模板 (github.com/swaywm/sway config.in) 逐条核验整理，默认 $mod 为 Mod4 (Super/Meta)。",
+    "sourceNoteEn": "Verified verbatim against official Sway default config.in (swaywm/sway; default $mod = Mod4 / Super).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T12:00:00Z",
+    "keyboardLayoutNote": "US ANSI (默认 $mod = Mod4 / Super，对应 Meta)",
+    "license": "CC-BY-4.0"
+  }
+}

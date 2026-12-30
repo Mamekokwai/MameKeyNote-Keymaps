@@ -1,0 +1,784 @@
+{
+  "version": 1,
+  "app": "Twinmotion",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "视口移动": "#2563eb",
+    "视图与模式": "#7c3aed",
+    "工具与变换": "#0d9488",
+    "文件与编辑": "#059669"
+  },
+  "categoryLabels": {
+    "视口移动": {
+      "zh": "视口移动",
+      "en": "Viewport Move"
+    },
+    "视图与模式": {
+      "zh": "视图与模式",
+      "en": "View & Mode"
+    },
+    "工具与变换": {
+      "zh": "工具与变换",
+      "en": "Tools"
+    },
+    "文件与编辑": {
+      "zh": "文件与编辑",
+      "en": "File & Edit"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "视口向前移动",
+      "note": "向前移动相机（亦支持 ↑ 方向键）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "前进"
+        },
+        "en": {
+          "action": "Move Forward",
+          "short": "Forward",
+          "note": "Move camera forward (also Up arrow)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "视口向后移动",
+      "note": "向后移动相机（亦支持 ↓ 方向键）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Move Backward",
+          "short": "Backward",
+          "note": "Move camera backward (also Down arrow)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "视口向左移动",
+      "note": "向左平移相机（亦支持 ← 方向键）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "左移"
+        },
+        "en": {
+          "action": "Move Left",
+          "short": "Move Left",
+          "note": "Move camera left (also Left arrow)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "视口向右移动",
+      "note": "向右平移相机（亦支持 → 方向键）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "右移"
+        },
+        "en": {
+          "action": "Move Right",
+          "short": "Move Right",
+          "note": "Move camera right (also Right arrow)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "视口垂直上升",
+      "note": "向上垂直移动相机（亦支持 PageUp）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "上升"
+        },
+        "en": {
+          "action": "Move Straight Up",
+          "short": "Move Up",
+          "note": "Move straight up (also PageUp)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "视口垂直下降",
+      "note": "向下垂直移动相机（亦支持 PageDown）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "下降"
+        },
+        "en": {
+          "action": "Move Straight Down",
+          "short": "Move Down",
+          "note": "Move straight down (also PageDown)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ShiftLeft",
+      "action": "按住临时加速移动",
+      "note": "配合 WASD / QE 临时提高漫游速度",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "加速漫游"
+        },
+        "en": {
+          "action": "Boost Navigation Speed",
+          "short": "Boost",
+          "note": "Hold Shift with WASD/QE to speed up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "AltLeft",
+      "action": "按住临时减速移动",
+      "note": "配合 WASD / QE 临时降低漫游速度（macOS 为 Option）",
+      "category": "视口移动",
+      "i18n": {
+        "zh": {
+          "short": "减速漫游"
+        },
+        "en": {
+          "action": "Reduce Navigation Speed",
+          "short": "Slow Down",
+          "note": "Hold Alt/Option with WASD/QE to slow down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中对象 / 全模型",
+      "note": "将视口相机居中聚焦到当前选中物体或场景全图",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "聚焦对象"
+        },
+        "en": {
+          "action": "Focus on Selection",
+          "short": "Focus",
+          "note": "Focus viewport camera on selected object or full model"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "显示/隐藏视觉辅助图标",
+      "note": "一键开关灯光、反射球与相机等辅助图标",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "辅助图标"
+        },
+        "en": {
+          "action": "Toggle Visual Helpers",
+          "short": "Helpers",
+          "note": "Show or hide visual helpers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "显示/隐藏选中对象",
+      "note": "隐藏或重新显示选中的一个或多个物体",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "隐/显物"
+        },
+        "en": {
+          "action": "Show / Hide Objects",
+          "short": "Hide Obj",
+          "note": "Show or hide selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换行人/无人机模式",
+      "note": "在地面 Pedestrian 行人漫游与 Drone 自由飞行间切换",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "行人/飞"
+        },
+        "en": {
+          "action": "Pedestrian / Drone Mode",
+          "short": "Walk/Fly",
+          "note": "Switch between Pedestrian and Drone navigation modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "循环切换正交视图",
+      "note": "在顶/前/后/左/右等正交视角间循环切换",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "正交视图"
+        },
+        "en": {
+          "action": "Cycle Orthographic Views",
+          "short": "Ortho",
+          "note": "Cycle through orthographic views"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏模式",
+      "note": "在窗口与全屏模式间切换（macOS 为 Ctrl+⌘+F）",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Full Screen",
+          "short": "Full Scr",
+          "note": "Toggle windowed and full-screen mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "切换演示者模式 (Presenter)",
+      "note": "在编辑窗口与无干扰 Presenter 演示模式间切换",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "演示模式"
+        },
+        "en": {
+          "action": "Toggle Presenter Mode",
+          "short": "Presenter",
+          "note": "Switch between Windowed and Presenter mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "截取视口 PNG 快照",
+      "note": "立即截取当前视口画面并保存 PNG 到桌面",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "视口截图"
+        },
+        "en": {
+          "action": "Take Viewport Screenshot",
+          "short": "Snapshot",
+          "note": "Save viewport screenshot to desktop as PNG"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "启用 VR 模式",
+      "note": "连接 VR 头显时一键进入虚拟现实预览模式",
+      "category": "视图与模式",
+      "i18n": {
+        "zh": {
+          "short": "VR模式"
+        },
+        "en": {
+          "action": "Enable VR Mode",
+          "short": "VR Mode",
+          "note": "Enable Virtual Reality mode when headset connected"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "开启/关闭路径追踪器",
+      "note": "切换 Path Tracer 物理级光线追踪渲染模式",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "路径追踪"
+        },
+        "en": {
+          "action": "Toggle Path Tracer",
+          "short": "PathTrace",
+          "note": "Toggle Path Tracer rendering mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "材质吸管 (Material Picker)",
+      "note": "吸取视口中模型表面的材质进行编辑",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "吸材质"
+        },
+        "en": {
+          "action": "Material Picker",
+          "short": "Mat Pick",
+          "note": "Activate Material Picker tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit7",
+      "action": "平移工具 (Translate)",
+      "note": "切换到物体坐标平移变换轴",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "平移轴"
+        },
+        "en": {
+          "action": "Translate Tool",
+          "short": "Translate",
+          "note": "Switch to Translate gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "旋转工具 (Rotate)",
+      "note": "切换到物体坐标旋转变换轴",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转轴"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "Switch to Rotate gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit9",
+      "action": "缩放工具 (Scale)",
+      "note": "切换到物体坐标缩放变换轴",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放轴"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "Switch to Scale gizmo"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "循环切换平移/旋转/缩放",
+      "note": "在 Translate、Rotate 与 Scale 变换工具间循环",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "切变换"
+        },
+        "en": {
+          "action": "Cycle Transform Tools",
+          "short": "Transform",
+          "note": "Switch between Translate, Rotate, and Scale tools"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "切换本地/世界坐标轴",
+      "note": "在 Local 局部轴与 World 世界坐标系间切换",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "切坐标系"
+        },
+        "en": {
+          "action": "Toggle Local / World Axis",
+          "short": "Axis Mode",
+          "note": "Toggle between Local and World coordinate axis"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "应用重力下落 (Gravity)",
+      "note": "让选中的一个或多个物体受重力自然落到下方表面",
+      "category": "工具与变换",
+      "i18n": {
+        "zh": {
+          "short": "重力贴地"
+        },
+        "en": {
+          "action": "Apply Gravity",
+          "short": "Gravity",
+          "note": "Drop selected objects with gravity"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建项目",
+      "note": "创建空白 Twinmotion 场景项目",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Project",
+          "short": "New",
+          "note": "Create a new project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开项目",
+      "note": "打开现有 Twinmotion 工程文件",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Project",
+          "short": "Open",
+          "note": "Open an existing project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存项目",
+      "note": "保存当前场景工程",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Project",
+          "short": "Save",
+          "note": "Save current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将场景工程另存为新文件",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save project under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "打开导入窗口",
+      "note": "导入外部 3D 模型或 CAD 文件",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "导入"
+        },
+        "en": {
+          "action": "Open Import Window",
+          "short": "Import",
+          "note": "Open the Import window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "打开合并窗口 (Merge)",
+      "note": "将另一个 Twinmotion 场景合并到当前工程",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并场景"
+        },
+        "en": {
+          "action": "Open Merge Window",
+          "short": "Merge",
+          "note": "Open the Merge window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打开偏好设置",
+      "note": "打开 Twinmotion Preferences 面板",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "偏好设置"
+        },
+        "en": {
+          "action": "Open Preferences",
+          "short": "Prefs",
+          "note": "Open the Preferences panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中场景中的全部对象",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制当前选中的对象",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴已复制的对象",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste copied objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "删除选中的场景物体（macOS 为 ⌘Delete）",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "Delete selected objects (Cmd+Delete on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名场景图项目",
+      "note": "在 Scene Graph 中重命名选中的图层或物体",
+      "category": "文件与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Scene Item",
+          "short": "Rename",
+          "note": "Rename selected item in Scene graph"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "twinmotion",
+    "appId": "twinmotion",
+    "appVersion": "2024 / 2025",
+    "name": "Twinmotion 实时渲染默认键位",
+    "nameEn": "Twinmotion Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://dev.epicgames.com/documentation/twinmotion/keyboard-and-mouse-shortcuts-in-twinmotion",
+    "matchProcesses": [
+      "twinmotion.exe",
+      "Twinmotion"
+    ],
+    "aliases": [
+      "Epic Twinmotion"
+    ],
+    "tags": [
+      "实时渲染",
+      "建筑可视化",
+      "Epic",
+      "Unreal"
+    ],
+    "tagsEn": [
+      "Real-Time Render",
+      "ArchViz",
+      "Epic",
+      "Unreal"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyA",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyM",
+      "Ctrl::KeyI",
+      "Ctrl::KeyP"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Epic Games 官方文档《Keyboard and Mouse Shortcuts in Twinmotion》(dev.epicgames.com/documentation/twinmotion/keyboard-and-mouse-shortcuts-in-twinmotion) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Epic Games Twinmotion documentation 'Keyboard and Mouse Shortcuts in Twinmotion'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T12:00:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

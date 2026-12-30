@@ -1,0 +1,751 @@
+{
+  "version": 1,
+  "app": "MindMeister",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "导航与缩放": "#2563eb",
+    "主题增删改": "#7c3aed",
+    "格式与组织": "#0d9488",
+    "高级元素": "#059669"
+  },
+  "categoryLabels": {
+    "导航与缩放": {
+      "zh": "导航与缩放",
+      "en": "Nav & Zoom"
+    },
+    "主题增删改": {
+      "zh": "主题增删改",
+      "en": "Topics"
+    },
+    "格式与组织": {
+      "zh": "格式与组织",
+      "en": "Format & Order"
+    },
+    "高级元素": {
+      "zh": "高级元素",
+      "en": "Advanced"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "展开/折叠分支",
+      "note": "显示或隐藏当前选中主题的子分支",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "展开/折"
+        },
+        "en": {
+          "action": "Show / Hide Branches",
+          "short": "Fold",
+          "note": "Show or hide child branches"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大导图 (+)",
+      "note": "增大思维导图画布缩放比例",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in mind map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小导图 (-)",
+      "note": "减小思维导图画布缩放比例",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out mind map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit0",
+      "action": "重置缩放比例",
+      "note": "将导图缩放复位至 100%",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置缩"
+        },
+        "en": {
+          "action": "Reset Zoom Level",
+          "short": "Reset Zm",
+          "note": "Reset zoom level to default"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "居中重置导图",
+      "note": "将思维导图中心主题重新居中显示",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "居中导图"
+        },
+        "en": {
+          "action": "Recenter Mind Map",
+          "short": "Recenter",
+          "note": "Recenter the mind map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "缩放适应整张导图",
+      "note": "自动缩放以完整显示全部节点",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "适全图"
+        },
+        "en": {
+          "action": "Zoom to Fit Map",
+          "short": "Zoom Fit",
+          "note": "Zoom to fit the entire mind map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找节点",
+      "note": "在当前思维导图中搜索关键词",
+      "category": "导航与缩放",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Element",
+          "short": "Find",
+          "note": "Search for an element in the mind map"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "添加子主题",
+      "note": "为当前主题新增下级子主题（亦支持 Insert）",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "子主题"
+        },
+        "en": {
+          "action": "Add Sub-Topic",
+          "short": "Subtopic",
+          "note": "Add a child sub-topic (also Insert)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "下方添加同级主题 / 确认",
+      "note": "在当前主题下方新增同级节点；编辑时提交更改",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "同级主题"
+        },
+        "en": {
+          "action": "Add Sibling Below",
+          "short": "Sibling",
+          "note": "Add sibling topic below or commit edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "上方添加同级主题 / 换行",
+      "note": "在当前主题上方新增同级节点；编辑文本时插入换行",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "上方同级"
+        },
+        "en": {
+          "action": "Add Sibling Above / Break",
+          "short": "Sib Abv",
+          "note": "Add sibling above or insert line break"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中主题",
+      "note": "删除当前选中的主题及其分支（亦支持 Backspace）",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Topic",
+          "short": "Delete",
+          "note": "Delete selected topic (also Backspace)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "添加节点连线",
+      "note": "在两个主题之间创建跨分支关联连线",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "加连线"
+        },
+        "en": {
+          "action": "Add Connection",
+          "short": "Connect",
+          "note": "Add a relationship connection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "编辑主题标题",
+      "note": "进入当前选中主题的文本编辑状态",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "编辑标题"
+        },
+        "en": {
+          "action": "Edit Caption",
+          "short": "Edit Cap",
+          "note": "Edit caption of selected topic"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消编辑",
+      "note": "放弃当前文本修改并退出编辑",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "取消"
+        },
+        "en": {
+          "action": "Cancel Editing",
+          "short": "Cancel",
+          "note": "Cancel topic editing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选主题",
+      "note": "选中思维导图中的所有节点",
+      "category": "主题增删改",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All Topics",
+          "short": "Select All",
+          "note": "Select all topics"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "加粗文本",
+      "note": "为选中主题文本切换加粗",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Bold",
+          "short": "Bold",
+          "note": "Toggle bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "斜体文本",
+      "note": "为选中主题文本切换斜体",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Italic",
+          "short": "Italic",
+          "note": "Toggle italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "增大字号",
+      "note": "调大选中主题的字体大小（Alt+Shift+↓ 减小）",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "字号+"
+        },
+        "en": {
+          "action": "Increase Font Size",
+          "short": "Font+",
+          "note": "Increase font size (Alt+Shift+Down decreases)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切主题",
+      "note": "剪切选中主题及其子分支",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Topic",
+          "short": "Cut",
+          "note": "Cut selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制主题",
+      "note": "复制选中主题到剪贴板",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Topic",
+          "short": "Copy",
+          "note": "Copy selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴主题",
+      "note": "将剪贴板主题或图片粘贴到当前节点下",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Topic",
+          "short": "Paste",
+          "note": "Paste topic or image"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴主题样式",
+      "note": "仅应用已复制节点的视觉样式（亦支持 Ctrl+Alt+V）",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "贴样式"
+        },
+        "en": {
+          "action": "Paste Style",
+          "short": "Paste Sty",
+          "note": "Paste topic style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "上移主题顺序",
+      "note": "在同级节点中向上调整当前主题顺序",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "上移主题"
+        },
+        "en": {
+          "action": "Move Topic Up",
+          "short": "Move Up",
+          "note": "Move topic up among siblings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowDown",
+      "action": "下移主题顺序",
+      "note": "在同级节点中向下调整当前主题顺序",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "下移主题"
+        },
+        "en": {
+          "action": "Move Topic Down",
+          "short": "Move Dn",
+          "note": "Move topic down among siblings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的操作",
+      "category": "格式与组织",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "仅展开至第 1 层",
+      "note": "控制显示深度：Alt+1/2/9 对应层级，Alt+0 展开全部层",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "展开1层"
+        },
+        "en": {
+          "action": "Show Level 1 (0=All)",
+          "short": "Level 1",
+          "note": "Show 1 level (Alt+2/9 levels, Alt+0 all levels)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "添加备注 (Note)",
+      "note": "为当前主题添加详细文本备注",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "加备注"
+        },
+        "en": {
+          "action": "Add Note",
+          "short": "Add Note",
+          "note": "Add a note to selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "添加图片",
+      "note": "为当前主题插入配图",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "加图片"
+        },
+        "en": {
+          "action": "Add Image",
+          "short": "Add Img",
+          "note": "Add an image to selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "添加评论",
+      "note": "在当前主题上发起协作评论",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "加评论"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Comment",
+          "note": "Add a comment to selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加附件",
+      "note": "为当前主题上传文件附件",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "加附件"
+        },
+        "en": {
+          "action": "Add Attachment",
+          "short": "Attach",
+          "note": "Add an attachment to selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "创建关联任务",
+      "note": "将当前主题转为带负责人与截止期的任务",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "建任务"
+        },
+        "en": {
+          "action": "Create Task",
+          "short": "New Task",
+          "note": "Create a task on selected topic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "打开样式菜单",
+      "note": "打开节点外观与样式设置面板（亦支持单键 m）",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "样式菜单"
+        },
+        "en": {
+          "action": "Open Styling Menu",
+          "short": "Style",
+          "note": "Open styling menu (also single key m)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "打开导图切换器",
+      "note": "快速搜索并切换其他思维导图（亦支持单键 o）",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "切导图"
+        },
+        "en": {
+          "action": "Open Map Switcher",
+          "short": "Maps",
+          "note": "Open map switcher (also single key o)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "开启专注模式",
+      "note": "隐藏多余工具栏进入沉浸式脑图编辑",
+      "category": "高级元素",
+      "i18n": {
+        "zh": {
+          "short": "专注模式"
+        },
+        "en": {
+          "action": "Open Focus Mode",
+          "short": "Focus",
+          "note": "Toggle focus mode"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "mindmeister",
+    "appId": "mindmeister",
+    "appVersion": "Web 2026",
+    "name": "MindMeister 思维导图默认键位",
+    "nameEn": "MindMeister Default",
+    "category": "notes",
+    "categoryTags": [
+      "notes",
+      "design"
+    ],
+    "homepage": "https://www.mindmeister.com/",
+    "aliases": [
+      "MindMeister Map"
+    ],
+    "tags": [
+      "思维导图",
+      "脑图",
+      "协作",
+      "头脑风暴"
+    ],
+    "tagsEn": [
+      "Mind Map",
+      "Brainstorming",
+      "Collaboration",
+      "Notes"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Shift::KeyH",
+      "Ctrl::KeyA",
+      "Ctrl::Enter",
+      "Ctrl::KeyB",
+      "Ctrl::KeyI",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowDown",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyM",
+      "Ctrl::KeyK",
+      "Ctrl::Period",
+      "Ctrl::KeyF"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 MindMeister 官方支持文档《Use Keyboard Shortcuts》与《Navigate a Mind Map》完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official MindMeister Support 'Use Keyboard Shortcuts' and 'Navigate a Mind Map'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:50:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **152** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **154** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -49,6 +49,7 @@
 | [GitHub CLI 默认键位](../../keymaps/dev/github-cli.json) | gh | [`keymaps/dev/github-cli.json`](../../keymaps/dev/github-cli.json) | 官方默认 |
 | [Copilot CLI 键位](../../keymaps/dev/github-copilot-cli.json) | 1.x | [`keymaps/dev/github-copilot-cli.json`](../../keymaps/dev/github-copilot-cli.json) | 官方默认 |
 | [GitHub Desktop 默认键位](../../keymaps/dev/github-desktop.json) | 3.4+ | [`keymaps/dev/github-desktop.json`](../../keymaps/dev/github-desktop.json) | 官方默认 |
+| [GitHub 网页端默认键位](../../keymaps/dev/github-web.json) | 2026 | [`keymaps/dev/github-web.json`](../../keymaps/dev/github-web.json) | 官方默认 |
 | [GitKraken Git 客户端默认键位](../../keymaps/dev/gitkraken.json) | 10.x | [`keymaps/dev/gitkraken.json`](../../keymaps/dev/gitkraken.json) | 官方默认 |
 | [glances 键位](../../keymaps/dev/glances.json) | OSS | [`keymaps/dev/glances.json`](../../keymaps/dev/glances.json) | 官方默认 |
 | [gnome-terminal 键位](../../keymaps/dev/gnome-terminal.json) | OSS | [`keymaps/dev/gnome-terminal.json`](../../keymaps/dev/gnome-terminal.json) | 官方默认 |
@@ -98,6 +99,7 @@
 | [Ollama 键位](../../keymaps/dev/ollama.json) | Current | [`keymaps/dev/ollama.json`](../../keymaps/dev/ollama.json) | 官方默认 |
 | [OpenAI Codex (CLI & 桌面端)](../../keymaps/dev/openai-codex.json) | 2026 | [`keymaps/dev/openai-codex.json`](../../keymaps/dev/openai-codex.json) | 官方默认 |
 | [OpenCode 终端 AI 助手](../../keymaps/dev/opencode.json) | 1.x | [`keymaps/dev/opencode.json`](../../keymaps/dev/opencode.json) | 官方默认 |
+| [OriginPro 科研绘图默认键位](../../keymaps/dev/originpro.json) | 2024 / 2025b | [`keymaps/dev/originpro.json`](../../keymaps/dev/originpro.json) | 官方默认 |
 | [perf-tools 键位](../../keymaps/dev/perf-tools.json) | OSS | [`keymaps/dev/perf-tools.json`](../../keymaps/dev/perf-tools.json) | 官方默认 |
 | [pgAdmin 4 键位](../../keymaps/dev/pgadmin.json) | 8.x | [`keymaps/dev/pgadmin.json`](../../keymaps/dev/pgadmin.json) | 官方默认 |
 | [PhpStorm 默认键位](../../keymaps/dev/phpstorm.json) | 2024.x / 2025.x | [`keymaps/dev/phpstorm.json`](../../keymaps/dev/phpstorm.json) | 官方默认 |

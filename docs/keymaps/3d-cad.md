@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **150** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **152** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -17,6 +17,7 @@
 | [anim8or 键位](../../keymaps/3d-cad/anim8or.json) | OSS | [`keymaps/3d-cad/anim8or.json`](../../keymaps/3d-cad/anim8or.json) | 官方默认 |
 | [Ansys HFSS 默认键位](../../keymaps/3d-cad/ansys-hfss.json) | 2025 R2 / 2026 R1 | [`keymaps/3d-cad/ansys-hfss.json`](../../keymaps/3d-cad/ansys-hfss.json) | 官方默认 |
 | [appleseed 键位](../../keymaps/3d-cad/appleseed.json) | OSS | [`keymaps/3d-cad/appleseed.json`](../../keymaps/3d-cad/appleseed.json) | 官方默认 |
+| [ArcGIS Pro 地理信息默认键位](../../keymaps/3d-cad/arcgis-pro.json) | 3.4 – 3.7 | [`keymaps/3d-cad/arcgis-pro.json`](../../keymaps/3d-cad/arcgis-pro.json) | 官方默认 |
 | [Archicad BIM 默认键位](../../keymaps/3d-cad/archicad.json) | 27 / 28 | [`keymaps/3d-cad/archicad.json`](../../keymaps/3d-cad/archicad.json) | 官方默认 |
 | [AutoCAD 默认键位](../../keymaps/3d-cad/autocad.json) | 2024 / 2025 | [`keymaps/3d-cad/autocad.json`](../../keymaps/3d-cad/autocad.json) | 官方默认 |
 | [AutoCAD LT 键位](../../keymaps/3d-cad/autocad-lt.json) | 2025 | [`keymaps/3d-cad/autocad-lt.json`](../../keymaps/3d-cad/autocad-lt.json) | 官方默认 |
@@ -147,6 +148,7 @@
 | [Substance 3D Painter 默认键位](../../keymaps/3d-cad/substance-3d-painter.json) | 9.x / 10.x | [`keymaps/3d-cad/substance-3d-painter.json`](../../keymaps/3d-cad/substance-3d-painter.json) | 官方默认 |
 | [Substance Sampler 键位](../../keymaps/3d-cad/substance-3d-sampler.json) | 4.x | [`keymaps/3d-cad/substance-3d-sampler.json`](../../keymaps/3d-cad/substance-3d-sampler.json) | 官方默认 |
 | [superslicer 键位](../../keymaps/3d-cad/superslicer.json) | OSS | [`keymaps/3d-cad/superslicer.json`](../../keymaps/3d-cad/superslicer.json) | 官方默认 |
+| [Tiled 地图编辑器默认键位](../../keymaps/3d-cad/tiled.json) | 1.12+ | [`keymaps/3d-cad/tiled.json`](../../keymaps/3d-cad/tiled.json) | 官方默认 |
 | [Tinkercad 键位](../../keymaps/3d-cad/tinkercad.json) | Web | [`keymaps/3d-cad/tinkercad.json`](../../keymaps/3d-cad/tinkercad.json) | 官方默认 |
 | [Twinmotion 实时渲染默认键位](../../keymaps/3d-cad/twinmotion.json) | 2024 / 2025 | [`keymaps/3d-cad/twinmotion.json`](../../keymaps/3d-cad/twinmotion.json) | 官方默认 |
 | [Unity Editor 默认键位](../../keymaps/3d-cad/unity.json) | 2022 / Unity 6 | [`keymaps/3d-cad/unity.json`](../../keymaps/3d-cad/unity.json) | 官方默认 |

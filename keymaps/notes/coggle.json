@@ -1,0 +1,523 @@
+{
+  "version": 1,
+  "app": "Coggle",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "节点与编辑": "#2563eb",
+    "样式与线条": "#7c3aed",
+    "演示与外观": "#0d9488"
+  },
+  "categoryLabels": {
+    "节点与编辑": {
+      "zh": "节点与编辑",
+      "en": "Nodes & Edit"
+    },
+    "样式与线条": {
+      "zh": "样式与线条",
+      "en": "Style & Lines"
+    },
+    "演示与外观": {
+      "zh": "演示与外观",
+      "en": "Present & UI"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销更改",
+      "note": "撤销自页面加载以来的上一步导图修改（演示模式也可撤销显隐）",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo Last Change",
+          "short": "Undo",
+          "note": "Undo last diagram or presentation change"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做更改",
+      "note": "恢复已撤销的导图修改",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo Change",
+          "short": "Redo",
+          "note": "Redo last undone change"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "保存并关闭节点编辑",
+      "note": "确认当前节点文本修改（亦支持 Ctrl+S；演示模式展开一层）",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存节点"
+        },
+        "en": {
+          "action": "Save & Close Item",
+          "short": "Save Item",
+          "note": "Save and close edited item (also Ctrl+S)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存节点退出编辑",
+      "note": "保存当前正在编辑的节点并关闭输入框",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存退出"
+        },
+        "en": {
+          "action": "Save Item (Ctrl+S)",
+          "short": "Save",
+          "note": "Save and close active item"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消编辑 / 退出演示",
+      "note": "放弃当前节点修改；演示模式下退出演示",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "取消/退"
+        },
+        "en": {
+          "action": "Cancel Edit / Exit",
+          "short": "Cancel",
+          "note": "Discard item edit or exit presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "删除当前分支节点",
+      "note": "在任意编辑中的节点直接删除该条目",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "删节点"
+        },
+        "en": {
+          "action": "Remove Current Item",
+          "short": "Del Item",
+          "note": "Remove currently active item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "沿分支向右移动焦点",
+      "note": "Ctrl+Alt+Shift+方向键沿分支方向在节点间移动",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "右移节点"
+        },
+        "en": {
+          "action": "Move Along Branch Right",
+          "short": "Branch R",
+          "note": "Move between items along branches (Ctrl+Alt+Shift+Arrows)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "沿分支向左移动焦点",
+      "note": "在无选中时任意方向组合键会选中根节点",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "左移节点"
+        },
+        "en": {
+          "action": "Move Along Branch Left",
+          "short": "Branch L",
+          "note": "Move left along branches (selects root if none active)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "自动重排全部分支",
+      "note": "一键重新整理整张思维导图的所有分支布局",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "重排分支"
+        },
+        "en": {
+          "action": "Re-arrange All Branches",
+          "short": "Auto Lay",
+          "note": "Auto-rearrange all branches in diagram"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增大文字 / 放大页面",
+      "note": "编辑节点时调大字号（+Shift 每次 1px）；未编辑时放大画布",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "放大/字+"
+        },
+        "en": {
+          "action": "Bigger Text / Zoom In",
+          "short": "Zoom/Txt+",
+          "note": "Increase item text size or zoom page"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "显示字数统计",
+      "note": "查看当前 Coggle 思维导图的总字数统计",
+      "category": "节点与编辑",
+      "i18n": {
+        "zh": {
+          "short": "字数统计"
+        },
+        "en": {
+          "action": "Show Word Count",
+          "short": "Word Cnt",
+          "note": "Show current diagram word count"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "循环切换分支颜色",
+      "note": "更改当前分支颜色（+Shift 同步应用至全部子节点）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "切颜色"
+        },
+        "en": {
+          "action": "Cycle Branch Colour",
+          "short": "Color",
+          "note": "Cycle branch colour (+Shift applies to children)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "循环切换节点形状",
+      "note": "更改当前节点外框形状（+Shift 应用至全部子节点）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "切形状"
+        },
+        "en": {
+          "action": "Cycle Item Shape",
+          "short": "Shape",
+          "note": "Cycle item shape (+Shift applies to children)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "循环切换线条粗细",
+      "note": "调整当前分支连接线粗细（+Shift 应用至全部子节点）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "切线粗"
+        },
+        "en": {
+          "action": "Cycle Line Thickness",
+          "short": "Line Wt",
+          "note": "Cycle line thickness (+Shift applies to children)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "切换虚线/实线",
+      "note": "切换分支线条的虚线与实线样式（付费功能）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "虚/实线"
+        },
+        "en": {
+          "action": "Toggle Dashed / Solid",
+          "short": "Dash Line",
+          "note": "Toggle dashed/solid line style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "切换平滑曲线/直线",
+      "note": "切换分支线条为曲线或直线（付费功能）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "曲/直线"
+        },
+        "en": {
+          "action": "Toggle Smooth / Straight",
+          "short": "Line Sty",
+          "note": "Toggle smooth/straight line style"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点样式",
+      "note": "将已复制节点的格式样式应用到当前节点（macOS 为 ⌃⌘V）",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "贴样式"
+        },
+        "en": {
+          "action": "Paste Item Style",
+          "short": "Paste Sty",
+          "note": "Paste copied style to active item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "粘贴样式到子节点",
+      "note": "将已复制样式同时应用到当前节点及全部后代子节点",
+      "category": "样式与线条",
+      "i18n": {
+        "zh": {
+          "short": "贴全子样"
+        },
+        "en": {
+          "action": "Paste Style to Children",
+          "short": "Style All",
+          "note": "Paste copied style to item and all child items"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "开启/退出演示模式",
+      "note": "启动或停止思维导图全屏演示模式（Esc 也可退出）",
+      "category": "演示与外观",
+      "i18n": {
+        "zh": {
+          "short": "演示模式"
+        },
+        "en": {
+          "action": "Toggle Presentation Mode",
+          "short": "Present",
+          "note": "Start or stop presentation mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "演示：展开一层分支",
+      "note": "演示模式下按 Space / n / Enter 展开一层隐藏节点",
+      "category": "演示与外观",
+      "i18n": {
+        "zh": {
+          "short": "展一层"
+        },
+        "en": {
+          "action": "Present: Expand Level",
+          "short": "Exp Lvl",
+          "note": "Expand one level of hidden items in presentation"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "演示：隐藏最深一层",
+      "note": "演示模式下按 p 或 Backspace 隐藏最深可见层",
+      "category": "演示与外观",
+      "i18n": {
+        "zh": {
+          "short": "隐深层"
+        },
+        "en": {
+          "action": "Present: Hide Deepest",
+          "short": "Hide Lvl",
+          "note": "Hide deepest visible level in presentation (or Backspace)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "演示：逐支展开分支",
+      "note": "演示模式下按顺时针顺序逐一展开单条分支（Shift+B 隐藏）",
+      "category": "演示与外观",
+      "i18n": {
+        "zh": {
+          "short": "展单支"
+        },
+        "en": {
+          "action": "Present: Expand Branch",
+          "short": "Exp Brch",
+          "note": "Expand one branch in presentation (Shift+B hides)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "切换深色模式",
+      "note": "临时开启或关闭页面深色主题（刷新前有效）",
+      "category": "演示与外观",
+      "i18n": {
+        "zh": {
+          "short": "深色模式"
+        },
+        "en": {
+          "action": "Toggle Dark Mode",
+          "short": "Dark Mode",
+          "note": "Temporarily enable or disable dark mode"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "coggle",
+    "appId": "coggle",
+    "appVersion": "Web 2025+",
+    "name": "Coggle 思维导图默认键位",
+    "nameEn": "Coggle Default",
+    "category": "notes",
+    "categoryTags": [
+      "notes",
+      "design"
+    ],
+    "homepage": "https://coggle.it/",
+    "aliases": [
+      "Coggle Mind Map"
+    ],
+    "tags": [
+      "思维导图",
+      "流程图",
+      "协作",
+      "Web"
+    ],
+    "tagsEn": [
+      "Mind Map",
+      "Flowchart",
+      "Collaboration",
+      "Web"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::Equal",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyM"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Coggle Knowledge Base 官方文档《Keyboard Shortcuts》(2025-08 更新) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Coggle Knowledge Base 'Keyboard Shortcuts' (updated Aug 2025).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:50:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

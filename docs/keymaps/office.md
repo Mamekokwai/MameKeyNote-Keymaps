@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **121** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **126** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -47,6 +47,7 @@
 | [飞书多维表格 键位](../../keymaps/office/feishu-bitable.json) | 7.x | [`keymaps/office/feishu-bitable.json`](../../keymaps/office/feishu-bitable.json) | 官方默认 |
 | [飞书文档 键位](../../keymaps/office/feishu-docs-suite.json) | 7.x | [`keymaps/office/feishu-docs-suite.json`](../../keymaps/office/feishu-docs-suite.json) | 官方默认 |
 | [Foxit 批注 键位](../../keymaps/office/foxit-annotations.json) | 2024+ | [`keymaps/office/foxit-annotations.json`](../../keymaps/office/foxit-annotations.json) | 官方默认 |
+| [福昕 PDF 编辑器默认键位](../../keymaps/office/foxit-pdf-editor.json) | 2024 / 2025 | [`keymaps/office/foxit-pdf-editor.json`](../../keymaps/office/foxit-pdf-editor.json) | 官方默认 |
 | [福昕 PDF 阅读器默认键位](../../keymaps/office/foxit-pdf-reader.json) | 2024 / 2025 | [`keymaps/office/foxit-pdf-reader.json`](../../keymaps/office/foxit-pdf-reader.json) | 官方默认 |
 | [framapad 键位](../../keymaps/office/framapad.json) | OSS | [`keymaps/office/framapad.json`](../../keymaps/office/framapad.json) | 官方默认 |
 | [Gmail 网页版默认键位](../../keymaps/office/gmail.json) | Web | [`keymaps/office/gmail.json`](../../keymaps/office/gmail.json) | 官方默认 |
@@ -78,6 +79,7 @@
 | [mendeley-oss 键位](../../keymaps/office/mendeley-oss.json) | OSS | [`keymaps/office/mendeley-oss.json`](../../keymaps/office/mendeley-oss.json) | 官方默认 |
 | [Microsoft Loop 键位](../../keymaps/office/microsoft-loop.json) | 365 | [`keymaps/office/microsoft-loop.json`](../../keymaps/office/microsoft-loop.json) | 官方默认 |
 | [MS Planner 键位](../../keymaps/office/microsoft-planner.json) | 365 | [`keymaps/office/microsoft-planner.json`](../../keymaps/office/microsoft-planner.json) | 官方默认 |
+| [Microsoft Visio 绘图默认键位](../../keymaps/office/microsoft-visio.json) | 2021 / Plan 2 | [`keymaps/office/microsoft-visio.json`](../../keymaps/office/microsoft-visio.json) | 官方默认 |
 | [monday.com 协作默认键位](../../keymaps/office/monday-com.json) | Web | [`keymaps/office/monday-com.json`](../../keymaps/office/monday-com.json) | 官方默认 |
 | [mutool 键位](../../keymaps/office/mutool.json) | OSS | [`keymaps/office/mutool.json`](../../keymaps/office/mutool.json) | 官方默认 |
 | [nocodb 键位](../../keymaps/office/nocodb.json) | OSS | [`keymaps/office/nocodb.json`](../../keymaps/office/nocodb.json) | 官方默认 |
@@ -101,8 +103,10 @@
 | [PowerPoint Morph 键位](../../keymaps/office/powerpoint-morph.json) | 365 | [`keymaps/office/powerpoint-morph.json`](../../keymaps/office/powerpoint-morph.json) | 官方默认 |
 | [Slide Zoom 键位](../../keymaps/office/powerpoint-slide-zoom.json) | 365 | [`keymaps/office/powerpoint-slide-zoom.json`](../../keymaps/office/powerpoint-slide-zoom.json) | 官方默认 |
 | [石墨文档 默认键位](../../keymaps/office/shimo-docs.json) | Desktop / Web | [`keymaps/office/shimo-docs.json`](../../keymaps/office/shimo-docs.json) | 官方默认 |
+| [Smartsheet 协作表格默认键位](../../keymaps/office/smartsheet.json) | Web 2026 | [`keymaps/office/smartsheet.json`](../../keymaps/office/smartsheet.json) | 官方默认 |
 | [Spark Mail 邮件默认键位](../../keymaps/office/spark-mail.json) | 3.x | [`keymaps/office/spark-mail.json`](../../keymaps/office/spark-mail.json) | 官方默认 |
 | [SumatraPDF 默认键位](../../keymaps/office/sumatra-pdf.json) | 3.5.x | [`keymaps/office/sumatra-pdf.json`](../../keymaps/office/sumatra-pdf.json) | 官方默认 |
+| [SumatraPDF 阅读器默认键位](../../keymaps/office/sumatrapdf.json) | 3.5 – 3.7+ | [`keymaps/office/sumatrapdf.json`](../../keymaps/office/sumatrapdf.json) | 官方默认 |
 | [Superhuman 邮件默认键位](../../keymaps/office/superhuman.json) | Web / Desktop | [`keymaps/office/superhuman.json`](../../keymaps/office/superhuman.json) | 官方默认 |
 | [Tableau Desktop 默认键位](../../keymaps/office/tableau-desktop.json) | 2024 / 2025 | [`keymaps/office/tableau-desktop.json`](../../keymaps/office/tableau-desktop.json) | 官方默认 |
 | [腾讯文档 默认键位](../../keymaps/office/tencent-docs.json) | Desktop / Web | [`keymaps/office/tencent-docs.json`](../../keymaps/office/tencent-docs.json) | 官方默认 |
@@ -123,6 +127,7 @@
 | [WPS Office 默认键位](../../keymaps/office/wps-office.json) | 2024 / 12.x | [`keymaps/office/wps-office.json`](../../keymaps/office/wps-office.json) | 官方默认 |
 | [WPS 表格专项 键位](../../keymaps/office/wps-spreads-pro.json) | 2025 | [`keymaps/office/wps-spreads-pro.json`](../../keymaps/office/wps-spreads-pro.json) | 官方默认 |
 | [WPS 文字 Pro 键位](../../keymaps/office/wps-writer-pro.json) | 2025 | [`keymaps/office/wps-writer-pro.json`](../../keymaps/office/wps-writer-pro.json) | 官方默认 |
+| [Wrike 项目协作默认键位](../../keymaps/office/wrike.json) | 2026 | [`keymaps/office/wrike.json`](../../keymaps/office/wrike.json) | 官方默认 |
 | [Zathura PDF 阅读器默认键位](../../keymaps/office/zathura.json) | 0.5+ | [`keymaps/office/zathura.json`](../../keymaps/office/zathura.json) | 官方默认 |
 | [Zoho Sheet 键位](../../keymaps/office/zoho-sheet.json) | Web | [`keymaps/office/zoho-sheet.json`](../../keymaps/office/zoho-sheet.json) | 官方默认 |
 | [zotero-oss 键位](../../keymaps/office/zotero-oss.json) | OSS | [`keymaps/office/zotero-oss.json`](../../keymaps/office/zotero-oss.json) | 官方默认 |

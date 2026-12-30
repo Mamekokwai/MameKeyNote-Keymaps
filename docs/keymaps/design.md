@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **147** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -93,6 +93,7 @@
 | [Adobe Lightroom Classic](../../keymaps/design/lightroom-classic.json) | 14.x | [`keymaps/design/lightroom-classic.json`](../../keymaps/design/lightroom-classic.json) | 官方默认 |
 | [Lightroom Tethering 键位](../../keymaps/design/lightroom-tethering.json) | 14.x | [`keymaps/design/lightroom-tethering.json`](../../keymaps/design/lightroom-tethering.json) | 官方默认 |
 | [Live2D Cubism 默认键位](../../keymaps/design/live2d-cubism.json) | 5.x | [`keymaps/design/live2d-cubism.json`](../../keymaps/design/live2d-cubism.json) | 官方默认 |
+| [Lucidchart 流程图默认键位](../../keymaps/design/lucidchart.json) | 2026 | [`keymaps/design/lucidchart.json`](../../keymaps/design/lucidchart.json) | 官方默认 |
 | [luminance-hdr 键位](../../keymaps/design/luminance-hdr.json) | OSS | [`keymaps/design/luminance-hdr.json`](../../keymaps/design/luminance-hdr.json) | 官方默认 |
 | [Luminar Neo 修图默认键位](../../keymaps/design/luminar-neo.json) | 1.x | [`keymaps/design/luminar-neo.json`](../../keymaps/design/luminar-neo.json) | 官方默认 |
 | [Icons8 Lunacy UI 默认键位](../../keymaps/design/lunacy.json) | 10.x | [`keymaps/design/lunacy.json`](../../keymaps/design/lunacy.json) | 官方默认 |

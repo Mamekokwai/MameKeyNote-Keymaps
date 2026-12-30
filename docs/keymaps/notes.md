@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **140** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -31,6 +31,7 @@
 | [cherrytree 键位](../../keymaps/notes/cherrytree.json) | OSS | [`keymaps/notes/cherrytree.json`](../../keymaps/notes/cherrytree.json) | 官方默认 |
 | [Coda 协作文档默认键位](../../keymaps/notes/coda.json) | Web | [`keymaps/notes/coda.json`](../../keymaps/notes/coda.json) | 官方默认 |
 | [codimd 键位](../../keymaps/notes/codimd.json) | OSS | [`keymaps/notes/codimd.json`](../../keymaps/notes/codimd.json) | 官方默认 |
+| [Coggle 思维导图默认键位](../../keymaps/notes/coggle.json) | Web 2025+ | [`keymaps/notes/coggle.json`](../../keymaps/notes/coggle.json) | 官方默认 |
 | [Craft 笔记默认键位](../../keymaps/notes/craft.json) | 3.x | [`keymaps/notes/craft.json`](../../keymaps/notes/craft.json) | 官方默认 |
 | [Craft AI 键位](../../keymaps/notes/craft-docs-ai.json) | 3.x | [`keymaps/notes/craft-docs-ai.json`](../../keymaps/notes/craft-docs-ai.json) | 官方默认 |
 | [Craft Tasks 键位](../../keymaps/notes/craft-tasks.json) | 3.x | [`keymaps/notes/craft-tasks.json`](../../keymaps/notes/craft-tasks.json) | 官方默认 |
@@ -49,6 +50,7 @@
 | [foam-vscode 键位](../../keymaps/notes/foam-vscode.json) | OSS | [`keymaps/notes/foam-vscode.json`](../../keymaps/notes/foam-vscode.json) | 官方默认 |
 | [Freeplane 思维导图默认键位](../../keymaps/notes/freeplane.json) | 1.11+ | [`keymaps/notes/freeplane.json`](../../keymaps/notes/freeplane.json) | 官方默认 |
 | [gnote 键位](../../keymaps/notes/gnote.json) | OSS | [`keymaps/notes/gnote.json`](../../keymaps/notes/gnote.json) | 官方默认 |
+| [Goodnotes 笔记默认键位](../../keymaps/notes/goodnotes.json) | 6+ | [`keymaps/notes/goodnotes.json`](../../keymaps/notes/goodnotes.json) | 官方默认 |
 | [hedgedoc 键位](../../keymaps/notes/hedgedoc.json) | OSS | [`keymaps/notes/hedgedoc.json`](../../keymaps/notes/hedgedoc.json) | 官方默认 |
 | [Heptabase 默认键位](../../keymaps/notes/heptabase.json) | 1.x | [`keymaps/notes/heptabase.json`](../../keymaps/notes/heptabase.json) | 官方默认 |
 | [howm 键位](../../keymaps/notes/howm.json) | OSS | [`keymaps/notes/howm.json`](../../keymaps/notes/howm.json) | 官方默认 |
@@ -68,6 +70,7 @@
 | [marktext 键位](../../keymaps/notes/marktext.json) | OSS | [`keymaps/notes/marktext.json`](../../keymaps/notes/marktext.json) | 官方默认 |
 | [mdbook 键位](../../keymaps/notes/mdbook.json) | OSS | [`keymaps/notes/mdbook.json`](../../keymaps/notes/mdbook.json) | 官方默认 |
 | [Mem AI 键位](../../keymaps/notes/mem-ai.json) | 2025 | [`keymaps/notes/mem-ai.json`](../../keymaps/notes/mem-ai.json) | 官方默认 |
+| [MindMeister 思维导图默认键位](../../keymaps/notes/mindmeister.json) | Web 2026 | [`keymaps/notes/mindmeister.json`](../../keymaps/notes/mindmeister.json) | 官方默认 |
 | [MindNode 思维导图默认键位](../../keymaps/notes/mindnode.json) | 2024+ | [`keymaps/notes/mindnode.json`](../../keymaps/notes/mindnode.json) | 官方默认 |
 | [Mynd 键位](../../keymaps/notes/mynd.json) | 1.x | [`keymaps/notes/mynd.json`](../../keymaps/notes/mynd.json) | 官方默认 |
 | [nb-cli 键位](../../keymaps/notes/nb-cli.json) | OSS | [`keymaps/notes/nb-cli.json`](../../keymaps/notes/nb-cli.json) | 官方默认 |

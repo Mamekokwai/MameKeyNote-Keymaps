@@ -1,0 +1,662 @@
+{
+  "version": 1,
+  "app": "GitHub (Web)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "代码浏览": "#2563eb",
+    "代码与编辑": "#7c3aed",
+    "项目看板": "#0d9488",
+    "Actions 日志": "#059669"
+  },
+  "categoryLabels": {
+    "代码浏览": {
+      "zh": "代码浏览",
+      "en": "Code Browse"
+    },
+    "代码与编辑": {
+      "zh": "代码与编辑",
+      "en": "Code & Edit"
+    },
+    "项目看板": {
+      "zh": "项目看板",
+      "en": "Projects Board"
+    },
+    "Actions 日志": {
+      "zh": "Actions 日志",
+      "en": "Actions Logs"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "激活文件查找器 (File Finder)",
+      "note": "在仓库中按文件名模糊搜索并跳转",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "找文件"
+        },
+        "en": {
+          "action": "Activate File Finder",
+          "short": "Find File",
+          "note": "Activate repository file finder"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "跳转到指定代码行",
+      "note": "在源码查看页输入行号快速定位",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "跳行号"
+        },
+        "en": {
+          "action": "Jump to Code Line",
+          "short": "Go Line",
+          "note": "Jump to a line in source code"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "切换分支或标签",
+      "note": "展开 Branch/Tag 切换下拉菜单",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "切分支"
+        },
+        "en": {
+          "action": "Switch Branch / Tag",
+          "short": "Branch",
+          "note": "Switch to a new branch or tag"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "展开为永久链接 (Permalink)",
+      "note": "将当前文件 URL 替换为包含完整 Commit SHA 的永久链接",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "永久链接"
+        },
+        "en": {
+          "action": "Expand Canonical URL",
+          "short": "Permalink",
+          "note": "Expand URL to canonical commit permalink"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "显隐 Diff 审查评论",
+      "note": "在 Pull Request 差异视图中显示或隐藏评论",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "隐/显评"
+        },
+        "en": {
+          "action": "Toggle Diff Comments",
+          "short": "Diff Cmt",
+          "note": "Show or hide comments on diffs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "显隐 Diff 注解",
+      "note": "在 Pull Request 差异视图中显示或隐藏 CI 检查注解",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "隐/显注"
+        },
+        "en": {
+          "action": "Toggle Diff Annotations",
+          "short": "Annotate",
+          "note": "Show or hide annotations on diffs"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "打开 Blame 追溯视图",
+      "note": "查看当前源码文件每行的提交责任人记录",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "Blame"
+        },
+        "en": {
+          "action": "Open Blame View",
+          "short": "Blame",
+          "note": "Open git blame view for file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "当前标签打开 github.dev",
+      "note": "一键在浏览器同标签内启动 VS Code Web 编辑器",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "Web编辑"
+        },
+        "en": {
+          "action": "Open in github.dev",
+          "short": "Web IDE",
+          "note": "Open repo/PR in github.dev in same tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "新标签打开 github.dev (>)",
+      "note": "在浏览器新标签页打开 github.dev 编辑器",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "新签Web编"
+        },
+        "en": {
+          "action": "Open github.dev New Tab",
+          "short": "IDE Tab",
+          "note": "Open repo/PR in github.dev in new tab"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "仓库导航前缀 (G + C/I/P/A/W/G)",
+      "note": "连按：g c 代码、g i Issues、g p PR、g a Actions、g w Wiki、g g 讨论",
+      "category": "代码浏览",
+      "i18n": {
+        "zh": {
+          "short": "导航前缀"
+        },
+        "en": {
+          "action": "Repo Go Prefix (g+...)",
+          "short": "Go Prefix",
+          "note": "Press g then c/i/p/a/w/g for Code/Issues/PR/Actions/Wiki/Discussions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑源码 / 归档项目项",
+      "note": "文件页进入在线编辑；Projects 看板中归档选中卡片",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "编辑/归档"
+        },
+        "en": {
+          "action": "Edit File / Archive",
+          "short": "Edit/Arc",
+          "note": "Open file in Edit tab or archive selected project item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "Markdown 加粗",
+      "note": "在 Issue/PR 评论框插入加粗语法",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "加粗"
+        },
+        "en": {
+          "action": "Markdown Bold",
+          "short": "Bold",
+          "note": "Insert Markdown bold formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "Markdown 斜体",
+      "note": "在评论框插入斜体语法",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "斜体"
+        },
+        "en": {
+          "action": "Markdown Italic",
+          "short": "Italic",
+          "note": "Insert Markdown italic formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "Markdown 行内代码",
+      "note": "在评论框插入反引号行内代码",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "行内代码"
+        },
+        "en": {
+          "action": "Markdown Inline Code",
+          "short": "Code",
+          "note": "Insert Markdown inline code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "Markdown 插入链接",
+      "note": "在评论框插入超链接模板",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "插链接"
+        },
+        "en": {
+          "action": "Markdown Link",
+          "short": "Link",
+          "note": "Insert Markdown link formatting"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "Markdown 有序列表",
+      "note": "插入数字编号列表格式",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "有序列表"
+        },
+        "en": {
+          "action": "Ordered List",
+          "short": "Num List",
+          "note": "Insert Markdown ordered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit8",
+      "action": "Markdown 无序列表",
+      "note": "插入项目符号列表格式",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "无序列表"
+        },
+        "en": {
+          "action": "Unordered List",
+          "short": "Bullet",
+          "note": "Insert Markdown unordered list"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "Markdown 引用块",
+      "note": "插入引用块语法 (>)",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "引用块"
+        },
+        "en": {
+          "action": "Markdown Quote",
+          "short": "Quote",
+          "note": "Insert Markdown quote"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "切换编辑与预览标签",
+      "note": "在在线编辑器 Edit file 与 Preview 间切换",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "切预览"
+        },
+        "en": {
+          "action": "Toggle Edit / Preview",
+          "short": "Preview",
+          "note": "Toggle between Edit file and Preview tabs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "聚焦提交信息框",
+      "note": "在在线文件编辑器中跳转到 Commit message 框",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "写提交"
+        },
+        "en": {
+          "action": "Write Commit Message",
+          "short": "Commit",
+          "note": "Focus commit message input in web editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "编辑器内查找",
+      "note": "在源码编辑器中搜索（Ctrl+G 下一个，Ctrl+Shift+G 上一个）",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in File Editor",
+          "short": "Find",
+          "note": "Start searching in file editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "编辑器内替换",
+      "note": "在源码编辑器中替换文本（Ctrl+Shift+R 全部替换）",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace in Editor",
+          "short": "Replace",
+          "note": "Replace text in file editor (macOS Opt+Cmd+F)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "编辑器跳至行号",
+      "note": "在源码编辑器中跳转到指定行",
+      "category": "代码与编辑",
+      "i18n": {
+        "zh": {
+          "short": "跳行号"
+        },
+        "en": {
+          "action": "Jump to Line",
+          "short": "Go Line",
+          "note": "Jump to specific line in file editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "编辑单元格 / 移动卡片",
+      "note": "Projects 表格切换编辑；看板开始或完成卡片移动",
+      "category": "项目看板",
+      "i18n": {
+        "zh": {
+          "short": "编辑/移动"
+        },
+        "en": {
+          "action": "Edit Cell / Move Card",
+          "short": "Edit/Move",
+          "note": "Toggle cell edit or start/complete board card move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "打开选中项目卡片",
+      "note": "展开查看 Projects 选中条目的详情（Shift+Space 勾选）",
+      "category": "项目看板",
+      "i18n": {
+        "zh": {
+          "short": "打开卡片"
+        },
+        "en": {
+          "action": "Open Selected Item",
+          "short": "Open",
+          "note": "Open selected item (Shift+Space selects item)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Backslash",
+      "action": "打开行操作菜单",
+      "note": "在 Projects 表格中呼出当前行的操作菜单",
+      "category": "项目看板",
+      "i18n": {
+        "zh": {
+          "short": "行菜单"
+        },
+        "en": {
+          "action": "Open Row Actions Menu",
+          "short": "Row Menu",
+          "note": "Open row actions menu in Projects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "卡片移至列顶部",
+      "note": "看板布局移动卡片时直接移到最上方（Ctrl+↓ 移到底部）",
+      "category": "项目看板",
+      "i18n": {
+        "zh": {
+          "short": "移列顶"
+        },
+        "en": {
+          "action": "Move Card to Top",
+          "short": "Card Top",
+          "note": "Move card to top of column (Ctrl+Down for bottom)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "卡片移至最左列",
+      "note": "看板布局移动卡片时移到最左侧列（Ctrl+→ 最右列）",
+      "category": "项目看板",
+      "i18n": {
+        "zh": {
+          "short": "移最左列"
+        },
+        "en": {
+          "action": "Move Card Leftmost",
+          "short": "Col Left",
+          "note": "Move card to leftmost column (Ctrl+Right rightmost)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "工作流 YAML 自动补全",
+      "note": "在 GitHub Actions 工作流编辑器中唤起语法建议",
+      "category": "Actions 日志",
+      "i18n": {
+        "zh": {
+          "short": "YAML补全"
+        },
+        "en": {
+          "action": "Workflow Suggestions",
+          "short": "Suggest",
+          "note": "Get suggestions in Actions workflow editor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换日志时间戳",
+      "note": "在 Actions 运行日志中显示或隐藏时间戳（亦支持单键 t）",
+      "category": "Actions 日志",
+      "i18n": {
+        "zh": {
+          "short": "时间戳"
+        },
+        "en": {
+          "action": "Toggle Log Timestamps",
+          "short": "Timestmp",
+          "note": "Toggle timestamps in Actions logs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏日志",
+      "note": "全屏查看 Actions 构建日志（亦支持单键 f，Esc 退出）",
+      "category": "Actions 日志",
+      "i18n": {
+        "zh": {
+          "short": "全屏日志"
+        },
+        "en": {
+          "action": "Toggle Fullscreen Logs",
+          "short": "Full Log",
+          "note": "Toggle full-screen Actions logs (Esc exits)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "github-web",
+    "appId": "github-web",
+    "appVersion": "2026",
+    "name": "GitHub 网页端默认键位",
+    "nameEn": "GitHub Web Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://github.com/",
+    "aliases": [
+      "GitHub",
+      "GitHub.com"
+    ],
+    "tags": [
+      "代码托管",
+      "Git",
+      "协作",
+      "Web"
+    ],
+    "tagsEn": [
+      "Git Hosting",
+      "Code Review",
+      "Collaboration",
+      "Web"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyB",
+      "Ctrl::KeyE",
+      "Ctrl::KeyI",
+      "Ctrl::KeyK",
+      "Ctrl+Shift::Digit7",
+      "Ctrl+Shift::Digit8",
+      "Ctrl+Shift::Period",
+      "Ctrl::KeyF",
+      "Ctrl+Shift::KeyP",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::Backslash",
+      "Ctrl::Space"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 GitHub Docs 官方文档《Keyboard shortcuts》(代码浏览、编辑器、Markdown、Projects 看板与 Actions) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official GitHub Docs 'Keyboard shortcuts' (repositories, code browsing/editing, Projects, Actions).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:50:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

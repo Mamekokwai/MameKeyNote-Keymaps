@@ -1,0 +1,947 @@
+{
+  "version": 1,
+  "app": "Tiled",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文档与缩放": "#2563eb",
+    "图层管理": "#7c3aed",
+    "图块编辑": "#0d9488",
+    "印章与对象": "#059669"
+  },
+  "categoryLabels": {
+    "文档与缩放": {
+      "zh": "文档与缩放",
+      "en": "Doc & Zoom"
+    },
+    "图层管理": {
+      "zh": "图层管理",
+      "en": "Layer Ops"
+    },
+    "图块编辑": {
+      "zh": "图块编辑",
+      "en": "Tile Tools"
+    },
+    "印章与对象": {
+      "zh": "印章与对象",
+      "en": "Stamp & Obj"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "快速打开项目文件",
+      "note": "在当前项目中按名称检索并打开地图或图块集",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open Project File",
+          "short": "Open File",
+          "note": "Open a file in current project"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "搜索可用命令动作",
+      "note": "呼出 Tiled 动作命令搜索面板",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "搜命令"
+        },
+        "en": {
+          "action": "Search Actions",
+          "short": "Actions",
+          "note": "Search for available actions"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出当前文档",
+      "note": "按上次配置快速导出地图（Ctrl+Shift+E 另存导出）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export Document",
+          "short": "Export",
+          "note": "Export current document (Ctrl+Shift+E Export As)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重新加载当前文档",
+      "note": "从磁盘重载当前地图文件",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重载"
+        },
+        "en": {
+          "action": "Reload Document",
+          "short": "Reload",
+          "note": "Reload current document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "强制重载全部图块集",
+      "note": "重新加载当前地图引用的所有 Tilesets",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重载图块"
+        },
+        "en": {
+          "action": "Reload All Tilesets",
+          "short": "Rld Tiles",
+          "note": "Force-reload all tilesets used by map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前文档",
+      "note": "关闭当前地图标签（Ctrl+Shift+W 关闭全部）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "关文档"
+        },
+        "en": {
+          "action": "Close Document",
+          "short": "Close",
+          "note": "Close current document (Ctrl+Shift+W close all)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大地图视图",
+      "note": "增大画布缩放比例",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In Map",
+          "short": "Zoom In",
+          "note": "Zoom in on map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小地图视图",
+      "note": "减小画布缩放比例",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out Map",
+          "short": "Zoom Out",
+          "note": "Zoom out on map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置地图缩放",
+      "note": "将视图缩放重置为 100%",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Map Zoom",
+          "short": "Reset Zm",
+          "note": "Reset zoom on map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "缩放适应整个地图",
+      "note": "自动调整缩放以完整显示地图",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "适全图"
+        },
+        "en": {
+          "action": "Zoom to Fit Map",
+          "short": "Zoom Fit",
+          "note": "Adjust zoom to fit map in view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "显示/隐藏瓦片网格",
+      "note": "切换地图网格线显示",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "网格"
+        },
+        "en": {
+          "action": "Toggle Tile Grid",
+          "short": "Grid",
+          "note": "Toggle displaying of tile grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "按坐标跳转到瓦片",
+      "note": "输入 X/Y 瓦片坐标快速定位",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "跳坐标"
+        },
+        "en": {
+          "action": "Go to Tile Coordinates",
+          "short": "Go Coord",
+          "note": "Go to a tile by its coordinates"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "执行自动映射 (Automapping)",
+      "note": "触发当前地图的 Automapping 规则生成",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "自动映射"
+        },
+        "en": {
+          "action": "Invoke Automapping",
+          "short": "Automap",
+          "note": "Invoke Automapping rules"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "复制光标瓦片坐标",
+      "note": "将鼠标当前所指瓦片坐标复制到剪贴板",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "拷坐标"
+        },
+        "en": {
+          "action": "Copy Cursor Coordinates",
+          "short": "Copy Pos",
+          "note": "Copy mouse tile coordinates to clipboard"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "选择下一个图块集",
+      "note": "在 Tilesets 面板切换到下一个图块集",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "下图块集"
+        },
+        "en": {
+          "action": "Next Tileset",
+          "short": "Next Set",
+          "note": "Select next tileset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "选择上一个图块集",
+      "note": "在 Tilesets 面板切换到上一个图块集",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "上图块集"
+        },
+        "en": {
+          "action": "Previous Tileset",
+          "short": "Prev Set",
+          "note": "Select previous tileset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "高亮当前活动图层",
+      "note": "淡化非当前图层以突出显示正在编辑的层",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "高亮图层"
+        },
+        "en": {
+          "action": "Highlight Current Layer",
+          "short": "Hi Layer",
+          "note": "Toggle highlighting of current layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageUp",
+      "action": "选中上一图层",
+      "note": "选择位于当前层上方的图层",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "上个图层"
+        },
+        "en": {
+          "action": "Select Previous Layer",
+          "short": "Prev Lyr",
+          "note": "Select previous layer above current"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "选中下一图层",
+      "note": "选择位于当前层下方的图层",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "下个图层"
+        },
+        "en": {
+          "action": "Select Next Layer",
+          "short": "Next Lyr",
+          "note": "Select next layer below current"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上移选中图层",
+      "note": "提高选中图层的渲染叠放顺序",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "层上移"
+        },
+        "en": {
+          "action": "Move Layers Up",
+          "short": "Layer Up",
+          "note": "Move selected layers up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "ArrowDown",
+      "action": "下移选中图层",
+      "note": "降低选中图层的渲染叠放顺序",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "层下移"
+        },
+        "en": {
+          "action": "Move Layers Down",
+          "short": "Layer Dn",
+          "note": "Move selected layers down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "显示/隐藏选中图层",
+      "note": "切换选中图层的可见性（Ctrl+Shift+H 切换其余全部层）",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "隐/显层"
+        },
+        "en": {
+          "action": "Show / Hide Layers",
+          "short": "Hide Lyr",
+          "note": "Show or hide selected layers (Ctrl+Shift+H others)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "锁定/解锁选中图层",
+      "note": "防止误修改选中图层（Ctrl+Shift+L 锁定其余全部层）",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "锁/解层"
+        },
+        "en": {
+          "action": "Lock / Unlock Layers",
+          "short": "Lock Lyr",
+          "note": "Lock or unlock selected layers (Ctrl+Shift+L others)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "复制选区到新图层",
+      "note": "新建图层并将选中的瓦片或对象复制进去",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "拷至新层"
+        },
+        "en": {
+          "action": "Copy Selection to Layer",
+          "short": "Copy Lyr",
+          "note": "Create new layer and copy selection to it"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "移动选区到新图层",
+      "note": "新建图层并将选中的瓦片或对象剪切移入",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "移至新层"
+        },
+        "en": {
+          "action": "Move Selection to Layer",
+          "short": "Move Lyr",
+          "note": "Create new layer and move selection to it"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制选中图层",
+      "note": "创建当前选中图层的完整副本",
+      "category": "图层管理",
+      "i18n": {
+        "zh": {
+          "short": "复制图层"
+        },
+        "en": {
+          "action": "Duplicate Layers",
+          "short": "Dup Lyr",
+          "note": "Duplicate selected layers"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "图章画笔 (Stamp Brush)",
+      "note": "图块层核心绘制工具（按住 Shift 画线，Ctrl+Shift 画圆）",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "图章笔"
+        },
+        "en": {
+          "action": "Stamp Brush",
+          "short": "Stamp",
+          "note": "Activate Stamp Brush (Shift line, Ctrl+Shift circle)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "地形刷 / 插入图块对象",
+      "note": "图块层激活 Terrain Brush；对象层插入 Tile 对象",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "地形刷"
+        },
+        "en": {
+          "action": "Terrain Brush / Tile",
+          "short": "Terrain",
+          "note": "Terrain Brush (tile layer) or Insert Tile (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "油漆桶填充 (Bucket Fill)",
+      "note": "用当前印章填充同色或空白区域",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "油漆桶"
+        },
+        "en": {
+          "action": "Bucket Fill Tool",
+          "short": "Fill",
+          "note": "Activate Bucket Fill tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "形状填充 / 插入多边形",
+      "note": "图块层激活 Shape Fill；对象层激活 Insert Polygon",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "形状/多边"
+        },
+        "en": {
+          "action": "Shape Fill / Polygon",
+          "short": "Shape/Pol",
+          "note": "Shape Fill (tile layer) or Insert Polygon (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "橡皮擦 / 插入文本",
+      "note": "图块层擦除瓦片（Shift 全层擦）；对象层插入 Text",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "橡皮/文本"
+        },
+        "en": {
+          "action": "Eraser / Insert Text",
+          "short": "Eraser",
+          "note": "Eraser (tile layer) or Insert Text (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "矩形选择 / 插入矩形",
+      "note": "图块层激活矩形选区；对象层插入矩形对象",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "矩形工具"
+        },
+        "en": {
+          "action": "Rect Select / Insert",
+          "short": "Rect",
+          "note": "Rectangular Select (tile) or Insert Rectangle (object)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "魔棒选择 (Magic Wand)",
+      "note": "选中相连的相同瓦片区域",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "魔棒"
+        },
+        "en": {
+          "action": "Magic Wand Select",
+          "short": "Wand",
+          "note": "Activate Magic Wand selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "选相同瓦片 / 选对象",
+      "note": "图块层选中整层相同瓦片；对象层切换选择对象工具",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "选同类/物"
+        },
+        "en": {
+          "action": "Select Same / Objects",
+          "short": "Select",
+          "note": "Select Same Tile (tile) or Select Objects (object)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "切换随机笔刷模式",
+      "note": "在图章刷中随机放置选中的多个瓦片",
+      "category": "图块编辑",
+      "i18n": {
+        "zh": {
+          "short": "随机模式"
+        },
+        "en": {
+          "action": "Toggle Random Mode",
+          "short": "Random",
+          "note": "Toggle Random Mode for tile brush"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "水平翻转当前印章",
+      "note": "左右镜像翻转正在绘制的瓦片印章",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Stamp Horizontal",
+          "short": "Flip H",
+          "note": "Flip active tile stamp horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "垂直翻转当前印章",
+      "note": "上下镜像翻转正在绘制的瓦片印章",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip Stamp Vertical",
+          "short": "Flip V",
+          "note": "Flip active tile stamp vertically"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "顺时针旋转印章 90°",
+      "note": "顺时针旋转当前瓦片印章（Shift+Z 逆时针）",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "顺旋印章"
+        },
+        "en": {
+          "action": "Rotate Stamp CW",
+          "short": "Rot CW",
+          "note": "Rotate active stamp clockwise (Shift+Z CCW)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "逆时针旋转印章 90°",
+      "note": "逆时针旋转当前瓦片印章",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "逆旋印章"
+        },
+        "en": {
+          "action": "Rotate Stamp CCW",
+          "short": "Rot CCW",
+          "note": "Rotate active stamp counterclockwise"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "保存瓦片印章槽 1 (1–9)",
+      "note": "将当前印章或选区存入 1–9 槽位，按数字 1–9 随时召回",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "存印章1"
+        },
+        "en": {
+          "action": "Store Tile Stamp 1-9",
+          "short": "Save Stp",
+          "note": "Store current tile stamp to slot 1..9 (1..9 recalls)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "编辑多边形 (对象层)",
+      "note": "在对象层中编辑多边形与折线顶点",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "编多边形"
+        },
+        "en": {
+          "action": "Edit Polygons",
+          "short": "Edit Poly",
+          "note": "Activate Edit Polygons tool (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入点对象 (对象层)",
+      "note": "在对象层中放置 Point 坐标点",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "插点对象"
+        },
+        "en": {
+          "action": "Insert Point",
+          "short": "Point",
+          "note": "Activate Insert Point tool (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "插入椭圆对象 (对象层)",
+      "note": "在对象层中绘制椭圆/圆形区域",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "插椭圆"
+        },
+        "en": {
+          "action": "Insert Ellipse",
+          "short": "Ellipse",
+          "note": "Activate Insert Ellipse tool (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "插入模板对象 (对象层)",
+      "note": "在对象层中放置预设 Template 对象",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "插模板"
+        },
+        "en": {
+          "action": "Insert Template",
+          "short": "Template",
+          "note": "Activate Insert Template tool (object layer)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中对象",
+      "note": "原地创建选中对象的副本",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制对象"
+        },
+        "en": {
+          "action": "Duplicate Objects",
+          "short": "Duplicate",
+          "note": "Duplicate selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "清除全部选区",
+      "note": "取消当前所有对象与瓦片选择",
+      "category": "印章与对象",
+      "i18n": {
+        "zh": {
+          "short": "清选区"
+        },
+        "en": {
+          "action": "Clear Selection",
+          "short": "Clr Sel",
+          "note": "Clear any object and tile selection"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "tiled",
+    "appId": "tiled",
+    "appVersion": "1.12+",
+    "name": "Tiled 地图编辑器默认键位",
+    "nameEn": "Tiled Map Editor Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "design",
+      "dev"
+    ],
+    "homepage": "https://www.mapeditor.org/",
+    "matchProcesses": [
+      "tiled.exe",
+      "Tiled"
+    ],
+    "aliases": [
+      "Tiled Map Editor"
+    ],
+    "tags": [
+      "游戏开发",
+      "2D地图",
+      "瓦片地图",
+      "开源"
+    ],
+    "tagsEn": [
+      "Game Dev",
+      "2D Map",
+      "Tilemap",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyP",
+      "Ctrl+Shift::KeyP",
+      "Ctrl::KeyE",
+      "Ctrl::KeyR",
+      "Ctrl::KeyW",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::Slash",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl::KeyM",
+      "Ctrl::KeyD",
+      "Ctrl::KeyJ",
+      "Ctrl+Shift::KeyJ",
+      "Ctrl+Shift::KeyD",
+      "Ctrl::KeyH",
+      "Ctrl::KeyL",
+      "Ctrl::KeyT",
+      "Ctrl+Shift::KeyA"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Tiled 1.12.2 官方手册《Keyboard Shortcuts》完整核验整理，涵盖通用、图层、图块刷、印章翻转旋转与对象层工具。",
+    "sourceNoteEn": "Verified verbatim against official Tiled 1.12.2 documentation 'Keyboard Shortcuts'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:50:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

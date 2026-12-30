@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -41,6 +41,7 @@
 | [doublecmd 键位](../../keymaps/other/doublecmd.json) | OSS | [`keymaps/other/doublecmd.json`](../../keymaps/other/doublecmd.json) | 官方默认 |
 | [EasyKiConverter 默认键位](../../keymaps/other/easyki-converter.json) | 3.1.13 | [`keymaps/other/easyki-converter.json`](../../keymaps/other/easyki-converter.json) | 官方默认 |
 | [Element 键位](../../keymaps/other/element-desktop.json) | OSS | [`keymaps/other/element-desktop.json`](../../keymaps/other/element-desktop.json) | 官方默认 |
+| [eM Client 邮件客户端默认键位](../../keymaps/other/em-client.json) | 10.x | [`keymaps/other/em-client.json`](../../keymaps/other/em-client.json) | 官方默认 |
 | [Everything 默认键位](../../keymaps/other/everything.json) | 1.4.1 | [`keymaps/other/everything.json`](../../keymaps/other/everything.json) | 官方默认 |
 | [飞书客户端 默认键位](../../keymaps/other/feishu.json) | 7.x | [`keymaps/other/feishu.json`](../../keymaps/other/feishu.json) | 官方默认 |
 | [file-roller 键位](../../keymaps/other/file-roller.json) | OSS | [`keymaps/other/file-roller.json`](../../keymaps/other/file-roller.json) | 官方默认 |
@@ -80,6 +81,7 @@
 | [macOS 系统快捷键](../../keymaps/other/macos.json) | 15 Sequoia | [`keymaps/other/macos.json`](../../keymaps/other/macos.json) | 官方默认 |
 | [Microsoft Edge 默认键位](../../keymaps/other/microsoft-edge.json) | Windows 当前版本 | [`keymaps/other/microsoft-edge.json`](../../keymaps/other/microsoft-edge.json) | 官方默认 |
 | [Microsoft Teams 默认键位](../../keymaps/other/microsoft-teams.json) | Desktop 2.x | [`keymaps/other/microsoft-teams.json`](../../keymaps/other/microsoft-teams.json) | 官方默认 |
+| [Mimestream macOS 邮件默认键位](../../keymaps/other/mimestream.json) | 1.x | [`keymaps/other/mimestream.json`](../../keymaps/other/mimestream.json) | 官方默认 |
 | [Mp3tag 音乐标签默认键位](../../keymaps/other/mp3tag.json) | 3.x | [`keymaps/other/mp3tag.json`](../../keymaps/other/mp3tag.json) | 官方默认 |
 | [mpv-net 键位](../../keymaps/other/mpv-net.json) | OSS | [`keymaps/other/mpv-net.json`](../../keymaps/other/mpv-net.json) | 官方默认 |
 | [nanazip 键位](../../keymaps/other/nanazip.json) | OSS | [`keymaps/other/nanazip.json`](../../keymaps/other/nanazip.json) | 官方默认 |

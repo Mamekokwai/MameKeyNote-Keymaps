@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **145** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -43,6 +43,7 @@
 | [curv-cad 键位](../../keymaps/3d-cad/curv-cad.json) | OSS | [`keymaps/3d-cad/curv-cad.json`](../../keymaps/3d-cad/curv-cad.json) | 官方默认 |
 | [D5 Render 实时渲染默认键位](../../keymaps/3d-cad/d5-render.json) | 2.8+ | [`keymaps/3d-cad/d5-render.json`](../../keymaps/3d-cad/d5-render.json) | 官方默认 |
 | [DraftSight 键位](../../keymaps/3d-cad/draftsight.json) | 2025 | [`keymaps/3d-cad/draftsight.json`](../../keymaps/3d-cad/draftsight.json) | 官方默认 |
+| [立创EDA / EasyEDA 默认键位](../../keymaps/3d-cad/easyeda.json) | Std / Pro | [`keymaps/3d-cad/easyeda.json`](../../keymaps/3d-cad/easyeda.json) | 官方默认 |
 | [eeschema 键位](../../keymaps/3d-cad/eeschema.json) | OSS | [`keymaps/3d-cad/eeschema.json`](../../keymaps/3d-cad/eeschema.json) | 官方默认 |
 | [elmerfem 键位](../../keymaps/3d-cad/elmerfem.json) | OSS | [`keymaps/3d-cad/elmerfem.json`](../../keymaps/3d-cad/elmerfem.json) | 官方默认 |
 | [F3D 默认键位](../../keymaps/3d-cad/f3d.json) | 4.0 | [`keymaps/3d-cad/f3d.json`](../../keymaps/3d-cad/f3d.json) | 官方默认 |

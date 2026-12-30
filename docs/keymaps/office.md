@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **117** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **118** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -30,6 +30,7 @@
 | [calligra-sheets 键位](../../keymaps/office/calligra-sheets.json) | OSS | [`keymaps/office/calligra-sheets.json`](../../keymaps/office/calligra-sheets.json) | 官方默认 |
 | [calligra-stage 键位](../../keymaps/office/calligra-stage.json) | OSS | [`keymaps/office/calligra-stage.json`](../../keymaps/office/calligra-stage.json) | 官方默认 |
 | [calligra-words 键位](../../keymaps/office/calligra-words.json) | OSS | [`keymaps/office/calligra-words.json`](../../keymaps/office/calligra-words.json) | 官方默认 |
+| [Claude Docs 默认键位](../../keymaps/office/claude-docs.json) | 2026 | [`keymaps/office/claude-docs.json`](../../keymaps/office/claude-docs.json) | 官方默认 |
 | [ClickUp 项目协作默认键位](../../keymaps/office/clickup.json) | 3.x | [`keymaps/office/clickup.json`](../../keymaps/office/clickup.json) | 官方默认 |
 | [ClickUp Docs 键位](../../keymaps/office/clickup-docs.json) | 3.x | [`keymaps/office/clickup-docs.json`](../../keymaps/office/clickup-docs.json) | 官方默认 |
 | [collabora-online 键位](../../keymaps/office/collabora-online.json) | OSS | [`keymaps/office/collabora-online.json`](../../keymaps/office/collabora-online.json) | 官方默认 |

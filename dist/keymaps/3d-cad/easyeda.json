@@ -1,0 +1,946 @@
+{
+  "version": 1,
+  "app": "EasyEDA / 立创EDA",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "画布与通用": "#2563eb",
+    "对齐与分布": "#7c3aed",
+    "原理图与库": "#0d9488",
+    "PCB 布线与图层": "#059669"
+  },
+  "categoryLabels": {
+    "画布与通用": {
+      "zh": "画布与通用",
+      "en": "Canvas & General"
+    },
+    "对齐与分布": {
+      "zh": "对齐与分布",
+      "en": "Align & Distribute"
+    },
+    "原理图与库": {
+      "zh": "原理图与库",
+      "en": "Schematic & Lib"
+    },
+    "PCB 布线与图层": {
+      "zh": "PCB 布线与图层",
+      "en": "PCB & Layers"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "放大画布",
+      "note": "增大原理图或 PCB 画布缩放比例",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "缩小画布",
+      "note": "减小原理图或 PCB 画布缩放比例",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out canvas"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "旋转选中对象",
+      "note": "顺时针旋转当前选中元件或对象",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Selected",
+          "short": "Rotate",
+          "note": "Rotate selected objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "水平翻转",
+      "note": "水平镜像翻转选中对象（封装不支持翻转）",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "水平翻转"
+        },
+        "en": {
+          "action": "Flip Horizontal",
+          "short": "Flip H",
+          "note": "Flip horizontal (not supported for footprints)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "垂直翻转",
+      "note": "垂直镜像翻转选中对象（封装不支持翻转）",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip Vertical",
+          "short": "Flip V",
+          "note": "Flip vertical (not supported for footprints)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "修改属性 / 偏移对话框",
+      "note": "放置时编辑对象属性；选中对象时打开偏移对话框",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "对象属性"
+        },
+        "en": {
+          "action": "Object Attributes",
+          "short": "Attrs",
+          "note": "Change attributes while placing or open offset dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "结束绘制 / 返回选择模式",
+      "note": "按一次结束当前绘制，再按一次返回选择模式",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "取消/选择"
+        },
+        "en": {
+          "action": "End Action / Select",
+          "short": "Cancel",
+          "note": "End current drawing action or return to select mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除对象 / 回退布线",
+      "note": "删除选中对象，或在 PCB 布线时撤销上一段走线",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "删除/回退"
+        },
+        "en": {
+          "action": "Delete / Undo Track",
+          "short": "Delete",
+          "note": "Delete selected object or undo track while routing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前打开的文档标签（Shift+Alt+W 关闭全部）",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Close current tab (Shift+Alt+W closes all)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "下一个文档标签",
+      "note": "向后循环切换已打开的文档标签页",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Document Tab",
+          "short": "Next Tab",
+          "note": "Cycle forward to next open tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "上一个文档标签",
+      "note": "向前循环切换已打开的文档标签页",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Prev Document Tab",
+          "short": "Prev Tab",
+          "note": "Cycle backward to previous open tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "设置画布原点",
+      "note": "打开画布原点设置对话框",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "画布原点"
+        },
+        "en": {
+          "action": "Canvas Origin Dialog",
+          "short": "Origin",
+          "note": "Open canvas origin setting dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F5",
+      "action": "浏览器全屏切换",
+      "note": "在浏览器中切换全屏画布视图",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Browser Full Screen",
+          "short": "Full Scr",
+          "note": "Toggle full screen in browser"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "查找相似对象",
+      "note": "按属性筛选查找同类元件或走线",
+      "category": "画布与通用",
+      "i18n": {
+        "zh": {
+          "short": "找相似"
+        },
+        "en": {
+          "action": "Find Similar Objects",
+          "short": "Similar",
+          "note": "Find similar objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "左对齐",
+      "note": "将多个选中对象向左对齐",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "左对齐"
+        },
+        "en": {
+          "action": "Align Left",
+          "short": "Align L",
+          "note": "Align selected objects left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "右对齐",
+      "note": "将多个选中对象向右对齐",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "右对齐"
+        },
+        "en": {
+          "action": "Align Right",
+          "short": "Align R",
+          "note": "Align selected objects right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "顶部对齐",
+      "note": "将多个选中对象顶部对齐",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "顶对齐"
+        },
+        "en": {
+          "action": "Align Top",
+          "short": "Align T",
+          "note": "Align selected objects top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "底部对齐",
+      "note": "将多个选中对象底部对齐",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "底对齐"
+        },
+        "en": {
+          "action": "Align Bottom",
+          "short": "Align B",
+          "note": "Align selected objects bottom"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "对齐到网格",
+      "note": "将选中对象吸附对齐到当前网格",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "对齐网格"
+        },
+        "en": {
+          "action": "Align to Grid",
+          "short": "Align Grd",
+          "note": "Align selected objects to grid"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "水平等距分布",
+      "note": "将选中对象在水平方向均匀分布",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "水平分布"
+        },
+        "en": {
+          "action": "Distribute Horizontally",
+          "short": "Dist H",
+          "note": "Distribute objects horizontally"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "垂直等距分布",
+      "note": "将选中对象在垂直方向均匀分布",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "垂直分布"
+        },
+        "en": {
+          "action": "Distribute Vertically",
+          "short": "Dist V",
+          "note": "Distribute objects vertically"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "水平居中对齐",
+      "note": "沿水平中心线对齐选中对象",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "水平居中"
+        },
+        "en": {
+          "action": "Align Horizontal Center",
+          "short": "Center H",
+          "note": "Align horizontal centers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "垂直居中对齐",
+      "note": "沿垂直中心线对齐选中对象",
+      "category": "对齐与分布",
+      "i18n": {
+        "zh": {
+          "short": "垂直居中"
+        },
+        "en": {
+          "action": "Align Vertical Center",
+          "short": "Center V",
+          "note": "Align vertical centers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "搜索器件库",
+      "note": "打开元件与封装库搜索弹窗（专业版同）",
+      "category": "原理图与库",
+      "i18n": {
+        "zh": {
+          "short": "搜器件库"
+        },
+        "en": {
+          "action": "Search Library",
+          "short": "Library",
+          "note": "Open component/library search dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "交叉选择 (Cross Probe)",
+      "note": "在原理图与 PCB 间交叉定位选中器件",
+      "category": "原理图与库",
+      "i18n": {
+        "zh": {
+          "short": "交叉选择"
+        },
+        "en": {
+          "action": "Cross Probe",
+          "short": "Probe",
+          "note": "Cross probe between schematic and PCB"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "交叉选择并布局",
+      "note": "在 PCB 中按原理图选中顺序快速布局器件",
+      "category": "原理图与库",
+      "i18n": {
+        "zh": {
+          "short": "交叉布局"
+        },
+        "en": {
+          "action": "Cross Probe & Place",
+          "short": "Probe Plc",
+          "note": "Cross probe and place components"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "仿真设置",
+      "note": "在原理图模式下打开仿真参数设置",
+      "category": "原理图与库",
+      "i18n": {
+        "zh": {
+          "short": "仿真设置"
+        },
+        "en": {
+          "action": "Simulation Settings",
+          "short": "Sim Opts",
+          "note": "Open simulation settings (Schematic)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换到顶层 (TopLayer)",
+      "note": "切换至顶层或将选中元件翻转到顶层 (PCB)",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "切顶层"
+        },
+        "en": {
+          "action": "Switch to Top Layer",
+          "short": "Top Lyr",
+          "note": "Switch to TopLayer or move selected part to top"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "切换到底层 (BottomLayer)",
+      "note": "切换至底层或将选中元件翻转到底层 (PCB)",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "切底层"
+        },
+        "en": {
+          "action": "Switch to Bottom Layer",
+          "short": "Bot Lyr",
+          "note": "Switch to BottomLayer or move selected part to bottom"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "拖拽移动模式",
+      "note": "在 PCB 中拖拽移动元件并保持连线",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "拖拽模式"
+        },
+        "en": {
+          "action": "Drag Mode",
+          "short": "Drag",
+          "note": "Drag components in PCB editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "高亮网络",
+      "note": "持续高亮选中网络，再按取消高亮 (PCB)",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "高亮网络"
+        },
+        "en": {
+          "action": "Highlight Net",
+          "short": "Hi-Net",
+          "note": "Toggle persistent net highlighting"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换布线拐角角度",
+      "note": "在布线时切换 45°/90°/圆弧等走线拐角（同 Ctrl+Shift+Space）",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "布线角度"
+        },
+        "en": {
+          "action": "Change Routing Angle",
+          "short": "Angle",
+          "note": "Change routing corner angle (same as Ctrl+Shift+Space)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "增加线宽 / 下一信号层",
+      "note": "增大布线宽度或切换至下一信号层 (+)",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "线宽+"
+        },
+        "en": {
+          "action": "Increase Width / Next Layer",
+          "short": "Width+",
+          "note": "Increase routing width or switch to next signal layer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "减小线宽 / 上一信号层",
+      "note": "减小布线宽度或切换至上一信号层 (-)",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "线宽-"
+        },
+        "en": {
+          "action": "Decrease Width / Prev Layer",
+          "short": "Width-",
+          "note": "Decrease routing width or switch to previous signal layer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "打开图层管理器",
+      "note": "在 PCB 中打开图层与元素显示管理",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "图层管理"
+        },
+        "en": {
+          "action": "Layer Manager",
+          "short": "Layers",
+          "note": "Open PCB layer manager"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "启用全部图层",
+      "note": "一键显示/启用所有 PCB 图层",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "全启图层"
+        },
+        "en": {
+          "action": "Enable All Layers",
+          "short": "All Lyrs",
+          "note": "Enable all PCB layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "显示/隐藏网络名文本",
+      "note": "切换 PCB 焊盘与走线上的网络标签显示",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "网络文本"
+        },
+        "en": {
+          "action": "Toggle Net Text",
+          "short": "Net Text",
+          "note": "Hide or show network text on PCB"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "重建全部铺铜",
+      "note": "重新计算并填充 PCB 所有铜皮区域",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "重建铺铜"
+        },
+        "en": {
+          "action": "Rebuild Copper Areas",
+          "short": "Rebuild",
+          "note": "Rebuild all copper area fills"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "移除全部铺铜填充",
+      "note": "隐藏/清除全部铜皮填充数据以便布线",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "移铺铜"
+        },
+        "en": {
+          "action": "Remove Copper Fill",
+          "short": "Clr Fill",
+          "note": "Remove all copper area fill data"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "切换单层显示模式",
+      "note": "暗化或隐藏非活动图层以专注当前层",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "单层模式"
+        },
+        "en": {
+          "action": "Toggle Inactive Layers",
+          "short": "1-Layer",
+          "note": "Toggle visibility of inactive layers"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "切换布线冲突模式",
+      "note": "在忽略/推挤/绕行等布线冲突规则间切换",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "冲突模式"
+        },
+        "en": {
+          "action": "Change Routing Conflict",
+          "short": "Conflict",
+          "note": "Cycle routing conflict resolution mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "布线时显示走线长度",
+      "note": "实时显示当前正在绘制导线的长度",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "显示线长"
+        },
+        "en": {
+          "action": "Display Track Length",
+          "short": "Trk Len",
+          "note": "Display track length while routing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "布线时切换常用线宽",
+      "note": "呼出收藏线宽列表快速切换",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "常用线宽"
+        },
+        "en": {
+          "action": "Favorite Track Width",
+          "short": "Fav Width",
+          "note": "Show favorite track width menu while routing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "按参考点移动对象",
+      "note": "以指定参考基点精确移动 PCB 对象",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "基点移动"
+        },
+        "en": {
+          "action": "Move by Reference",
+          "short": "Ref Move",
+          "note": "Move object(s) by reference point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "按参考点重复复制",
+      "note": "依据参考基点执行阵列式重复复制",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "参考复制"
+        },
+        "en": {
+          "action": "Repeat Copy by Ref",
+          "short": "Ref Copy",
+          "note": "Copy object repeatedly by reference point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "保留位号粘贴并隐藏飞线",
+      "note": "粘贴对象同时保持原位号前缀并隐藏飞线层",
+      "category": "PCB 布线与图层",
+      "i18n": {
+        "zh": {
+          "short": "保位号粘"
+        },
+        "en": {
+          "action": "Paste Keep Prefix",
+          "short": "Paste+",
+          "note": "Paste keeping prefix and hiding ratline layer"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "easyeda",
+    "appId": "easyeda",
+    "appVersion": "Std / Pro",
+    "name": "立创EDA / EasyEDA 默认键位",
+    "nameEn": "EasyEDA / LCSC EDA Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://docs.easyeda.com/en/Introduction/Shortcut-Keys/",
+    "matchProcesses": [
+      "lceda-pro.exe",
+      "easyeda.exe"
+    ],
+    "aliases": [
+      "立创EDA",
+      "嘉立创EDA",
+      "LCEDA"
+    ],
+    "tags": [
+      "PCB设计",
+      "原理图",
+      "EDA",
+      "电子工程"
+    ],
+    "tagsEn": [
+      "PCB Design",
+      "Schematic",
+      "EDA",
+      "Electronics"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Shift::KeyF",
+      "Ctrl::KeyL",
+      "Ctrl::KeyR",
+      "Ctrl::KeyQ",
+      "Ctrl+Shift::KeyV"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 EasyEDA 官方文档《Shortcut Keys》(docs.easyeda.com/en/Introduction/Shortcut-Keys/，2025-09 更新) 核验整理，覆盖通用、对齐、原理图与 PCB 常用键位。",
+    "sourceNoteEn": "Verified against official EasyEDA User Guide 'Shortcut Keys' (docs.easyeda.com/en/Introduction/Shortcut-Keys/, Sep 2025).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T07:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

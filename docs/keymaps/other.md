@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **134** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **138** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -9,6 +9,7 @@
 | [1Password 8 默认键位](../../keymaps/other/1password.json) | 8.x | [`keymaps/other/1password.json`](../../keymaps/other/1password.json) | 官方默认 |
 | [7-Zip 25.01 默认键位](../../keymaps/other/7-zip.json) | 25.01 | [`keymaps/other/7-zip.json`](../../keymaps/other/7-zip.json) | 官方默认 |
 | [Adobe Bridge 键位](../../keymaps/other/adobe-bridge.json) | CC 2027 (17.0) | [`keymaps/other/adobe-bridge.json`](../../keymaps/other/adobe-bridge.json) | 官方默认 |
+| [AeroSpace 平铺窗口管理器](../../keymaps/other/aerospace.json) | 0.20+ | [`keymaps/other/aerospace.json`](../../keymaps/other/aerospace.json) | 官方默认 |
 | [Alfred 5 默认键位](../../keymaps/other/alfred.json) | 5.x | [`keymaps/other/alfred.json`](../../keymaps/other/alfred.json) | 官方默认 |
 | [Alfred AI 键位](../../keymaps/other/alfred-ai.json) | 5.x | [`keymaps/other/alfred-ai.json`](../../keymaps/other/alfred-ai.json) | 官方默认 |
 | [Alfred Workflows 键位](../../keymaps/other/alfred-workflows.json) | 5.x | [`keymaps/other/alfred-workflows.json`](../../keymaps/other/alfred-workflows.json) | 官方默认 |
@@ -28,6 +29,7 @@
 | [Brave 浏览器默认键位](../../keymaps/other/brave.json) | 1.7x | [`keymaps/other/brave.json`](../../keymaps/other/brave.json) | 官方默认 |
 | [Caesium Image Compressor 2.8.5 默认键位](../../keymaps/other/caesium-image-compressor.json) | 2.8.5 | [`keymaps/other/caesium-image-compressor.json`](../../keymaps/other/caesium-image-compressor.json) | 官方默认 |
 | [ChatGPT Desktop 键位](../../keymaps/other/chatgpt-desktop.json) | Current | [`keymaps/other/chatgpt-desktop.json`](../../keymaps/other/chatgpt-desktop.json) | 官方默认 |
+| [Cherry Studio 默认键位](../../keymaps/other/cherry-studio.json) | 1.x | [`keymaps/other/cherry-studio.json`](../../keymaps/other/cherry-studio.json) | 官方默认 |
 | [Google Chrome](../../keymaps/other/chrome.json) | 13x | [`keymaps/other/chrome.json`](../../keymaps/other/chrome.json) | 官方默认 |
 | [Clash Verge Rev 社区推荐键位](../../keymaps/other/clash-verge.json) | 2.6.0 | [`keymaps/other/clash-verge.json`](../../keymaps/other/clash-verge.json) | 社区推荐 |
 | [cloudflared 社区推荐键位](../../keymaps/other/cloudflared.json) | 2026.12.0 | [`keymaps/other/cloudflared.json`](../../keymaps/other/cloudflared.json) | 社区推荐 |
@@ -46,10 +48,12 @@
 | [Mozilla Firefox](../../keymaps/other/firefox.json) | 13x | [`keymaps/other/firefox.json`](../../keymaps/other/firefox.json) | 官方默认 |
 | [Flameshot 键位](../../keymaps/other/flameshot.json) | 12.x | [`keymaps/other/flameshot.json`](../../keymaps/other/flameshot.json) | 官方默认 |
 | [Flameshot 键位](../../keymaps/other/flameshot-cap.json) | OSS | [`keymaps/other/flameshot-cap.json`](../../keymaps/other/flameshot-cap.json) | 官方默认 |
+| [Flow Launcher 默认键位](../../keymaps/other/flow-launcher.json) | 2.1+ | [`keymaps/other/flow-launcher.json`](../../keymaps/other/flow-launcher.json) | 官方默认 |
 | [Foliate 键位](../../keymaps/other/foliate.json) | 3.x | [`keymaps/other/foliate.json`](../../keymaps/other/foliate.json) | 官方默认 |
 | [fzf 键位](../../keymaps/other/fzf.json) | OSS | [`keymaps/other/fzf.json`](../../keymaps/other/fzf.json) | 官方默认 |
 | [gdu 键位](../../keymaps/other/gdu.json) | OSS | [`keymaps/other/gdu.json`](../../keymaps/other/gdu.json) | 官方默认 |
 | [Gemini Desktop 键位](../../keymaps/other/gemini-desktop.json) | Current | [`keymaps/other/gemini-desktop.json`](../../keymaps/other/gemini-desktop.json) | 官方默认 |
+| [GlazeWM 平铺窗口管理器](../../keymaps/other/glazewm.json) | 3.x | [`keymaps/other/glazewm.json`](../../keymaps/other/glazewm.json) | 官方默认 |
 | [glow-md 键位](../../keymaps/other/glow-md.json) | OSS | [`keymaps/other/glow-md.json`](../../keymaps/other/glow-md.json) | 官方默认 |
 | [gparted 键位](../../keymaps/other/gparted.json) | OSS | [`keymaps/other/gparted.json`](../../keymaps/other/gparted.json) | 官方默认 |
 | [Greenshot 键位](../../keymaps/other/greenshot.json) | 1.2+ | [`keymaps/other/greenshot.json`](../../keymaps/other/greenshot.json) | 官方默认 |

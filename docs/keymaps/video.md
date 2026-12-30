@@ -1,6 +1,6 @@
 # 视频剪辑与后期 (video)
 
-共收录 **94** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **97** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -38,6 +38,7 @@
 | [DaVinci Resolve 19](../../keymaps/video/davinci-resolve.json) | 19 | [`keymaps/video/davinci-resolve.json`](../../keymaps/video/davinci-resolve.json) | 官方默认 |
 | [Resolve 20 键位](../../keymaps/video/davinci-resolve-20.json) | 20.x | [`keymaps/video/davinci-resolve-20.json`](../../keymaps/video/davinci-resolve-20.json) | 官方默认 |
 | [Descript 文本剪辑默认键位](../../keymaps/video/descript.json) | 2025+ | [`keymaps/video/descript.json`](../../keymaps/video/descript.json) | 官方默认 |
+| [Emby 媒体库播放器默认键位](../../keymaps/video/emby.json) | 4.x | [`keymaps/video/emby.json`](../../keymaps/video/emby.json) | 官方默认 |
 | [ffplay 键位](../../keymaps/video/ffplay-gui.json) | 7.x | [`keymaps/video/ffplay-gui.json`](../../keymaps/video/ffplay-gui.json) | 官方默认 |
 | [万兴喵影 / Filmora 默认键位](../../keymaps/video/filmora.json) | 13 / 14 | [`keymaps/video/filmora.json`](../../keymaps/video/filmora.json) | 官方默认 |
 | [Final Cut 11 键位](../../keymaps/video/final-cut-11.json) | 11.x | [`keymaps/video/final-cut-11.json`](../../keymaps/video/final-cut-11.json) | 官方默认 |
@@ -82,6 +83,7 @@
 | [Premiere Pro 2022 默认键位](../../keymaps/video/premiere-pro-2022.json) | 2022 | [`keymaps/video/premiere-pro-2022.json`](../../keymaps/video/premiere-pro-2022.json) | 官方默认 |
 | [Premiere 25 键位](../../keymaps/video/premiere-pro-25.json) | 25.x | [`keymaps/video/premiere-pro-25.json`](../../keymaps/video/premiere-pro-25.json) | 官方默认 |
 | [Recordly 键位](../../keymaps/video/recordly.json) | OSS | [`keymaps/video/recordly.json`](../../keymaps/video/recordly.json) | 官方默认 |
+| [Resolume VJ 视觉默认键位](../../keymaps/video/resolume.json) | 7.x | [`keymaps/video/resolume.json`](../../keymaps/video/resolume.json) | 官方默认 |
 | [Resolve Color 键位](../../keymaps/video/resolve-color.json) | 19/20 | [`keymaps/video/resolve-color.json`](../../keymaps/video/resolve-color.json) | 官方默认 |
 | [Resolve Cut 键位](../../keymaps/video/resolve-cut-page.json) | 19/20 | [`keymaps/video/resolve-cut-page.json`](../../keymaps/video/resolve-cut-page.json) | 官方默认 |
 | [SceneCut 键位](../../keymaps/video/scenecut.json) | OSS | [`keymaps/video/scenecut.json`](../../keymaps/video/scenecut.json) | 官方默认 |
@@ -93,6 +95,7 @@
 | [Subtitle Edit 默认键位](../../keymaps/video/subtitle-edit.json) | 4.x | [`keymaps/video/subtitle-edit.json`](../../keymaps/video/subtitle-edit.json) | 官方默认 |
 | [Toon Boom Harmony 默认键位](../../keymaps/video/toon-boom-harmony.json) | 24.x | [`keymaps/video/toon-boom-harmony.json`](../../keymaps/video/toon-boom-harmony.json) | 官方默认 |
 | [Topaz Video AI 键位](../../keymaps/video/topaz-video-ai.json) | 5/6 | [`keymaps/video/topaz-video-ai.json`](../../keymaps/video/topaz-video-ai.json) | 官方默认 |
+| [TouchDesigner 默认键位](../../keymaps/video/touchdesigner.json) | 2023 / 2025 | [`keymaps/video/touchdesigner.json`](../../keymaps/video/touchdesigner.json) | 官方默认 |
 | [TVPaint Animation 默认键位](../../keymaps/video/tvpaint.json) | 11 / 12 | [`keymaps/video/tvpaint.json`](../../keymaps/video/tvpaint.json) | 官方默认 |
 | [vapoursynth-editor 键位](../../keymaps/video/vapoursynth-editor.json) | OSS | [`keymaps/video/vapoursynth-editor.json`](../../keymaps/video/vapoursynth-editor.json) | 官方默认 |
 | [VapourSynth 键位](../../keymaps/video/vapoursynth-vspreview.json) | 70+ | [`keymaps/video/vapoursynth-vspreview.json`](../../keymaps/video/vapoursynth-vspreview.json) | 官方默认 |

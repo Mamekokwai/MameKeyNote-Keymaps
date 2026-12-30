@@ -1,0 +1,567 @@
+{
+  "version": 1,
+  "app": "Binary Ninja",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "视图与导航": "#2563eb",
+    "反编译与标注": "#7c3aed",
+    "交叉引用与书签": "#0d9488"
+  },
+  "categoryLabels": {
+    "视图与导航": {
+      "zh": "视图与导航",
+      "en": "View & Nav"
+    },
+    "反编译与标注": {
+      "zh": "反编译与标注",
+      "en": "Decompile & Tag"
+    },
+    "交叉引用与书签": {
+      "zh": "交叉引用与书签",
+      "en": "Xrefs & Marks"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打开命令面板",
+      "note": "呼出命令面板搜索并执行任意分析命令",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "命令面板"
+        },
+        "en": {
+          "action": "Command Palette",
+          "short": "Palette",
+          "note": "Open Binary Ninja Command Palette"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开二进制文件",
+      "note": "打开本地可执行文件或 BNDB 数据库",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open binary file or database"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "从 URL 打开文件",
+      "note": "直接输入远程 URL 加载二进制文件分析",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "URL打开"
+        },
+        "en": {
+          "action": "Open File from URL",
+          "short": "Open URL",
+          "note": "Open a binary file from URL"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置菜单",
+      "note": "打开 Binary Ninja 全局与界面设置",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Open Settings",
+          "short": "Settings",
+          "note": "Open Binary Ninja Settings"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "打开扩展插件管理器",
+      "note": "无过滤打开 Extension Manager 浏览安装插件",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "插件管理"
+        },
+        "en": {
+          "action": "Extension Manager",
+          "short": "Plugins",
+          "note": "Open Extension Manager"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "切换线性视图 / 图形视图",
+      "note": "在 Linear View 与控制流 Graph View 间切换",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "线性/图"
+        },
+        "en": {
+          "action": "Toggle Linear / Graph",
+          "short": "Lin/Graph",
+          "note": "Toggle between Linear View and Graph View"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换伪 C / 反汇编视图",
+      "note": "在当前窗格切换 Pseudo C 反编译与反汇编（同 Tab）",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "伪C/汇编"
+        },
+        "en": {
+          "action": "Toggle Pseudo C / Disasm",
+          "short": "Pseudo C",
+          "note": "Toggle between Pseudo C and Disassembly (also Tab)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换伪 C / 反汇编 (备选)",
+      "note": "在反编译伪代码与底层汇编视图间快速切换",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "切伪代码"
+        },
+        "en": {
+          "action": "Toggle Pseudo C (Tab)",
+          "short": "Tab View",
+          "note": "Toggle between Pseudo C and Disassembly"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "循环切换 IL 中间语言层",
+      "note": "在 Disassembly、LLIL、MLIL 与 HLIL 间循环切换",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "切换IL层"
+        },
+        "en": {
+          "action": "Cycle IL Levels",
+          "short": "Cycle IL",
+          "note": "Cycle between Disassembly, LLIL, MLIL, and HLIL"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳转到地址或符号",
+      "note": "输入虚拟地址或函数符号名快速跳转",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "跳地址"
+        },
+        "en": {
+          "action": "Go to Address / Symbol",
+          "short": "Go Addr",
+          "note": "Navigate to a specific address or symbol"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "返回上一浏览位置",
+      "note": "在跳转历史中向后退回（亦可在搜索框清除筛选）",
+      "category": "视图与导航",
+      "i18n": {
+        "zh": {
+          "short": "后退"
+        },
+        "en": {
+          "action": "Navigate Backward",
+          "short": "Back",
+          "note": "Navigate backward in history or clear search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "重命名符号/变量",
+      "note": "为当前选中的函数、地址或变量命名",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Name Symbol",
+          "short": "Rename",
+          "note": "Rename selected symbol or variable"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "添加注释 (;)",
+      "note": "在当前地址或反编译行添加用户注释",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "加注释"
+        },
+        "en": {
+          "action": "Add Comment",
+          "short": "Comment",
+          "note": "Add comment at current address"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "更改元素类型 (Type)",
+      "note": "修改选中变量、函数签名或结构体的 C 类型",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "改类型"
+        },
+        "en": {
+          "action": "Change Type",
+          "short": "Set Type",
+          "note": "Change type of currently selected element"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "创建 C 字符串",
+      "note": "将当前选中地址的数据定义为 ASCII/C 字符串",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "建字符串"
+        },
+        "en": {
+          "action": "Create C String",
+          "short": "C String",
+          "note": "Create a C String at selected address"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "循环切换数据变量宽度",
+      "note": "在 1/2/4/8 字节等不同宽度的数据变量间循环切换",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "改数据宽"
+        },
+        "en": {
+          "action": "Cycle Data Width",
+          "short": "Data Wd",
+          "note": "Switch between data variables of various widths"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "设为 1 字节变量 (uint8)",
+      "note": "将选中数据设为 1 字节宽度变量（1/2/4/8 对应字节宽）",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "1字节"
+        },
+        "en": {
+          "action": "1-Byte Data Variable",
+          "short": "1 Byte",
+          "note": "Set data variable width to 1 byte"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "设为 2 字节变量 (uint16)",
+      "note": "将选中数据设为 2 字节宽度变量",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "2字节"
+        },
+        "en": {
+          "action": "2-Byte Data Variable",
+          "short": "2 Bytes",
+          "note": "Set data variable width to 2 bytes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "设为 4 字节变量 (uint32)",
+      "note": "将选中数据设为 4 字节宽度变量",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "4字节"
+        },
+        "en": {
+          "action": "4-Byte Data Variable",
+          "short": "4 Bytes",
+          "note": "Set data variable width to 4 bytes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit8",
+      "action": "设为 8 字节变量 (uint64)",
+      "note": "将选中数据设为 8 字节宽度变量",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "8字节"
+        },
+        "en": {
+          "action": "8-Byte Data Variable",
+          "short": "8 Bytes",
+          "note": "Set data variable width to 8 bytes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "转为单个 ASCII 字符",
+      "note": "将当前选中数据类型转换为单字符显示",
+      "category": "反编译与标注",
+      "i18n": {
+        "zh": {
+          "short": "转字符"
+        },
+        "en": {
+          "action": "Set ASCII Char Type",
+          "short": "Char",
+          "note": "Change data type to single ASCII character"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "新建固定交叉引用窗格",
+      "note": "为当前符号创建新的 Pinned Cross-References 面板",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "交叉引用"
+        },
+        "en": {
+          "action": "Pinned Cross-References",
+          "short": "Xrefs",
+          "note": "Create a new pinned cross-references pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "跳转到下一交叉引用",
+      "note": "导航到当前符号的下一处交叉引用",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "下处引用"
+        },
+        "en": {
+          "action": "Next Cross-Reference",
+          "short": "Next Xref",
+          "note": "Navigate to next cross-reference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "跳转到上一交叉引用",
+      "note": "导航到当前符号的上一处交叉引用",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "上处引用"
+        },
+        "en": {
+          "action": "Prev Cross-Reference",
+          "short": "Prev Xref",
+          "note": "Navigate to previous cross-reference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "打开过滤/查找框",
+      "note": "在交叉引用或当前视图中打开过滤搜索对话框",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "过滤查找"
+        },
+        "en": {
+          "action": "Open Filter Dialog",
+          "short": "Filter",
+          "note": "Open filter/find dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "设置书签 1 (1–0)",
+      "note": "在当前地址设置 1 号书签（Ctrl+Alt+1..0 对应书签 1–10）",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "设书签1"
+        },
+        "en": {
+          "action": "Set Bookmark 1 (1-0)",
+          "short": "Set Bk1",
+          "note": "Set bookmark 1 at current address (1-0 for 1-10)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "跳转到书签 1 (1–0)",
+      "note": "快速跳至 1 号书签（Ctrl+1..0 对应书签 1–10）",
+      "category": "交叉引用与书签",
+      "i18n": {
+        "zh": {
+          "short": "跳书签1"
+        },
+        "en": {
+          "action": "Jump to Bookmark 1",
+          "short": "Go Bk1",
+          "note": "Navigate to bookmark 1 (Ctrl+1..0 for 1-10)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "binary-ninja",
+    "appId": "binary-ninja",
+    "appVersion": "4.x / 5.x",
+    "name": "Binary Ninja 逆向分析默认键位",
+    "nameEn": "Binary Ninja Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://binary.ninja/",
+    "matchProcesses": [
+      "binaryninja.exe",
+      "Binary Ninja"
+    ],
+    "aliases": [
+      "Binja",
+      "BinaryNinja"
+    ],
+    "tags": [
+      "逆向工程",
+      "反汇编",
+      "反编译",
+      "安全研究"
+    ],
+    "tagsEn": [
+      "Reverse Engineering",
+      "Disassembler",
+      "Decompiler",
+      "Security"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyO",
+      "Ctrl::KeyL",
+      "Ctrl::KeyP",
+      "Ctrl::Comma",
+      "Ctrl+Shift::KeyM",
+      "Ctrl::KeyF",
+      "Ctrl::Digit1"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Vector 35 官方文档《Binary Ninja User Documentation》完整核验整理。",
+    "sourceNoteEn": "Verified against official Vector 35 Binary Ninja User Documentation.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

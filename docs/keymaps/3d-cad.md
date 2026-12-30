@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **148** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **150** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -31,6 +31,7 @@
 | [cad-js 键位](../../keymaps/3d-cad/cad-js.json) | OSS | [`keymaps/3d-cad/cad-js.json`](../../keymaps/3d-cad/cad-js.json) | 官方默认 |
 | [calculix 键位](../../keymaps/3d-cad/calculix.json) | OSS | [`keymaps/3d-cad/calculix.json`](../../keymaps/3d-cad/calculix.json) | 官方默认 |
 | [cascadestudio 键位](../../keymaps/3d-cad/cascadestudio.json) | OSS | [`keymaps/3d-cad/cascadestudio.json`](../../keymaps/3d-cad/cascadestudio.json) | 官方默认 |
+| [Cascadeur 角色动画默认键位](../../keymaps/3d-cad/cascadeur.json) | 2024 / 2025 | [`keymaps/3d-cad/cascadeur.json`](../../keymaps/3d-cad/cascadeur.json) | 官方默认 |
 | [CATIA V5 默认键位](../../keymaps/3d-cad/catia.json) | V5 | [`keymaps/3d-cad/catia.json`](../../keymaps/3d-cad/catia.json) | 官方默认 |
 | [CATIA DMU 键位](../../keymaps/3d-cad/catia-dmu.json) | 3DEXPERIENCE | [`keymaps/3d-cad/catia-dmu.json`](../../keymaps/3d-cad/catia-dmu.json) | 官方默认 |
 | [CATIA GSD 键位](../../keymaps/3d-cad/catia-surface.json) | 3DEXPERIENCE | [`keymaps/3d-cad/catia-surface.json`](../../keymaps/3d-cad/catia-surface.json) | 官方默认 |
@@ -89,6 +90,7 @@
 | [librecad-cli 键位](../../keymaps/3d-cad/librecad-cli.json) | OSS | [`keymaps/3d-cad/librecad-cli.json`](../../keymaps/3d-cad/librecad-cli.json) | 官方默认 |
 | [LibrePCB 键位](../../keymaps/3d-cad/librepcb.json) | OSS | [`keymaps/3d-cad/librepcb.json`](../../keymaps/3d-cad/librepcb.json) | 官方默认 |
 | [LTspice 电路仿真默认键位](../../keymaps/3d-cad/ltspice.json) | 24+ / 26+ | [`keymaps/3d-cad/ltspice.json`](../../keymaps/3d-cad/ltspice.json) | 官方默认 |
+| [Lumion 建筑渲染默认键位](../../keymaps/3d-cad/lumion.json) | 2023 / 2026 | [`keymaps/3d-cad/lumion.json`](../../keymaps/3d-cad/lumion.json) | 官方默认 |
 | [luxcorerender 键位](../../keymaps/3d-cad/luxcorerender.json) | OSS | [`keymaps/3d-cad/luxcorerender.json`](../../keymaps/3d-cad/luxcorerender.json) | 官方默认 |
 | [Lychee Slicer 切片默认键位](../../keymaps/3d-cad/lychee-slicer.json) | 6.x | [`keymaps/3d-cad/lychee-slicer.json`](../../keymaps/3d-cad/lychee-slicer.json) | 官方默认 |
 | [mainsail 键位](../../keymaps/3d-cad/mainsail.json) | OSS | [`keymaps/3d-cad/mainsail.json`](../../keymaps/3d-cad/mainsail.json) | 官方默认 |

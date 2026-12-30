@@ -1,0 +1,910 @@
+{
+  "version": 1,
+  "app": "WinMerge",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "差异导航与合并": "#2563eb",
+    "窗格与文件": "#7c3aed",
+    "编辑与查找": "#0d9488",
+    "书签与缩放": "#059669"
+  },
+  "categoryLabels": {
+    "差异导航与合并": {
+      "zh": "差异导航与合并",
+      "en": "Diff & Merge"
+    },
+    "窗格与文件": {
+      "zh": "窗格与文件",
+      "en": "Panes & Files"
+    },
+    "编辑与查找": {
+      "zh": "编辑与查找",
+      "en": "Edit & Find"
+    },
+    "书签与缩放": {
+      "zh": "书签与缩放",
+      "en": "Marks & Zoom"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "跳至下一处差异",
+      "note": "在文件对比中跳转到下一差异块（也支持 Alt+↓）",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "下处差异"
+        },
+        "en": {
+          "action": "Next Difference",
+          "short": "Next Diff",
+          "note": "Go to next difference (also Alt+Down)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "跳至上一处差异",
+      "note": "在文件对比中跳转到上一差异块（也支持 Alt+↑）",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "上处差异"
+        },
+        "en": {
+          "action": "Previous Difference",
+          "short": "Prev Diff",
+          "note": "Go to previous difference (also Alt+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F8",
+      "action": "跳至下一处冲突",
+      "note": "三向合并时跳转到下一冲突块（也支持 Alt+Shift+↓）",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "下处冲突"
+        },
+        "en": {
+          "action": "Next Conflict",
+          "short": "Next Conf",
+          "note": "Go to next conflict (also Alt+Shift+Down)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F7",
+      "action": "跳至上一处冲突",
+      "note": "三向合并时跳转到上一冲突块（也支持 Alt+Shift+↑）",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "上处冲突"
+        },
+        "en": {
+          "action": "Previous Conflict",
+          "short": "Prev Conf",
+          "note": "Go to previous conflict (also Alt+Shift+Up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Home",
+      "action": "跳至第一处差异",
+      "note": "跳转到文件或文件夹中的首处差异",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "首处差异"
+        },
+        "en": {
+          "action": "First Difference",
+          "short": "First Dif",
+          "note": "Go to first difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "End",
+      "action": "跳至最后一处差异",
+      "note": "跳转到文件或文件夹中的末处差异",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "末处差异"
+        },
+        "en": {
+          "action": "Last Difference",
+          "short": "Last Diff",
+          "note": "Go to last difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "定位/选中当前差异",
+      "note": "滚动定位到当前差异项或选中当前差异块",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "当前差异"
+        },
+        "en": {
+          "action": "Current Difference",
+          "short": "Curr Diff",
+          "note": "Go to or select current difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "向右复制差异 (左→右)",
+      "note": "将左侧差异内容复制到右侧窗格",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "复制到右"
+        },
+        "en": {
+          "action": "Copy Left to Right",
+          "short": "Copy R",
+          "note": "Copy difference from left side to right side"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左复制差异 (右→左)",
+      "note": "将右侧差异内容复制到左侧窗格",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "复制到左"
+        },
+        "en": {
+          "action": "Copy Right to Left",
+          "short": "Copy L",
+          "note": "Copy difference from right side to left side"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "向右复制并跳下一差异",
+      "note": "从左复制到右后自动选中下一处差异",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "右拷+下"
+        },
+        "en": {
+          "action": "Copy Right & Next",
+          "short": "CopyR Nxt",
+          "note": "Copy left to right and select next difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "向左复制并跳下一差异",
+      "note": "从右复制到左后自动选中下一处差异",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "左拷+下"
+        },
+        "en": {
+          "action": "Copy Left & Next",
+          "short": "CopyL Nxt",
+          "note": "Copy right to left and select next difference"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "显示下一行内差异",
+      "note": "在行内差异面板高亮下一处字符级改动",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "下行差异"
+        },
+        "en": {
+          "action": "Next Line Difference",
+          "short": "Next Line",
+          "note": "Show next line difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "显示上一行内差异",
+      "note": "在行内差异面板高亮上一处字符级改动",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "上行差异"
+        },
+        "en": {
+          "action": "Previous Line Difference",
+          "short": "Prev Line",
+          "note": "Show previous line difference"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换合并模式 (Merge Mode)",
+      "note": "开启/关闭单键方向键快速合并模式",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "合并模式"
+        },
+        "en": {
+          "action": "Toggle Merge Mode",
+          "short": "Merge Mod",
+          "note": "Toggle Merge Mode on or off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "执行自动合并",
+      "note": "尝试自动合并无冲突的差异块",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "自动合并"
+        },
+        "en": {
+          "action": "Auto Merge",
+          "short": "Auto Mrg",
+          "note": "Run automatic merge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "添加同步对齐点",
+      "note": "手动插入差异比对同步点",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "同步点"
+        },
+        "en": {
+          "action": "Add Sync Point",
+          "short": "Sync Pt",
+          "note": "Add synchronization point"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "合并结果：切换左窗格",
+      "note": "在合并结果窗格切换左窗格内容",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "采左窗格"
+        },
+        "en": {
+          "action": "Toggle Left Pane",
+          "short": "Use Left",
+          "note": "Toggle left pane content in Merge Result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "合并结果：切换中/右窗格",
+      "note": "在合并结果窗格切换第 2 窗格内容",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "采2窗格"
+        },
+        "en": {
+          "action": "Toggle Pane 2",
+          "short": "Use Mid",
+          "note": "Toggle pane 2 content in Merge Result"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "合并结果：切换右窗格",
+      "note": "三向合并时在结果窗格切换右侧窗格内容",
+      "category": "差异导航与合并",
+      "i18n": {
+        "zh": {
+          "short": "采右窗格"
+        },
+        "en": {
+          "action": "Toggle Right Pane",
+          "short": "Use Right",
+          "note": "Toggle right pane content in Merge Result"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新 / 重新扫描",
+      "note": "刷新当前文件差异或重新扫描对比文件夹",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh / Rescan",
+          "short": "Refresh",
+          "note": "Refresh diff or rescan folders"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F5",
+      "action": "重新加载文件",
+      "note": "从磁盘重新载入当前对比的文件",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "重载文件"
+        },
+        "en": {
+          "action": "Reload Files",
+          "short": "Reload",
+          "note": "Reload compared files from disk"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "切换到下一窗格",
+      "note": "在左/中/右对比窗格间正向切换焦点",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "下窗格"
+        },
+        "en": {
+          "action": "Next Pane",
+          "short": "Next Pane",
+          "note": "Change focus to next pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F6",
+      "action": "切换到上一窗格",
+      "note": "在对比窗格间反向切换焦点",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "上窗格"
+        },
+        "en": {
+          "action": "Previous Pane",
+          "short": "Prev Pane",
+          "note": "Change focus to previous pane"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F8",
+      "action": "对比下一个文件",
+      "note": "在文件夹对比结果中跳到下一个差异文件",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "下个文件"
+        },
+        "en": {
+          "action": "Next File",
+          "short": "Next File",
+          "note": "Go to next compared file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F7",
+      "action": "对比上一个文件",
+      "note": "在文件夹对比结果中跳到上一个差异文件",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "上个文件"
+        },
+        "en": {
+          "action": "Previous File",
+          "short": "Prev File",
+          "note": "Go to previous compared file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Tab",
+      "action": "下一个标签页",
+      "note": "切换到右侧下一个对比标签页",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "上一个标签页",
+      "note": "切换到左侧上一个对比标签页",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "用外部编辑器打开",
+      "note": "在配置的外部编辑器中打开当前文件",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "外部编辑"
+        },
+        "en": {
+          "action": "Open External Editor",
+          "short": "Ext Edit",
+          "note": "Open active file with external editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭当前窗口",
+      "note": "关闭当前对比子窗或主窗口（需选项启用）",
+      "category": "窗格与文件",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "Close active window if enabled in options"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找文本",
+      "note": "打开查找对话框搜索文件内容",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find Text",
+          "short": "Find",
+          "note": "Open Find dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "查找与替换",
+      "note": "打开替换对话框批量替换文本",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Find & Replace",
+          "short": "Replace",
+          "note": "Open Replace dialog"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一个",
+      "note": "跳转到下一个搜索匹配项（Shift+F3 上一个）",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "找下个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next match (Shift+F3 previous)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F3",
+      "action": "向下查找选中词",
+      "note": "直接向下搜索当前高亮选中的词（Ctrl+Shift+F3 向上）",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "搜选中词"
+        },
+        "en": {
+          "action": "Find Selected Down",
+          "short": "Find Sel",
+          "note": "Find selected text downwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到行或差异号",
+      "note": "按行号或差异编号快速跳转",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "跳转行"
+        },
+        "en": {
+          "action": "Go to Line / Diff",
+          "short": "Go To",
+          "note": "Go to specific line or difference"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳转到移动行",
+      "note": "定位代码段在另一侧移动后的对应位置",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "移动行"
+        },
+        "en": {
+          "action": "Go to Moved Line",
+          "short": "Moved Ln",
+          "note": "Jump to corresponding moved line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "切换差异上下文模式",
+      "note": "仅显示差异上下文行或显示全文",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "上下文"
+        },
+        "en": {
+          "action": "Toggle Diff Context",
+          "short": "Context",
+          "note": "Toggle diff context view mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "开始列块选择",
+      "note": "切换矩形列选择模式编辑文本",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "列选择"
+        },
+        "en": {
+          "action": "Column Selection",
+          "short": "Col Sel",
+          "note": "Begin column selection mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "转为小写",
+      "note": "将选中文本转换为小写（Ctrl+Shift+U 转为大写）",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "转小写"
+        },
+        "en": {
+          "action": "Convert to Lowercase",
+          "short": "Lower",
+          "note": "Convert selection to lowercase (Ctrl+Shift+U upper)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步编辑或合并操作",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "重做已撤销的操作",
+      "category": "编辑与查找",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F2",
+      "action": "切换书签",
+      "note": "在当前行添加或移除书签（Ctrl+Shift+F2 清除全部）",
+      "category": "书签与缩放",
+      "i18n": {
+        "zh": {
+          "short": "切书签"
+        },
+        "en": {
+          "action": "Toggle Bookmark",
+          "short": "Bookmark",
+          "note": "Toggle bookmark on current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "添加标记 (Marker)",
+      "note": "为当前行添加高亮标记",
+      "category": "书签与缩放",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Marker",
+          "note": "Add marker to current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "增大字号",
+      "note": "放大对比编辑器字体显示",
+      "category": "书签与缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大字"
+        },
+        "en": {
+          "action": "Increase Text Size",
+          "short": "Font+",
+          "note": "Increase editor text size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "减小字号",
+      "note": "缩小对比编辑器字体显示",
+      "category": "书签与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小字"
+        },
+        "en": {
+          "action": "Decrease Text Size",
+          "short": "Font-",
+          "note": "Decrease editor text size"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "winmerge",
+    "appId": "winmerge",
+    "appVersion": "2.16+",
+    "name": "WinMerge 对比合并默认键位",
+    "nameEn": "WinMerge Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev",
+      "other"
+    ],
+    "homepage": "https://winmerge.org/",
+    "matchProcesses": [
+      "winmergeu.exe"
+    ],
+    "aliases": [
+      "WinMerge 2.16"
+    ],
+    "tags": [
+      "文件对比",
+      "代码合并",
+      "Diff",
+      "开源",
+      "Windows"
+    ],
+    "tagsEn": [
+      "Diff Tool",
+      "Merge",
+      "File Compare",
+      "Open Source",
+      "Windows"
+    ],
+    "platforms": [
+      "win"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 WinMerge 2.16 官方手册《Appendix A. Shortcut keys》完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official WinMerge 2.16 Manual Appendix A (Shortcut keys).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **148** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **152** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -17,6 +17,7 @@
 | [Atuin 键位](../../keymaps/dev/atuin-shell.json) | OSS | [`keymaps/dev/atuin-shell.json`](../../keymaps/dev/atuin-shell.json) | 官方默认 |
 | [Linux Bash / Readline 默认键位](../../keymaps/dev/bash-readline.json) | Bash 5.x / Zsh | [`keymaps/dev/bash-readline.json`](../../keymaps/dev/bash-readline.json) | 官方默认 |
 | [Beekeeper Studio 键位](../../keymaps/dev/beekeeper-studio.json) | 5.x | [`keymaps/dev/beekeeper-studio.json`](../../keymaps/dev/beekeeper-studio.json) | 官方默认 |
+| [Binary Ninja 逆向分析默认键位](../../keymaps/dev/binary-ninja.json) | 4.x / 5.x | [`keymaps/dev/binary-ninja.json`](../../keymaps/dev/binary-ninja.json) | 官方默认 |
 | [bottom 键位](../../keymaps/dev/bottom.json) | OSS | [`keymaps/dev/bottom.json`](../../keymaps/dev/bottom.json) | 官方默认 |
 | [bpftrace 键位](../../keymaps/dev/bpftrace.json) | OSS | [`keymaps/dev/bpftrace.json`](../../keymaps/dev/bpftrace.json) | 官方默认 |
 | [Bruno API 客户端默认键位](../../keymaps/dev/bruno.json) | 1.x | [`keymaps/dev/bruno.json`](../../keymaps/dev/bruno.json) | 官方默认 |
@@ -80,6 +81,7 @@
 | [locust 键位](../../keymaps/dev/locust.json) | OSS | [`keymaps/dev/locust.json`](../../keymaps/dev/locust.json) | 官方默认 |
 | [MATLAB 桌面默认键位](../../keymaps/dev/matlab.json) | R2025a / R2026b | [`keymaps/dev/matlab.json`](../../keymaps/dev/matlab.json) | 官方默认 |
 | [mitmproxy 键位](../../keymaps/dev/mitmproxy.json) | OSS | [`keymaps/dev/mitmproxy.json`](../../keymaps/dev/mitmproxy.json) | 官方默认 |
+| [MongoDB Compass 默认键位](../../keymaps/dev/mongodb-compass.json) | 1.44+ | [`keymaps/dev/mongodb-compass.json`](../../keymaps/dev/mongodb-compass.json) | 官方默认 |
 | [MSYS2 默认键位](../../keymaps/dev/msys2.json) | Mintty / Bash 环境 | [`keymaps/dev/msys2.json`](../../keymaps/dev/msys2.json) | 官方默认 |
 | [mtr-cli 键位](../../keymaps/dev/mtr-cli.json) | OSS | [`keymaps/dev/mtr-cli.json`](../../keymaps/dev/mtr-cli.json) | 官方默认 |
 | [n8n 工作流自动化默认键位](../../keymaps/dev/n8n.json) | 1.x / 2.x | [`keymaps/dev/n8n.json`](../../keymaps/dev/n8n.json) | 官方默认 |
@@ -130,6 +132,7 @@
 | [tilix 键位](../../keymaps/dev/tilix.json) | OSS | [`keymaps/dev/tilix.json`](../../keymaps/dev/tilix.json) | 官方默认 |
 | [Tilt 键位](../../keymaps/dev/tilt.json) | 0.33+ | [`keymaps/dev/tilt.json`](../../keymaps/dev/tilt.json) | 官方默认 |
 | [tmux](../../keymaps/dev/tmux.json) | 3.x | [`keymaps/dev/tmux.json`](../../keymaps/dev/tmux.json) | 官方默认 |
+| [Tower Git 客户端默认键位](../../keymaps/dev/tower.json) | 11+ / Windows | [`keymaps/dev/tower.json`](../../keymaps/dev/tower.json) | 官方默认 |
 | [TRAE IDE 默认键位](../../keymaps/dev/trae.json) | 2.x | [`keymaps/dev/trae.json`](../../keymaps/dev/trae.json) | 官方默认 |
 | [vegeta 键位](../../keymaps/dev/vegeta.json) | OSS | [`keymaps/dev/vegeta.json`](../../keymaps/dev/vegeta.json) | 官方默认 |
 | [Vim / Neovim 默认键位](../../keymaps/dev/vim-neovim.json) | Vim 9 / Neovim 0.10+ | [`keymaps/dev/vim-neovim.json`](../../keymaps/dev/vim-neovim.json) | 官方默认 |
@@ -144,6 +147,7 @@
 | [Windows Terminal 默认键位](../../keymaps/dev/windows-terminal.json) | 1.21+ | [`keymaps/dev/windows-terminal.json`](../../keymaps/dev/windows-terminal.json) | 官方默认 |
 | [Windsurf AI 编辑器默认键位](../../keymaps/dev/windsurf.json) | 1.x | [`keymaps/dev/windsurf.json`](../../keymaps/dev/windsurf.json) | 官方默认 |
 | [Windsurf AI 键位](../../keymaps/dev/windsurf-cascade.json) | 1.x | [`keymaps/dev/windsurf-cascade.json`](../../keymaps/dev/windsurf-cascade.json) | 官方默认 |
+| [WinMerge 对比合并默认键位](../../keymaps/dev/winmerge.json) | 2.16+ | [`keymaps/dev/winmerge.json`](../../keymaps/dev/winmerge.json) | 官方默认 |
 | [Wireshark 默认键位](../../keymaps/dev/wireshark.json) | 4.x | [`keymaps/dev/wireshark.json`](../../keymaps/dev/wireshark.json) | 官方默认 |
 | [Xcode 默认键位](../../keymaps/dev/xcode.json) | 15 / 16 | [`keymaps/dev/xcode.json`](../../keymaps/dev/xcode.json) | 官方默认 |
 | [Yaak API 客户端默认键位](../../keymaps/dev/yaak.json) | 2026.x | [`keymaps/dev/yaak.json`](../../keymaps/dev/yaak.json) | 官方默认 |

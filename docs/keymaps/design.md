@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **145** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **146** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -100,6 +100,7 @@
 | [materialx 键位](../../keymaps/design/materialx.json) | OSS | [`keymaps/design/materialx.json`](../../keymaps/design/materialx.json) | 官方默认 |
 | [MediBang Paint Pro 默认键位](../../keymaps/design/medibang-paint.json) | 29.x | [`keymaps/design/medibang-paint.json`](../../keymaps/design/medibang-paint.json) | 官方默认 |
 | [Miro 在线白板默认键位](../../keymaps/design/miro.json) | Web / Desktop | [`keymaps/design/miro.json`](../../keymaps/design/miro.json) | 官方默认 |
+| [Mural 协作白板默认键位](../../keymaps/design/mural.json) | Web / Desktop | [`keymaps/design/mural.json`](../../keymaps/design/mural.json) | 官方默认 |
 | [MyPaint 键位](../../keymaps/design/mypaint.json) | 2.0+ | [`keymaps/design/mypaint.json`](../../keymaps/design/mypaint.json) | 官方默认 |
 | [ON1 Photo RAW 默认键位](../../keymaps/design/on1-photo-raw.json) | 2025 | [`keymaps/design/on1-photo-raw.json`](../../keymaps/design/on1-photo-raw.json) | 官方默认 |
 | [opencolorio 键位](../../keymaps/design/opencolorio.json) | OSS | [`keymaps/design/opencolorio.json`](../../keymaps/design/opencolorio.json) | 官方默认 |

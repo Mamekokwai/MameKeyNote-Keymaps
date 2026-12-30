@@ -1,6 +1,6 @@
 # 其他效率软件 (other)
 
-共收录 **142** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -60,6 +60,7 @@
 | [Greenshot 键位](../../keymaps/other/greenshot.json) | 1.2+ | [`keymaps/other/greenshot.json`](../../keymaps/other/greenshot.json) | 官方默认 |
 | [i3 平铺窗口管理器默认键位](../../keymaps/other/i3.json) | 4.x | [`keymaps/other/i3.json`](../../keymaps/other/i3.json) | 官方默认 |
 | [Immich 键位](../../keymaps/other/immich.json) | 1.x | [`keymaps/other/immich.json`](../../keymaps/other/immich.json) | 官方默认 |
+| [Inoreader RSS 阅读器默认键位](../../keymaps/other/inoreader.json) | Web 2026 | [`keymaps/other/inoreader.json`](../../keymaps/other/inoreader.json) | 官方默认 |
 | [JabRef 键位](../../keymaps/other/jabref.json) | 5.x | [`keymaps/other/jabref.json`](../../keymaps/other/jabref.json) | 官方默认 |
 | [Jami 键位](../../keymaps/other/jami.json) | OSS | [`keymaps/other/jami.json`](../../keymaps/other/jami.json) | 官方默认 |
 | [Jellyfin 键位](../../keymaps/other/jellyfin.json) | 10.10+ | [`keymaps/other/jellyfin.json`](../../keymaps/other/jellyfin.json) | 官方默认 |
@@ -67,6 +68,7 @@
 | [KeePassXC 默认键位](../../keymaps/other/keepassxc.json) | 2.7.x | [`keymaps/other/keepassxc.json`](../../keymaps/other/keepassxc.json) | 官方默认 |
 | [Keka 键位](../../keymaps/other/keka.json) | 1.x | [`keymaps/other/keka.json`](../../keymaps/other/keka.json) | 官方默认 |
 | [KingstVIS 默认键位](../../keymaps/other/kingstvis.json) | 3.6.6 | [`keymaps/other/kingstvis.json`](../../keymaps/other/kingstvis.json) | 官方默认 |
+| [komorebi 平铺窗口管理器默认键位](../../keymaps/other/komorebi.json) | 0.1.30+ | [`keymaps/other/komorebi.json`](../../keymaps/other/komorebi.json) | 官方默认 |
 | [KOOK 默认键位](../../keymaps/other/kook.json) | 0.114.3 | [`keymaps/other/kook.json`](../../keymaps/other/kook.json) | 官方默认 |
 | [krusader 键位](../../keymaps/other/krusader.json) | OSS | [`keymaps/other/krusader.json`](../../keymaps/other/krusader.json) | 官方默认 |
 | [Linear 项目管理默认键位](../../keymaps/other/linear.json) | Web / Desktop | [`keymaps/other/linear.json`](../../keymaps/other/linear.json) | 官方默认 |

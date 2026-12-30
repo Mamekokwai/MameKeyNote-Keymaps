@@ -1,0 +1,899 @@
+{
+  "version": 1,
+  "app": "Mural",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "通用与层级": "#2563eb",
+    "画布导航": "#7c3aed",
+    "添加对象": "#0d9488",
+    "无障碍与演示": "#059669"
+  },
+  "categoryLabels": {
+    "通用与层级": {
+      "zh": "通用与层级",
+      "en": "General & Order"
+    },
+    "画布导航": {
+      "zh": "画布导航",
+      "en": "Canvas Nav"
+    },
+    "添加对象": {
+      "zh": "添加对象",
+      "en": "Add Objects"
+    },
+    "无障碍与演示": {
+      "zh": "无障碍与演示",
+      "en": "Access & Present"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步白板编辑",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyZ",
+      "action": "重做",
+      "note": "恢复已撤销的编辑",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone action"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制当前选中的白板对象",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切",
+      "note": "剪切选中的白板对象",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板对象到画布",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste objects onto canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "置于顶层",
+      "note": "将选中对象移至图层最前面",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "置顶层"
+        },
+        "en": {
+          "action": "Bring to Front",
+          "short": "To Front",
+          "note": "Bring selected object to front"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "置于底层",
+      "note": "将选中对象移至图层最后面",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "置底层"
+        },
+        "en": {
+          "action": "Send to Back",
+          "short": "To Back",
+          "note": "Send selected object to back"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "导出白板",
+      "note": "打开白板导出对话框（PDF/PNG 等）",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "导出"
+        },
+        "en": {
+          "action": "Export Mural",
+          "short": "Export",
+          "note": "Export current mural"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中白板全部未锁定对象（Ctrl+Shift+A 含锁定项）",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all unlocked objects (Ctrl+Shift+A includes locked)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "全选（含锁定对象）",
+      "note": "选中白板中包括已锁定项在内的全部对象",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "含锁全选"
+        },
+        "en": {
+          "action": "Select All incl. Locked",
+          "short": "Sel Locked",
+          "note": "Select all objects including locked ones"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "编组对象",
+      "note": "将多个选中元素组合为一组",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "编组"
+        },
+        "en": {
+          "action": "Group Objects",
+          "short": "Group",
+          "note": "Group selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "取消编组",
+      "note": "拆散选中的对象编组",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "解组"
+        },
+        "en": {
+          "action": "Ungroup Objects",
+          "short": "Ungroup",
+          "note": "Ungroup selected group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "主持人超级锁定",
+      "note": "仅主持人可用，防止所有协作者解锁移动",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "超级锁定"
+        },
+        "en": {
+          "action": "Facilitator Super Lock",
+          "short": "Super Lck",
+          "note": "Apply facilitator super lock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "锁定对象",
+      "note": "锁定当前选中对象（macOS 为 ⇧⌘L）",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "锁定"
+        },
+        "en": {
+          "action": "Lock Object",
+          "short": "Lock",
+          "note": "Lock selected object (Shift+Cmd+L on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "切换移动模式 (Move Mode)",
+      "note": "在手型抓手平移与选框选择模式间切换",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "移动模式"
+        },
+        "en": {
+          "action": "Toggle Move Mode",
+          "short": "Move Mod",
+          "note": "Toggle between Move and Select mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "进入/退出手绘模式",
+      "note": "开启或关闭自由画笔绘图模式 (Draw Mode)",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "手绘模式"
+        },
+        "en": {
+          "action": "Toggle Draw Mode",
+          "short": "Draw Mode",
+          "note": "Enter or exit freehand draw mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中对象",
+      "note": "从白板删除选中元素（亦支持 Backspace）",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Object",
+          "short": "Delete",
+          "note": "Delete selected object(s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "取消选择 / 关闭菜单",
+      "note": "取消当前对象选中或关闭上下文菜单",
+      "category": "通用与层级",
+      "i18n": {
+        "zh": {
+          "short": "取消选择"
+        },
+        "en": {
+          "action": "Deselect / Close Menu",
+          "short": "Deselect",
+          "note": "Deselect object or close context menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "聚焦回画布",
+      "note": "将键盘焦点重新移回白板画布以启用画布热键",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦画布"
+        },
+        "en": {
+          "action": "Focus Canvas",
+          "short": "Focus Cvs",
+          "note": "Move or return keyboard focus to canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "缩放适应全部内容",
+      "note": "自动缩放以显示整张白板（macOS 为 ⇧⌘0）",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "适全图"
+        },
+        "en": {
+          "action": "Zoom to Fit",
+          "short": "Zoom Fit",
+          "note": "Zoom to fit entire mural (Shift+Cmd+0 on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit2",
+      "action": "缩放至选中对象",
+      "note": "居中放大显示当前选中的白板元素",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "适选区"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom to selected objects"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit0",
+      "action": "缩放到 100% 实际大小",
+      "note": "将白板画布重置为 100% 原始比例",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "100%"
+        },
+        "en": {
+          "action": "Actual Size (100%)",
+          "short": "100%",
+          "note": "Reset canvas zoom to actual size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "按住启用激光笔",
+      "note": "演示主持时按住 H 显示实时激光笔指示",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "激光笔"
+        },
+        "en": {
+          "action": "Laser Pointer (Hold)",
+          "short": "Laser",
+          "note": "Hold H to activate laser pointer"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "按住弹出放大预览",
+      "note": "按住 X 并将鼠标悬停在对象上临时放大查看",
+      "category": "画布导航",
+      "i18n": {
+        "zh": {
+          "short": "悬停放大"
+        },
+        "en": {
+          "action": "Pop-up Object (Hold)",
+          "short": "Pop-up",
+          "note": "Hold X and hover object to pop up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "创建 3×3 方形便利贴",
+      "note": "在画布上快速新建标准方形便签",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "3x3便签"
+        },
+        "en": {
+          "action": "Create 3x3 Sticky Note",
+          "short": "3x3 Note",
+          "note": "Create a 3x3 square sticky note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "创建 5×3 矩形便利贴",
+      "note": "在画布上快速新建宽幅矩形便签",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "5x3便签"
+        },
+        "en": {
+          "action": "Create 5x3 Sticky Note",
+          "short": "5x3 Note",
+          "note": "Create a 5x3 rectangular sticky note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "创建圆形便利贴",
+      "note": "在画布上快速新建圆形便签",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "圆形便签"
+        },
+        "en": {
+          "action": "Create Circle Sticky",
+          "short": "Cir Note",
+          "note": "Create a circular sticky note"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "创建标题 (Title)",
+      "note": "在白板上插入大号标题文本",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "加标题"
+        },
+        "en": {
+          "action": "Create Title",
+          "short": "Title",
+          "note": "Create a title element"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "创建文本框",
+      "note": "在白板上插入正文文本框",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "文本框"
+        },
+        "en": {
+          "action": "Create Text Box",
+          "short": "Text Box",
+          "note": "Create a text box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "创建矩形",
+      "note": "在白板上插入矩形图形",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "矩形"
+        },
+        "en": {
+          "action": "Create Rectangle",
+          "short": "Rect",
+          "note": "Create a rectangle shape"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "创建椭圆",
+      "note": "在白板上插入圆形/椭圆图形",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "椭圆"
+        },
+        "en": {
+          "action": "Create Oval",
+          "short": "Oval",
+          "note": "Create an oval shape"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "创建直线",
+      "note": "在白板上插入直线元素",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "直线"
+        },
+        "en": {
+          "action": "Create Line",
+          "short": "Line",
+          "note": "Create a line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "创建连接线",
+      "note": "在白板上插入对象连接箭头线",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "连接线"
+        },
+        "en": {
+          "action": "Create Connector",
+          "short": "Connector",
+          "note": "Create a connector line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "上传图片",
+      "note": "打开文件选择框上传本地图片到白板",
+      "category": "添加对象",
+      "i18n": {
+        "zh": {
+          "short": "传图片"
+        },
+        "en": {
+          "action": "Upload Image",
+          "short": "Upload",
+          "note": "Upload an image onto mural"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "打开上下文菜单",
+      "note": "为当前选中对象呼出右键上下文菜单",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "右键菜单"
+        },
+        "en": {
+          "action": "Open Context Menu",
+          "short": "Menu",
+          "note": "Open context menu for selected object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "移至下一个对象",
+      "note": "按阅读顺序跳转到画布下一个对象",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "下个对象"
+        },
+        "en": {
+          "action": "Next Object",
+          "short": "Next Obj",
+          "note": "Move focus to next canvas object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "移至上一个对象",
+      "note": "按阅读顺序跳转到画布上一个对象",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "上个对象"
+        },
+        "en": {
+          "action": "Previous Object",
+          "short": "Prev Obj",
+          "note": "Move focus to previous canvas object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Home",
+      "action": "移至首个对象",
+      "note": "跳至画布按阅读顺序排第一的对象",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "首对象"
+        },
+        "en": {
+          "action": "First Object",
+          "short": "First Obj",
+          "note": "Move to first object on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "End",
+      "action": "移至末个对象",
+      "note": "跳至画布按阅读顺序排最后的对象",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "末对象"
+        },
+        "en": {
+          "action": "Last Object",
+          "short": "Last Obj",
+          "note": "Move to last object on canvas"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "进入区域或编组",
+      "note": "进入选中的 Area 或 Group 内部导航（Alt+Shift+H 退出）",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "进入编组"
+        },
+        "en": {
+          "action": "Enter Area / Group",
+          "short": "Enter Grp",
+          "note": "Enter selected area or group (Alt+Shift+H leave)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "切换对象阅读顺序",
+      "note": "在按空间位置或按创建时间排序间切换",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "阅读顺序"
+        },
+        "en": {
+          "action": "Toggle Reading Order",
+          "short": "Read Ord",
+          "note": "Switch between location and chronological order"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开快捷键列表 (?)",
+      "note": "弹出 Mural 完整快捷键速查面板",
+      "category": "无障碍与演示",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Open Shortcuts List",
+          "short": "Shortcuts",
+          "note": "Show all keyboard shortcuts (?)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "mural",
+    "appId": "mural",
+    "appVersion": "Web / Desktop",
+    "name": "Mural 协作白板默认键位",
+    "nameEn": "Mural Default",
+    "category": "design",
+    "categoryTags": [
+      "design",
+      "notes"
+    ],
+    "homepage": "https://www.mural.co/",
+    "aliases": [
+      "Mural Whiteboard",
+      "Mural.co"
+    ],
+    "tags": [
+      "白板",
+      "协作",
+      "头脑风暴",
+      "设计思维"
+    ],
+    "tagsEn": [
+      "Whiteboard",
+      "Collaboration",
+      "Brainstorming",
+      "Design"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyZ",
+      "Ctrl+Shift::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyX",
+      "Ctrl::KeyV",
+      "Ctrl::BracketRight",
+      "Ctrl::BracketLeft",
+      "Ctrl::KeyE",
+      "Ctrl::KeyA",
+      "Ctrl+Shift::KeyA",
+      "Ctrl::KeyG",
+      "Ctrl+Shift::KeyG",
+      "Ctrl+Shift::KeyS",
+      "Ctrl+Alt::Digit0",
+      "Ctrl::Enter"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Mural 官方支持文档《Keyboard shortcuts (Windows & Mac)》完整表格核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Mural Support 'Keyboard shortcuts' (Windows & Mac).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

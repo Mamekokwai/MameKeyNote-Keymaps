@@ -1,0 +1,970 @@
+{
+  "version": 1,
+  "app": "Cascadeur",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与场景": "#2563eb",
+    "视图与操纵器": "#7c3aed",
+    "时间轴与播放": "#0d9488",
+    "插值与滤波器": "#059669",
+    "轨道与复制": "#d97706"
+  },
+  "categoryLabels": {
+    "文件与场景": {
+      "zh": "文件与场景",
+      "en": "File & Scene"
+    },
+    "视图与操纵器": {
+      "zh": "视图与操纵器",
+      "en": "View & Gizmo"
+    },
+    "时间轴与播放": {
+      "zh": "时间轴与播放",
+      "en": "Timeline & Play"
+    },
+    "插值与滤波器": {
+      "zh": "插值与滤波器",
+      "en": "Interp & Filter"
+    },
+    "轨道与复制": {
+      "zh": "轨道与复制",
+      "en": "Tracks & Copy"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建场景",
+      "note": "创建新的空白动画场景",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New Scene",
+          "short": "New",
+          "note": "Create a new scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开场景",
+      "note": "打开本地 Cascadeur 场景文件",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Scene",
+          "short": "Open",
+          "note": "Open an existing scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存场景",
+      "note": "保存当前动画场景",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Scene",
+          "short": "Save",
+          "note": "Save current scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为",
+      "note": "将场景另存为新文件",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "另存为"
+        },
+        "en": {
+          "action": "Save As",
+          "short": "Save As",
+          "note": "Save scene under a new name"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "另存为新版本",
+      "note": "以递增版本号快速保存新副本",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "存新版本"
+        },
+        "en": {
+          "action": "Save New Version",
+          "short": "New Ver",
+          "note": "Save scene as new version"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F7",
+      "action": "导入动画",
+      "note": "导入外部 FBX/DAE 动画文件",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "导入动画"
+        },
+        "en": {
+          "action": "Import Animation",
+          "short": "Import",
+          "note": "Import animation file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F8",
+      "action": "导出场景",
+      "note": "将当前动画场景导出为 FBX/DAE",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "导出场景"
+        },
+        "en": {
+          "action": "Export Scene",
+          "short": "Export",
+          "note": "Export current scene"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中项",
+      "note": "删除当前选中的控制器或对象",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected item"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F4",
+      "action": "退出程序",
+      "note": "退出 Cascadeur 应用程序",
+      "category": "文件与场景",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Exit",
+          "short": "Exit",
+          "note": "Exit Cascadeur"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "选择工具 (Selector)",
+      "note": "切换到对象/点控制器选择工具",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Selector Tool",
+          "short": "Select",
+          "note": "Switch to Selector tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "平移操纵器 (Translate)",
+      "note": "切换到位置移动操纵器",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "平移"
+        },
+        "en": {
+          "action": "Translate Manipulator",
+          "short": "Translate",
+          "note": "Switch to Translate manipulator"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "旋转操纵器 (Rotate)",
+      "note": "切换到旋转操纵器",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Manipulator",
+          "short": "Rotate",
+          "note": "Switch to Rotate manipulator"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "切换全局/本地坐标系",
+      "note": "在 Global 与 Local 坐标模式间切换 (~)",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "切坐标系"
+        },
+        "en": {
+          "action": "Global / Local Mode",
+          "short": "Glob/Loc",
+          "note": "Switch between Global and Local modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "相机聚焦选中对象",
+      "note": "将视口相机居中聚焦到当前选中对象",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "聚焦对象"
+        },
+        "en": {
+          "action": "Focus Camera",
+          "short": "Focus",
+          "note": "Focus camera on selected object"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "隐藏选中对象",
+      "note": "隐藏当前选中的控制器或网格",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "隐藏对象"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "Hide selected object"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "显示全部对象",
+      "note": "恢复显示场景中全部已隐藏对象",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "全部显示"
+        },
+        "en": {
+          "action": "Make All Visible",
+          "short": "Show All",
+          "note": "Make all hidden objects visible"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "切换编辑模式",
+      "note": "在各主要动画编辑模式间切换",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "编辑模式"
+        },
+        "en": {
+          "action": "Switch Edit Modes",
+          "short": "Edit Mode",
+          "note": "Switch edit modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "切换扩展编辑模式",
+      "note": "在额外编辑模式之间切换",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "扩展模式"
+        },
+        "en": {
+          "action": "Switch Extra Edit Modes",
+          "short": "Extra Ed",
+          "note": "Switch extra edit modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "切换点/盒控制器模式",
+      "note": "在 Point Controller 与 Box Controller 间切换",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "点/盒控"
+        },
+        "en": {
+          "action": "Point / Box Controller",
+          "short": "Pt/Box",
+          "note": "Switch between Point and Box Controller modes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切换视图/编辑模式",
+      "note": "在 View Mode 与当前编辑模式间快速切换",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "视/编切"
+        },
+        "en": {
+          "action": "Toggle View / Edit",
+          "short": "View/Edit",
+          "note": "Switch between View Mode and active edit mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "显示固定轨迹集",
+      "note": "显示或隐藏固定对象的运动轨迹线",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "运动轨迹"
+        },
+        "en": {
+          "action": "Show Trajectories",
+          "short": "Traj",
+          "note": "Show fixed set of trajectories"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中场景中的全部控制器或对象",
+      "category": "视图与操纵器",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all objects"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "播放/暂停动画",
+      "note": "在视口中播放或暂停时间轴动画",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "播放/停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play",
+          "note": "Play or pause animation playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "关键帧模式播放/暂停",
+      "note": "仅按关键帧步进播放或暂停",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "关键帧播"
+        },
+        "en": {
+          "action": "Play / Pause Keyframes",
+          "short": "Play Keys",
+          "note": "Play or pause in keyframe mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "跳至第一帧",
+      "note": "将时间轴指针跳转到动画起点",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "第一帧"
+        },
+        "en": {
+          "action": "Go to First Frame",
+          "short": "First Frm",
+          "note": "Jump to beginning of timeline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "上一帧",
+      "note": "时间轴向后退一帧",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frm",
+          "note": "Step to previous frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "下一帧",
+      "note": "时间轴向前进一帧",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "Step to next frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "上一关键帧",
+      "note": "跳转到前一个关键帧位置",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "上关键帧"
+        },
+        "en": {
+          "action": "Previous Keyframe",
+          "short": "Prev Key",
+          "note": "Jump to previous keyframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "下一关键帧",
+      "note": "跳转到后一个关键帧位置",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "下关键帧"
+        },
+        "en": {
+          "action": "Next Keyframe",
+          "short": "Next Key",
+          "note": "Jump to next keyframe"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "添加/移除关键帧",
+      "note": "在当前帧切换关键帧标记",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "关键帧"
+        },
+        "en": {
+          "action": "Add / Remove Keyframe",
+          "short": "Keyframe",
+          "note": "Add or remove keyframe at current frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "拉伸模式 (Stretching)",
+      "note": "开启时间轴选区帧拉伸/压缩模式",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "拉伸模式"
+        },
+        "en": {
+          "action": "Stretching Mode",
+          "short": "Stretch",
+          "note": "Enable timeline stretching mode"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "切换固定切线关键帧",
+      "note": "将当前关键帧设为 Fixed Tangents",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "固定切线"
+        },
+        "en": {
+          "action": "Fixed Tangents Key",
+          "short": "Fix Tang",
+          "note": "Change to fixed tangents key (Ctrl+Alt+F for interval)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "切换 FK 关键帧",
+      "note": "将当前关键帧切换为正向动力学 FK",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "FK关键帧"
+        },
+        "en": {
+          "action": "Change to FK Key",
+          "short": "FK Key",
+          "note": "Change current key to FK"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "区间支点关键帧",
+      "note": "将选中区间的关键帧设为支点 (Fulcrum)",
+      "category": "时间轴与播放",
+      "i18n": {
+        "zh": {
+          "short": "区间支点"
+        },
+        "en": {
+          "action": "Fulcrum Key Interval",
+          "short": "Fulcrum",
+          "note": "Change to fulcrum key on interval"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "当前帧设为贝塞尔插值",
+      "note": "当前帧应用 Bezier 插值（Alt+B 区间，Ctrl+B 双关键帧）",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "贝塞尔"
+        },
+        "en": {
+          "action": "Bezier Interpolation",
+          "short": "Bezier",
+          "note": "Set Bezier interpolation (Alt+B interval, Ctrl+B double)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "选中区间贝塞尔插值",
+      "note": "将选中时间区间全部设为 Bezier 插值",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "区贝塞尔"
+        },
+        "en": {
+          "action": "Bezier on Interval",
+          "short": "Bez Intv",
+          "note": "Set Bezier interpolation on selected interval"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "当前帧设为线性插值",
+      "note": "当前帧应用 Linear 插值（Alt+M 区间，Ctrl+M 双关键帧）",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "线性插值"
+        },
+        "en": {
+          "action": "Linear Interpolation",
+          "short": "Linear",
+          "note": "Set Linear interpolation (Alt+M interval)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "当前帧设为阶梯插值",
+      "note": "当前帧应用 Step 阶梯插值（Alt+N 区间）",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "阶梯插值"
+        },
+        "en": {
+          "action": "Step Interpolation",
+          "short": "Step",
+          "note": "Set Step interpolation (Alt+N interval)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "切换当前帧 IK/FK",
+      "note": "当前帧在 IK 与 FK 间切换（Alt+, 区间，Ctrl+, 双键）",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "切IK/FK"
+        },
+        "en": {
+          "action": "Switch IK / FK",
+          "short": "IK/FK",
+          "note": "Switch IK/FK on current frame (Alt+, for interval)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "切换支点 (Fulcrum)",
+      "note": "更改当前帧物理支点状态",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "改支点"
+        },
+        "en": {
+          "action": "Change Fulcrum",
+          "short": "Fulcrum",
+          "note": "Change fulcrum at current frame"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "物理迭代解算",
+      "note": "执行物理辅助迭代过程（Alt+F5 针对选中区间）",
+      "category": "插值与滤波器",
+      "i18n": {
+        "zh": {
+          "short": "迭代解算"
+        },
+        "en": {
+          "action": "Iterative Process",
+          "short": "Iterate",
+          "note": "Run physics iterative process (Alt+F5 interval)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "添加动画轨道",
+      "note": "在时间轴中新增一条动画轨道",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "加轨道"
+        },
+        "en": {
+          "action": "Add Animation Track",
+          "short": "Add Track",
+          "note": "Add a new animation track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "合并轨道",
+      "note": "合并当前选中的多条动画轨道",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "合并轨道"
+        },
+        "en": {
+          "action": "Merge Tracks",
+          "short": "Merge",
+          "note": "Merge selected animation tracks"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "上移选中轨道",
+      "note": "在轨道列表中将选中轨道上移",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "轨道上移"
+        },
+        "en": {
+          "action": "Move Track Up",
+          "short": "Track Up",
+          "note": "Move selected tracks up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "下移选中轨道",
+      "note": "在轨道列表中将选中轨道下移",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "轨道下移"
+        },
+        "en": {
+          "action": "Move Track Down",
+          "short": "Track Dn",
+          "note": "Move selected tracks down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "添加对象到轨道",
+      "note": "将当前选中对象加入活动动画轨道",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "入轨道"
+        },
+        "en": {
+          "action": "Add Objects to Track",
+          "short": "To Track",
+          "note": "Add selected objects to track"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制姿势/帧",
+      "note": "复制当前帧姿势（Ctrl+Shift+C 复制区间）",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Pose / Frame",
+          "short": "Copy",
+          "note": "Copy current frame (Ctrl+Shift+C copy interval)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴姿势/帧",
+      "note": "粘贴姿势（Ctrl+Shift+V 粘贴区间，Ctrl+Alt+V 贴入区间）",
+      "category": "轨道与复制",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Pose / Frame",
+          "short": "Paste",
+          "note": "Paste frame (Ctrl+Shift+V interval, Ctrl+Alt+V into)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "cascadeur",
+    "appId": "cascadeur",
+    "appVersion": "2024 / 2025",
+    "name": "Cascadeur 角色动画默认键位",
+    "nameEn": "Cascadeur Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://cascadeur.com/",
+    "matchProcesses": [
+      "cascadeur.exe",
+      "Cascadeur"
+    ],
+    "aliases": [
+      "Cascadeur 3D"
+    ],
+    "tags": [
+      "3D动画",
+      "物理仿真",
+      "关键帧",
+      "AI姿势"
+    ],
+    "tagsEn": [
+      "3D Animation",
+      "Physics",
+      "Keyframes",
+      "Rigging"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl+Shift::KeyS",
+      "Ctrl::KeyA",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyT",
+      "Ctrl::KeyF",
+      "Ctrl::KeyX",
+      "Ctrl+Shift::KeyN",
+      "Ctrl::KeyE"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Cascadeur 官方帮助文档《Default Hot Keys》与《Main Controls》完整整理。",
+    "sourceNoteEn": "Verified against official Cascadeur documentation 'Default Hot Keys' and 'Main Controls'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

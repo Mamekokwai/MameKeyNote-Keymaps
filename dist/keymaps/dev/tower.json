@@ -1,0 +1,601 @@
+{
+  "version": 1,
+  "app": "Tower",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "视图切换": "#2563eb",
+    "暂存与提交": "#7c3aed",
+    "推送与分支": "#0d9488",
+    "合并与常规": "#059669"
+  },
+  "categoryLabels": {
+    "视图切换": {
+      "zh": "视图切换",
+      "en": "Switch Views"
+    },
+    "暂存与提交": {
+      "zh": "暂存与提交",
+      "en": "Stage & Commit"
+    },
+    "推送与分支": {
+      "zh": "推送与分支",
+      "en": "Push & Branch"
+    },
+    "合并与常规": {
+      "zh": "合并与常规",
+      "en": "Merge & General"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "工作副本视图 (Working Copy)",
+      "note": "切换到暂存区与未提交变更视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "工作副本"
+        },
+        "en": {
+          "action": "Working Copy View",
+          "short": "Work Copy",
+          "note": "Show Working Copy view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit2",
+      "action": "提交历史视图 (History)",
+      "note": "切换到仓库提交记录视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "历史视图"
+        },
+        "en": {
+          "action": "History View",
+          "short": "History",
+          "note": "Show History view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit3",
+      "action": "储藏视图 (Stashes)",
+      "note": "切换到 Git Stash 储藏列表视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "储藏视图"
+        },
+        "en": {
+          "action": "Stashes View",
+          "short": "Stashes",
+          "note": "Show Stashes view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit4",
+      "action": "拉取请求视图 (Pull Requests)",
+      "note": "切换到 GitHub/GitLab Pull Request 视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "PR 视图"
+        },
+        "en": {
+          "action": "Pull Requests View",
+          "short": "PR View",
+          "note": "Show Pull Requests view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit5",
+      "action": "引用日志视图 (Reflog)",
+      "note": "切换到 Git Reflog 恢复历史视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "Reflog"
+        },
+        "en": {
+          "action": "Reflog View",
+          "short": "Reflog",
+          "note": "Show Reflog view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit6",
+      "action": "分支审查视图",
+      "note": "切换到 Branches Review 视图",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "分支审查"
+        },
+        "en": {
+          "action": "Branches Review View",
+          "short": "Branches",
+          "note": "Show Branches Review view"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "定位 HEAD 分支",
+      "note": "快速跳转并显示当前检出的 HEAD 分支",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "HEAD分支"
+        },
+        "en": {
+          "action": "Show HEAD Branch",
+          "short": "HEAD",
+          "note": "Show current HEAD branch"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "服务视图 (Services)",
+      "note": "查看已绑定的 Git 托管服务账户（macOS 为 ⌃⌘S）",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "服务视图"
+        },
+        "en": {
+          "action": "Services View",
+          "short": "Services",
+          "note": "Show Services view (Ctrl+Cmd+S on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "仓库列表视图",
+      "note": "切换到本地仓库总览列表（macOS 为 ⌃⌘R）",
+      "category": "视图切换",
+      "i18n": {
+        "zh": {
+          "short": "仓库列表"
+        },
+        "en": {
+          "action": "Repositories View",
+          "short": "Repos",
+          "note": "Show Repositories view (Ctrl+Cmd+R on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "暂存/取消暂存选中文件",
+      "note": "在工作副本中一键 Stage / Unstage 选中变更",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "暂存切换"
+        },
+        "en": {
+          "action": "Stage / Unstage File",
+          "short": "Stage",
+          "note": "Stage or unstage selected file(s)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "暂存全部当前变更",
+      "note": "将工作区全部修改加入暂存区（macOS 为 ⇧⌘E）",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "全部暂存"
+        },
+        "en": {
+          "action": "Stage All Changes",
+          "short": "Stage All",
+          "note": "Stage all current changes (Shift+Cmd+E on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "激活提交对话框",
+      "note": "聚焦到 Commit 提交信息输入框",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "提交框"
+        },
+        "en": {
+          "action": "Activate Commit Dialog",
+          "short": "Commit",
+          "note": "Activate commit message dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "确认提交更改",
+      "note": "执行提交并关闭提交对话框",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "确认提交"
+        },
+        "en": {
+          "action": "Confirm Commit",
+          "short": "Do Commit",
+          "note": "Confirm and create commit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存到储藏 (Save Stash)",
+      "note": "将当前工作区改动存入 Stash（macOS 为 ⇧⌘S）",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "存储藏"
+        },
+        "en": {
+          "action": "Save to Stash",
+          "short": "Stash",
+          "note": "Save current changes to Stash"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "应用储藏 (Apply Stash)",
+      "note": "将选中的 Stash 恢复到工作区（macOS 为 ⌥⇧⌘S）",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "用储藏"
+        },
+        "en": {
+          "action": "Apply Stash",
+          "short": "Pop Stash",
+          "note": "Apply selected Stash"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "丢弃选中文件本地修改",
+      "note": "还原并放弃选中文件的未提交改动（macOS 为 ⇧⌘⌫）",
+      "category": "暂存与提交",
+      "i18n": {
+        "zh": {
+          "short": "丢弃改动"
+        },
+        "en": {
+          "action": "Discard Local Changes",
+          "short": "Discard",
+          "note": "Discard local changes in selected file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "推送当前 HEAD 分支",
+      "note": "将当前分支提交推送到远端（macOS 为 ⇧⌘U）",
+      "category": "推送与分支",
+      "i18n": {
+        "zh": {
+          "short": "推送"
+        },
+        "en": {
+          "action": "Push HEAD",
+          "short": "Push",
+          "note": "Push current HEAD branch (Shift+Cmd+U on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "检出修订版本 / 分支",
+      "note": "切换并检出指定分支或提交记录",
+      "category": "推送与分支",
+      "i18n": {
+        "zh": {
+          "short": "检出"
+        },
+        "en": {
+          "action": "Checkout Revision",
+          "short": "Checkout",
+          "note": "Check out branch or revision"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "显示/隐藏提交树图谱",
+      "note": "切换提交历史中的分支拓扑图（macOS 为 ⌃⌘G）",
+      "category": "推送与分支",
+      "i18n": {
+        "zh": {
+          "short": "提交图谱"
+        },
+        "en": {
+          "action": "Toggle Commit Graph",
+          "short": "Graph",
+          "note": "Show or hide commit tree graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制提交 SHA-1 哈希",
+      "note": "将选中提交的 SHA-1 哈希复制到剪贴板",
+      "category": "推送与分支",
+      "i18n": {
+        "zh": {
+          "short": "复制SHA"
+        },
+        "en": {
+          "action": "Copy Commit SHA-1",
+          "short": "Copy SHA",
+          "note": "Copy SHA-1 hashes of selected commits"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "展开全部差异块",
+      "note": "展开当前变更集中的全部 Diff 折叠块",
+      "category": "推送与分支",
+      "i18n": {
+        "zh": {
+          "short": "展开差异"
+        },
+        "en": {
+          "action": "Expand All Diffs",
+          "short": "Expand",
+          "note": "Expand all diffs in changeset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "合并分支 (Merge)",
+      "note": "打开分支合并对话框",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "合并"
+        },
+        "en": {
+          "action": "Merge Branch",
+          "short": "Merge",
+          "note": "Open Merge dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "变基 (Rebase)",
+      "note": "打开 Git Rebase 变基对话框",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "变基"
+        },
+        "en": {
+          "action": "Rebase Branch",
+          "short": "Rebase",
+          "note": "Open Rebase dialog"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开新的 Tower 窗口",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Win",
+          "note": "Open a new Tower window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "快速打开仓库 (Quick Open)",
+      "note": "打开 Quick Open 搜索并切换仓库（macOS 为 ⇧⌘O）",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "快开仓库"
+        },
+        "en": {
+          "action": "Quick Open Dialog",
+          "short": "Quick Open",
+          "note": "Show Quick Open dialog (Shift+Cmd+O on macOS)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "在外部 Diff 工具打开",
+      "note": "使用配置的外部对比工具查看当前变更（macOS 为 ⇧⌘D）",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "外部Diff"
+        },
+        "en": {
+          "action": "Open External Diff",
+          "short": "Ext Diff",
+          "note": "Open external diff tool for current view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "刷新仓库数据",
+      "note": "重新扫描工作区与仓库状态（macOS 为 ⌘R）",
+      "category": "合并与常规",
+      "i18n": {
+        "zh": {
+          "short": "刷新"
+        },
+        "en": {
+          "action": "Refresh Data",
+          "short": "Refresh",
+          "note": "Refresh and reload repository data (Cmd+R on macOS)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "tower",
+    "appId": "tower",
+    "appVersion": "11+ / Windows",
+    "name": "Tower Git 客户端默认键位",
+    "nameEn": "Tower Git Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://www.git-tower.com/",
+    "matchProcesses": [
+      "tower.exe",
+      "Tower"
+    ],
+    "aliases": [
+      "Tower Git",
+      "Git Tower"
+    ],
+    "tags": [
+      "Git客户端",
+      "版本控制",
+      "开发工具"
+    ],
+    "tagsEn": [
+      "Git Client",
+      "Version Control",
+      "DevTools"
+    ],
+    "platforms": [
+      "win",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::Digit1",
+      "Ctrl::Digit2",
+      "Ctrl::Digit3",
+      "Ctrl::Digit4",
+      "Ctrl::Digit5",
+      "Ctrl::Digit6",
+      "Ctrl::Digit0",
+      "Ctrl::KeyC",
+      "Ctrl::KeyS"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Tower 官方帮助文档《Keyboard Shortcuts | Tower Help (Windows & Mac)》完整整理。",
+    "sourceNoteEn": "Verified verbatim against official Tower Help Keyboard Shortcuts (Windows & Mac).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

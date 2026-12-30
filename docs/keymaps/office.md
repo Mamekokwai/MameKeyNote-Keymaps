@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **118** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **121** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -38,6 +38,7 @@
 | [cryptpad 键位](../../keymaps/office/cryptpad.json) | OSS | [`keymaps/office/cryptpad.json`](../../keymaps/office/cryptpad.json) | 官方默认 |
 | [钉钉文档 键位](../../keymaps/office/dingtalk-docs.json) | 7.x | [`keymaps/office/dingtalk-docs.json`](../../keymaps/office/dingtalk-docs.json) | 官方默认 |
 | [directus 键位](../../keymaps/office/directus.json) | OSS | [`keymaps/office/directus.json`](../../keymaps/office/directus.json) | 官方默认 |
+| [亿图项目管理 (Edraw Project)](../../keymaps/office/edraw-project.json) | 4.x / 5.x | [`keymaps/office/edraw-project.json`](../../keymaps/office/edraw-project.json) | 官方默认 |
 | [etherpad-lite 键位](../../keymaps/office/etherpad-lite.json) | OSS | [`keymaps/office/etherpad-lite.json`](../../keymaps/office/etherpad-lite.json) | 官方默认 |
 | [Microsoft Excel](../../keymaps/office/excel.json) | 365 | [`keymaps/office/excel.json`](../../keymaps/office/excel.json) | 官方默认 |
 | [Excel Copilot 键位](../../keymaps/office/excel-copilot.json) | 365 | [`keymaps/office/excel-copilot.json`](../../keymaps/office/excel-copilot.json) | 官方默认 |
@@ -94,6 +95,7 @@
 | [Microsoft Outlook 默认键位](../../keymaps/office/outlook.json) | Microsoft 365 / 2024 | [`keymaps/office/outlook.json`](../../keymaps/office/outlook.json) | 官方默认 |
 | [Overleaf 键位](../../keymaps/office/overleaf.json) | Web | [`keymaps/office/overleaf.json`](../../keymaps/office/overleaf.json) | 官方默认 |
 | [PDF-XChange Editor 默认键位](../../keymaps/office/pdf-xchange-editor.json) | 10.x | [`keymaps/office/pdf-xchange-editor.json`](../../keymaps/office/pdf-xchange-editor.json) | 官方默认 |
+| [Power BI Desktop 默认键位](../../keymaps/office/power-bi-desktop.json) | 2025 / 2026 | [`keymaps/office/power-bi-desktop.json`](../../keymaps/office/power-bi-desktop.json) | 官方默认 |
 | [Microsoft PowerPoint 默认键位](../../keymaps/office/powerpoint.json) | Microsoft 365 / 2024 | [`keymaps/office/powerpoint.json`](../../keymaps/office/powerpoint.json) | 官方默认 |
 | [PPT Copilot 键位](../../keymaps/office/powerpoint-copilot.json) | 365 | [`keymaps/office/powerpoint-copilot.json`](../../keymaps/office/powerpoint-copilot.json) | 官方默认 |
 | [PowerPoint Morph 键位](../../keymaps/office/powerpoint-morph.json) | 365 | [`keymaps/office/powerpoint-morph.json`](../../keymaps/office/powerpoint-morph.json) | 官方默认 |
@@ -102,6 +104,7 @@
 | [Spark Mail 邮件默认键位](../../keymaps/office/spark-mail.json) | 3.x | [`keymaps/office/spark-mail.json`](../../keymaps/office/spark-mail.json) | 官方默认 |
 | [SumatraPDF 默认键位](../../keymaps/office/sumatra-pdf.json) | 3.5.x | [`keymaps/office/sumatra-pdf.json`](../../keymaps/office/sumatra-pdf.json) | 官方默认 |
 | [Superhuman 邮件默认键位](../../keymaps/office/superhuman.json) | Web / Desktop | [`keymaps/office/superhuman.json`](../../keymaps/office/superhuman.json) | 官方默认 |
+| [Tableau Desktop 默认键位](../../keymaps/office/tableau-desktop.json) | 2024 / 2025 | [`keymaps/office/tableau-desktop.json`](../../keymaps/office/tableau-desktop.json) | 官方默认 |
 | [腾讯文档 默认键位](../../keymaps/office/tencent-docs.json) | Desktop / Web | [`keymaps/office/tencent-docs.json`](../../keymaps/office/tencent-docs.json) | 官方默认 |
 | [texmaker 键位](../../keymaps/office/texmaker.json) | OSS | [`keymaps/office/texmaker.json`](../../keymaps/office/texmaker.json) | 官方默认 |
 | [texstudio 键位](../../keymaps/office/texstudio.json) | OSS | [`keymaps/office/texstudio.json`](../../keymaps/office/texstudio.json) | 官方默认 |

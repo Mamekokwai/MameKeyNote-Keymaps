@@ -1,0 +1,757 @@
+{
+  "version": 1,
+  "app": "Superfile",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "基础与面板": "#2563eb",
+    "文件操作": "#7c3aed",
+    "模式与命令": "#0d9488"
+  },
+  "categoryLabels": {
+    "基础与面板": {
+      "zh": "基础与面板",
+      "en": "Basics & Panels"
+    },
+    "文件操作": {
+      "zh": "文件操作",
+      "en": "File Ops"
+    },
+    "模式与命令": {
+      "zh": "模式与命令",
+      "en": "Modes & Cmd"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "确认/进入目录",
+      "note": "打开文件或进入高亮目录（亦支持 → 或 l）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "确认/进入"
+        },
+        "en": {
+          "action": "Confirm / Enter",
+          "short": "Enter",
+          "note": "enter, right, l"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出 Superfile",
+      "note": "退出程序（亦支持 Esc；Shift+Q 退出并 cd 到当前目录）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "q, esc (Shift+Q cd_quit)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "退出并切换终端目录",
+      "note": "退出 spf 并让 Shell 跳转到最后浏览目录",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "退出并CD"
+        },
+        "en": {
+          "action": "CD & Quit",
+          "short": "CD Quit",
+          "note": "cd_quit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下移列表项",
+      "note": "向下选择（亦支持 ↓；Shift+J 选区模式连选）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "下移"
+        },
+        "en": {
+          "action": "Move Down",
+          "short": "Down",
+          "note": "down, j"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上移列表项",
+      "note": "向上选择（亦支持 ↑；Shift+K 选区模式连选）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "上移"
+        },
+        "en": {
+          "action": "Move Up",
+          "short": "Up",
+          "note": "up, k"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "返回上级目录",
+      "note": "普通模式下回到父目录（亦支持 ← 或 Backspace）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "上级目录"
+        },
+        "en": {
+          "action": "Parent Directory",
+          "short": "Parent",
+          "note": "h, left, backspace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "向下翻页",
+      "note": "在文件列表中向下翻一页（PageUp 向上）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "下翻页"
+        },
+        "en": {
+          "action": "Page Down",
+          "short": "Page Dn",
+          "note": "page_down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "向上翻页",
+      "note": "在文件列表中向上翻一页",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "上翻页"
+        },
+        "en": {
+          "action": "Page Up",
+          "short": "Page Up",
+          "note": "page_up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "新建文件面板",
+      "note": "新增一个浏览标签面板（Shift+N 分屏新面板）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "新面板"
+        },
+        "en": {
+          "action": "New File Panel",
+          "short": "New Panel",
+          "note": "create_new_file_panel (Shift+N split)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "拆分新文件面板",
+      "note": "并排分屏打开新的文件浏览面板",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "分屏面板"
+        },
+        "en": {
+          "action": "Split File Panel",
+          "short": "Split Pnl",
+          "note": "split_file_panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "关闭当前面板",
+      "note": "关闭当前活动的文件浏览面板",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "关面板"
+        },
+        "en": {
+          "action": "Close File Panel",
+          "short": "Close Pnl",
+          "note": "close_file_panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "下一文件面板",
+      "note": "向右切换面板（亦支持 Shift+L；Shift+← 或 Shift+H 上一面板）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "下面板"
+        },
+        "en": {
+          "action": "Next File Panel",
+          "short": "Next Pnl",
+          "note": "tab, L (Shift+left, H prev)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "切换文件预览面板",
+      "note": "显示或隐藏右侧文件/图片预览（Shift+F 切换底部栏）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "预览面板"
+        },
+        "en": {
+          "action": "Toggle Preview Panel",
+          "short": "Preview",
+          "note": "toggle_file_preview_panel (Shift+F footer)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开排序菜单",
+      "note": "选择文件排序方式（Shift+R 反转排序方向）",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "排序菜单"
+        },
+        "en": {
+          "action": "Sort Options Menu",
+          "short": "Sort Menu",
+          "note": "open_sort_options_menu (Shift+R reverse)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "固定当前目录",
+      "note": "将目录加入左侧 Pinned 收藏夹",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "固定目录"
+        },
+        "en": {
+          "action": "Pin Directory",
+          "short": "Pin Dir",
+          "note": "pinned_directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "聚焦元数据面板",
+      "note": "将焦点切至左下角 Metadata 详情区",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "元数据"
+        },
+        "en": {
+          "action": "Focus Metadata",
+          "short": "Metadata",
+          "note": "focus_on_metadata"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "聚焦任务进度栏",
+      "note": "将焦点切至文件操作 Process 进度栏",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "进度栏"
+        },
+        "en": {
+          "action": "Focus Process Bar",
+          "short": "Proc Bar",
+          "note": "focus_on_process_bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "聚焦侧边栏",
+      "note": "将焦点切至左侧导航 Sidebar",
+      "category": "基础与面板",
+      "i18n": {
+        "zh": {
+          "short": "侧边栏"
+        },
+        "en": {
+          "action": "Focus Sidebar",
+          "short": "Sidebar",
+          "note": "focus_on_sidebar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建文件/目录",
+      "note": "在当前面板创建新文件或文件夹",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "新建项目"
+        },
+        "en": {
+          "action": "Create Item",
+          "short": "Create",
+          "note": "file_panel_item_create"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重命名项目",
+      "note": "原地重命名高亮文件或目录",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Item",
+          "short": "Rename",
+          "note": "file_panel_item_rename"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中项",
+      "note": "复制当前文件/目录到剪贴板",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Items",
+          "short": "Copy",
+          "note": "copy_items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中项",
+      "note": "剪切当前文件/目录以便移动",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Items",
+          "short": "Cut",
+          "note": "cut_items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴项目",
+      "note": "将已复制/剪切项粘贴到当前目录（亦支持 Ctrl+W）",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Items",
+          "short": "Paste",
+          "note": "paste_items (ctrl+v, ctrl+w)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "删除到回收站",
+      "note": "将选中项移入回收站（亦支持 Delete；Shift+D 永久删除）",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Items",
+          "short": "Delete",
+          "note": "delete_items (Shift+D permanent)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "永久删除项目",
+      "note": "跳过回收站直接永久删除文件",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "永久删除"
+        },
+        "en": {
+          "action": "Delete Permanently",
+          "short": "Perm Del",
+          "note": "permanently_delete_items"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "压缩选中文件",
+      "note": "将当前选中文件打包为压缩包",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "压缩"
+        },
+        "en": {
+          "action": "Compress Files",
+          "short": "Compress",
+          "note": "compress_file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "解压压缩包",
+      "note": "在当前目录解压缩高亮归档文件",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "解压"
+        },
+        "en": {
+          "action": "Extract Archive",
+          "short": "Extract",
+          "note": "extract_file"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "用编辑器打开文件",
+      "note": "调用外部编辑器打开高亮文件（Shift+E 打开当前目录）",
+      "category": "文件操作",
+      "i18n": {
+        "zh": {
+          "short": "编辑文件"
+        },
+        "en": {
+          "action": "Open in Editor",
+          "short": "Edit File",
+          "note": "open_file_with_editor (Shift+E dir)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "复制完整路径",
+      "note": "复制当前选中文件的绝对路径",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "复制路径"
+        },
+        "en": {
+          "action": "Copy Item Path",
+          "short": "Copy Path",
+          "note": "copy_path"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "复制当前目录路径",
+      "note": "复制面板当前工作目录路径 (PWD)",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "复制目录"
+        },
+        "en": {
+          "action": "Copy Current Dir",
+          "short": "Copy PWD",
+          "note": "copy_present_working_directory"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换选择/浏览模式",
+      "note": "在 Normal 与 Select 批量多选模式间切换（选择模式 Shift+A 全选）",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "选择模式"
+        },
+        "en": {
+          "action": "Toggle Select Mode",
+          "short": "Sel Mode",
+          "note": "change_panel_mode (Shift+A select all)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开搜索过滤栏",
+      "note": "在当前面板内按关键词实时筛选",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "搜索栏"
+        },
+        "en": {
+          "action": "Search Bar",
+          "short": "Search",
+          "note": "search_bar"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "计算目录体积大小",
+      "note": "在普通模式下统计高亮目录总占用空间",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "计算大小"
+        },
+        "en": {
+          "action": "Calculate Dir Size",
+          "short": "Dir Size",
+          "note": "calculate_directory_size"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "打开 Zoxide 跳转",
+      "note": "呼出 zoxide 智能历史目录快速跳转",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "Zoxide"
+        },
+        "en": {
+          "action": "Open Zoxide",
+          "short": "Zoxide",
+          "note": "open_zoxide"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "显隐隐藏文件 (.*)",
+      "note": "切换 dotfiles 隐藏文件显示状态",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "隐藏文件"
+        },
+        "en": {
+          "action": "Toggle Dotfiles",
+          "short": "Dotfiles",
+          "note": "toggle_dot_file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "打开命令行 (:)",
+      "note": "输入 : 进入 Superfile 内部命令行",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Open Command Line",
+          "short": "Cmd Line",
+          "note": "open_command_line (:)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "打开 spf Shell (>)",
+      "note": "输入 > 执行 Shell 命令提示",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "Shell命令"
+        },
+        "en": {
+          "action": "Open SPF Prompt",
+          "short": "Prompt",
+          "note": "open_spf_prompt (>)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开帮助菜单 (?)",
+      "note": "显示 Superfile 快捷键速查菜单",
+      "category": "模式与命令",
+      "i18n": {
+        "zh": {
+          "short": "帮助菜单"
+        },
+        "en": {
+          "action": "Open Help Menu",
+          "short": "Help",
+          "note": "open_help_menu (?)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "superfile",
+    "appId": "superfile",
+    "appVersion": "1.2+",
+    "name": "Superfile 终端文件管理器",
+    "nameEn": "Superfile Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://github.com/yorukot/superfile",
+    "matchProcesses": [
+      "spf.exe",
+      "spf"
+    ],
+    "aliases": [
+      "spf",
+      "Superfile TUI"
+    ],
+    "tags": [
+      "文件管理器",
+      "终端",
+      "TUI",
+      "Go",
+      "开源"
+    ],
+    "tagsEn": [
+      "File Manager",
+      "Terminal",
+      "TUI",
+      "Go",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Superfile 官方仓库默认键位表 (yorukot/superfile src/superfile_config/hotkeys.toml) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against yorukot/superfile src/superfile_config/hotkeys.toml.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

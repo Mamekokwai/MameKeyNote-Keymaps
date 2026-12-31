@@ -1,0 +1,615 @@
+{
+  "version": 1,
+  "app": "bspwm (sxhkd)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "启动与状态": "#2563eb",
+    "聚焦与交换": "#7c3aed",
+    "预选与缩放": "#0d9488"
+  },
+  "categoryLabels": {
+    "启动与状态": {
+      "zh": "启动与状态",
+      "en": "Launch & State"
+    },
+    "聚焦与交换": {
+      "zh": "聚焦与交换",
+      "en": "Focus & Swap"
+    },
+    "预选与缩放": {
+      "zh": "预选与缩放",
+      "en": "Preselect & Size"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "启动终端 (urxvt)",
+      "note": "启动默认终端模拟器",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open Terminal",
+          "short": "Terminal",
+          "note": "urxvt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Space",
+      "action": "程序启动器 (dmenu)",
+      "note": "呼出 dmenu_run 搜索运行应用",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "启动器"
+        },
+        "en": {
+          "action": "Launch dmenu",
+          "short": "Launcher",
+          "note": "dmenu_run"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Escape",
+      "action": "重载 sxhkd 热键",
+      "note": "向 sxhkd 发送 USR1 重新加载热键配置",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "重载热键"
+        },
+        "en": {
+          "action": "Reload sxhkd",
+          "short": "Reload",
+          "note": "pkill -USR1 -x sxhkd"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "退出 bspwm",
+      "note": "退出 X 会话（Super+Alt+R 重启 bspwm）",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "退出WM"
+        },
+        "en": {
+          "action": "Quit bspwm",
+          "short": "Quit",
+          "note": "bspc quit (Alt+r restart)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "重启 bspwm",
+      "note": "就地重启 bspwm 窗口管理器",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "重启WM"
+        },
+        "en": {
+          "action": "Restart bspwm",
+          "short": "Restart",
+          "note": "bspc wm -r"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前窗口",
+      "note": "优雅关闭窗口（Super+Shift+W 强制 kill）",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "bspc node -c (Shift kill)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "切换平铺/单窗全屏",
+      "note": "在 tiled 与 monocle 布局间轮换",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "单片模式"
+        },
+        "en": {
+          "action": "Toggle Monocle",
+          "short": "Monocle",
+          "note": "bspc desktop -l next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "设为平铺状态",
+      "note": "Shift+T 伪平铺，S 浮动，F 全屏",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "平铺状态"
+        },
+        "en": {
+          "action": "Set Tiled State",
+          "short": "Tiled",
+          "note": "bspc node -t tiled"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "设为浮动状态",
+      "note": "将当前窗口切换为 floating 浮动窗口",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "浮动状态"
+        },
+        "en": {
+          "action": "Set Floating State",
+          "short": "Float",
+          "note": "bspc node -t floating"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "设为全屏状态",
+      "note": "将当前窗口切换为 fullscreen 全屏",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "全屏状态"
+        },
+        "en": {
+          "action": "Set Fullscreen",
+          "short": "Full Scr",
+          "note": "bspc node -t fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "切换 marked 标记",
+      "note": "Ctrl+X 锁定，Ctrl+Y 置顶跨桌面，Ctrl+Z 私有",
+      "category": "启动与状态",
+      "i18n": {
+        "zh": {
+          "short": "标记节点"
+        },
+        "en": {
+          "action": "Toggle Marked Flag",
+          "short": "Mark",
+          "note": "bspc node -g marked (x/y/z flags)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyH",
+      "action": "聚焦左侧节点",
+      "note": "Vim 键聚焦（J/K/L 下/上/右；加 Shift 为交换节点）",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左"
+        },
+        "en": {
+          "action": "Focus West",
+          "short": "Focus W",
+          "note": "bspc node -f west"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下方节点",
+      "note": "将焦点移至下方窗口",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下"
+        },
+        "en": {
+          "action": "Focus South",
+          "short": "Focus S",
+          "note": "bspc node -f south"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上方节点",
+      "note": "将焦点移至上方窗口",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上"
+        },
+        "en": {
+          "action": "Focus North",
+          "short": "Focus N",
+          "note": "bspc node -f north"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyL",
+      "action": "聚焦右侧节点",
+      "note": "将焦点移至右侧窗口",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右"
+        },
+        "en": {
+          "action": "Focus East",
+          "short": "Focus E",
+          "note": "bspc node -f east"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "向左交换窗口",
+      "note": "与左侧节点交换位置（J/K/L 同理）",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "左交换"
+        },
+        "en": {
+          "action": "Swap West",
+          "short": "Swap W",
+          "note": "bspc node -s west"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyG",
+      "action": "与最大窗口交换",
+      "note": "将当前节点和桌面最大窗口互换位置",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "换最大窗"
+        },
+        "en": {
+          "action": "Swap Biggest Window",
+          "short": "Swap Big",
+          "note": "bspc node -s biggest.window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyY",
+      "action": "移动标记节点到预选区",
+      "note": "将最新 marked 节点送至最新 preselected 区域",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "移标记窗"
+        },
+        "en": {
+          "action": "Send Marked Node",
+          "short": "Send Mrk",
+          "note": "bspc node newest.marked -n newest.!automatic"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "桌面内下一窗口",
+      "note": "同桌面轮换窗口（Shift+C 上一个）",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "下个窗口"
+        },
+        "en": {
+          "action": "Next Local Window",
+          "short": "Next Win",
+          "note": "bspc node -f next.local"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "上一桌面",
+      "note": "切换至前一个桌面（Super+] 下一桌面）",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "上一桌面"
+        },
+        "en": {
+          "action": "Previous Desktop",
+          "short": "Prev Dsk",
+          "note": "bspc desktop -f prev.local"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "下一桌面",
+      "note": "切换至后一个桌面",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "下一桌面"
+        },
+        "en": {
+          "action": "Next Desktop",
+          "short": "Next Dsk",
+          "note": "bspc desktop -f next.local"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Tab",
+      "action": "切回上一桌面",
+      "note": "与上一桌面来回切换（Super+` 切回上一节点）",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "切回桌面"
+        },
+        "en": {
+          "action": "Last Desktop",
+          "short": "Last Dsk",
+          "note": "bspc desktop -f last (` last node)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "切换至桌面 1",
+      "note": "Super+1..9/0 切桌面；加 Shift 将窗口移至对应桌面",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "桌面1-10"
+        },
+        "en": {
+          "action": "Focus Desktop 1",
+          "short": "Desk 1",
+          "note": "bspc desktop -f ^1 (1-9,0)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "移窗至桌面 1",
+      "note": "Super+Shift+1..9/0 发送焦点节点至对应桌面",
+      "category": "聚焦与交换",
+      "i18n": {
+        "zh": {
+          "short": "移至桌1"
+        },
+        "en": {
+          "action": "Send to Desktop 1",
+          "short": "To Desk1",
+          "note": "bspc node -d ^1 (1-9,0)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "预选向左切分",
+      "note": "为下一新窗口预设切分方向（J/K/L 同理；Ctrl+1..9 设比例）",
+      "category": "预选与缩放",
+      "i18n": {
+        "zh": {
+          "short": "预选左分"
+        },
+        "en": {
+          "action": "Preselect West",
+          "short": "Pre W",
+          "note": "bspc node -p west"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "取消节点预选",
+      "note": "取消当前焦点节点的切分预选（Ctrl+Shift+Space 取消整桌面）",
+      "category": "预选与缩放",
+      "i18n": {
+        "zh": {
+          "short": "取消预选"
+        },
+        "en": {
+          "action": "Cancel Preselect",
+          "short": "Clr Pre",
+          "note": "bspc node -p cancel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "向外扩左边界",
+      "note": "按 20px 外扩窗口（J/K/L 下/上/右；加 Shift 内缩）",
+      "category": "预选与缩放",
+      "i18n": {
+        "zh": {
+          "short": "扩左边界"
+        },
+        "en": {
+          "action": "Expand Left Outward",
+          "short": "Expand L",
+          "note": "bspc node -z left -20 0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移浮动窗口",
+      "note": "以 20px 步进平移浮动窗口（方向键同理）",
+      "category": "预选与缩放",
+      "i18n": {
+        "zh": {
+          "short": "左移浮窗"
+        },
+        "en": {
+          "action": "Move Floating Left",
+          "short": "Float L",
+          "note": "bspc node -v -20 0"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "bspwm",
+    "appId": "bspwm",
+    "appVersion": "0.9+",
+    "name": "bspwm 平铺窗口管理器默认键位",
+    "nameEn": "bspwm Default (sxhkd)",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://github.com/baskerville/bspwm",
+    "matchProcesses": [
+      "bspwm",
+      "sxhkd"
+    ],
+    "aliases": [
+      "bspwm",
+      "sxhkdrc"
+    ],
+    "tags": [
+      "平铺窗口",
+      "X11",
+      "Linux",
+      "开源"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "X11",
+      "Linux",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 bspwm 官方仓库示例热键 (baskerville/bspwm examples/sxhkdrc) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against baskerville/bspwm examples/sxhkdrc.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI (super = Meta，配合官方 examples/sxhkdrc)",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,638 @@
+{
+  "version": 1,
+  "app": "WaveTerm",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "标签与块": "#2563eb",
+    "分割与导航": "#7c3aed",
+    "工作区与文件": "#0d9488"
+  },
+  "categoryLabels": {
+    "标签与块": {
+      "zh": "标签与块",
+      "en": "Tabs & Blocks"
+    },
+    "分割与导航": {
+      "zh": "分割与导航",
+      "en": "Splits & Nav"
+    },
+    "工作区与文件": {
+      "zh": "工作区与文件",
+      "en": "WS & Preview"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在当前窗口开启新工作区标签页（macOS 为 ⌘T）",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Cmd+T (macOS) / Alt+T (Win/Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "新建终端块 (Block)",
+      "note": "打开新终端块（沿用当前连接与目录；macOS 为 ⌘N）",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "新建块"
+        },
+        "en": {
+          "action": "Open New Block",
+          "short": "New Block",
+          "note": "Cmd+N (macOS) / Alt+N (Win/Linux)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "新建窗口",
+      "note": "打开新的独立 WaveTerm 窗口",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "Open New Window",
+          "short": "New Win",
+          "note": "Cmd+Shift+N / Alt+Shift+N"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前块",
+      "note": "关闭当前获得焦点的终端或预览块",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "关闭块"
+        },
+        "en": {
+          "action": "Close Current Block",
+          "short": "Close Blk",
+          "note": "Cmd+W / Alt+W"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前标签页",
+      "note": "关闭当前整个标签页及其下全部块",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Current Tab",
+          "short": "Close Tab",
+          "note": "Cmd+Shift+W / Alt+Shift+W"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "显隐 WaveAI 面板",
+      "note": "打开或收起侧边 WaveAI 助手面板",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "WaveAI"
+        },
+        "en": {
+          "action": "Toggle WaveAI Panel",
+          "short": "WaveAI",
+          "note": "Cmd+Shift+A / Alt+Shift+A"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit0",
+      "action": "聚焦 WaveAI 输入框",
+      "note": "将光标直接移入 WaveAI 提问栏（全平台 Ctrl+Shift+0）",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "聚焦AI"
+        },
+        "en": {
+          "action": "Focus WaveAI Input",
+          "short": "Focus AI",
+          "note": "Ctrl+Shift+0"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "放大/还原当前块",
+      "note": "将当前活动块临时最大化填满标签页",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "放大块"
+        },
+        "en": {
+          "action": "Magnify / Un-Magnify Block",
+          "short": "Magnify",
+          "note": "Cmd+M / Alt+M"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "打开连接切换器",
+      "note": "切换 SSH、WSL 或本地连接目标",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "连接切换"
+        },
+        "en": {
+          "action": "Connection Switcher",
+          "short": "Connect",
+          "note": "Cmd+G / Alt+G"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "重新聚焦当前块",
+      "note": "在块失去输入焦点时强制恢复焦点",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "重聚焦"
+        },
+        "en": {
+          "action": "Refocus Current Block",
+          "short": "Refocus",
+          "note": "Cmd+I / Alt+I"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "替换为启动器块",
+      "note": "将当前块切换为 Wave Launcher 启动器块",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "换启动器"
+        },
+        "en": {
+          "action": "Replace with Launcher",
+          "short": "Launcher",
+          "note": "Ctrl+Shift+X"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "切换终端多输入模式",
+      "note": "开启多终端同步广播输入",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "多输入"
+        },
+        "en": {
+          "action": "Toggle Multi-Input",
+          "short": "Multi-In",
+          "note": "Ctrl+Shift+I"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名当前标签页",
+      "note": "原地编辑当前标签页标题 (v0.15+)",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Current Tab",
+          "short": "Rename",
+          "note": "F2 (v0.15+)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "刷新界面",
+      "note": "强制刷新 WaveTerm UI",
+      "category": "标签与块",
+      "i18n": {
+        "zh": {
+          "short": "刷新UI"
+        },
+        "en": {
+          "action": "Refresh UI",
+          "short": "Refresh",
+          "note": "Cmd+Shift+R / Alt+Shift+R"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "向右水平拆分块",
+      "note": "在右侧打开新的拆分块（macOS 为 ⌘D）",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "右拆分"
+        },
+        "en": {
+          "action": "Split Right",
+          "short": "Split R",
+          "note": "Open new block to right (Cmd+D / Alt+D)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "向下垂直拆分块",
+      "note": "在下方打开新的拆分块（macOS 为 ⌘⇧D）",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "下拆分"
+        },
+        "en": {
+          "action": "Split Below",
+          "short": "Split Dn",
+          "note": "Open new block below (Cmd+Shift+D / Alt+Shift+D)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "方向拆分和弦前缀",
+      "note": "按 Ctrl+Shift+S 后接 ↑/↓/←/→ 在指定方位打开新拆分块",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "拆分前缀"
+        },
+        "en": {
+          "action": "Split Chord Prefix",
+          "short": "Split...",
+          "note": "Ctrl+Shift+S then ArrowUp/Down/Left/Right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "聚焦左侧块",
+      "note": "向左侧移动块焦点（H/J/K/L 与方向键同理）",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左块"
+        },
+        "en": {
+          "action": "Move Block Left",
+          "short": "Block L",
+          "note": "Ctrl+Shift+Arrows / Ctrl+Shift+h/j/k/l"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下方块",
+      "note": "向下方移动块焦点",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下块"
+        },
+        "en": {
+          "action": "Move Block Down",
+          "short": "Block D",
+          "note": "Ctrl+Shift+j / ArrowDown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上方块",
+      "note": "向上方移动块焦点",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上块"
+        },
+        "en": {
+          "action": "Move Block Up",
+          "short": "Block U",
+          "note": "Ctrl+Shift+k / ArrowUp"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "聚焦右侧块",
+      "note": "向右侧移动块焦点",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右块"
+        },
+        "en": {
+          "action": "Move Block Right",
+          "short": "Block R",
+          "note": "Ctrl+Shift+l / ArrowRight"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "切换至块编号 1",
+      "note": "Ctrl+Shift+1..9 切换对应编号块（单独按住 Ctrl+Shift 显编号）",
+      "category": "分割与导航",
+      "i18n": {
+        "zh": {
+          "short": "块 1-9"
+        },
+        "en": {
+          "action": "Switch to Block 1 (1-9)",
+          "short": "Block 1",
+          "note": "Ctrl+Shift+1-9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换至标签页 1",
+      "note": "Alt+1..9（macOS ⌘1..9）切换对应标签页",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "标签 1-9"
+        },
+        "en": {
+          "action": "Switch to Tab 1 (1-9)",
+          "short": "Tab 1",
+          "note": "Cmd+1-9 / Alt+1-9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketLeft",
+      "action": "向左切换标签页",
+      "note": "切到左侧标签（同 Alt+Shift+[）",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "左切标签"
+        },
+        "en": {
+          "action": "Switch Tab Left",
+          "short": "Tab Left",
+          "note": "Cmd+[ / Alt+["
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "BracketRight",
+      "action": "向右切换标签页",
+      "note": "切到右侧标签（同 Alt+Shift+]）",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "右切标签"
+        },
+        "en": {
+          "action": "Switch Tab Right",
+          "short": "Tab Right",
+          "note": "Cmd+] / Alt+]"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换至工作区 1",
+      "note": "Ctrl+Alt+1..9（macOS ⌃⌘1..9）切换工作区",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "工作区1"
+        },
+        "en": {
+          "action": "Switch Workspace 1",
+          "short": "WS 1",
+          "note": "Cmd+Ctrl+1-9 / Alt+Ctrl+1-9"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "文件预览：上级目录",
+      "note": "在文件预览块内返回父目录",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "上级目录"
+        },
+        "en": {
+          "action": "Preview Parent Dir",
+          "short": "Parent",
+          "note": "Cmd+ArrowUp / Alt+ArrowUp"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "文件预览：后退",
+      "note": "返回上一个选中的文件或目录",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "预览后退"
+        },
+        "en": {
+          "action": "Preview Back",
+          "short": "Back",
+          "note": "Cmd+ArrowLeft / Alt+ArrowLeft"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "文件预览：清除筛选",
+      "note": "清空输入文字触发的列表过滤",
+      "category": "工作区与文件",
+      "i18n": {
+        "zh": {
+          "short": "清除筛选"
+        },
+        "en": {
+          "action": "Clear File Filter",
+          "short": "Clr Fltr",
+          "note": "Escape in File Preview"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "waveterm",
+    "appId": "waveterm",
+    "appVersion": "0.15+",
+    "name": "WaveTerm AI 终端默认键位",
+    "nameEn": "WaveTerm Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://github.com/wavetermdev/waveterm",
+    "matchProcesses": [
+      "wave.exe",
+      "Wave"
+    ],
+    "aliases": [
+      "Wave Terminal",
+      "Wave"
+    ],
+    "tags": [
+      "终端",
+      "AI终端",
+      "分屏",
+      "开源"
+    ],
+    "tagsEn": [
+      "Terminal",
+      "AI",
+      "Tiling",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 WaveTerm 官方文档 (wavetermdev/waveterm docs/docs/keybindings.mdx) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against wavetermdev/waveterm docs/docs/keybindings.mdx (Win/Linux Cmd→Alt).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI (官方文档以 macOS Cmd 书写；Windows/Linux 将 Cmd 替换为 Alt，Ctrl 保持不变)",
+    "license": "CC-BY-4.0"
+  }
+}

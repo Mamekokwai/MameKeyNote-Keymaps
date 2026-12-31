@@ -1,0 +1,708 @@
+{
+  "version": 1,
+  "app": "ncspot",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与音量": "#2563eb",
+    "导航与视图": "#7c3aed",
+    "菜单与分享": "#0d9488"
+  },
+  "categoryLabels": {
+    "播放与音量": {
+      "zh": "播放与音量",
+      "en": "Playback & Vol"
+    },
+    "导航与视图": {
+      "zh": "导航与视图",
+      "en": "Nav & Views"
+    },
+    "菜单与分享": {
+      "zh": "菜单与分享",
+      "en": "Menus & Share"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "播放歌曲/歌单",
+      "note": "立即播放当前选中的曲目或播放列表",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play Track / List",
+          "short": "Play",
+          "note": "Return"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "加入播放队列",
+      "note": "将选中的曲目或歌单追加至 Queue",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "入队列"
+        },
+        "en": {
+          "action": "Queue Item",
+          "short": "Queue",
+          "note": "Space"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "下一首播放",
+      "note": "插队到当前播放曲目之后",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "插播下首"
+        },
+        "en": {
+          "action": "Play Next",
+          "short": "Play Next",
+          "note": "."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "播放/暂停切换",
+      "note": "切换当前播放状态",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play / Pause",
+          "short": "Play/Pause",
+          "note": "Shift+P"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "停止播放",
+      "note": "彻底停止当前音乐播放",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "停止"
+        },
+        "en": {
+          "action": "Stop Playback",
+          "short": "Stop",
+          "note": "Shift+S"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "上一首 (<)",
+      "note": "切回上一曲目",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "上一首"
+        },
+        "en": {
+          "action": "Previous Track",
+          "short": "Prev Trk",
+          "note": "<"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "下一首 (>)",
+      "note": "切至下一曲目",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "下一首"
+        },
+        "en": {
+          "action": "Next Track",
+          "short": "Next Trk",
+          "note": ">"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "快进 1 秒",
+      "note": "Shift+F 快进 10 秒",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "快进1s"
+        },
+        "en": {
+          "action": "Seek Forward 1s",
+          "short": "Seek +1s",
+          "note": "F (Shift+F +10s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "快退 1 秒",
+      "note": "Shift+B 快退 10 秒",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "快退1s"
+        },
+        "en": {
+          "action": "Seek Back 1s",
+          "short": "Seek -1s",
+          "note": "B (Shift+B -10s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "音量 -1%",
+      "note": "[ 音量 -5%",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "音量-1%"
+        },
+        "en": {
+          "action": "Volume -1%",
+          "short": "Vol -1%",
+          "note": "- ([ -5%)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "音量 +1%",
+      "note": "] 音量 +5%",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "音量+1%"
+        },
+        "en": {
+          "action": "Volume +1%",
+          "short": "Vol +1%",
+          "note": "+ (] +5%)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "音量 -5%",
+      "note": "快速降低音量 5%",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "音量-5%"
+        },
+        "en": {
+          "action": "Volume -5%",
+          "short": "Vol -5%",
+          "note": "["
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "音量 +5%",
+      "note": "快速提高音量 5%",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "音量+5%"
+        },
+        "en": {
+          "action": "Volume +5%",
+          "short": "Vol +5%",
+          "note": "]"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "切换循环模式",
+      "note": "在单曲/列表循环/关闭间切换 (Repeat)",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "循环模式"
+        },
+        "en": {
+          "action": "Toggle Repeat",
+          "short": "Repeat",
+          "note": "R"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "切换随机播放",
+      "note": "开启或关闭随机播放 (Shuffle)",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "随机播放"
+        },
+        "en": {
+          "action": "Toggle Shuffle",
+          "short": "Shuffle",
+          "note": "Z"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "定位当前播放曲目",
+      "note": "在队列列表中跳转到正在播放的歌曲",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "定位在播"
+        },
+        "en": {
+          "action": "Jump to Playing",
+          "short": "Now Play",
+          "note": "P"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "收藏到音乐库",
+      "note": "保存当前播放项至 Library（D 从库中移除）",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "收藏曲目"
+        },
+        "en": {
+          "action": "Save to Library",
+          "short": "Save",
+          "note": "S (D remove)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "从音乐库移除",
+      "note": "移除当前播放项",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "移出库"
+        },
+        "en": {
+          "action": "Remove from Library",
+          "short": "Remove",
+          "note": "D"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "更新音乐库缓存",
+      "note": "重新拉取歌曲、艺人、专辑与歌单缓存",
+      "category": "播放与音量",
+      "i18n": {
+        "zh": {
+          "short": "更新库"
+        },
+        "en": {
+          "action": "Update Library Cache",
+          "short": "Upd Lib",
+          "note": "Shift+U"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开播放队列",
+      "note": "切换至 Queue 视图",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "播放队列"
+        },
+        "en": {
+          "action": "Queue View",
+          "short": "Queue",
+          "note": "F1"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "打开搜索界面",
+      "note": "切换至 Search 视图",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search View",
+          "short": "Search",
+          "note": "F2"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "打开音乐库",
+      "note": "切换至 Library 视图",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "音乐库"
+        },
+        "en": {
+          "action": "Library View",
+          "short": "Library",
+          "note": "F3"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "显示专辑封面",
+      "note": "切换 Cover 封面大图视图（需启用 cover 特性）",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "专辑封面"
+        },
+        "en": {
+          "action": "Album Art View",
+          "short": "Cover",
+          "note": "F8"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "Vim 搜索栏",
+      "note": "打开实时过滤搜索条",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "搜索栏"
+        },
+        "en": {
+          "action": "Search Bar",
+          "short": "Find",
+          "note": "/"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "Vim 命令提示符",
+      "note": "输入 : 运行内置命令",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "命令栏"
+        },
+        "en": {
+          "action": "Command Prompt",
+          "short": "Cmd Line",
+          "note": ":"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭搜索/命令行",
+      "note": "取消搜索栏或退出计数前缀",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "关闭/取消"
+        },
+        "en": {
+          "action": "Dismiss Prompt",
+          "short": "Escape",
+          "note": "Escape"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳至列表顶部",
+      "note": "Shift+G 跳至列表底部",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "列表顶部"
+        },
+        "en": {
+          "action": "Go to Top",
+          "short": "Top",
+          "note": "g (G bottom)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳至列表底部",
+      "note": "跳转当前视图末尾",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "列表底部"
+        },
+        "en": {
+          "action": "Go to Bottom",
+          "short": "Bottom",
+          "note": "G"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示帮助界面 (?)",
+      "note": "弹出内置快捷键总览",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help Screen",
+          "short": "Help",
+          "note": "?"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出 ncspot",
+      "note": "安全退出客户端",
+      "category": "导航与视图",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "Q"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "详情/上下文菜单",
+      "note": "打开选中项菜单（Shift+O 当前播放曲目）",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "上下文"
+        },
+        "en": {
+          "action": "Context Menu",
+          "short": "Menu",
+          "note": "O (Shift+O playing)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "打开专辑视图",
+      "note": "查看选中曲目所属专辑（Shift+A 查看艺人）",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "专辑视图"
+        },
+        "en": {
+          "action": "Album View",
+          "short": "Album",
+          "note": "A (Shift+A artist)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "打开推荐视图",
+      "note": "查看相似推荐（Shift+M 基于在播曲目）",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "推荐视图"
+        },
+        "en": {
+          "action": "Recommendations",
+          "short": "Suggest",
+          "note": "M (Shift+M playing)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "复制条目链接",
+      "note": "复制当前选中项 Spotify URL 到剪贴板",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "复制链接"
+        },
+        "en": {
+          "action": "Copy Spotify URL",
+          "short": "Copy URL",
+          "note": "X"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "打开剪贴板链接菜单",
+      "note": "识别系统剪贴板中的 Spotify URL",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "读剪贴板"
+        },
+        "en": {
+          "action": "Open Clipboard Link",
+          "short": "Clip URL",
+          "note": "Ctrl+V"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "关闭当前视图",
+      "note": "返回上一层页面",
+      "category": "菜单与分享",
+      "i18n": {
+        "zh": {
+          "short": "返回上级"
+        },
+        "en": {
+          "action": "Close View",
+          "short": "Back",
+          "note": "Backspace"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "ncspot",
+    "appId": "ncspot",
+    "appVersion": "1.2+",
+    "name": "ncspot 终端 Spotify 客户端",
+    "nameEn": "ncspot Default",
+    "category": "audio",
+    "categoryTags": [
+      "audio",
+      "other"
+    ],
+    "homepage": "https://github.com/hrkfdn/ncspot",
+    "matchProcesses": [
+      "ncspot.exe",
+      "ncspot"
+    ],
+    "aliases": [
+      "ncspot TUI"
+    ],
+    "tags": [
+      "音乐播放器",
+      "Spotify",
+      "终端",
+      "Rust",
+      "开源"
+    ],
+    "tagsEn": [
+      "Music Player",
+      "Spotify",
+      "Terminal",
+      "Rust",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 ncspot 官方文档 (hrkfdn/ncspot doc/users.md Key Bindings) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against hrkfdn/ncspot doc/users.md.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

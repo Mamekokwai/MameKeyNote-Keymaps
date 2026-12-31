@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "app": "qView",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "打开与文件": "#2563eb",
+    "浏览与缩放": "#7c3aed",
+    "旋转与播放": "#0d9488"
+  },
+  "categoryLabels": {
+    "打开与文件": {
+      "zh": "打开与文件",
+      "en": "Open & File"
+    },
+    "浏览与缩放": {
+      "zh": "浏览与缩放",
+      "en": "Browse & Zoom"
+    },
+    "旋转与播放": {
+      "zh": "旋转与播放",
+      "en": "Rotate & Play"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开图片文件",
+      "note": "调用系统打开对话框（Ctrl+Shift+O 从 URL 打开）",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Image",
+          "short": "Open",
+          "note": "QKeySequence::Open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "从 URL 打开图片",
+      "note": "直接粘贴网络图片地址浏览",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "URL打开"
+        },
+        "en": {
+          "action": "Open URL",
+          "short": "Open URL",
+          "note": "Ctrl+Shift+O"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "重新加载当前图片",
+      "note": "从磁盘刷新图片（亦支持 Ctrl+R）",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "刷新图片"
+        },
+        "en": {
+          "action": "Reload File",
+          "short": "Reload",
+          "note": "QKeySequence::Refresh"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "显示文件信息",
+      "note": "弹出图片分辨率、体积与 EXIF 详情",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "文件信息"
+        },
+        "en": {
+          "action": "Show File Info",
+          "short": "File Info",
+          "note": "Key_I"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制图片",
+      "note": "复制当前图片到剪贴板",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Image",
+          "short": "Copy",
+          "note": "QKeySequence::Copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴图片",
+      "note": "直接显示剪贴板中的图片",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Image",
+          "short": "Paste",
+          "note": "QKeySequence::Paste"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名当前文件",
+      "note": "原地修改文件名（macOS 亦支持 Ctrl+Enter）",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename File",
+          "short": "Rename",
+          "note": "Key_F2"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "移至回收站/删除",
+      "note": "将图片移入废纸篓（Shift+Delete 永久删除）",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Move to Trash",
+          "short": "Delete",
+          "note": "Delete (Shift+Delete permanent)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "永久删除图片",
+      "note": "不经回收站彻底删除文件",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "永久删除"
+        },
+        "en": {
+          "action": "Delete Permanently",
+          "short": "Perm Del",
+          "note": "Shift+Delete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销删除",
+      "note": "从回收站恢复刚才删除的图片",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "撤销删除"
+        },
+        "en": {
+          "action": "Undo Delete",
+          "short": "Undo Del",
+          "note": "QKeySequence::Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "另存当前帧",
+      "note": "将动图当前帧保存为静态图片",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "保存帧"
+        },
+        "en": {
+          "action": "Save Frame As",
+          "short": "Save Frm",
+          "note": "QKeySequence::Save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "打开设置",
+      "note": "打开 qView 偏好设置窗口",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "设置"
+        },
+        "en": {
+          "action": "Settings",
+          "short": "Settings",
+          "note": "QKeySequence::Preferences"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "退出 qView",
+      "note": "关闭退出程序（Win/Linux 亦支持 Ctrl+W）",
+      "category": "打开与文件",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit",
+          "short": "Quit",
+          "note": "QKeySequence::Quit (also Ctrl+W)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "第一张图片",
+      "note": "跳转到当前目录首张图片",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "首张"
+        },
+        "en": {
+          "action": "First File",
+          "short": "First",
+          "note": "Key_Home"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一张图片",
+      "note": "浏览前一张图片",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "上一张"
+        },
+        "en": {
+          "action": "Previous File",
+          "short": "Prev",
+          "note": "Key_Left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一张图片",
+      "note": "浏览下一张图片",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "下一张"
+        },
+        "en": {
+          "action": "Next File",
+          "short": "Next",
+          "note": "Key_Right"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "最后一张图片",
+      "note": "跳转到当前目录末尾图片",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "末张"
+        },
+        "en": {
+          "action": "Last File",
+          "short": "Last",
+          "note": "Key_End"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "随机跳转图片",
+      "note": "随机打开目录中的一张图片",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "随机一张"
+        },
+        "en": {
+          "action": "Random File",
+          "short": "Random",
+          "note": "Key_R"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Equal",
+      "action": "放大图片",
+      "note": "放大当前查看比例（Ctrl++ / Ctrl+=）",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "QKeySequence::ZoomIn / Ctrl+="
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Minus",
+      "action": "缩小图片",
+      "note": "缩小当前查看比例",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "QKeySequence::ZoomOut"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Digit0",
+      "action": "重置缩放",
+      "note": "适配当前窗口尺寸显示",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Reset Zoom",
+          "short": "Reset Zm",
+          "note": "Ctrl+0"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "原始 100% 尺寸",
+      "note": "按像素 1:1 原始大小显示",
+      "category": "浏览与缩放",
+      "i18n": {
+        "zh": {
+          "short": "原始尺寸"
+        },
+        "en": {
+          "action": "Original Size",
+          "short": "1:1 Size",
+          "note": "Key_O"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "向右顺时针旋转 90°",
+      "note": "顺时针旋转图片视角",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "右旋90°"
+        },
+        "en": {
+          "action": "Rotate Right",
+          "short": "Rot Right",
+          "note": "Key_Up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "向左逆时针旋转 90°",
+      "note": "逆时针旋转图片视角",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "左旋90°"
+        },
+        "en": {
+          "action": "Rotate Left",
+          "short": "Rot Left",
+          "note": "Key_Down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "水平镜像翻转",
+      "note": "左右镜像翻转当前图片",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "水平镜像"
+        },
+        "en": {
+          "action": "Mirror Horizontally",
+          "short": "Mirror",
+          "note": "Key_F"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "垂直翻转",
+      "note": "上下翻转当前图片",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "垂直翻转"
+        },
+        "en": {
+          "action": "Flip Vertically",
+          "short": "Flip V",
+          "note": "Ctrl+F"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "暂停/播放动图",
+      "note": "切换 GIF/WebP 动图播放暂停",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "播/停动图"
+        },
+        "en": {
+          "action": "Pause / Resume",
+          "short": "Pause",
+          "note": "Key_P"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "动图下一帧",
+      "note": "单帧步进到动图下一帧",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "Key_N"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "降低动图速度",
+      "note": "减慢 GIF/WebP 播放速度",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "减速"
+        },
+        "en": {
+          "action": "Decrease Speed",
+          "short": "Speed-",
+          "note": "Key_BracketLeft"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "重置动图速度",
+      "note": "恢复 1.0x 正常播放速度",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "重置速度"
+        },
+        "en": {
+          "action": "Reset Speed",
+          "short": "Speed 1x",
+          "note": "Key_Backslash"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "提高动图速度",
+      "note": "加快 GIF/WebP 播放速度",
+      "category": "旋转与播放",
+      "i18n": {
+        "zh": {
+          "short": "加速"
+        },
+        "en": {
+          "action": "Increase Speed",
+          "short": "Speed+",
+          "note": "Key_BracketRight"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "qview",
+    "appId": "qview",
+    "appVersion": "6.1+",
+    "name": "qView 极简图片查看器",
+    "nameEn": "qView Default",
+    "category": "design",
+    "categoryTags": [
+      "design",
+      "other"
+    ],
+    "homepage": "https://github.com/jurplel/qView",
+    "matchProcesses": [
+      "qview.exe",
+      "qView"
+    ],
+    "aliases": [
+      "qView Viewer"
+    ],
+    "tags": [
+      "看图软件",
+      "轻量",
+      "开源",
+      "Qt"
+    ],
+    "tagsEn": [
+      "Image Viewer",
+      "Lightweight",
+      "Open Source",
+      "Qt"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyO",
+      "Ctrl+Shift::KeyO",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::Equal",
+      "Ctrl::Minus",
+      "Ctrl::Digit0",
+      "Ctrl::KeyF",
+      "Ctrl::KeyS",
+      "Ctrl::Comma",
+      "Ctrl::KeyQ"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 qView 官方仓库源码 (jurplel/qView src/shortcutmanager.cpp initializeShortcutsList) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against jurplel/qView src/shortcutmanager.cpp.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,6 +1,6 @@
 # 视频剪辑与后期 (video)
 
-共收录 **97** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **98** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -92,6 +92,7 @@
 | [Shotcut 进阶 键位](../../keymaps/video/shotcut-advanced.json) | 24/25 | [`keymaps/video/shotcut-advanced.json`](../../keymaps/video/shotcut-advanced.json) | 官方默认 |
 | [ShotGrid 键位](../../keymaps/video/shotgrid.json) | 2025 | [`keymaps/video/shotgrid.json`](../../keymaps/video/shotgrid.json) | 官方默认 |
 | [Shutter Encoder 键位](../../keymaps/video/shutter-encoder.json) | 18.x | [`keymaps/video/shutter-encoder.json`](../../keymaps/video/shutter-encoder.json) | 官方默认 |
+| [SMPlayer 影音播放器默认键位](../../keymaps/video/smplayer.json) | 24.x / 25.x | [`keymaps/video/smplayer.json`](../../keymaps/video/smplayer.json) | 官方默认 |
 | [Subtitle Edit 默认键位](../../keymaps/video/subtitle-edit.json) | 4.x | [`keymaps/video/subtitle-edit.json`](../../keymaps/video/subtitle-edit.json) | 官方默认 |
 | [Toon Boom Harmony 默认键位](../../keymaps/video/toon-boom-harmony.json) | 24.x | [`keymaps/video/toon-boom-harmony.json`](../../keymaps/video/toon-boom-harmony.json) | 官方默认 |
 | [Topaz Video AI 键位](../../keymaps/video/topaz-video-ai.json) | 5/6 | [`keymaps/video/topaz-video-ai.json`](../../keymaps/video/topaz-video-ai.json) | 官方默认 |

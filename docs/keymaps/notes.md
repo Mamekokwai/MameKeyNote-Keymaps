@@ -1,6 +1,6 @@
 # 笔记与知识管理 (notes)
 
-共收录 **143** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **144** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -135,6 +135,7 @@
 | [UpNote 笔记默认键位](../../keymaps/notes/upnote.json) | 9.x | [`keymaps/notes/upnote.json`](../../keymaps/notes/upnote.json) | 官方默认 |
 | [vimwiki 键位](../../keymaps/notes/vimwiki.json) | OSS | [`keymaps/notes/vimwiki.json`](../../keymaps/notes/vimwiki.json) | 官方默认 |
 | [vnote 键位](../../keymaps/notes/vnote.json) | OSS | [`keymaps/notes/vnote.json`](../../keymaps/notes/vnote.json) | 官方默认 |
+| [Wallabag 稍后读默认键位](../../keymaps/notes/wallabag.json) | 2.6+ | [`keymaps/notes/wallabag.json`](../../keymaps/notes/wallabag.json) | 官方默认 |
 | [wiki-vim 键位](../../keymaps/notes/wiki-vim.json) | OSS | [`keymaps/notes/wiki-vim.json`](../../keymaps/notes/wiki-vim.json) | 官方默认 |
 | [Windows 便笺](../../keymaps/notes/windows-sticky-notes.json) | Windows 11 | [`keymaps/notes/windows-sticky-notes.json`](../../keymaps/notes/windows-sticky-notes.json) | 官方默认 |
 | [wolai 我来 默认键位](../../keymaps/notes/wolai.json) | Desktop / Web | [`keymaps/notes/wolai.json`](../../keymaps/notes/wolai.json) | 官方默认 |

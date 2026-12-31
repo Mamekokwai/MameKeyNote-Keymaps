@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **147** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **150** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -53,6 +53,7 @@
 | [embree 键位](../../keymaps/design/embree.json) | OSS | [`keymaps/design/embree.json`](../../keymaps/design/embree.json) | 官方默认 |
 | [entangle 键位](../../keymaps/design/entangle.json) | OSS | [`keymaps/design/entangle.json`](../../keymaps/design/entangle.json) | 官方默认 |
 | [Excalidraw 手绘白板默认键位](../../keymaps/design/excalidraw.json) | Web | [`keymaps/design/excalidraw.json`](../../keymaps/design/excalidraw.json) | 官方默认 |
+| [feh 轻量 X11 看图器](../../keymaps/design/feh.json) | 3.10+ | [`keymaps/design/feh.json`](../../keymaps/design/feh.json) | 官方默认 |
 | [FigJam 在线白板默认键位](../../keymaps/design/figjam.json) | Web / Desktop | [`keymaps/design/figjam.json`](../../keymaps/design/figjam.json) | 官方默认 |
 | [Figma](../../keymaps/design/figma.json) | 2024 | [`keymaps/design/figma.json`](../../keymaps/design/figma.json) | 官方默认 |
 | [Figma AI 键位](../../keymaps/design/figma-ai.json) | Web | [`keymaps/design/figma-ai.json`](../../keymaps/design/figma-ai.json) | 官方默认 |
@@ -79,6 +80,7 @@
 | [AI Symbols 键位](../../keymaps/design/illustrator-symbol.json) | 29.x | [`keymaps/design/illustrator-symbol.json`](../../keymaps/design/illustrator-symbol.json) | 官方默认 |
 | [AI Vector 键位](../../keymaps/design/illustrator-text-vector.json) | 29.x | [`keymaps/design/illustrator-text-vector.json`](../../keymaps/design/illustrator-text-vector.json) | 官方默认 |
 | [imagemagick 键位](../../keymaps/design/imagemagick.json) | OSS | [`keymaps/design/imagemagick.json`](../../keymaps/design/imagemagick.json) | 官方默认 |
+| [imv Wayland/X11 看图器](../../keymaps/design/imv.json) | 4.5+ | [`keymaps/design/imv.json`](../../keymaps/design/imv.json) | 官方默认 |
 | [Adobe InDesign](../../keymaps/design/indesign.json) | 2025 | [`keymaps/design/indesign.json`](../../keymaps/design/indesign.json) | 官方默认 |
 | [InDesign Data Merge 键位](../../keymaps/design/indesign-data-merge.json) | 20.x | [`keymaps/design/indesign-data-merge.json`](../../keymaps/design/indesign-data-merge.json) | 官方默认 |
 | [InDesign GREP 键位](../../keymaps/design/indesign-grep.json) | 20.x | [`keymaps/design/indesign-grep.json`](../../keymaps/design/indesign-grep.json) | 官方默认 |
@@ -125,6 +127,7 @@
 | [Pixlr Editor 键位](../../keymaps/design/pixlr.json) | Web | [`keymaps/design/pixlr.json`](../../keymaps/design/pixlr.json) | 官方默认 |
 | [Principle 键位](../../keymaps/design/principle.json) | 6.x | [`keymaps/design/principle.json`](../../keymaps/design/principle.json) | 官方默认 |
 | [PureRef 参考图板默认键位](../../keymaps/design/pureref.json) | 2.x | [`keymaps/design/pureref.json`](../../keymaps/design/pureref.json) | 官方默认 |
+| [qView 极简图片查看器](../../keymaps/design/qview.json) | 6.1+ | [`keymaps/design/qview.json`](../../keymaps/design/qview.json) | 官方默认 |
 | [RawTherapee RAW 修图默认键位](../../keymaps/design/rawtherapee.json) | 5.11+ | [`keymaps/design/rawtherapee.json`](../../keymaps/design/rawtherapee.json) | 官方默认 |
 | [RawTherapee 键位](../../keymaps/design/rawtherapee-ui.json) | OSS | [`keymaps/design/rawtherapee-ui.json`](../../keymaps/design/rawtherapee-ui.json) | 官方默认 |
 | [Rebelle 拟真绘画默认键位](../../keymaps/design/rebelle.json) | 7.x | [`keymaps/design/rebelle.json`](../../keymaps/design/rebelle.json) | 官方默认 |

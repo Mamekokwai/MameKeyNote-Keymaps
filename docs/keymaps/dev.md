@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **160** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **165** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -43,6 +43,7 @@
 | [foot 键位](../../keymaps/dev/foot.json) | OSS | [`keymaps/dev/foot.json`](../../keymaps/dev/foot.json) | 官方默认 |
 | [Fork Git 客户端默认键位](../../keymaps/dev/fork-git.json) | 2.x | [`keymaps/dev/fork-git.json`](../../keymaps/dev/fork-git.json) | 官方默认 |
 | [gdb-tui 键位](../../keymaps/dev/gdb-tui.json) | OSS | [`keymaps/dev/gdb-tui.json`](../../keymaps/dev/gdb-tui.json) | 官方默认 |
+| [Geany 轻量 IDE 默认键位](../../keymaps/dev/geany.json) | 2.0+ | [`keymaps/dev/geany.json`](../../keymaps/dev/geany.json) | 官方默认 |
 | [Ghidra 键位](../../keymaps/dev/ghidra.json) | 11.2+ | [`keymaps/dev/ghidra.json`](../../keymaps/dev/ghidra.json) | 官方默认 |
 | [Ghostty 终端默认键位](../../keymaps/dev/ghostty.json) | 1.x | [`keymaps/dev/ghostty.json`](../../keymaps/dev/ghostty.json) | 官方默认 |
 | [Git 默认键位](../../keymaps/dev/git.json) | 2.x | [`keymaps/dev/git.json`](../../keymaps/dev/git.json) | 官方默认 |
@@ -69,6 +70,7 @@
 | [k9s 键位](../../keymaps/dev/k9s.json) | 0.32+ | [`keymaps/dev/k9s.json`](../../keymaps/dev/k9s.json) | 官方默认 |
 | [k9s Plugins 键位](../../keymaps/dev/k9s-plugins.json) | 0.32+ | [`keymaps/dev/k9s-plugins.json`](../../keymaps/dev/k9s-plugins.json) | 官方默认 |
 | [k9s 键位](../../keymaps/dev/k9s-tui.json) | OSS | [`keymaps/dev/k9s-tui.json`](../../keymaps/dev/k9s-tui.json) | 官方默认 |
+| [Kakoune 选择优先编辑器](../../keymaps/dev/kakoune.json) | 2024+ | [`keymaps/dev/kakoune.json`](../../keymaps/dev/kakoune.json) | 官方默认 |
 | [Keil µVision5 / µVision4 默认键位](../../keymaps/dev/keil-uvision.json) | 5 / 4 | [`keymaps/dev/keil-uvision.json`](../../keymaps/dev/keil-uvision.json) | 官方默认 |
 | [Kiro IDE 默认键位](../../keymaps/dev/kiro.json) | 1.x | [`keymaps/dev/kiro.json`](../../keymaps/dev/kiro.json) | 官方默认 |
 | [kitty 键位](../../keymaps/dev/kitty.json) | 0.37+ | [`keymaps/dev/kitty.json`](../../keymaps/dev/kitty.json) | 官方默认 |
@@ -82,6 +84,8 @@
 | [lf 键位](../../keymaps/dev/lf.json) | r33+ | [`keymaps/dev/lf.json`](../../keymaps/dev/lf.json) | 官方默认 |
 | [locust 键位](../../keymaps/dev/locust.json) | OSS | [`keymaps/dev/locust.json`](../../keymaps/dev/locust.json) | 官方默认 |
 | [MATLAB 桌面默认键位](../../keymaps/dev/matlab.json) | R2025a / R2026b | [`keymaps/dev/matlab.json`](../../keymaps/dev/matlab.json) | 官方默认 |
+| [Meld 可视化对比合并工具](../../keymaps/dev/meld.json) | 3.22+ | [`keymaps/dev/meld.json`](../../keymaps/dev/meld.json) | 官方默认 |
+| [micro 终端编辑器默认键位](../../keymaps/dev/micro.json) | 2.0+ | [`keymaps/dev/micro.json`](../../keymaps/dev/micro.json) | 官方默认 |
 | [mitmproxy 键位](../../keymaps/dev/mitmproxy.json) | OSS | [`keymaps/dev/mitmproxy.json`](../../keymaps/dev/mitmproxy.json) | 官方默认 |
 | [MongoDB Compass 默认键位](../../keymaps/dev/mongodb-compass.json) | 1.44+ | [`keymaps/dev/mongodb-compass.json`](../../keymaps/dev/mongodb-compass.json) | 官方默认 |
 | [MSYS2 默认键位](../../keymaps/dev/msys2.json) | Mintty / Bash 环境 | [`keymaps/dev/msys2.json`](../../keymaps/dev/msys2.json) | 官方默认 |
@@ -147,6 +151,7 @@
 | [VS Code 默认键位](../../keymaps/dev/vscode.json) | 1.9x | [`keymaps/dev/vscode.json`](../../keymaps/dev/vscode.json) | 官方默认 |
 | [VS Code Tasks 键位](../../keymaps/dev/vscode-tasks.json) | 1.x | [`keymaps/dev/vscode-tasks.json`](../../keymaps/dev/vscode-tasks.json) | 官方默认 |
 | [Warp 终端默认键位](../../keymaps/dev/warp.json) | 0.2025+ | [`keymaps/dev/warp.json`](../../keymaps/dev/warp.json) | 官方默认 |
+| [WaveTerm AI 终端默认键位](../../keymaps/dev/waveterm.json) | 0.15+ | [`keymaps/dev/waveterm.json`](../../keymaps/dev/waveterm.json) | 官方默认 |
 | [WebStorm 默认键位](../../keymaps/dev/webstorm.json) | 2024.x / 2025.x | [`keymaps/dev/webstorm.json`](../../keymaps/dev/webstorm.json) | 官方默认 |
 | [WezTerm 终端默认键位](../../keymaps/dev/wezterm.json) | 2024+ | [`keymaps/dev/wezterm.json`](../../keymaps/dev/wezterm.json) | 官方默认 |
 | [Windows 命令提示符 (CMD)](../../keymaps/dev/windows-command-prompt.json) | Windows 11 | [`keymaps/dev/windows-command-prompt.json`](../../keymaps/dev/windows-command-prompt.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 办公套件与表格 (office)
 
-共收录 **129** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **130** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -106,6 +106,7 @@
 | [PowerPoint Morph 键位](../../keymaps/office/powerpoint-morph.json) | 365 | [`keymaps/office/powerpoint-morph.json`](../../keymaps/office/powerpoint-morph.json) | 官方默认 |
 | [Slide Zoom 键位](../../keymaps/office/powerpoint-slide-zoom.json) | 365 | [`keymaps/office/powerpoint-slide-zoom.json`](../../keymaps/office/powerpoint-slide-zoom.json) | 官方默认 |
 | [石墨文档 默认键位](../../keymaps/office/shimo-docs.json) | Desktop / Web | [`keymaps/office/shimo-docs.json`](../../keymaps/office/shimo-docs.json) | 官方默认 |
+| [Sioyek 学术 PDF 阅读器默认键位](../../keymaps/office/sioyek.json) | 2.0+ | [`keymaps/office/sioyek.json`](../../keymaps/office/sioyek.json) | 官方默认 |
 | [Smartsheet 协作表格默认键位](../../keymaps/office/smartsheet.json) | Web 2026 | [`keymaps/office/smartsheet.json`](../../keymaps/office/smartsheet.json) | 官方默认 |
 | [Spark Mail 邮件默认键位](../../keymaps/office/spark-mail.json) | 3.x | [`keymaps/office/spark-mail.json`](../../keymaps/office/spark-mail.json) | 官方默认 |
 | [SumatraPDF 默认键位](../../keymaps/office/sumatra-pdf.json) | 3.5.x | [`keymaps/office/sumatra-pdf.json`](../../keymaps/office/sumatra-pdf.json) | 官方默认 |

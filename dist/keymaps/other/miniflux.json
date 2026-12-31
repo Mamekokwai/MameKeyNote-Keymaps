@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "app": "Miniflux",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "阅读与跳转": "#2563eb",
+    "条目与管理": "#7c3aed"
+  },
+  "categoryLabels": {
+    "阅读与跳转": {
+      "zh": "阅读与跳转",
+      "en": "Read & Jump"
+    },
+    "条目与管理": {
+      "zh": "条目与管理",
+      "en": "Entries & Feeds"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "导航前缀 (g + 键)",
+      "note": "连按：g u 未读、g b 星标、g h 历史、g f 订阅源、g c 分类、g s 设置、g g 页首",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳转前缀"
+        },
+        "en": {
+          "action": "Go Prefix (g+...)",
+          "short": "Go Prefix",
+          "note": "g u unread, g b starred, g h history, g f feeds, g c cats, g s settings, g g top"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳至页尾 / 下一页",
+      "note": "跳转至底部（亦作为分页跳转）",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "页尾"
+        },
+        "en": {
+          "action": "Go to Bottom / Next",
+          "short": "Bottom",
+          "note": "goToNextPage(BOTTOM)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开搜索页",
+      "note": "跳转到全局文章搜索页面",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Go to Search",
+          "short": "Search",
+          "note": "goToPage('search')"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一篇文章",
+      "note": "移动到下一条文章（同 n、→）",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "下一篇"
+        },
+        "en": {
+          "action": "Next Entry",
+          "short": "Next Art",
+          "note": "goToNextPage (j, n, ArrowRight)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一篇文章",
+      "note": "移动到上一条文章（同 p、←）",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "上一篇"
+        },
+        "en": {
+          "action": "Previous Entry",
+          "short": "Prev Art",
+          "note": "goToPreviousPage (k, p, ArrowLeft)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "上一页列表",
+      "note": "跳转到上一分页（同 page previous）",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "上一页"
+        },
+        "en": {
+          "action": "Previous Page",
+          "short": "Prev Pg",
+          "note": "goToPage('previous')"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "下一页列表",
+      "note": "跳转到下一分页（同 page next）",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Pg",
+          "note": "goToPage('next')"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "滚动定位当前项",
+      "note": "连按 z t 将视图滚动对齐至当前选中文章",
+      "category": "阅读与跳转",
+      "i18n": {
+        "zh": {
+          "short": "对齐当前"
+        },
+        "en": {
+          "action": "Scroll to Current (zt)",
+          "short": "Scroll Cur",
+          "note": "z t -> scrollToCurrentItemAction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开选中文章",
+      "note": "在阅读器内展开当前条目（同 Enter）",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "打开文章"
+        },
+        "en": {
+          "action": "Open Selected Item",
+          "short": "Open",
+          "note": "openSelectedItemAction (o, Enter)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "打开原文链接",
+      "note": "前台打开文章原始链接（Shift+V 后台打开）",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "打开原文"
+        },
+        "en": {
+          "action": "Open Original Link",
+          "short": "Original",
+          "note": "openOriginalLinkAction (Shift+V new tab bg)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "打开评论链接",
+      "note": "前台打开来源评论区链接（Shift+C 后台打开）",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "打开评论"
+        },
+        "en": {
+          "action": "Open Comments Link",
+          "short": "Comments",
+          "note": "openCommentLinkAction (Shift+C bg)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "切换已读并下移",
+      "note": "标记已读/未读并移到下一条（Shift+M 移至上一条）",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "已读下移"
+        },
+        "en": {
+          "action": "Toggle Read & Next",
+          "short": "Mark Next",
+          "note": "handleEntryStatus('next') (Shift+M prev)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "整页标为已读",
+      "note": "将当前页所有文章标记为已读",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "整页已读"
+        },
+        "en": {
+          "action": "Mark Page as Read",
+          "short": "Read Page",
+          "note": "markPageAsReadAction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "保存文章到集成服务",
+      "note": "推送当前文章到已配置的稍后读/书签集成",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "保存文章"
+        },
+        "en": {
+          "action": "Save Entry",
+          "short": "Save",
+          "note": "handleSaveEntryAction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "抓取原文全文",
+      "note": "立即拉取并替换显示原始网页正文内容",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "抓取全文"
+        },
+        "en": {
+          "action": "Fetch Original Content",
+          "short": "Full Text",
+          "note": "handleFetchOriginalContentAction"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "星标/取消星标",
+      "note": "切换当前文章的收藏星标（Shift+F 跳转所属源）",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "星标切换"
+        },
+        "en": {
+          "action": "Toggle Star",
+          "short": "Star",
+          "note": "handleStarAction (Shift+F go to feed)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "刷新全部订阅源",
+      "note": "触发所有 RSS 源重新抓取更新",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "刷新全部"
+        },
+        "en": {
+          "action": "Refresh All Feeds",
+          "short": "Refresh",
+          "note": "handleRefreshAllFeedsAction"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Equal",
+      "action": "添加新订阅源 (+)",
+      "note": "打开新增 RSS 订阅页面",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "加订阅源"
+        },
+        "en": {
+          "action": "Add Subscription",
+          "short": "Add Feed",
+          "note": "goToAddSubscriptionPage (+)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "移除当前订阅源 (#)",
+      "note": "删除当前浏览的 RSS 订阅源",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "删订阅源"
+        },
+        "en": {
+          "action": "Remove Feed (#)",
+          "short": "Del Feed",
+          "note": "handleRemoveFeedAction (#)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "展开/折叠附件栏",
+      "note": "切换文章内嵌音视频附件 (enclosures) 面板",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "附件面板"
+        },
+        "en": {
+          "action": "Toggle Enclosures",
+          "short": "Enclosures",
+          "note": "toggle .entry-enclosures open"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示快捷键帮助 (?)",
+      "note": "弹出内置快捷键速查弹窗",
+      "category": "条目与管理",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Show Shortcuts (?)",
+          "short": "Shortcuts",
+          "note": "showKeyboardShortcutsAction"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "miniflux",
+    "appId": "miniflux",
+    "appVersion": "2.2+",
+    "name": "Miniflux RSS 阅读器默认键位",
+    "nameEn": "Miniflux Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "notes"
+    ],
+    "homepage": "https://github.com/miniflux/v2",
+    "aliases": [
+      "Miniflux v2"
+    ],
+    "tags": [
+      "RSS",
+      "阅读器",
+      "自托管",
+      "开源"
+    ],
+    "tagsEn": [
+      "RSS",
+      "Reader",
+      "Self-Hosted",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Miniflux 官方仓库源码 (miniflux/v2 internal/ui/static/js/app.js keyboardHandler.on) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against miniflux/v2 internal/ui/static/js/app.js.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

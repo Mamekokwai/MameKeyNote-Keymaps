@@ -1,0 +1,721 @@
+{
+  "version": 1,
+  "app": "Zulip",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "基础与搜索": "#2563eb",
+    "滚动与导航": "#7c3aed",
+    "撰写与消息": "#0d9488",
+    "草稿与频道": "#059669"
+  },
+  "categoryLabels": {
+    "基础与搜索": {
+      "zh": "基础与搜索",
+      "en": "Basics & Find"
+    },
+    "滚动与导航": {
+      "zh": "滚动与导航",
+      "en": "Scroll & Nav"
+    },
+    "撰写与消息": {
+      "zh": "撰写与消息",
+      "en": "Compose & Msg"
+    },
+    "草稿与频道": {
+      "zh": "草稿与频道",
+      "en": "Drafts & Channels"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "回复选中消息",
+      "note": "在当前蓝框选中消息下回复（同 Enter；Shift+R 私聊回复发送者）",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "回复消息"
+        },
+        "en": {
+          "action": "Reply to Message",
+          "short": "Reply",
+          "note": "r / Enter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "发起频道新话题消息",
+      "note": "在当前 Channel 开启新 Topic",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新话题"
+        },
+        "en": {
+          "action": "New Channel Topic",
+          "short": "New Topic",
+          "note": "c"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "发起新私信 (DM)",
+      "note": "打开新建 Direct Message 撰写框",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "新私信"
+        },
+        "en": {
+          "action": "New Direct Message",
+          "short": "New DM",
+          "note": "x"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "搜索消息",
+      "note": "聚焦顶部搜索栏（亦支持 Ctrl+K）",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜消息"
+        },
+        "en": {
+          "action": "Search Messages",
+          "short": "Search",
+          "note": "/ or Ctrl+K"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "搜索消息 (Ctrl+K)",
+      "note": "快速打开搜索输入框",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search Messages",
+          "short": "Search",
+          "note": "Ctrl+K"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "筛选左侧频道边栏",
+      "note": "聚焦左侧边栏过滤频道列表",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "筛频道"
+        },
+        "en": {
+          "action": "Filter Left Sidebar",
+          "short": "Filter Ch",
+          "note": "q"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "筛选用户列表",
+      "note": "聚焦右侧边栏搜索成员",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "筛用户"
+        },
+        "en": {
+          "action": "Filter Users",
+          "short": "Find User",
+          "note": "w"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyY",
+      "action": "设置个人状态",
+      "note": "弹出状态与表情设置框",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "设状态"
+        },
+        "en": {
+          "action": "Set Status",
+          "short": "Status",
+          "note": "Shift+Y"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "切换快捷键参考 (?)",
+      "note": "显示或隐藏 Zulip 快捷键速查表",
+      "category": "基础与搜索",
+      "i18n": {
+        "zh": {
+          "short": "快捷键表"
+        },
+        "en": {
+          "action": "Toggle Shortcuts Help",
+          "short": "Shortcuts",
+          "note": "?"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一条消息",
+      "note": "蓝框下移（同 ↓；Shift+J 下滚，Shift+G 末条并全标已读）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "下条消息"
+        },
+        "en": {
+          "action": "Next Message",
+          "short": "Next Msg",
+          "note": "j / ArrowDown"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一条消息",
+      "note": "蓝框上移（同 ↑；Shift+K 上滚）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "上条消息"
+        },
+        "en": {
+          "action": "Previous Message",
+          "short": "Prev Msg",
+          "note": "k / ArrowUp"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "跳至末条并标已读",
+      "note": "滚到最底并将当前视图全部消息标为已读（同 Shift+G）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "末条已读"
+        },
+        "en": {
+          "action": "Last Msg & Mark Read",
+          "short": "Last Msg",
+          "note": "End / Shift+G"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "跳至第一条消息",
+      "note": "滚动到视图顶部首条消息",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "首条消息"
+        },
+        "en": {
+          "action": "First Message",
+          "short": "First Msg",
+          "note": "Home"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一未读话题",
+      "note": "跳转下一个含未读消息的话题（Shift+N 关注的话题）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "下未读题"
+        },
+        "en": {
+          "action": "Next Unread Topic",
+          "short": "Next Unrd",
+          "note": "n (Shift+N followed)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "下一未读私信",
+      "note": "跳转下一个未读 DM 会话（Shift+P 私信汇总流）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "下未读信"
+        },
+        "en": {
+          "action": "Next Unread DM",
+          "short": "Next DM",
+          "note": "p (Shift+P DM feed)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "进入选中话题/私信",
+      "note": "窄化视图到当前蓝框所在话题，或回到频道流",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "进话题流"
+        },
+        "en": {
+          "action": "Go to Topic / DM",
+          "short": "Go Topic",
+          "note": "s"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "当前频道话题列表",
+      "note": "展开查看当前频道全部话题列表",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "话题列表"
+        },
+        "en": {
+          "action": "Channel Topics List",
+          "short": "Topics",
+          "note": "y"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyZ",
+      "action": "聚焦消息上下文",
+      "note": "缩放至单条消息上下语境（不自动标已读）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "消息语境"
+        },
+        "en": {
+          "action": "Zoom Message Context",
+          "short": "Zoom Msg",
+          "note": "z"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "前往收件箱 (Inbox)",
+      "note": "查看全部未读会话汇总",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "收件箱"
+        },
+        "en": {
+          "action": "Go to Inbox",
+          "short": "Inbox",
+          "note": "Shift+I"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "前往最近会话",
+      "note": "打开 Recent conversations 列表",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "最近会话"
+        },
+        "en": {
+          "action": "Recent Conversations",
+          "short": "Recent",
+          "note": "t"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "前往综合消息流",
+      "note": "查看 Combined feed 全部未静音消息",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "综合流"
+        },
+        "en": {
+          "action": "Combined Feed",
+          "short": "All Feed",
+          "note": "a"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "前往正在撰写的会话",
+      "note": "直接跳转到撰写框对应的目标话题",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "撰写目标"
+        },
+        "en": {
+          "action": "Go to Composing Conv",
+          "short": "To Draft",
+          "note": "Ctrl+."
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "浏览历史后退",
+      "note": "回退上一视图（Alt+→ 前进；macOS ⌘←/→）",
+      "category": "滚动与导航",
+      "i18n": {
+        "zh": {
+          "short": "历史后退"
+        },
+        "en": {
+          "action": "History Back",
+          "short": "Back",
+          "note": "Alt+Left / Cmd+Left"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "打开消息操作菜单",
+      "note": "展开选中消息的动作弹出菜单",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "操作菜单"
+        },
+        "en": {
+          "action": "Message Actions Menu",
+          "short": "Msg Menu",
+          "note": "i"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "编辑消息/看原文",
+      "note": "编辑自己发出的消息或查看他人消息源码",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "编辑消息"
+        },
+        "en": {
+          "action": "Edit / View Source",
+          "short": "Edit Msg",
+          "note": "e"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "查看发送者名片",
+      "note": "显示选中消息发送人的资料卡片",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "用户卡片"
+        },
+        "en": {
+          "action": "Sender User Card",
+          "short": "User Card",
+          "note": "u"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "查看消息图片",
+      "note": "全屏打开消息中的图片附件（Shift+V 已读回执）",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "查看图片"
+        },
+        "en": {
+          "action": "View Image",
+          "short": "View Img",
+          "note": "v (Shift+V read receipts)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动消息话题",
+      "note": "移动当前消息或同话题消息（Shift+M 静音话题）",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "移/静话题"
+        },
+        "en": {
+          "action": "Move Message",
+          "short": "Move Msg",
+          "note": "m (Shift+M mute topic)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "收藏/星标消息",
+      "note": "给当前选中消息切换星标",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "星标消息"
+        },
+        "en": {
+          "action": "Star Message",
+          "short": "Star",
+          "note": "Ctrl+S"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "从此条标为未读",
+      "note": "从选中消息开始向后全部标为未读",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "标为未读"
+        },
+        "en": {
+          "action": "Mark Unread from Here",
+          "short": "Set Unrd",
+          "note": "Shift+U"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "复制消息链接",
+      "note": "复制当前选中消息永久链接（Shift+L 显隐预览）",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "拷链接"
+        },
+        "en": {
+          "action": "Copy Message Link",
+          "short": "Copy Link",
+          "note": "l (Shift+L previews)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "粘贴为纯文本",
+      "note": "去除格式粘贴剪贴板文本",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "纯文本粘"
+        },
+        "en": {
+          "action": "Paste Plain Text",
+          "short": "Plain Pst",
+          "note": "Ctrl+Shift+V"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "关闭撰写并存草稿",
+      "note": "退出输入框并自动保存草稿，连按返回主页",
+      "category": "撰写与消息",
+      "i18n": {
+        "zh": {
+          "short": "存稿关闭"
+        },
+        "en": {
+          "action": "Cancel & Save Draft",
+          "short": "Save Drft",
+          "note": "Esc / Ctrl+["
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "打开草稿箱",
+      "note": "查看、回车恢复或退格删除未发送草稿",
+      "category": "草稿与频道",
+      "i18n": {
+        "zh": {
+          "short": "草稿箱"
+        },
+        "en": {
+          "action": "Toggle Drafts View",
+          "short": "Drafts",
+          "note": "d"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "打开齿轮菜单",
+      "note": "打开主菜单（g+→ 个人菜单，g+← 帮助菜单）",
+      "category": "草稿与频道",
+      "i18n": {
+        "zh": {
+          "short": "齿轮菜单"
+        },
+        "en": {
+          "action": "Toggle Gear Menu",
+          "short": "Gear Menu",
+          "note": "g"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "打印快捷键参考",
+      "note": "在帮助页面预览打印快捷键总表",
+      "category": "草稿与频道",
+      "i18n": {
+        "zh": {
+          "short": "打印热键"
+        },
+        "en": {
+          "action": "Print Shortcuts Ref",
+          "short": "Print",
+          "note": "Ctrl+P"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "zulip",
+    "appId": "zulip",
+    "appVersion": "9.x / 10.x",
+    "name": "Zulip 团队聊天默认键位",
+    "nameEn": "Zulip Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "office"
+    ],
+    "homepage": "https://github.com/zulip/zulip",
+    "matchProcesses": [
+      "zulip.exe",
+      "Zulip"
+    ],
+    "aliases": [
+      "Zulip Chat"
+    ],
+    "tags": [
+      "团队聊天",
+      "话题讨论",
+      "开源",
+      "协作"
+    ],
+    "tagsEn": [
+      "Team Chat",
+      "Topics",
+      "Open Source",
+      "Collaboration"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl+Shift::KeyV",
+      "Ctrl::KeyK",
+      "Ctrl::KeyS",
+      "Ctrl::Period",
+      "Ctrl::KeyP"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Zulip 官方帮助文档仓库 (zulip/zulip starlight_help/src/content/docs/keyboard-shortcuts.mdx) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against zulip/zulip starlight_help/src/content/docs/keyboard-shortcuts.mdx.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,857 @@
+{
+  "version": 1,
+  "app": "micro",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "命令与文件": "#2563eb",
+    "导航与标签": "#7c3aed",
+    "文本与多光标": "#0d9488"
+  },
+  "categoryLabels": {
+    "命令与文件": {
+      "zh": "命令与文件",
+      "en": "Cmd & File"
+    },
+    "导航与标签": {
+      "zh": "导航与标签",
+      "en": "Nav & Tabs"
+    },
+    "文本与多光标": {
+      "zh": "文本与多光标",
+      "en": "Text & Cursors"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "打开命令提示符",
+      "note": "输入内置命令（支持 Tab 自动补全，如 vsplit/hsplit）",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "命令栏"
+        },
+        "en": {
+          "action": "Open Command Bar",
+          "short": "Cmd Bar",
+          "note": "Open command prompt (Tab autocompletes)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "运行外部 Shell 命令",
+      "note": "暂停编辑器并在前台执行 Shell 命令",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "Shell命令"
+        },
+        "en": {
+          "action": "Run Shell Command",
+          "short": "Shell Cmd",
+          "note": "Run a shell command"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打开帮助文档",
+      "note": "查看 micro 内置帮助文件（同 F1）",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Open Help File",
+          "short": "Help",
+          "note": "Open help file (also F1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存当前文件",
+      "note": "保存改动（同 F2）",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "Save current file (also F2)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "提示输入文件名打开本地文件",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "Open a file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyQ",
+      "action": "关闭文件/退出",
+      "note": "关闭当前文件，最后一个文件时退出（同 F4/F10）",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "关闭/退"
+        },
+        "en": {
+          "action": "Close / Quit",
+          "short": "Quit",
+          "note": "Close file or quit (also F4/F10)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "显隐行号标尺",
+      "note": "切换左侧行号显示状态",
+      "category": "命令与文件",
+      "i18n": {
+        "zh": {
+          "short": "行号开关"
+        },
+        "en": {
+          "action": "Toggle Line Ruler",
+          "short": "Ruler",
+          "note": "Toggle line number ruler"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建标签页",
+      "note": "在终端编辑器中开启新标签页",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "新标签"
+        },
+        "en": {
+          "action": "New Tab",
+          "short": "New Tab",
+          "note": "Open a new tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "上一标签页",
+      "note": "向左切换标签页",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "上标签"
+        },
+        "en": {
+          "action": "Previous Tab",
+          "short": "Prev Tab",
+          "note": "Switch to previous tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "下一标签页",
+      "note": "向右切换标签页",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "下标签"
+        },
+        "en": {
+          "action": "Next Tab",
+          "short": "Next Tab",
+          "note": "Switch to next tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "循环切换分屏窗口",
+      "note": "在当前标签页各 split 分屏窗格间轮换焦点",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "切分屏"
+        },
+        "en": {
+          "action": "Cycle Splits",
+          "short": "Splits",
+          "note": "Cycle between splits in current tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "跳转到指定行号",
+      "note": "提示 # 输入行号快速定位",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "跳行号"
+        },
+        "en": {
+          "action": "Jump to Line",
+          "short": "Go Line",
+          "note": "Jump to line in file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找文本",
+      "note": "打开查找输入框（同 F3 / F7）",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find",
+          "short": "Find",
+          "note": "Open find prompt (also F3/F7)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "查找下一处",
+      "note": "跳转至下一搜索匹配项",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "找下个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "Find next search instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "查找上一处",
+      "note": "跳转至上一搜索匹配项",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "找上个"
+        },
+        "en": {
+          "action": "Find Previous",
+          "short": "Find Prev",
+          "note": "Find previous search instance"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "跳至行首",
+      "note": "macOS 上为 Ctrl+←；Alt+Shift+← 选择至行首",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "行首"
+        },
+        "en": {
+          "action": "Start of Line",
+          "short": "Line Beg",
+          "note": "Move to beginning of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowRight",
+      "action": "跳至行尾",
+      "note": "macOS 上为 Ctrl+→；Alt+Shift+→ 选择至行尾",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "行尾"
+        },
+        "en": {
+          "action": "End of Line",
+          "short": "Line End",
+          "note": "Move to end of line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "左移一个单词",
+      "note": "macOS 为 Alt+←（加 Shift 选中单词）",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "左一词"
+        },
+        "en": {
+          "action": "Previous Word",
+          "short": "Word Back",
+          "note": "Move cursor one word left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "右移一个单词",
+      "note": "macOS 为 Alt+→（加 Shift 选中单词）",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "右一词"
+        },
+        "en": {
+          "action": "Next Word",
+          "short": "Word Fwd",
+          "note": "Move cursor one word right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "跳至文档开头",
+      "note": "同 Ctrl+↑（加 Shift 选至开头）",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "文档开头"
+        },
+        "en": {
+          "action": "Start of Document",
+          "short": "Doc Start",
+          "note": "Move cursor to start of document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "跳至文档末尾",
+      "note": "同 Ctrl+↓（加 Shift 选至末尾）",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "文档末尾"
+        },
+        "en": {
+          "action": "End of Document",
+          "short": "Doc End",
+          "note": "Move cursor to end of document"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "BracketLeft",
+      "action": "上一空行/段落",
+      "note": "Alt+{ 跳转至上一空行或文档开头",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "上一段落"
+        },
+        "en": {
+          "action": "Previous Blank Line",
+          "short": "Prev Para",
+          "note": "Move to previous empty line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "BracketRight",
+      "action": "下一空行/段落",
+      "note": "Alt+} 跳转至下一空行或文档末尾",
+      "category": "导航与标签",
+      "i18n": {
+        "zh": {
+          "short": "下一段落"
+        },
+        "en": {
+          "action": "Next Blank Line",
+          "short": "Next Para",
+          "note": "Move to next empty line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选区",
+      "note": "剪切选中文本",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut",
+          "short": "Cut",
+          "note": "Cut selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选区",
+      "note": "复制选中文本",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy",
+          "short": "Copy",
+          "note": "Copy selected text"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "粘贴剪贴板文本",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste",
+          "short": "Paste",
+          "note": "Paste"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "剪切当前整行",
+      "note": "删除并复制光标所在行",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "剪当前行"
+        },
+        "en": {
+          "action": "Cut Current Line",
+          "short": "Cut Line",
+          "note": "Cut current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制当前行",
+      "note": "在下方原地复制当前行",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate Line",
+          "short": "Dup Line",
+          "note": "Duplicate current line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步修改",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销修改",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选",
+      "note": "选中文档全部文本",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "Select all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "上移当前/选中行",
+      "note": "将当前行或选区向上移动一行",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "Move current or selected lines up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "下移当前/选中行",
+      "note": "将当前行或选区向下移动一行",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Line Down",
+          "note": "Move current or selected lines down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Backspace",
+      "action": "删除左侧单词",
+      "note": "同 Ctrl+Alt+H 删除前一词",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "删左词"
+        },
+        "en": {
+          "action": "Delete Word Left",
+          "short": "Del Word",
+          "note": "Delete word left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "录制/停止宏",
+      "note": "按 Ctrl+U 开始，再按一次停止录制",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "录制宏"
+        },
+        "en": {
+          "action": "Toggle Macro Record",
+          "short": "Rec Macro",
+          "note": "Toggle macro recording"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "回放最近宏",
+      "note": "执行最新录制的键位宏",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "回放宏"
+        },
+        "en": {
+          "action": "Run Recorded Macro",
+          "short": "Run Macro",
+          "note": "Run latest recorded macro"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "多光标选中下一词",
+      "note": "从当前选区或单词新增多光标",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "加多光标"
+        },
+        "en": {
+          "action": "Add Multi-Cursor",
+          "short": "Multi-Cur",
+          "note": "Create new multiple cursor from selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "ArrowUp",
+      "action": "上方增设多光标",
+      "note": "在上一行添加光标（Alt+Shift+↓ 在下一行）",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "上增光标"
+        },
+        "en": {
+          "action": "Spawn Cursor Above",
+          "short": "Cur Above",
+          "note": "Spawn cursor on line above"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "选区每行行首加光标",
+      "note": "在选中多行的每行开头添加光标",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "行首光标"
+        },
+        "en": {
+          "action": "Cursors Line Start",
+          "short": "Cur Start",
+          "note": "Spawn cursor at start of each selected line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "移除最新多光标",
+      "note": "撤销最后一个多光标（Alt+X 跳过；Alt+C 取消全部）",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "撤一光标"
+        },
+        "en": {
+          "action": "Remove Last Cursor",
+          "short": "Drop Cur",
+          "note": "Remove latest multiple cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "取消全部多光标",
+      "note": "退出多光标编辑模式",
+      "category": "文本与多光标",
+      "i18n": {
+        "zh": {
+          "short": "清多光标"
+        },
+        "en": {
+          "action": "Cancel Multi-Cursors",
+          "short": "Clr Curs",
+          "note": "Remove all multiple cursors"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "micro",
+    "appId": "micro",
+    "appVersion": "2.0+",
+    "name": "micro 终端编辑器默认键位",
+    "nameEn": "micro Editor Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://github.com/zyedidia/micro",
+    "matchProcesses": [
+      "micro.exe",
+      "micro"
+    ],
+    "aliases": [
+      "micro editor"
+    ],
+    "tags": [
+      "终端编辑器",
+      "Go",
+      "轻量",
+      "开源"
+    ],
+    "tagsEn": [
+      "Terminal Editor",
+      "Go",
+      "CLI",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 micro 官方仓库帮助文档 (zyedidia/micro runtime/help/defaultkeys.md) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against zyedidia/micro runtime/help/defaultkeys.md.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

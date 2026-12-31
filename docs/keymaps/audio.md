@@ -1,6 +1,6 @@
 # 音频编曲与宿主 (audio)
 
-共收录 **128** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **130** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -82,6 +82,7 @@
 | [musescore-cli 键位](../../keymaps/audio/musescore-cli.json) | OSS | [`keymaps/audio/musescore-cli.json`](../../keymaps/audio/musescore-cli.json) | 官方默认 |
 | [MusicBee 音乐管理默认键位](../../keymaps/audio/musicbee.json) | 3.5+ | [`keymaps/audio/musicbee.json`](../../keymaps/audio/musicbee.json) | 官方默认 |
 | [ncmpcpp 键位](../../keymaps/audio/ncmpcpp.json) | OSS | [`keymaps/audio/ncmpcpp.json`](../../keymaps/audio/ncmpcpp.json) | 官方默认 |
+| [ncspot 终端 Spotify 客户端](../../keymaps/audio/ncspot.json) | 1.2+ | [`keymaps/audio/ncspot.json`](../../keymaps/audio/ncspot.json) | 官方默认 |
 | [Neural DSP 键位](../../keymaps/audio/neural-dsp-archetype.json) | 2024+ | [`keymaps/audio/neural-dsp-archetype.json`](../../keymaps/audio/neural-dsp-archetype.json) | 官方默认 |
 | [iZotope Neutron 键位](../../keymaps/audio/neutron.json) | 4/5 | [`keymaps/audio/neutron.json`](../../keymaps/audio/neutron.json) | 官方默认 |
 | [Steinberg Nuendo 默认键位](../../keymaps/audio/nuendo.json) | 13 / 14 | [`keymaps/audio/nuendo.json`](../../keymaps/audio/nuendo.json) | 官方默认 |
@@ -103,6 +104,7 @@
 | [Renoise Tracker 默认键位](../../keymaps/audio/renoise.json) | 3.4+ | [`keymaps/audio/renoise.json`](../../keymaps/audio/renoise.json) | 官方默认 |
 | [Renoise XRNS 键位](../../keymaps/audio/renoise-xrns.json) | 3.4+ | [`keymaps/audio/renoise-xrns.json`](../../keymaps/audio/renoise-xrns.json) | 官方默认 |
 | [rezound 键位](../../keymaps/audio/rezound.json) | OSS | [`keymaps/audio/rezound.json`](../../keymaps/audio/rezound.json) | 官方默认 |
+| [rmpc 终端 MPD 音乐客户端](../../keymaps/audio/rmpc.json) | 0.8+ | [`keymaps/audio/rmpc.json`](../../keymaps/audio/rmpc.json) | 官方默认 |
 | [rosegarden 键位](../../keymaps/audio/rosegarden.json) | OSS | [`keymaps/audio/rosegarden.json`](../../keymaps/audio/rosegarden.json) | 官方默认 |
 | [RX Spectral 键位](../../keymaps/audio/rx-spectral.json) | 11 | [`keymaps/audio/rx-spectral.json`](../../keymaps/audio/rx-spectral.json) | 官方默认 |
 | [Serato DJ Pro 默认键位](../../keymaps/audio/serato-dj-pro.json) | 3.x | [`keymaps/audio/serato-dj-pro.json`](../../keymaps/audio/serato-dj-pro.json) | 官方默认 |

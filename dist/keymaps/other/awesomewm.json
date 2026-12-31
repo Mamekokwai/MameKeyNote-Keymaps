@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "app": "AwesomeWM",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "启动与系统": "#2563eb",
+    "布局与标签": "#7c3aed",
+    "客户端操作": "#0d9488"
+  },
+  "categoryLabels": {
+    "启动与系统": {
+      "zh": "启动与系统",
+      "en": "System & Launch"
+    },
+    "布局与标签": {
+      "zh": "布局与标签",
+      "en": "Layout & Tags"
+    },
+    "客户端操作": {
+      "zh": "客户端操作",
+      "en": "Client Ops"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyS",
+      "action": "显示快捷键帮助弹窗",
+      "note": "弹出 AwesomeWM 热键速查窗口",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "热键帮助"
+        },
+        "en": {
+          "action": "Show Help",
+          "short": "Help",
+          "note": "hotkeys_popup.show_help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "显示主菜单",
+      "note": "在鼠标处弹出主程序菜单",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "主菜单"
+        },
+        "en": {
+          "action": "Show Main Menu",
+          "short": "Menu",
+          "note": "mymainmenu:show()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载 AwesomeWM",
+      "note": "热加载 rc.lua 并重启窗口管理器",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "重载WM"
+        },
+        "en": {
+          "action": "Reload Awesome",
+          "short": "Reload",
+          "note": "awesome.restart"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "退出 AwesomeWM",
+      "note": "结束当前 X 会话并退出",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "退出WM"
+        },
+        "en": {
+          "action": "Quit Awesome",
+          "short": "Quit",
+          "note": "awesome.quit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyX",
+      "action": "Lua 执行提示框",
+      "note": "打开交互式 Lua 代码执行输入框",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "Lua执行"
+        },
+        "en": {
+          "action": "Lua Execute Prompt",
+          "short": "Lua Run",
+          "note": "lua execute prompt"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Enter",
+      "action": "打开默认终端",
+      "note": "启动配置的终端模拟器",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open Terminal",
+          "short": "Terminal",
+          "note": "awful.spawn(terminal)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "运行命令提示框",
+      "note": "在状态栏激活命令运行输入框",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "运行命令"
+        },
+        "en": {
+          "action": "Run Prompt",
+          "short": "Run Cmd",
+          "note": "mypromptbox:run()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyP",
+      "action": "显示应用菜单栏",
+      "note": "打开顶部 menubar 程序搜索栏",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "菜单栏"
+        },
+        "en": {
+          "action": "Show Menubar",
+          "short": "Menubar",
+          "note": "menubar.show()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowLeft",
+      "action": "查看上一标签 (Tag)",
+      "note": "切换到前一个工作区标签",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "上一标签"
+        },
+        "en": {
+          "action": "View Previous Tag",
+          "short": "Prev Tag",
+          "note": "awful.tag.viewprev"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "ArrowRight",
+      "action": "查看下一标签 (Tag)",
+      "note": "切换到后一个工作区标签",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "下一标签"
+        },
+        "en": {
+          "action": "View Next Tag",
+          "short": "Next Tag",
+          "note": "awful.tag.viewnext"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Escape",
+      "action": "返回上一标签历史",
+      "note": "恢复上次浏览过的标签视图",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "返回标签"
+        },
+        "en": {
+          "action": "Tag History Back",
+          "short": "Last Tag",
+          "note": "awful.tag.history.restore"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyL",
+      "action": "增大主区宽度占比",
+      "note": "主区域宽度系数 +0.05",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "主区变宽"
+        },
+        "en": {
+          "action": "Increase Master Width",
+          "short": "Master+",
+          "note": "incmwfact(0.05)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyH",
+      "action": "减小主区宽度占比",
+      "note": "主区域宽度系数 -0.05",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "主区变窄"
+        },
+        "en": {
+          "action": "Decrease Master Width",
+          "short": "Master-",
+          "note": "incmwfact(-0.05)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "增加主区窗口数",
+      "note": "增加 Master 区域容纳窗口数量",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "主窗数+"
+        },
+        "en": {
+          "action": "Master Clients +1",
+          "short": "NMaster+",
+          "note": "incnmaster(1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "减少主区窗口数",
+      "note": "减少 Master 区域容纳窗口数量",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "主窗数-"
+        },
+        "en": {
+          "action": "Master Clients -1",
+          "short": "NMaster-",
+          "note": "incnmaster(-1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "增加布局列数",
+      "note": "增加从属区域排列列数",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "列数+1"
+        },
+        "en": {
+          "action": "Columns +1",
+          "short": "Cols+",
+          "note": "incncol(1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "减少布局列数",
+      "note": "减少从属区域排列列数",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "列数-1"
+        },
+        "en": {
+          "action": "Columns -1",
+          "short": "Cols-",
+          "note": "incncol(-1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Space",
+      "action": "切换下一布局",
+      "note": "轮换平铺/最大化等布局（Shift+Space 反向）",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "下个布局"
+        },
+        "en": {
+          "action": "Next Layout",
+          "short": "Next Lay",
+          "note": "awful.layout.inc(1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "仅查看标签 1",
+      "note": "Mod+1..9 切换；Ctrl 叠加查看；Shift 移窗；Ctrl+Shift 叠加窗",
+      "category": "布局与标签",
+      "i18n": {
+        "zh": {
+          "short": "标签 1-9"
+        },
+        "en": {
+          "action": "View Tag 1 (1-9)",
+          "short": "Tag 1",
+          "note": "view_only (1-9; Ctrl toggle, Shift move)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下一窗口",
+      "note": "按索引正向移动焦点（Shift+J 交换顺序）",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下窗"
+        },
+        "en": {
+          "action": "Focus Next Client",
+          "short": "Focus Dn",
+          "note": "focus.byidx(1) (Shift swap)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上一窗口",
+      "note": "按索引反向移动焦点（Shift+K 交换顺序）",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上窗"
+        },
+        "en": {
+          "action": "Focus Previous Client",
+          "short": "Focus Up",
+          "note": "focus.byidx(-1) (Shift swap)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Tab",
+      "action": "切回上一聚焦窗口",
+      "note": "在最近使用的两个窗口间切换",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "切回上窗"
+        },
+        "en": {
+          "action": "Focus History Prev",
+          "short": "Prev Foc",
+          "note": "client.focus.history.previous()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下一显示器",
+      "note": "将焦点移至下一块屏幕（Ctrl+K 上一屏）",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "下一屏幕"
+        },
+        "en": {
+          "action": "Focus Next Screen",
+          "short": "Next Scr",
+          "note": "screen.focus_relative(1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "恢复最小化窗口",
+      "note": "还原并聚焦最近最小化的窗口",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "还原窗"
+        },
+        "en": {
+          "action": "Restore Minimized",
+          "short": "Restore",
+          "note": "awful.client.restore()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyU",
+      "action": "跳转至紧急提示窗口",
+      "note": "立即聚焦带有 Urgent 标记的窗口",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "紧急窗口"
+        },
+        "en": {
+          "action": "Jump to Urgent",
+          "short": "Urgent",
+          "note": "client.urgent.jumpto"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "切换全屏",
+      "note": "切换当前窗口全屏显示",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Full Scr",
+          "note": "toggle fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "关闭当前窗口",
+      "note": "销毁并关闭焦点窗口",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Client",
+          "short": "Close",
+          "note": "c:kill()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Space",
+      "action": "切换浮动模式",
+      "note": "切换当前窗口浮动/平铺状态",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "浮动切换"
+        },
+        "en": {
+          "action": "Toggle Floating",
+          "short": "Float",
+          "note": "client.floating.toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Enter",
+      "action": "移至主窗口区",
+      "note": "将焦点窗口与 Master 主窗口互换",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "移至主区"
+        },
+        "en": {
+          "action": "Move to Master",
+          "short": "To Master",
+          "note": "c:swap(getmaster())"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyO",
+      "action": "移至下一显示器",
+      "note": "将当前窗口移动到另一块屏幕",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "移至他屏"
+        },
+        "en": {
+          "action": "Move to Screen",
+          "short": "Move Scr",
+          "note": "c:move_to_screen()"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "切换窗口置顶",
+      "note": "固定或取消当前窗口始终置顶",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "窗口置顶"
+        },
+        "en": {
+          "action": "Toggle Keep on Top",
+          "short": "Pin Top",
+          "note": "c.ontop = not c.ontop"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyN",
+      "action": "最小化窗口",
+      "note": "将当前焦点窗口最小化隐藏",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "最小化"
+        },
+        "en": {
+          "action": "Minimize Client",
+          "short": "Minimize",
+          "note": "minimize"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "最大化/还原窗口",
+      "note": "切换最大化（Ctrl+M 纵向，Shift+M 横向）",
+      "category": "客户端操作",
+      "i18n": {
+        "zh": {
+          "short": "最大化"
+        },
+        "en": {
+          "action": "Toggle Maximize",
+          "short": "Maximize",
+          "note": "maximize (Ctrl vertical, Shift horizontal)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "awesomewm",
+    "appId": "awesomewm",
+    "appVersion": "4.3+",
+    "name": "AwesomeWM 平铺窗口管理器",
+    "nameEn": "AwesomeWM Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://github.com/awesomeWM/awesome",
+    "matchProcesses": [
+      "awesome"
+    ],
+    "aliases": [
+      "awesome",
+      "Awesome WM"
+    ],
+    "tags": [
+      "平铺窗口",
+      "Lua",
+      "Linux",
+      "X11",
+      "开源"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "Lua",
+      "Linux",
+      "X11",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 AwesomeWM 官方仓库默认配置 (awesomeWM/awesome awesomerc.lua) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against awesomeWM/awesome awesomerc.lua.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI (默认 modkey = Mod4 / Super，对应 Meta)",
+    "license": "CC-BY-4.0"
+  }
+}

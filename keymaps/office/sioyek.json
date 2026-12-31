@@ -1,0 +1,830 @@
+{
+  "version": 1,
+  "app": "Sioyek",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文档与缩放": "#2563eb",
+    "搜索与历史": "#7c3aed",
+    "书签与高亮": "#0d9488",
+    "Portal 与模式": "#059669"
+  },
+  "categoryLabels": {
+    "文档与缩放": {
+      "zh": "文档与缩放",
+      "en": "Doc & Zoom"
+    },
+    "搜索与历史": {
+      "zh": "搜索与历史",
+      "en": "Search & History"
+    },
+    "书签与高亮": {
+      "zh": "书签与高亮",
+      "en": "Marks & Highlight"
+    },
+    "Portal 与模式": {
+      "zh": "Portal 与模式",
+      "en": "Portals & Modes"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "跳至开头/章节前缀",
+      "note": "gg 跳首页（支持 150gg 跳页）；gc/gC 下/上一章；gb 书签；gh 高亮；gp 传送门",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "跳至开头"
+        },
+        "en": {
+          "action": "Go Prefix (gg/gc/gb)",
+          "short": "Go Prefix",
+          "note": "gg start, gc next chap, gb bookmark, gh highlight, gp portal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "跳至文档末尾",
+      "note": "跳转到 PDF 最后一页（同 End）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "文档末尾"
+        },
+        "en": {
+          "action": "Go to End",
+          "short": "End Doc",
+          "note": "goto_end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "输入页码跳转",
+      "note": "弹出页码输入框跳转到指定页（Ctrl+Home 跳开头）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "输入跳页"
+        },
+        "en": {
+          "action": "Go to Page Number",
+          "short": "Go Page",
+          "note": "goto_page_with_page_number"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "向下翻一屏",
+      "note": "向前滚动一屏（Shift+Space 向上；同 PageDown/PageUp）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "下翻一屏"
+        },
+        "en": {
+          "action": "Screen Down",
+          "short": "Screen Dn",
+          "note": "screen_down (Shift+Space up)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "PageDown",
+      "action": "下一页",
+      "note": "按整页宽度向前跳下一页（Ctrl+PageUp 上一页）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "下一页"
+        },
+        "en": {
+          "action": "Next Page",
+          "short": "Next Pg",
+          "note": "next_page (Ctrl+PageUp previous)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "打开目录 (TOC)",
+      "note": "打开文档目录大纲树快速跳转",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "打开目录"
+        },
+        "en": {
+          "action": "Open Table of Contents",
+          "short": "TOC",
+          "note": "goto_toc"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "按页宽适配缩放",
+      "note": "缩放使页面铺满窗口宽度（+ 放大，- 缩小）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "适配页宽"
+        },
+        "en": {
+          "action": "Fit to Page Width",
+          "short": "Fit Width",
+          "note": "fit_to_page_width (+ zoom in, - zoom out)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小视图",
+      "note": "缩小 PDF 显示比例",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "zoom_out"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "顺时针旋转页面",
+      "note": "顺时针旋转 90°（Shift+R 逆时针）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "顺旋页面"
+        },
+        "en": {
+          "action": "Rotate Clockwise",
+          "short": "Rot CW",
+          "note": "rotate_clockwise (Shift+R CCW)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "适配页宽居中",
+      "note": "居中并填满窗口宽度（F10 智能忽略页边距）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "居中宽"
+        },
+        "en": {
+          "action": "Fit Width Centered",
+          "short": "Fit Wd",
+          "note": "fit_to_page_width (F10 smart ignore margins)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F10",
+      "action": "智能适配页宽",
+      "note": "忽略空白页边距放大填满窗口宽度",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "智能适宽"
+        },
+        "en": {
+          "action": "Smart Fit Width",
+          "short": "Smart Fit",
+          "note": "fit_to_page_width_smart"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "打开文件对话框",
+      "note": "调用系统对话框打开 PDF（Shift+O 打开历史文档列表）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "打开文档"
+        },
+        "en": {
+          "action": "Open Document",
+          "short": "Open",
+          "note": "open_document (Shift+O recent docs)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "内置文件浏览器打开",
+      "note": "打开 Sioyek 内嵌文件对话框（Ctrl+Shift+O 从当前目录）",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "内嵌打开"
+        },
+        "en": {
+          "action": "Embedded Open Dialog",
+          "short": "Open Emb",
+          "note": "open_document_embedded"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "新建 Sioyek 窗口",
+      "note": "开启一个新的阅读窗口",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "新窗口"
+        },
+        "en": {
+          "action": "New Window",
+          "short": "New Win",
+          "note": "new_window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前窗口",
+      "note": "关闭当前 Sioyek 窗口",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "close_window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制选中文本",
+      "note": "复制当前选中的 PDF 文字",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selected Text",
+          "short": "Copy",
+          "note": "copy"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "退出 Sioyek",
+      "note": "关闭并退出当前阅读器",
+      "category": "文档与缩放",
+      "i18n": {
+        "zh": {
+          "short": "退出"
+        },
+        "en": {
+          "action": "Quit Sioyek",
+          "short": "Quit",
+          "note": "quit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "全文搜索",
+      "note": "进入搜索栏（同 Ctrl+F；c/ 当前章节搜索）",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Search Document",
+          "short": "Search",
+          "note": "search (also Ctrl+F; c/ chapter search)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "全文搜索 (备选)",
+      "note": "在当前 PDF 文档内检索关键词",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "全文搜索"
+        },
+        "en": {
+          "action": "Search (Ctrl+F)",
+          "short": "Find",
+          "note": "search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一搜索结果",
+      "note": "跳转到下一个匹配项（Shift+N 上一个）",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "下个结果"
+        },
+        "en": {
+          "action": "Next Search Item",
+          "short": "Find Next",
+          "note": "next_item (Shift+N previous)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backspace",
+      "action": "返回历史位置",
+      "note": "回退上一个阅读视图状态（同 Ctrl+←）",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "历史后退"
+        },
+        "en": {
+          "action": "Previous State",
+          "short": "Back",
+          "note": "prev_state (also Ctrl+Left)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "前进历史位置",
+      "note": "前进到下一个历史状态（同 Ctrl+→）",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "历史前进"
+        },
+        "en": {
+          "action": "Next State",
+          "short": "Forward",
+          "note": "next_state (also Ctrl+Right)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "外部搜索引擎检索",
+      "note": "用配置的学术搜索引擎搜索选中文本",
+      "category": "搜索与历史",
+      "i18n": {
+        "zh": {
+          "short": "外部搜索"
+        },
+        "en": {
+          "action": "External Search",
+          "short": "Ext Srch",
+          "note": "external_search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "添加书签",
+      "note": "在当前位置新建带文本说明的书签（db 删除）",
+      "category": "书签与高亮",
+      "i18n": {
+        "zh": {
+          "short": "加书签"
+        },
+        "en": {
+          "action": "Add Bookmark",
+          "short": "Bookmark",
+          "note": "add_bookmark (db delete, gb list, gB all)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "高亮选中文本",
+      "note": "按 h 再按类型字母 a-z 高亮选区（dh 删除高亮）",
+      "category": "书签与高亮",
+      "i18n": {
+        "zh": {
+          "short": "高亮文本"
+        },
+        "en": {
+          "action": "Add Highlight",
+          "short": "Highlight",
+          "note": "add_highlight (dh delete, gh list, gnh next)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "设置位置标记 (Mark)",
+      "note": "按 m 再按字母记录位置（`+字母返回）",
+      "category": "书签与高亮",
+      "i18n": {
+        "zh": {
+          "short": "设标记"
+        },
+        "en": {
+          "action": "Set Mark",
+          "short": "Set Mark",
+          "note": "set_mark (` to jump back)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "跳转位置标记",
+      "note": "按 ` 后接字母返回对应 Mark 位置",
+      "category": "书签与高亮",
+      "i18n": {
+        "zh": {
+          "short": "跳标记"
+        },
+        "en": {
+          "action": "Go to Mark",
+          "short": "Go Mark",
+          "note": "goto_mark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "创建/连接传送门 (Portal)",
+      "note": "跨位置或跨论文创建分屏同步参考链接（dp 删除，Shift+P 编辑）",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "传送门"
+        },
+        "en": {
+          "action": "Create Portal",
+          "short": "Portal",
+          "note": "portal (dp delete, gp/Tab goto, Shift+P edit)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "跳转到最近传送门",
+      "note": "一键前往当前位置关联的 Portal 目标",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "跳传送门"
+        },
+        "en": {
+          "action": "Go to Portal",
+          "short": "Go Portal",
+          "note": "goto_portal"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "预览公式/引用定义",
+      "note": "在视觉滚动模式下预览高亮行的图表或引用定义",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "预览定义"
+        },
+        "en": {
+          "action": "Overview Definition",
+          "short": "Overview",
+          "note": "overview_definition"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "跳转至定义处",
+      "note": "直接跳往当前引用/公式的定义位置（] 创建传送门）",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "跳定义"
+        },
+        "en": {
+          "action": "Go to Definition",
+          "short": "Go Def",
+          "note": "goto_definition"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "为定义创建传送门",
+      "note": "为当前引用定义直接建立 Portal 对照视图",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "定义门"
+        },
+        "en": {
+          "action": "Portal to Definition",
+          "short": "Def Prtl",
+          "note": "portal_to_definition"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "键盘提示打开链接",
+      "note": "显示字母提示并通过键盘打开 PDF 超链接（Shift+F 智能跳转）",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "开链接"
+        },
+        "en": {
+          "action": "Open Link via Keyboard",
+          "short": "Open Link",
+          "note": "open_link (Shift+F smart jump)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "键盘选择文本",
+      "note": "无需鼠标即可通过键盘选择复制文字",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "键盘选字"
+        },
+        "en": {
+          "action": "Keyboard Select Text",
+          "short": "Key Sel",
+          "note": "keyboard_select"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "打开命令行 (:)",
+      "note": "Shift+; 输入 : 打开内置命令栏",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "命令栏"
+        },
+        "en": {
+          "action": "Open Command Line",
+          "short": "Cmd Line",
+          "note": "command (:)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "高亮 PDF 链接开关",
+      "note": "切换是否高亮显示文档内全部可点击链接",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "高亮链接"
+        },
+        "en": {
+          "action": "Toggle Link Highlight",
+          "short": "Link Hi",
+          "note": "toggle_highlight"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "开关 SyncTeX 模式",
+      "note": "右键 PDF 反向跳回对应 LaTeX 源码行",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "SyncTeX"
+        },
+        "en": {
+          "action": "Toggle SyncTeX",
+          "short": "SyncTeX",
+          "note": "toggle_synctex"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F5",
+      "action": "切换演示模式",
+      "note": "按整页适配并切换全屏翻页演示",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "演示模式"
+        },
+        "en": {
+          "action": "Presentation Mode",
+          "short": "Present",
+          "note": "toggle_presentation_mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F6",
+      "action": "开关鼠标拖拽平移",
+      "note": "开启后左键拖动平移视图而非选字",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "拖拽平移"
+        },
+        "en": {
+          "action": "Toggle Mouse Drag",
+          "short": "Drag Pan",
+          "note": "toggle_mouse_drag_mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "开关视觉滚动模式",
+      "note": "启用高亮行标尺逐行滚动阅读（j/k 上下移标）",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "视觉滚动"
+        },
+        "en": {
+          "action": "Toggle Visual Scroll",
+          "short": "Vis Scrl",
+          "note": "toggle_visual_scroll"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F8",
+      "action": "切换深色护眼反色",
+      "note": "反转文档页面色彩进入深色模式",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "深色反色"
+        },
+        "en": {
+          "action": "Toggle Dark Mode",
+          "short": "Dark Mode",
+          "note": "toggle_dark_mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F11",
+      "action": "切换全屏",
+      "note": "进入或退出全屏阅读视图",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Toggle Fullscreen",
+          "short": "Full Scr",
+          "note": "toggle_fullscreen"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F12",
+      "action": "显隐传送门辅助窗口",
+      "note": "打开或关闭 Portal 副窗口布局",
+      "category": "Portal 与模式",
+      "i18n": {
+        "zh": {
+          "short": "辅助窗口"
+        },
+        "en": {
+          "action": "Toggle Helper Window",
+          "short": "Helper",
+          "note": "toggle_window_configuration"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "sioyek",
+    "appId": "sioyek",
+    "appVersion": "2.0+",
+    "name": "Sioyek 学术 PDF 阅读器默认键位",
+    "nameEn": "Sioyek Default",
+    "category": "office",
+    "categoryTags": [
+      "office",
+      "notes"
+    ],
+    "homepage": "https://github.com/ahrm/sioyek",
+    "matchProcesses": [
+      "sioyek.exe",
+      "sioyek"
+    ],
+    "aliases": [
+      "Sioyek PDF"
+    ],
+    "tags": [
+      "PDF阅读器",
+      "学术论文",
+      "LaTeX",
+      "开源"
+    ],
+    "tagsEn": [
+      "PDF Reader",
+      "Research",
+      "LaTeX",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Sioyek 官方仓库默认键位文件 (ahrm/sioyek pdf_viewer/keys.config) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against ahrm/sioyek pdf_viewer/keys.config.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

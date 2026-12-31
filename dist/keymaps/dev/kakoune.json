@@ -1,0 +1,656 @@
+{
+  "version": 1,
+  "app": "Kakoune",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "移动与选择": "#2563eb",
+    "编辑与剪贴板": "#7c3aed",
+    "插入与补全": "#0d9488"
+  },
+  "categoryLabels": {
+    "移动与选择": {
+      "zh": "移动与选择",
+      "en": "Move & Select"
+    },
+    "编辑与剪贴板": {
+      "zh": "编辑与剪贴板",
+      "en": "Edit & Yank"
+    },
+    "插入与补全": {
+      "zh": "插入与补全",
+      "en": "Insert & Comp"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "选择左侧字符",
+      "note": "移向左一字符（Shift+H 扩展选区；Alt+H 选至行首）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选左字符"
+        },
+        "en": {
+          "action": "Select Left Char",
+          "short": "Left Char",
+          "note": "h (H extend, Alt+h line begin)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "选择下方字符",
+      "note": "移向下一行（Shift+J 扩展选区；Alt+J 合并行）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选下字符"
+        },
+        "en": {
+          "action": "Select Down",
+          "short": "Down Char",
+          "note": "j (J extend, Alt+j join)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "选择上方字符",
+      "note": "移向上一行（Shift+K 扩展选区）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选上字符"
+        },
+        "en": {
+          "action": "Select Up",
+          "short": "Up Char",
+          "note": "k (K extend)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选择右侧字符",
+      "note": "移向右一字符（Shift+L 扩展选区；Alt+L 选至行尾）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选右字符"
+        },
+        "en": {
+          "action": "Select Right Char",
+          "short": "Right Chr",
+          "note": "l (L extend, Alt+l line end)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "选择下一单词",
+      "note": "向右选中单词及后随空白（Alt+W 选 WORD）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选下一词"
+        },
+        "en": {
+          "action": "Select Word Forward",
+          "short": "Word Fwd",
+          "note": "w (Alt+w WORD)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "选择上一单词",
+      "note": "向左选中前导空白与单词（Alt+B 选 WORD）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选上一词"
+        },
+        "en": {
+          "action": "Select Word Back",
+          "short": "Word Back",
+          "note": "b (Alt+b WORD)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "选择到当前词尾",
+      "note": "选中至单词末尾（Alt+E 选 WORD）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选至词尾"
+        },
+        "en": {
+          "action": "Select Word End",
+          "short": "Word End",
+          "note": "e (Alt+e WORD)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "选至下一指定字符",
+      "note": "包含目标字符（t 不包含；Alt+F/T 向左选）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选至字符"
+        },
+        "en": {
+          "action": "Select to Char",
+          "short": "To Char",
+          "note": "f (t until, Alt+f/t backward)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "选至下一匹配括号",
+      "note": "Shift+M 扩展选区（Alt+m/M 向左匹配）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "匹配括号"
+        },
+        "en": {
+          "action": "Select Matching Pair",
+          "short": "Pair",
+          "note": "m (M extend, Alt+m prev)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "扩展为整行选区",
+      "note": "选中完整行（含换行；Alt+X 修剪去除末换行）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "选整行"
+        },
+        "en": {
+          "action": "Select Full Line",
+          "short": "Full Line",
+          "note": "x (Alt+x trim newline)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "全选整个缓冲区 (%)",
+      "note": "选中当前文件全部内容",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "全选全文"
+        },
+        "en": {
+          "action": "Select Whole Buffer",
+          "short": "All Buf",
+          "note": "%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Semicolon",
+      "action": "折叠选区为单光标",
+      "note": "消除选中范围只保留光标（Alt+; 翻转方向）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "缩为光标"
+        },
+        "en": {
+          "action": "Collapse to Cursor",
+          "short": "Collapse",
+          "note": "; (Alt+; flip, Alt+: fwd)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "向下翻一页",
+      "note": "同 PageDown（Ctrl+B / PageUp 向上翻页）",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "下翻一页"
+        },
+        "en": {
+          "action": "Scroll Page Down",
+          "short": "Page Dn",
+          "note": "Ctrl+f / PageDown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "向下滚半页",
+      "note": "Ctrl+U 向上滚半页",
+      "category": "移动与选择",
+      "i18n": {
+        "zh": {
+          "short": "下滚半页"
+        },
+        "en": {
+          "action": "Scroll Half Down",
+          "short": "Half Dn",
+          "note": "Ctrl+d (Ctrl+u half up)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "选区前进入插入",
+      "note": "Shift+I 在各选区行首插入",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "前插入"
+        },
+        "en": {
+          "action": "Insert Before",
+          "short": "Insert",
+          "note": "i (I line start)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "选区后进入追加",
+      "note": "Shift+A 在各选区行尾追加",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "后追加"
+        },
+        "en": {
+          "action": "Append After",
+          "short": "Append",
+          "note": "a (A line end)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "下方开新行并插入",
+      "note": "Shift+O 上方开新行（Alt+o/O 不进插入加空行）",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "下开新行"
+        },
+        "en": {
+          "action": "Open Line Below",
+          "short": "Open Blw",
+          "note": "o (O above, Alt+o/O blank)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "剪切并删除选区",
+      "note": "Alt+D 不存入寄存器直接删除",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "剪切删除"
+        },
+        "en": {
+          "action": "Yank & Delete",
+          "short": "Delete",
+          "note": "d (Alt+d without yank)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "删除并进入插入",
+      "note": "Alt+C 不 yank 直接替换输入",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "替换输入"
+        },
+        "en": {
+          "action": "Change Selection",
+          "short": "Change",
+          "note": "c (Alt+c without yank)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "复制选区 (Yank)",
+      "note": "将选中文本复制到默认寄存器 \"",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Yank Selections",
+          "short": "Yank",
+          "note": "y"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "选区后粘贴",
+      "note": "Shift+P 选区前粘贴（Alt+p/P 全部粘贴并选中）",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "后粘贴"
+        },
+        "en": {
+          "action": "Paste After",
+          "short": "Paste Aft",
+          "note": "p (P before, Alt+p select)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "单字符替换",
+      "note": "Shift+R 用寄存器内容直接替换选区",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "替换字符"
+        },
+        "en": {
+          "action": "Replace Char",
+          "short": "Replace",
+          "note": "r (R replace with yank)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "合并选中行",
+      "note": "连接多行（Alt+Shift+J 并选中替换空格）",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "合并行"
+        },
+        "en": {
+          "action": "Join Selected Lines",
+          "short": "Join",
+          "note": "Alt+j"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "撤销上次修改",
+      "note": "Shift+U 重做（Ctrl+J/K 历史树前后；Alt+u 撤销选区）",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "u (U redo, Alt+u sel undo)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "增加缩进 (>)",
+      "note": "Shift+, (<) 减少缩进",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "增缩进"
+        },
+        "en": {
+          "action": "Indent (>)",
+          "short": "Indent",
+          "note": "> (< unindent)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit7",
+      "action": "多光标垂直对齐 (&)",
+      "note": "插入空格对齐所有光标列位置",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "对齐光标"
+        },
+        "en": {
+          "action": "Align Selections",
+          "short": "Align",
+          "note": "& (Alt+& copy indent)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "重复上次插入修改",
+      "note": "重放最后一次 i/a/c 编辑（Alt+. 重复对象选择）",
+      "category": "编辑与剪贴板",
+      "i18n": {
+        "zh": {
+          "short": "重复编辑"
+        },
+        "en": {
+          "action": "Repeat Last Change",
+          "short": "Repeat",
+          "note": ". (Alt+. repeat object)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Escape",
+      "action": "退出插入模式",
+      "note": "返回 Normal 模式（Alt+; 仅临时逃逸一条命令）",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "退回普通"
+        },
+        "en": {
+          "action": "Leave Insert Mode",
+          "short": "Esc Mode",
+          "note": "Esc"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "开关自动补全",
+      "note": "插入模式下临时切换 completers",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "开关补全"
+        },
+        "en": {
+          "action": "Toggle Completion",
+          "short": "AutoCmp",
+          "note": "Ctrl+o (Insert mode)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下一补全候选",
+      "note": "插入补全列表下移（Ctrl+P 上一候选）",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "下候选"
+        },
+        "en": {
+          "action": "Next Completion",
+          "short": "Next Cmp",
+          "note": "Ctrl+n (Ctrl+p prev)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "显式补全前缀",
+      "note": "插入模式下后接 f 文件、w 当前单词、W 全局词、l 行",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "显式补全"
+        },
+        "en": {
+          "action": "Explicit Complete",
+          "short": "Complete",
+          "note": "Ctrl+x then f/w/W/l/L"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "插入寄存器内容",
+      "note": "插入模式下接寄存器名粘贴内容",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "插寄存器"
+        },
+        "en": {
+          "action": "Insert Register",
+          "short": "Reg Paste",
+          "note": "Ctrl+r (Insert mode)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "原样插入下一按键",
+      "note": "不解释直接将下一次按键字面插入缓冲",
+      "category": "插入与补全",
+      "i18n": {
+        "zh": {
+          "short": "字面按键"
+        },
+        "en": {
+          "action": "Insert Raw Key",
+          "short": "Raw Key",
+          "note": "Ctrl+v (Insert mode)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "kakoune",
+    "appId": "kakoune",
+    "appVersion": "2024+",
+    "name": "Kakoune 选择优先编辑器",
+    "nameEn": "Kakoune Default",
+    "category": "dev",
+    "categoryTags": [
+      "dev"
+    ],
+    "homepage": "https://github.com/mawww/kakoune",
+    "matchProcesses": [
+      "kak"
+    ],
+    "aliases": [
+      "kak"
+    ],
+    "tags": [
+      "终端编辑器",
+      "模态编辑",
+      "多光标",
+      "开源"
+    ],
+    "tagsEn": [
+      "Terminal Editor",
+      "Modal",
+      "Multi-Cursor",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Kakoune 官方文档 (mawww/kakoune doc/pages/keys.asciidoc) Insert、补全、Movement 与 Changes 章节逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against mawww/kakoune doc/pages/keys.asciidoc.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

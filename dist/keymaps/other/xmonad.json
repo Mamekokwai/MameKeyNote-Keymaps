@@ -1,0 +1,576 @@
+{
+  "version": 1,
+  "app": "xmonad",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "布局与聚焦": "#2563eb",
+    "窗口操作": "#7c3aed",
+    "工作区与屏幕": "#0d9488"
+  },
+  "categoryLabels": {
+    "布局与聚焦": {
+      "zh": "布局与聚焦",
+      "en": "Layout & Focus"
+    },
+    "窗口操作": {
+      "zh": "窗口操作",
+      "en": "Window Ops"
+    },
+    "工作区与屏幕": {
+      "zh": "工作区与屏幕",
+      "en": "WS & Screens"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Enter",
+      "action": "启动终端",
+      "note": "启动配置的终端程序 (default: xterm)",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Launch Terminal",
+          "short": "Terminal",
+          "note": "spawn terminal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "启动 dmenu",
+      "note": "运行 dmenu_run 快速启动器",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "dmenu"
+        },
+        "en": {
+          "action": "Launch dmenu",
+          "short": "dmenu",
+          "note": "spawn dmenu_run"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "启动 gmrun",
+      "note": "运行 gmrun 命令对话框",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "gmrun"
+        },
+        "en": {
+          "action": "Launch gmrun",
+          "short": "gmrun",
+          "note": "spawn gmrun"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "关闭当前窗口",
+      "note": "销毁并关闭获得焦点的窗口 (kill)",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "kill"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Space",
+      "action": "轮换窗口布局",
+      "note": "切换到下一个可用布局算法",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "切布局"
+        },
+        "en": {
+          "action": "Next Layout",
+          "short": "Layout",
+          "note": "sendMessage NextLayout"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "重置工作区布局",
+      "note": "将当前工作区恢复为默认布局",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "重置布局"
+        },
+        "en": {
+          "action": "Reset Layout",
+          "short": "Reset Lay",
+          "note": "setLayout layoutHook"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "刷新窗口尺寸",
+      "note": "重新计算并调整可见窗口到正确尺寸",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "刷新尺寸"
+        },
+        "en": {
+          "action": "Refresh Windows",
+          "short": "Refresh",
+          "note": "refresh"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下一窗口",
+      "note": "下移栈焦点（同 Alt+Tab）",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下窗"
+        },
+        "en": {
+          "action": "Focus Next Window",
+          "short": "Focus Dn",
+          "note": "windows W.focusDown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上一窗口",
+      "note": "上移栈焦点（同 Alt+Shift+Tab）",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上窗"
+        },
+        "en": {
+          "action": "Focus Previous Window",
+          "short": "Focus Up",
+          "note": "windows W.focusUp"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "聚焦主窗口 (Master)",
+      "note": "将焦点直接移至主窗格窗口",
+      "category": "布局与聚焦",
+      "i18n": {
+        "zh": {
+          "short": "主窗口"
+        },
+        "en": {
+          "action": "Focus Master",
+          "short": "Master",
+          "note": "windows W.focusMaster"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Enter",
+      "action": "与主窗口交换",
+      "note": "将焦点窗口晋升为主窗口",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "换主窗口"
+        },
+        "en": {
+          "action": "Swap with Master",
+          "short": "To Master",
+          "note": "windows W.swapMaster"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "与下窗口交换",
+      "note": "在堆叠序中向下交换窗口",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "下交换"
+        },
+        "en": {
+          "action": "Swap Down",
+          "short": "Swap Dn",
+          "note": "windows W.swapDown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "与上窗口交换",
+      "note": "在堆叠序中向上交换窗口",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "上交换"
+        },
+        "en": {
+          "action": "Swap Up",
+          "short": "Swap Up",
+          "note": "windows W.swapUp"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "缩小主区域",
+      "note": "减小 Master/Slave 分割比例 (Shrink)",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "缩小主区"
+        },
+        "en": {
+          "action": "Shrink Master Area",
+          "short": "Shrink",
+          "note": "sendMessage Shrink"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "扩大主区域",
+      "note": "增大 Master/Slave 分割比例 (Expand)",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "扩大主区"
+        },
+        "en": {
+          "action": "Expand Master Area",
+          "short": "Expand",
+          "note": "sendMessage Expand"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "浮动窗口收回平铺",
+      "note": "将当前浮动窗口压回平铺层 (sink)",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "收回平铺"
+        },
+        "en": {
+          "action": "Sink to Tiling",
+          "short": "Tile Win",
+          "note": "withFocused (windows . W.sink)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Comma",
+      "action": "主区窗口数 +1",
+      "note": "增加 Master 区域可容纳的窗口数",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "主窗数+"
+        },
+        "en": {
+          "action": "Master Count +1",
+          "short": "Master+",
+          "note": "sendMessage (IncMasterN 1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "主区窗口数 -1",
+      "note": "减少 Master 区域可容纳的窗口数",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "主窗数-"
+        },
+        "en": {
+          "action": "Master Count -1",
+          "short": "Master-",
+          "note": "sendMessage (IncMasterN (-1))"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "重编译并重启 xmonad",
+      "note": "执行 --recompile 与 --restart",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "重启WM"
+        },
+        "en": {
+          "action": "Recompile & Restart",
+          "short": "Restart",
+          "note": "xmonad --recompile && --restart"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "退出 xmonad",
+      "note": "退出当前 X 会话",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "退出WM"
+        },
+        "en": {
+          "action": "Quit xmonad",
+          "short": "Quit",
+          "note": "io exitSuccess"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示默认键位说明",
+      "note": "用 xmessage 弹出内置热键速查",
+      "category": "窗口操作",
+      "i18n": {
+        "zh": {
+          "short": "热键说明"
+        },
+        "en": {
+          "action": "Show Help",
+          "short": "Help",
+          "note": "xmessage help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "切换至工作区 1",
+      "note": "Alt+1..9 切换工作区；Alt+Shift+1..9 移动窗口",
+      "category": "工作区与屏幕",
+      "i18n": {
+        "zh": {
+          "short": "工作区1"
+        },
+        "en": {
+          "action": "Switch Workspace 1",
+          "short": "WS 1",
+          "note": "W.greedyView (Alt+1..9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "移窗至工作区 1",
+      "note": "将焦点窗口发送至目标工作区",
+      "category": "工作区与屏幕",
+      "i18n": {
+        "zh": {
+          "short": "移至区1"
+        },
+        "en": {
+          "action": "Move to WS 1",
+          "short": "Move WS1",
+          "note": "W.shift (Alt+Shift+1..9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "切换至屏幕 1",
+      "note": "Alt+{w,e,r} 切换物理屏幕 1/2/3（Shift 移窗）",
+      "category": "工作区与屏幕",
+      "i18n": {
+        "zh": {
+          "short": "屏幕 1"
+        },
+        "en": {
+          "action": "Switch Screen 1",
+          "short": "Screen 1",
+          "note": "screenWorkspace 0 (w/e/r for 1/2/3)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "切换至屏幕 2",
+      "note": "焦点切换至第 2 块物理显示器",
+      "category": "工作区与屏幕",
+      "i18n": {
+        "zh": {
+          "short": "屏幕 2"
+        },
+        "en": {
+          "action": "Switch Screen 2",
+          "short": "Screen 2",
+          "note": "screenWorkspace 1"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "切换至屏幕 3",
+      "note": "焦点切换至第 3 块物理显示器",
+      "category": "工作区与屏幕",
+      "i18n": {
+        "zh": {
+          "short": "屏幕 3"
+        },
+        "en": {
+          "action": "Switch Screen 3",
+          "short": "Screen 3",
+          "note": "screenWorkspace 2"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "xmonad",
+    "appId": "xmonad",
+    "appVersion": "0.18+",
+    "name": "xmonad Haskell 平铺窗口管理器",
+    "nameEn": "xmonad Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://github.com/xmonad/xmonad",
+    "matchProcesses": [
+      "xmonad"
+    ],
+    "aliases": [
+      "XMonad"
+    ],
+    "tags": [
+      "平铺窗口",
+      "Haskell",
+      "X11",
+      "开源"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "Haskell",
+      "X11",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 xmonad 官方仓库默认配置 (xmonad/xmonad src/XMonad/Config.hs) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against xmonad/xmonad src/XMonad/Config.hs.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI (默认 modMask = Mod1 / Alt)",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "app": "Newsboat",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "导航与订阅": "#2563eb",
+    "文章与标记": "#7c3aed",
+    "下载与工具": "#0d9488"
+  },
+  "categoryLabels": {
+    "导航与订阅": {
+      "zh": "导航与订阅",
+      "en": "Nav & Feeds"
+    },
+    "文章与标记": {
+      "zh": "文章与标记",
+      "en": "Articles & Mark"
+    },
+    "下载与工具": {
+      "zh": "下载与工具",
+      "en": "Podcast & Tools"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "打开订阅源或文章",
+      "note": "展开当前选中的 RSS 源或阅读文章",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open Feed / Article",
+          "short": "Open",
+          "note": "open"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "切换组件焦点",
+      "note": "在文件浏览器等界面切换控件焦点",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "切焦点"
+        },
+        "en": {
+          "action": "Switch Focus",
+          "short": "Focus",
+          "note": "switch-focus"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "返回上级或退出",
+      "note": "返回上一对话框或退出（Shift+Q 无确认强退）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "返回/退"
+        },
+        "en": {
+          "action": "Quit / Back",
+          "short": "Quit",
+          "note": "quit (Shift+Q hard-quit)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyQ",
+      "action": "直接强制退出",
+      "note": "跳过确认提示直接退出 Newsboat",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "强退"
+        },
+        "en": {
+          "action": "Hard Quit",
+          "short": "Hard Quit",
+          "note": "hard-quit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "刷新当前订阅源",
+      "note": "重新拉取选中 RSS 源最新文章（Shift+R 刷新全部）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "刷新源"
+        },
+        "en": {
+          "action": "Reload Feed",
+          "short": "Reload",
+          "note": "reload (Shift+R reload-all)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "刷新全部订阅源",
+      "note": "同步更新订阅列表中的所有 RSS 源",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "全刷新"
+        },
+        "en": {
+          "action": "Reload All Feeds",
+          "short": "Reload All",
+          "note": "reload-all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重载订阅 URL 配置",
+      "note": "从 urls 配置文件重新加载源列表",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "重载配置"
+        },
+        "en": {
+          "action": "Reload URLs File",
+          "short": "Rld URLs",
+          "note": "reload-urls"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "下一订阅源",
+      "note": "跳到下一个源（Shift+J 下一篇文章）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "下订阅源"
+        },
+        "en": {
+          "action": "Next Feed",
+          "short": "Next Feed",
+          "note": "next-feed (Shift+J next entry)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "上一订阅源",
+      "note": "跳到上一个源（Shift+K 上一篇文章）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "上订阅源"
+        },
+        "en": {
+          "action": "Previous Feed",
+          "short": "Prev Feed",
+          "note": "prev-feed (Shift+K prev entry)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "下一未读订阅源",
+      "note": "跳到下一个包含未读条目的源（Ctrl+P 上一个）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "下未读源"
+        },
+        "en": {
+          "action": "Next Unread Feed",
+          "short": "Unrd Feed",
+          "note": "next-unread-feed (Ctrl+P prev)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "切换显示已读源/文",
+      "note": "显示或隐藏已全部读完的源或文章",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "显已读项"
+        },
+        "en": {
+          "action": "Toggle Show Read",
+          "short": "Show Read",
+          "note": "toggle-show-read-feeds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "选择/设置标签",
+      "note": "按 Tag 筛选（Ctrl+T 清除当前标签过滤）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "选择标签"
+        },
+        "en": {
+          "action": "Select Tag",
+          "short": "Tag",
+          "note": "set-tag / select-tag (Ctrl+T clear-tag)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "选择预设筛选器",
+      "note": "应用预设过滤（Shift+F 手动设置，Ctrl+F 清除）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "选筛选器"
+        },
+        "en": {
+          "action": "Select Filter",
+          "short": "Filter",
+          "note": "select-filter (Shift+F set, Ctrl+F clear)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "打开搜索框",
+      "note": "全文检索文章（z 返回上次搜索结果）",
+      "category": "导航与订阅",
+      "i18n": {
+        "zh": {
+          "short": "搜索"
+        },
+        "en": {
+          "action": "Open Search",
+          "short": "Search",
+          "note": "open-search"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "下一未读文章",
+      "note": "跳转至下一篇未读文章（p 上一篇，Ctrl+K 随机）",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "下未读文"
+        },
+        "en": {
+          "action": "Next Unread Article",
+          "short": "Next Unrd",
+          "note": "next-unread (p prev, Ctrl+K random)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "上一未读文章",
+      "note": "跳转至上一篇未读文章",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "上未读文"
+        },
+        "en": {
+          "action": "Prev Unread Article",
+          "short": "Prev Unrd",
+          "note": "prev-unread"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "切换文章已读状态",
+      "note": "将当前文章在已读与未读间切换",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "已读切换"
+        },
+        "en": {
+          "action": "Toggle Article Read",
+          "short": "Read/Unr",
+          "note": "toggle-article-read"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "当前源全标已读",
+      "note": "将当前订阅源所有文章标记为已读",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "源标已读"
+        },
+        "en": {
+          "action": "Mark Feed Read",
+          "short": "Read Feed",
+          "note": "mark-feed-read"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "全部源标为已读",
+      "note": "将所有订阅源中的全部文章标记为已读",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "全标已读"
+        },
+        "en": {
+          "action": "Mark All Feeds Read",
+          "short": "Read All",
+          "note": "mark-all-feeds-read"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "浏览器打开链接",
+      "note": "用外部浏览器打开（Shift+O 打开并标为已读）",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "外开链接"
+        },
+        "en": {
+          "action": "Open in Browser",
+          "short": "Browser",
+          "note": "open-in-browser (Shift+O mark read)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "保存文章到本地",
+      "note": "将当前文章导出保存为文本文件",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "保存文章"
+        },
+        "en": {
+          "action": "Save Article",
+          "short": "Save",
+          "note": "save"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "显示文章内 URL 列表",
+      "note": "提取文中所有超链接（Ctrl+U 切换源码视图）",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "文中链接"
+        },
+        "en": {
+          "action": "Show URLs in Article",
+          "short": "Show URLs",
+          "note": "show-urls (Ctrl+U toggle source)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "收藏为书签",
+      "note": "将当前链接/文章发送至 bookmark 命令",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "加书签"
+        },
+        "en": {
+          "action": "Bookmark Article",
+          "short": "Bookmark",
+          "note": "bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "编辑文章标记 Flags",
+      "note": "修改当前文章的自定义 Flags 标签",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "改Flags"
+        },
+        "en": {
+          "action": "Edit Flags",
+          "short": "Flags",
+          "note": "edit-flags"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "列表排序",
+      "note": "按规则排序当前列表（Shift+G 反向排序）",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "排序"
+        },
+        "en": {
+          "action": "Sort List",
+          "short": "Sort",
+          "note": "sort (Shift+G rev-sort)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "打开第 1 个链接",
+      "note": "文章内数字键 1–9 与 0 直接打开对应编号 URL",
+      "category": "文章与标记",
+      "i18n": {
+        "zh": {
+          "short": "开链接1"
+        },
+        "en": {
+          "action": "Open URL 1 (1-0)",
+          "short": "URL 1",
+          "note": "one..zero open URL 1..10"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "加入播客下载队列",
+      "note": "在 Podboat 中将音频附件加入下载队列",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "入下载队"
+        },
+        "en": {
+          "action": "Enqueue Download",
+          "short": "Enqueue",
+          "note": "enqueue"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "下载队列文件",
+      "note": "在 Podboat 中启动下载（c 取消，Shift+D 删除，Shift+P 清理）",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "下载文件"
+        },
+        "en": {
+          "action": "Download Podcast",
+          "short": "Download",
+          "note": "pb-download (c cancel, Shift+D delete)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "查看打开对话框列表",
+      "note": "查看全部对话框（Ctrl+V 下一个，Ctrl+G 上一个，Ctrl+X 关闭）",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "对话列表"
+        },
+        "en": {
+          "action": "View Open Dialogs",
+          "short": "Dialogs",
+          "note": "view-dialogs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "编辑订阅 URL 文件",
+      "note": "打开编辑器编辑订阅源 urls 列表",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "编订阅表"
+        },
+        "en": {
+          "action": "Edit Subscribed URLs",
+          "short": "Edit URLs",
+          "note": "edit-urls"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "重绘终端屏幕",
+      "note": "刷新并重新绘制 TUI 界面",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "重绘屏幕"
+        },
+        "en": {
+          "action": "Redraw Screen",
+          "short": "Redraw",
+          "note": "redraw"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Semicolon",
+      "action": "打开命令行 (:)",
+      "note": "输入 : 运行 Newsboat 命令",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "命令行"
+        },
+        "en": {
+          "action": "Open Command Line",
+          "short": "Cmd Line",
+          "note": "cmdline"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "调用宏前缀 (,)",
+      "note": "后接宏触发字母执行预设宏命令",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "宏前缀"
+        },
+        "en": {
+          "action": "Macro Prefix",
+          "short": "Macro",
+          "note": "macro-prefix"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "打开帮助弹窗 (?)",
+      "note": "查看当前界面完整快捷键帮助",
+      "category": "下载与工具",
+      "i18n": {
+        "zh": {
+          "short": "帮助"
+        },
+        "en": {
+          "action": "Help Dialog",
+          "short": "Help",
+          "note": "help"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "newsboat",
+    "appId": "newsboat",
+    "appVersion": "2.38+",
+    "name": "Newsboat 终端 RSS 阅读器",
+    "nameEn": "Newsboat Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "notes"
+    ],
+    "homepage": "https://github.com/newsboat/newsboat",
+    "matchProcesses": [
+      "newsboat"
+    ],
+    "aliases": [
+      "Newsboat RSS"
+    ],
+    "tags": [
+      "RSS",
+      "终端",
+      "TUI",
+      "开源"
+    ],
+    "tagsEn": [
+      "RSS",
+      "Terminal",
+      "TUI",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux",
+      "mac"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Newsboat 官方仓库源码 (newsboat/newsboat src/keymap.cpp opdescs 默认绑定表) 核验整理。",
+    "sourceNoteEn": "Verified verbatim against newsboat/newsboat src/keymap.cpp opdescs default keys.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

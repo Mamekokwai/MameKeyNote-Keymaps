@@ -1,0 +1,1039 @@
+{
+  "version": 1,
+  "app": "niri",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "启动与系统": "#2563eb",
+    "列与窗口导航": "#7c3aed",
+    "工作区与显示器": "#0d9488",
+    "布局与尺寸": "#059669",
+    "截屏与录屏": "#d97706"
+  },
+  "categoryLabels": {
+    "启动与系统": {
+      "zh": "启动与系统",
+      "en": "System & Launch"
+    },
+    "列与窗口导航": {
+      "zh": "列与窗口导航",
+      "en": "Focus & Move"
+    },
+    "工作区与显示器": {
+      "zh": "工作区与显示器",
+      "en": "Workspaces"
+    },
+    "布局与尺寸": {
+      "zh": "布局与尺寸",
+      "en": "Layout & Size"
+    },
+    "截屏与录屏": {
+      "zh": "截屏与录屏",
+      "en": "Capture & Cast"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "显示快捷键总览",
+      "note": "弹出 niri 关键热键提示浮层",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "热键总览"
+        },
+        "en": {
+          "action": "Show Hotkey Overlay",
+          "short": "Hotkeys",
+          "note": "show-hotkey-overlay"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyT",
+      "action": "打开终端 (alacritty)",
+      "note": "默认启动 alacritty 终端模拟器",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "开终端"
+        },
+        "en": {
+          "action": "Open Terminal",
+          "short": "Terminal",
+          "note": "spawn alacritty"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyD",
+      "action": "打开启动器 (fuzzel)",
+      "note": "默认启动 fuzzel 应用启动器",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "启动器"
+        },
+        "en": {
+          "action": "Run Launcher",
+          "short": "Launcher",
+          "note": "spawn fuzzel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "锁屏 (swaylock)",
+      "note": "启动 swaylock 锁定当前会话屏幕",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "锁屏"
+        },
+        "en": {
+          "action": "Lock Screen",
+          "short": "Lock",
+          "note": "spawn swaylock"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyQ",
+      "action": "关闭当前窗口",
+      "note": "关闭获得焦点的窗口（同 Alt+F4）",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "关窗口"
+        },
+        "en": {
+          "action": "Close Window",
+          "short": "Close",
+          "note": "close-window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Escape",
+      "action": "切换热键抑制开关",
+      "note": "远程桌面或虚拟机场景下强制切换快捷键拦截",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "热键抑制"
+        },
+        "en": {
+          "action": "Toggle Shortcuts Inhibit",
+          "short": "Inhibit",
+          "note": "toggle-keyboard-shortcuts-inhibit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "退出 niri 会话",
+      "note": "弹出确认框退出（同 Ctrl+Alt+Delete）",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "退出niri"
+        },
+        "en": {
+          "action": "Quit niri",
+          "short": "Quit",
+          "note": "quit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "关闭显示器电源",
+      "note": "将显示器置为息屏节能状态",
+      "category": "启动与系统",
+      "i18n": {
+        "zh": {
+          "short": "关显示器"
+        },
+        "en": {
+          "action": "Power Off Monitors",
+          "short": "Mon Off",
+          "note": "power-off-monitors"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyH",
+      "action": "聚焦左侧列",
+      "note": "将焦点移到左侧窗口列（同 Mod+←）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左列"
+        },
+        "en": {
+          "action": "Focus Column Left",
+          "short": "Focus L",
+          "note": "focus-column-left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyJ",
+      "action": "聚焦下方窗口",
+      "note": "将焦点移到列内下方窗口（同 Mod+↓）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦下窗"
+        },
+        "en": {
+          "action": "Focus Window Down",
+          "short": "Focus D",
+          "note": "focus-window-down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyK",
+      "action": "聚焦上方窗口",
+      "note": "将焦点移到列内上方窗口（同 Mod+↑）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦上窗"
+        },
+        "en": {
+          "action": "Focus Window Up",
+          "short": "Focus U",
+          "note": "focus-window-up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyL",
+      "action": "聚焦右侧列",
+      "note": "将焦点移到右侧窗口列（同 Mod+→）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦右列"
+        },
+        "en": {
+          "action": "Focus Column Right",
+          "short": "Focus R",
+          "note": "focus-column-right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "向左移动窗口列",
+      "note": "移动当前列至左侧（同 Mod+Ctrl+←）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "左移列"
+        },
+        "en": {
+          "action": "Move Column Left",
+          "short": "Move L",
+          "note": "move-column-left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "向下移动窗口",
+      "note": "移动当前窗口至下方（同 Mod+Ctrl+↓）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "下移窗"
+        },
+        "en": {
+          "action": "Move Window Down",
+          "short": "Move D",
+          "note": "move-window-down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyK",
+      "action": "向上移动窗口",
+      "note": "移动当前窗口至上方（同 Mod+Ctrl+↑）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "上移窗"
+        },
+        "en": {
+          "action": "Move Window Up",
+          "short": "Move U",
+          "note": "move-window-up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "向右移动窗口列",
+      "note": "移动当前列至右侧（同 Mod+Ctrl+→）",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "右移列"
+        },
+        "en": {
+          "action": "Move Column Right",
+          "short": "Move R",
+          "note": "move-column-right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Home",
+      "action": "聚焦首列",
+      "note": "跳转至当前工作区最左侧列",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦首列"
+        },
+        "en": {
+          "action": "Focus First Column",
+          "short": "First Col",
+          "note": "focus-column-first"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "End",
+      "action": "聚焦末列",
+      "note": "跳转至当前工作区最右侧列",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "聚焦末列"
+        },
+        "en": {
+          "action": "Focus Last Column",
+          "short": "Last Col",
+          "note": "focus-column-last"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Home",
+      "action": "移列至首列",
+      "note": "将当前列移到工作区最左侧",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "移至首列"
+        },
+        "en": {
+          "action": "Move Column First",
+          "short": "To First",
+          "note": "move-column-to-first"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "End",
+      "action": "移列至末列",
+      "note": "将当前列移到工作区最右侧",
+      "category": "列与窗口导航",
+      "i18n": {
+        "zh": {
+          "short": "移至末列"
+        },
+        "en": {
+          "action": "Move Column Last",
+          "short": "To Last",
+          "note": "move-column-to-last"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "聚焦左显示器",
+      "note": "切换焦点到左侧显示器（J/K/L 与方向键同理）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "聚焦左屏"
+        },
+        "en": {
+          "action": "Focus Monitor Left",
+          "short": "Mon Left",
+          "note": "focus-monitor-left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "移列至左显示器",
+      "note": "将当前列移到左侧屏幕（J/K/L 与方向键同理）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "移至左屏"
+        },
+        "en": {
+          "action": "Move Col Monitor Left",
+          "short": "To MonL",
+          "note": "move-column-to-monitor-left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyU",
+      "action": "下一工作区",
+      "note": "向下切换工作区（同 Mod+PageDown）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "下工作区"
+        },
+        "en": {
+          "action": "Focus Workspace Down",
+          "short": "WS Down",
+          "note": "focus-workspace-down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyI",
+      "action": "上一工作区",
+      "note": "向上切换工作区（同 Mod+PageUp）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "上工作区"
+        },
+        "en": {
+          "action": "Focus Workspace Up",
+          "short": "WS Up",
+          "note": "focus-workspace-up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "移列至下工作区",
+      "note": "将当前列移到下方工作区（同 Mod+Ctrl+PageDown）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "列移下区"
+        },
+        "en": {
+          "action": "Move Col WS Down",
+          "short": "Col WSDn",
+          "note": "move-column-to-workspace-down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "移列至上工作区",
+      "note": "将当前列移到上方工作区（同 Mod+Ctrl+PageUp）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "列移上区"
+        },
+        "en": {
+          "action": "Move Col WS Up",
+          "short": "Col WSUp",
+          "note": "move-column-to-workspace-up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyU",
+      "action": "下移工作区顺序",
+      "note": "将当前工作区整体下移（I/PageUp 上移）",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "下移工作区"
+        },
+        "en": {
+          "action": "Move Workspace Down",
+          "short": "Move WSDn",
+          "note": "move-workspace-down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Digit1",
+      "action": "切换至工作区 1",
+      "note": "Mod+1 到 Mod+9 切换至对应工作区",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "工作区1"
+        },
+        "en": {
+          "action": "Focus Workspace 1",
+          "short": "WS 1",
+          "note": "focus-workspace 1 (1-9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "Digit1",
+      "action": "移列至工作区 1",
+      "note": "Mod+Ctrl+1 到 Mod+Ctrl+9 移动当前列至工作区",
+      "category": "工作区与显示器",
+      "i18n": {
+        "zh": {
+          "short": "移至区1"
+        },
+        "en": {
+          "action": "Move Col to WS 1",
+          "short": "Move WS1",
+          "note": "move-column-to-workspace 1 (1-9)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketLeft",
+      "action": "向左合并或移出窗口",
+      "note": "将窗口并入左侧列或从列中移出",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "左并/移出"
+        },
+        "en": {
+          "action": "Consume/Expel Left",
+          "short": "Merge L",
+          "note": "consume-or-expel-window-left"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "BracketRight",
+      "action": "向右合并或移出窗口",
+      "note": "将窗口并入右侧列或从列中移出",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "右并/移出"
+        },
+        "en": {
+          "action": "Consume/Expel Right",
+          "short": "Merge R",
+          "note": "consume-or-expel-window-right"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Comma",
+      "action": "收入右侧窗口进列",
+      "note": "把右侧窗口并入当前焦点列底部",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "并入当前列"
+        },
+        "en": {
+          "action": "Consume into Column",
+          "short": "Consume",
+          "note": "consume-window-into-column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Period",
+      "action": "移出列底窗口",
+      "note": "把当前列底部窗口弹出到右侧新列",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "弹出窗口"
+        },
+        "en": {
+          "action": "Expel from Column",
+          "short": "Expel",
+          "note": "expel-window-from-column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyR",
+      "action": "切换预设列宽",
+      "note": "在 preset-column-widths 中正向循环（Shift+R 反向）",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "预设列宽"
+        },
+        "en": {
+          "action": "Preset Column Width",
+          "short": "Col Width",
+          "note": "switch-preset-column-width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重置窗口高度",
+      "note": "将当前窗口高度恢复默认自动比例",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "重置高"
+        },
+        "en": {
+          "action": "Reset Window Height",
+          "short": "Reset Ht",
+          "note": "reset-window-height"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyF",
+      "action": "最大化当前列",
+      "note": "横向最大化当前列（留边框间距）",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "最大化列"
+        },
+        "en": {
+          "action": "Maximize Column",
+          "short": "Max Col",
+          "note": "maximize-column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全屏当前窗口",
+      "note": "将当前窗口切换为真正全屏",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "全屏"
+        },
+        "en": {
+          "action": "Fullscreen Window",
+          "short": "Full Scr",
+          "note": "fullscreen-window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyM",
+      "action": "贴边最大化窗口",
+      "note": "无间距最大化当前窗口到屏幕边缘",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "贴边最大"
+        },
+        "en": {
+          "action": "Maximize to Edges",
+          "short": "Max Edge",
+          "note": "maximize-window-to-edges"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "扩展填满可用宽度",
+      "note": "将当前列拉伸填满屏幕剩余可视宽度",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "填满余宽"
+        },
+        "en": {
+          "action": "Expand Column",
+          "short": "Expand",
+          "note": "expand-column-to-available-width"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyC",
+      "action": "居中当前列",
+      "note": "将焦点列水平居中显示（Mod+Ctrl+C 居中全部可见列）",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "居中列"
+        },
+        "en": {
+          "action": "Center Column",
+          "short": "Center",
+          "note": "center-column"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Minus",
+      "action": "列宽 -10%",
+      "note": "缩窄当前列宽度 10%（Shift+- 调窗口高）",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "列宽-10%"
+        },
+        "en": {
+          "action": "Column Width -10%",
+          "short": "Width-",
+          "note": "set-column-width -10%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "Equal",
+      "action": "列宽 +10%",
+      "note": "加宽当前列宽度 10%（Shift+= 调窗口高）",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "列宽+10%"
+        },
+        "en": {
+          "action": "Column Width +10%",
+          "short": "Width+",
+          "note": "set-column-width +10%"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyV",
+      "action": "切换浮动/平铺",
+      "note": "将焦点窗口在浮动与平铺间切换",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "浮动切换"
+        },
+        "en": {
+          "action": "Toggle Floating",
+          "short": "Float",
+          "note": "toggle-window-floating"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "切换浮动/平铺焦点",
+      "note": "在浮动层与平铺层窗口间切焦点",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "切焦点层"
+        },
+        "en": {
+          "action": "Focus Float/Tile",
+          "short": "Focus Flt",
+          "note": "switch-focus-between-floating-and-tiling"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta"
+      ],
+      "code": "KeyW",
+      "action": "切换列标签页显示",
+      "note": "将当前列改为垂直堆叠标签页模式",
+      "category": "布局与尺寸",
+      "i18n": {
+        "zh": {
+          "short": "标签列"
+        },
+        "en": {
+          "action": "Toggle Tabbed Column",
+          "short": "Tab Col",
+          "note": "toggle-column-tabbed-display"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PrintScreen",
+      "action": "区域截屏",
+      "note": "交互式框选截图（Ctrl+Print 全屏，Alt+Print 窗口）",
+      "category": "截屏与录屏",
+      "i18n": {
+        "zh": {
+          "short": "截屏"
+        },
+        "en": {
+          "action": "Screenshot",
+          "short": "Shot",
+          "note": "screenshot (Ctrl screen, Alt window)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "动态投屏设为当前屏",
+      "note": "将动态投屏源切为焦点显示器",
+      "category": "截屏与录屏",
+      "i18n": {
+        "zh": {
+          "short": "投当前屏"
+        },
+        "en": {
+          "action": "Dynamic Cast Monitor",
+          "short": "Cast Mon",
+          "note": "set-dynamic-cast-monitor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Meta",
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "动态投屏设为当前窗",
+      "note": "将动态投屏源切为焦点窗口（Super+Alt+C 清除）",
+      "category": "截屏与录屏",
+      "i18n": {
+        "zh": {
+          "short": "投当前窗"
+        },
+        "en": {
+          "action": "Dynamic Cast Window",
+          "short": "Cast Win",
+          "note": "set-dynamic-cast-window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "Tab",
+      "action": "聚焦下一面板",
+      "note": "在 layer-shell 面板间向前切焦点（Shift 反向）",
+      "category": "截屏与录屏",
+      "i18n": {
+        "zh": {
+          "short": "下一面板"
+        },
+        "en": {
+          "action": "Focus Next Panel",
+          "short": "Next Pnl",
+          "note": "focus-panel-next"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "niri",
+    "appId": "niri",
+    "appVersion": "25.x",
+    "name": "niri 可滚动平铺窗口管理器",
+    "nameEn": "niri Default",
+    "category": "other",
+    "categoryTags": [
+      "other",
+      "dev"
+    ],
+    "homepage": "https://github.com/YaLTeR/niri",
+    "matchProcesses": [
+      "niri"
+    ],
+    "aliases": [
+      "niri WM",
+      "niri Wayland"
+    ],
+    "tags": [
+      "平铺窗口",
+      "Wayland",
+      "Linux",
+      "Rust",
+      "开源"
+    ],
+    "tagsEn": [
+      "Tiling WM",
+      "Wayland",
+      "Linux",
+      "Rust",
+      "Open Source"
+    ],
+    "platforms": [
+      "linux"
+    ],
+    "basePlatform": "win",
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 niri 官方仓库默认配置 (YaLTeR/niri resources/default-config.kdl) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against YaLTeR/niri resources/default-config.kdl.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:46:00Z",
+    "keyboardLayoutNote": "US ANSI (TTY 下 Mod = Super/Meta；winit 窗口下为 Alt)",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "app": "Unreal Engine 5 (Blueprint)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "图表与编译": "#2563eb",
+    "节点与调试": "#7c3aed",
+    "快速生成节点": "#0d9488"
+  },
+  "categoryLabels": {
+    "图表与编译": {
+      "zh": "图表与编译",
+      "en": "Graph & Compile"
+    },
+    "节点与调试": {
+      "zh": "节点与调试",
+      "en": "Nodes & Debug"
+    },
+    "快速生成节点": {
+      "zh": "快速生成节点",
+      "en": "Spawn Nodes"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F7",
+      "action": "编译当前蓝图",
+      "note": "检查并编译当前 Blueprint 图表",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "编译蓝图"
+        },
+        "en": {
+          "action": "Compile Blueprint",
+          "short": "Compile",
+          "note": "Compile the active Blueprint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存当前蓝图",
+      "note": "保存对蓝图资产的修改",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Blueprint",
+          "short": "Save",
+          "note": "Save Blueprint asset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "当前蓝图内查找",
+      "note": "在当前蓝图的所有图表中搜索节点或变量",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "蓝图查找"
+        },
+        "en": {
+          "action": "Find in Blueprint",
+          "short": "Find",
+          "note": "Find nodes or variables in this Blueprint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "全局跨蓝图查找",
+      "note": "在项目内所有蓝图中搜索引用与节点",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "全局查找"
+        },
+        "en": {
+          "action": "Find in All Blueprints",
+          "short": "Find All",
+          "note": "Find across all Blueprints in project"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "缩放适配选中节点",
+      "note": "将图表视图居中缩放到当前选中的节点",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "适配选区"
+        },
+        "en": {
+          "action": "Zoom to Selection",
+          "short": "Zoom Sel",
+          "note": "Zoom graph to fit selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "进入子图表",
+      "note": "钻入当前选中的折叠图、宏或函数子图表",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "进子图表"
+        },
+        "en": {
+          "action": "Go into Child Graph",
+          "short": "Child Grp",
+          "note": "Enter selected child graph or macro"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "返回父图表",
+      "note": "从子图表返回上一级父蓝图图表",
+      "category": "图表与编译",
+      "i18n": {
+        "zh": {
+          "short": "返父图表"
+        },
+        "en": {
+          "action": "Return to Parent Graph",
+          "short": "Parent Grp",
+          "note": "Navigate back to parent graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名节点/注释",
+      "note": "编辑选中节点或注释框的标题",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Node / Comment",
+          "short": "Rename",
+          "note": "Rename selected node or edit comment title"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换节点断点",
+      "note": "在所有选中节点上添加或移除调试断点",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "切换断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint",
+          "short": "Breakpt",
+          "note": "Toggle breakpoint on selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F9",
+      "action": "清除全部断点",
+      "note": "一键移除当前蓝图中的所有调试断点",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "清全断点"
+        },
+        "en": {
+          "action": "Clear All Breakpoints",
+          "short": "Clr BPs",
+          "note": "Remove all breakpoints in Blueprint"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中节点",
+      "note": "删除节点（Shift+Delete 删除并自动重连执行引脚）",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Delete Selected Nodes",
+          "short": "Delete",
+          "note": "Delete nodes (Shift+Delete reconnects exec pins)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Delete",
+      "action": "删节点并重连执行线",
+      "note": "删除选中节点同时保持前后 Exec 连线不断开",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "删并重连"
+        },
+        "en": {
+          "action": "Delete & Reconnect",
+          "short": "Del+Conn",
+          "note": "Delete node and reconnect execution pins"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "为选区添加注释框",
+      "note": "用 Comment Box 包裹当前选中的所有节点",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "加注释框"
+        },
+        "en": {
+          "action": "Add Comment Box",
+          "short": "Comment",
+          "note": "Add a Comment Box around selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "水平拉直对齐连线",
+      "note": "拉直选中节点之间的连接线并对齐节点",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "对齐连线"
+        },
+        "en": {
+          "action": "Straighten Connections",
+          "short": "Align",
+          "note": "Straighten wires and align selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中节点",
+      "note": "原地复制选中的节点及连线",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Duplicate Selection",
+          "short": "Duplicate",
+          "note": "Duplicate selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切节点",
+      "note": "剪切选中节点到剪贴板",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "剪切"
+        },
+        "en": {
+          "action": "Cut Selection",
+          "short": "Cut",
+          "note": "Cut selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制节点",
+      "note": "复制选中节点（可跨蓝图粘贴为文本）",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Selection",
+          "short": "Copy",
+          "note": "Copy selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "将剪贴板中的节点粘贴到图表",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Selection",
+          "short": "Paste",
+          "note": "Paste nodes into graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步图表操作",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last graph edit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyY",
+      "action": "重做",
+      "note": "恢复已撤销的图表操作",
+      "category": "节点与调试",
+      "i18n": {
+        "zh": {
+          "short": "重做"
+        },
+        "en": {
+          "action": "Redo",
+          "short": "Redo",
+          "note": "Redo undone edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "生成 Branch 分支 (+左键)",
+      "note": "按住 B 在图表空白处左键单击快速创建 Branch 节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Branch节点"
+        },
+        "en": {
+          "action": "Spawn Branch (+LMB)",
+          "short": "Branch",
+          "note": "Hold B + Left-Click to create Branch node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "生成 Delay 延迟 (+左键)",
+      "note": "按住 D + 左键单击创建 Delay 延迟节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Delay节点"
+        },
+        "en": {
+          "action": "Spawn Delay (+LMB)",
+          "short": "Delay",
+          "note": "Hold D + Left-Click to create Delay node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "生成 Sequence 序列 (+左键)",
+      "note": "按住 S + 左键单击创建 Sequence 顺序执行节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Sequence"
+        },
+        "en": {
+          "action": "Spawn Sequence (+LMB)",
+          "short": "Sequence",
+          "note": "Hold S + Left-Click to create Sequence node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "生成 Gate 门控 (+左键)",
+      "note": "按住 G + 左键单击创建 Gate 逻辑门节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Gate节点"
+        },
+        "en": {
+          "action": "Spawn Gate (+LMB)",
+          "short": "Gate",
+          "note": "Hold G + Left-Click to create Gate node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "生成 For-Each 循环 (+左键)",
+      "note": "按住 F + 左键单击创建 For-Each Loop 节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "ForEach"
+        },
+        "en": {
+          "action": "Spawn For-Each (+LMB)",
+          "short": "ForEach",
+          "note": "Hold F + Left-Click to create For-Each Loop"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "生成 MultiGate (+左键)",
+      "note": "按住 M + 左键单击创建 Multi-Gate 多路门节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "MultiGate"
+        },
+        "en": {
+          "action": "Spawn Multi-Gate (+LMB)",
+          "short": "MultiGate",
+          "note": "Hold M + Left-Click to create Multi-Gate node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "生成 Do N 节点 (+左键)",
+      "note": "按住 N + 左键单击创建 Do N Times 节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Do N节点"
+        },
+        "en": {
+          "action": "Spawn Do N (+LMB)",
+          "short": "Do N",
+          "note": "Hold N + Left-Click to create Do N node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "生成 Do Once 节点 (+左键)",
+      "note": "按住 O + 左键单击创建 Do Once 单次执行节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Do Once"
+        },
+        "en": {
+          "action": "Spawn Do Once (+LMB)",
+          "short": "Do Once",
+          "note": "Hold O + Left-Click to create Do Once node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "生成 BeginPlay 事件 (+左键)",
+      "note": "按住 P + 左键单击创建 Event BeginPlay 节点",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "BeginPlay"
+        },
+        "en": {
+          "action": "Spawn BeginPlay (+LMB)",
+          "short": "BeginPlay",
+          "note": "Hold P + Left-Click to create BeginPlay event"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "添加选中 Actor 引用 (+左键)",
+      "note": "关卡蓝图中按住 R + 左键单击添加当前选中 Actor 引用",
+      "category": "快速生成节点",
+      "i18n": {
+        "zh": {
+          "short": "Actor引用"
+        },
+        "en": {
+          "action": "Add Actor Ref (+LMB)",
+          "short": "Actor Ref",
+          "note": "Hold R + LMB in Level Blueprint to add selected Actor ref"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unreal-engine-blueprint",
+    "appId": "unreal-engine-blueprint",
+    "appVersion": "5.x",
+    "name": "虚幻引擎 5 蓝图编辑器",
+    "nameEn": "Unreal Engine 5 Blueprint Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "dev"
+    ],
+    "homepage": "https://www.unrealengine.com/",
+    "matchProcesses": [
+      "unrealeditor.exe",
+      "UnrealEditor"
+    ],
+    "aliases": [
+      "UE5 Blueprint",
+      "虚幻蓝图",
+      "Blueprint Editor"
+    ],
+    "tags": [
+      "虚幻引擎",
+      "UE5",
+      "蓝图",
+      "可视化脚本",
+      "游戏开发"
+    ],
+    "tagsEn": [
+      "Unreal Engine",
+      "UE5",
+      "Blueprint",
+      "Visual Scripting",
+      "Game Dev"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyF",
+      "Ctrl+Shift::KeyF",
+      "Ctrl::KeyS",
+      "Ctrl::KeyZ",
+      "Ctrl::KeyY",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyD",
+      "Ctrl+Shift::F9"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Epic Games 官方文档《Blueprint Editor Cheat Sheet》(UE 5.x) 完整核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Epic Games 'Blueprint Editor Cheat Sheet' (UE 5.x).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:55:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

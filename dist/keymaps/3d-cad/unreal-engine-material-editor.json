@@ -1,0 +1,547 @@
+{
+  "version": 1,
+  "app": "Unreal Engine 5 (Material Editor)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "图表与预览": "#2563eb",
+    "常用运算节点": "#7c3aed",
+    "参数与纹理节点": "#0d9488"
+  },
+  "categoryLabels": {
+    "图表与预览": {
+      "zh": "图表与预览",
+      "en": "Graph & Preview"
+    },
+    "常用运算节点": {
+      "zh": "常用运算节点",
+      "en": "Math Nodes"
+    },
+    "参数与纹理节点": {
+      "zh": "参数与纹理节点",
+      "en": "Param & Texture"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存材质资产",
+      "note": "编译并保存当前材质或材质函数",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "保存材质"
+        },
+        "en": {
+          "action": "Save Material",
+          "short": "Save",
+          "note": "Save active Material asset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "强制刷新所有预览",
+      "note": "强制重新渲染所有材质节点缩略图与视口预览",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "刷新预览"
+        },
+        "en": {
+          "action": "Force Refresh Previews",
+          "short": "Refresh",
+          "note": "Force refresh material node previews"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "添加注释框 (Comment)",
+      "note": "用注释块框选分组当前选中的材质表达式",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "加注释框"
+        },
+        "en": {
+          "action": "Add Comment Box",
+          "short": "Comment",
+          "note": "Create comment box around selected expressions"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "水平对齐节点",
+      "note": "快速拉直连线并水平对齐选中的材质节点",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "对齐节点"
+        },
+        "en": {
+          "action": "Align Nodes Horizontally",
+          "short": "Align",
+          "note": "Align selected material nodes horizontally"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名参数/注释",
+      "note": "重命名选中的参数节点或注释框标题",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Node",
+          "short": "Rename",
+          "note": "Rename selected parameter or comment"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中节点",
+      "note": "原地快速复制选中的材质表达式",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Duplicate Node",
+          "short": "Duplicate",
+          "note": "Duplicate selected expression(s)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除节点或连线",
+      "note": "移除选中的表达式节点或点击选中的连线（Alt+左键断开引脚）",
+      "category": "图表与预览",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Node / Wire",
+          "short": "Delete",
+          "note": "Delete selected node or wire (Alt+LMB breaks pin)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "生成 Constant 常量 (+左键)",
+      "note": "按住 1 + 左键单击生成单通道标量常量",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Constant1"
+        },
+        "en": {
+          "action": "Constant (+LMB)",
+          "short": "Const 1",
+          "note": "Hold 1 + LMB to place Constant"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "生成 Constant2Vector (+左键)",
+      "note": "按住 2 + 左键单击生成二维向量常量",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Vector2"
+        },
+        "en": {
+          "action": "Constant2Vector (+LMB)",
+          "short": "Const 2",
+          "note": "Hold 2 + LMB to place Constant2Vector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "生成 Constant3Vector (+左键)",
+      "note": "按住 3 + 左键单击生成三维颜色/向量常量",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Vector3"
+        },
+        "en": {
+          "action": "Constant3Vector (+LMB)",
+          "short": "Const 3",
+          "note": "Hold 3 + LMB to place Constant3Vector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "生成 Constant4Vector (+左键)",
+      "note": "按住 4 + 左键单击生成四维 RGBA 向量常量",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Vector4"
+        },
+        "en": {
+          "action": "Constant4Vector (+LMB)",
+          "short": "Const 4",
+          "note": "Hold 4 + LMB to place Constant4Vector"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "生成 Add 加法 (+左键)",
+      "note": "按住 A + 左键单击插入 Add 表达式",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Add加法"
+        },
+        "en": {
+          "action": "Add Expression (+LMB)",
+          "short": "Add",
+          "note": "Hold A + LMB to place Add expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "生成 Multiply 乘法 (+左键)",
+      "note": "按住 M + 左键单击插入 Multiply 乘法节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Multiply"
+        },
+        "en": {
+          "action": "Multiply (+LMB)",
+          "short": "Multiply",
+          "note": "Hold M + LMB to place Multiply expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "生成 Divide 除法 (+左键)",
+      "note": "按住 D + 左键单击插入 Divide 除法节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Divide"
+        },
+        "en": {
+          "action": "Divide (+LMB)",
+          "short": "Divide",
+          "note": "Hold D + LMB to place Divide expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "生成 Lerp 线性插值 (+左键)",
+      "note": "图表中按住 L + 左键插入 Lerp；预览窗口按住 L + 左键旋转光源",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Lerp插值"
+        },
+        "en": {
+          "action": "Linear Interpolate (+LMB)",
+          "short": "Lerp",
+          "note": "Hold L + LMB for Lerp (or rotate light in preview)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "生成 OneMinus 1-x (+左键)",
+      "note": "按住 O + 左键单击插入 OneMinus 取反节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "OneMinus"
+        },
+        "en": {
+          "action": "One Minus (+LMB)",
+          "short": "1-X Node",
+          "note": "Hold O + LMB to place OneMinus expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "生成 Power 幂运算 (+左键)",
+      "note": "按住 E + 左键单击插入 Power 乘方节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Power幂"
+        },
+        "en": {
+          "action": "Power (+LMB)",
+          "short": "Power",
+          "note": "Hold E + LMB to place Power expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "生成 Normalize 归一化 (+左键)",
+      "note": "按住 N + 左键单击插入 Normalize 向量归一化节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "Normalize"
+        },
+        "en": {
+          "action": "Normalize (+LMB)",
+          "short": "Normalize",
+          "note": "Hold N + LMB to place Normalize expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "生成 If 条件分支 (+左键)",
+      "note": "按住 I + 左键单击插入 If 条件比较节点",
+      "category": "常用运算节点",
+      "i18n": {
+        "zh": {
+          "short": "If分支"
+        },
+        "en": {
+          "action": "If Expression (+LMB)",
+          "short": "If Node",
+          "note": "Hold I + LMB to place If expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "生成 ScalarParameter (+左键)",
+      "note": "按住 S + 左键单击插入可实例化的标量参数",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "标量参数"
+        },
+        "en": {
+          "action": "Scalar Parameter (+LMB)",
+          "short": "Scalar P",
+          "note": "Hold S + LMB to place Scalar Parameter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "生成 VectorParameter (+左键)",
+      "note": "按住 V + 左键单击插入可实例化的四维颜色向量参数",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "向量参数"
+        },
+        "en": {
+          "action": "Vector Parameter (+LMB)",
+          "short": "Vector P",
+          "note": "Hold V + LMB to place Vector Parameter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "生成 TextureSample (+左键)",
+      "note": "按住 T + 左键单击插入纹理采样器节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "纹理采样"
+        },
+        "en": {
+          "action": "Texture Sample (+LMB)",
+          "short": "Tex Samp",
+          "note": "Hold T + LMB to place Texture Sample"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "生成 TextureCoordinate (+左键)",
+      "note": "按住 U + 左键单击插入 UV 纹理坐标节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "UV坐标"
+        },
+        "en": {
+          "action": "Texture Coordinate (+LMB)",
+          "short": "TexCoord",
+          "note": "Hold U + LMB to place Texture Coordinate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "生成 Panner UV 滚动 (+左键)",
+      "note": "按住 P + 左键单击插入 Panner 动态 UV 平移节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "UV滚动"
+        },
+        "en": {
+          "action": "Panner (+LMB)",
+          "short": "Panner",
+          "note": "Hold P + LMB to place Panner expression"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "生成 BumpOffset 视差 (+左键)",
+      "note": "按住 B + 左键单击插入 Bump Offset 视差贴图节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "视差偏移"
+        },
+        "en": {
+          "action": "Bump Offset (+LMB)",
+          "short": "BumpOff",
+          "note": "Hold B + LMB to place Bump Offset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "生成 ReflectionVectorWS (+左键)",
+      "note": "按住 R + 左键单击插入世界空间反射向量节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "反射向量"
+        },
+        "en": {
+          "action": "Reflection Vector WS",
+          "short": "Refl Vec",
+          "note": "Hold R + LMB to place ReflectionVectorWS"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "生成 MaterialFunctionCall (+左键)",
+      "note": "按住 F + 左键单击插入材质函数调用节点",
+      "category": "参数与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "材质函数"
+        },
+        "en": {
+          "action": "Material Function (+LMB)",
+          "short": "Mat Func",
+          "note": "Hold F + LMB to place Material Function"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unreal-engine-material-editor",
+    "appId": "unreal-engine-material-editor",
+    "appVersion": "5.x",
+    "name": "虚幻引擎 5 材质编辑器",
+    "nameEn": "Unreal Engine 5 Material Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "design"
+    ],
+    "homepage": "https://www.unrealengine.com/",
+    "matchProcesses": [
+      "unrealeditor.exe",
+      "UnrealEditor"
+    ],
+    "aliases": [
+      "UE5 Material",
+      "虚幻材质编辑器",
+      "Material Graph"
+    ],
+    "tags": [
+      "虚幻引擎",
+      "UE5",
+      "材质",
+      "着色器",
+      "PBR"
+    ],
+    "tagsEn": [
+      "Unreal Engine",
+      "UE5",
+      "Material",
+      "Shader",
+      "PBR"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS",
+      "Ctrl::KeyD"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Epic Games 官方文档《Placing Material Expressions and Functions》、《Create Materials》与《Material Editor UI》完整核验整理。",
+    "sourceNoteEn": "Verified against official Epic Games 'Placing Material Expressions and Functions' and Material Editor docs.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:55:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -7,13 +7,13 @@
 ## 已收录软件与分类
 
 <!-- KEYMAPS_TABLE_START -->
-目前已收录 **1138 款**软件快捷键配置，覆盖 **8 个分类**（点击分类链接查看对应清单，由 `node scripts/build-index.mjs` 自动同步）：
+目前已收录 **1143 款**软件快捷键配置，覆盖 **8 个分类**（点击分类链接查看对应清单，由 `node scripts/build-index.mjs` 自动同步）：
 
 | 分类 | 标识 | 数量 | 详情清单 |
 | --- | --- | ---: | --- |
 | 视频剪辑与后期 | `video` | 98 款 | [查看清单](docs/keymaps/video.md) |
 | 平面设计、UI 与绘画 | `design` | 150 款 | [查看清单](docs/keymaps/design.md) |
-| 三维建模与工业 CAD | `3d-cad` | 157 款 | [查看清单](docs/keymaps/3d-cad.md) |
+| 三维建模与工业 CAD | `3d-cad` | 162 款 | [查看清单](docs/keymaps/3d-cad.md) |
 | 代码编辑器与终端开发工具 | `dev` | 165 款 | [查看清单](docs/keymaps/dev.md) |
 | 笔记与知识管理 | `notes` | 144 款 | [查看清单](docs/keymaps/notes.md) |
 | 办公套件与表格 | `office` | 130 款 | [查看清单](docs/keymaps/office.md) |

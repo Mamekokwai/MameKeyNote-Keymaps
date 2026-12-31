@@ -1,0 +1,1009 @@
+{
+  "version": 1,
+  "app": "Unreal Engine 5 (Sequencer)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与穿梭": "#2563eb",
+    "范围与标记": "#7c3aed",
+    "轨道与导航": "#0d9488",
+    "关键帧与插值": "#059669",
+    "片段与变换": "#d97706"
+  },
+  "categoryLabels": {
+    "播放与穿梭": {
+      "zh": "播放与穿梭",
+      "en": "Play & Shuttle"
+    },
+    "范围与标记": {
+      "zh": "范围与标记",
+      "en": "Range & Marks"
+    },
+    "轨道与导航": {
+      "zh": "轨道与导航",
+      "en": "Tracks & Nav"
+    },
+    "关键帧与插值": {
+      "zh": "关键帧与插值",
+      "en": "Keys & Tangent"
+    },
+    "片段与变换": {
+      "zh": "片段与变换",
+      "en": "Sections & Xform"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停序列",
+      "note": "切换 Sequencer 时间轴播放与暂停",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Toggle Play / Pause",
+          "short": "Play",
+          "note": "Toggle sequence playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "开始播放序列",
+      "note": "启动当前过场序列播放",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "播放"
+        },
+        "en": {
+          "action": "Play Sequence",
+          "short": "Play Seq",
+          "note": "Play the active sequence"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "暂停播放",
+      "note": "停止穿梭并暂停当前序列",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "暂停"
+        },
+        "en": {
+          "action": "Pause Sequence",
+          "short": "Pause",
+          "note": "Pause sequence playback"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "正向变速穿梭 (Shuttle+)",
+      "note": "连按逐步提高正向播放倍速",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "正向穿梭"
+        },
+        "en": {
+          "action": "Shuttle Forward",
+          "short": "Shuttle+",
+          "note": "Play forward and increase speed on repeated press"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "反向变速穿梭 (Shuttle-)",
+      "note": "连按减速并切换为反向倍速播放",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "反向穿梭"
+        },
+        "en": {
+          "action": "Shuttle Backward",
+          "short": "Shuttle-",
+          "note": "Slow down or shuttle backward"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "后退一帧",
+      "note": "时间轴向后单帧步进（Shift+← 按设定步长跳帧）",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Step Back 1 Frame",
+          "short": "Prev Frm",
+          "note": "Step backward by 1 frame (Shift+Left jump increment)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "前进一帧",
+      "note": "时间轴向前单帧步进（Shift+→ 按设定步长跳帧）",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Step Forward 1 Frame",
+          "short": "Next Frm",
+          "note": "Step forward by 1 frame (Shift+Right jump increment)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "跳至序列开头",
+      "note": "将播放头移到序列起始位置",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "序列开头"
+        },
+        "en": {
+          "action": "Jump to Start",
+          "short": "Start",
+          "note": "Jump playhead to start of sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowUp",
+      "action": "跳至序列末尾",
+      "note": "将播放头移到序列结束位置",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "序列末尾"
+        },
+        "en": {
+          "action": "Jump to End",
+          "short": "End",
+          "note": "Jump playhead to end of sequence"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "跳至上一关键帧/边界",
+      "note": "按关键帧与片段边界向后步进",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "上关键帧"
+        },
+        "en": {
+          "action": "Previous Key / Bound",
+          "short": "Prev Key",
+          "note": "Step backward by keyframe and section bounds"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "跳至下一关键帧/边界",
+      "note": "按关键帧与片段边界向前步进",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "下关键帧"
+        },
+        "en": {
+          "action": "Next Key / Bound",
+          "short": "Next Key",
+          "note": "Step forward by keyframe and section bounds"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "输入时间跳转",
+      "note": "输入具体帧号或时间码后回车直达",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "跳至时间"
+        },
+        "en": {
+          "action": "Go to Specific Time",
+          "short": "Go Time",
+          "note": "Type numeric time and press Enter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "切换时间显示格式",
+      "note": "在时间码 Timecode、秒数与帧数间循环切换",
+      "category": "播放与穿梭",
+      "i18n": {
+        "zh": {
+          "short": "时间格式"
+        },
+        "en": {
+          "action": "Cycle Time Display",
+          "short": "Time Fmt",
+          "note": "Cycle between Timecode, Seconds, and Frames"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "设置序列起始时间",
+      "note": "将当前播放头位置设为序列起点 ([)",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "设起点"
+        },
+        "en": {
+          "action": "Set Sequence Start",
+          "short": "Set Start",
+          "note": "Set sequence start time to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "设置序列结束时间",
+      "note": "将当前播放头位置设为序列终点 (])",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "设终点"
+        },
+        "en": {
+          "action": "Set Sequence End",
+          "short": "Set End",
+          "note": "Set sequence end time to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "End",
+      "action": "匹配主序列全部镜头时长",
+      "note": "自动将主序列起止范围设为所有镜头总长",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "匹配总长"
+        },
+        "en": {
+          "action": "Match All Shots Range",
+          "short": "Fit Shots",
+          "note": "Match master sequence start/end to all shots"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "设置自定义选区起点",
+      "note": "将当前播放头设为选区入点 (In)",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "选区入点"
+        },
+        "en": {
+          "action": "Set Selection Start (I)",
+          "short": "Mark In",
+          "note": "Set custom selection range start to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyO",
+      "action": "设置自定义选区终点",
+      "note": "将当前播放头设为选区出点 (Out)",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "选区出点"
+        },
+        "en": {
+          "action": "Set Selection End (O)",
+          "short": "Mark Out",
+          "note": "Set custom selection range end to playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "选区框选上一镜头",
+      "note": "创建覆盖前一个镜头的自定义时间选区",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "选上镜头"
+        },
+        "en": {
+          "action": "Select Previous Shot",
+          "short": "Prev Shot",
+          "note": "Create selection range around previous shot"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "选区框选下一镜头",
+      "note": "创建覆盖后一个镜头的自定义时间选区",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "选下镜头"
+        },
+        "en": {
+          "action": "Select Next Shot",
+          "short": "Next Shot",
+          "note": "Create selection range around next shot"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加/删除时间轴标记",
+      "note": "在当前播放头切换自定义 Marker",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "时间标记"
+        },
+        "en": {
+          "action": "Toggle Timeline Mark",
+          "short": "Mark",
+          "note": "Toggle custom timeline mark at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "跳至上一时间标记",
+      "note": "快速跳转到上一个自定义时间轴标记",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "上个标记"
+        },
+        "en": {
+          "action": "Jump to Prev Mark",
+          "short": "Prev Mrk",
+          "note": "Jump to previous custom timeline mark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "跳至下一时间标记",
+      "note": "快速跳转到下一个自定义时间轴标记",
+      "category": "范围与标记",
+      "i18n": {
+        "zh": {
+          "short": "下个标记"
+        },
+        "en": {
+          "action": "Jump to Next Mark",
+          "short": "Next Mrk",
+          "note": "Jump to next custom timeline mark"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "重置时间轴缩放",
+      "note": "缩放适配完整显示序列起止时间范围",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Frame Start to End",
+          "short": "Zoom Fit",
+          "note": "Restore timeline zoom to frame start and end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "时间轴放大 10%",
+      "note": "按 10% 步进拉近时间轴视图",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "放大时间"
+        },
+        "en": {
+          "action": "Zoom In Timeline 10%",
+          "short": "Zoom In",
+          "note": "Zoom in timeline by 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "时间轴缩小 10%",
+      "note": "按 10% 步进拉远时间轴视图",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "缩小时间"
+        },
+        "en": {
+          "action": "Zoom Out Timeline 10%",
+          "short": "Zoom Out",
+          "note": "Zoom out timeline by 10%"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "展开/折叠选中轨道",
+      "note": "切换单层子轨显隐（Shift+V 含全部后代子轨）",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "折/展轨道"
+        },
+        "en": {
+          "action": "Toggle Track Expand",
+          "short": "Fold Trk",
+          "note": "Expand/collapse selected tracks (Shift+V recursive)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "选中轨道编入文件夹",
+      "note": "将选中的多条轨道打包进新文件夹",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "编入目录"
+        },
+        "en": {
+          "action": "Group Tracks to Folder",
+          "short": "Group",
+          "note": "Group selected tracks into a new folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "从文件夹移出轨道",
+      "note": "将选中轨道移出所属文件夹",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "移出目录"
+        },
+        "en": {
+          "action": "Ungroup Tracks",
+          "short": "Ungroup",
+          "note": "Remove selected tracks from folder"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowLeft",
+      "action": "返回上一查看的镜头",
+      "note": "历史后退打开前一个子序列或镜头（Alt+→ 前进）",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "历史后退"
+        },
+        "en": {
+          "action": "Previous Viewed Shot",
+          "short": "Prev View",
+          "note": "Go back to previously viewed shot/sequence"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索轨道名称",
+      "note": "聚焦 Sequencer 搜索框过滤轨道",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "搜索轨道"
+        },
+        "en": {
+          "action": "Search Track Names",
+          "short": "Find Trk",
+          "note": "Focus search bar to filter tracks"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "将选中 Actor 加入序列",
+      "note": "把视口当前选中的 Actor 添加到 Sequencer",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "添加Actor"
+        },
+        "en": {
+          "action": "Add Selected Actor",
+          "short": "Add Actor",
+          "note": "Add currently selected Actor to Sequencer"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "开关播放自动滚动",
+      "note": "播放时自动滚动时间轴保持播放头可见",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "自动滚动"
+        },
+        "en": {
+          "action": "Toggle Auto-Scroll",
+          "short": "AutoScrl",
+          "note": "Toggle timeline auto-scroll during playback"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "恢复受控对象默认状态",
+      "note": "将所有被 Sequencer 驱动的对象还原至编辑器初始状态",
+      "category": "轨道与导航",
+      "i18n": {
+        "zh": {
+          "short": "还原状态"
+        },
+        "en": {
+          "action": "Restore Animated State",
+          "short": "Restore",
+          "note": "Restore all animated objects to editor-default state"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "在选中轨道打关键帧",
+      "note": "在当前播放头为每条选中轨道创建关键帧",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "打关键帧"
+        },
+        "en": {
+          "action": "Add Keyframe",
+          "short": "Add Key",
+          "note": "Create keyframe for each selected track at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "从历史剪贴板粘贴关键帧",
+      "note": "打开 Sequencer 关键帧剪贴板历史选择粘贴",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "历史粘贴"
+        },
+        "en": {
+          "action": "Paste Key History",
+          "short": "Paste Hst",
+          "note": "Paste copied keyframes from clipboard history"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "选中关键帧左移 1 帧",
+      "note": "将选中关键帧或片段整体向左微移 1 帧",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "左移1帧"
+        },
+        "en": {
+          "action": "Nudge Keys Left 1f",
+          "short": "Nudge L",
+          "note": "Move selected keyframes/sections left 1 frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "选中关键帧右移 1 帧",
+      "note": "将选中关键帧或片段整体向右微移 1 帧",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "右移1帧"
+        },
+        "en": {
+          "action": "Nudge Keys Right 1f",
+          "short": "Nudge R",
+          "note": "Move selected keyframes/sections right 1 frame"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "按指定量移动关键帧",
+      "note": "弹出对话框按精确偏移量移动选中关键帧或片段",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "精确移动"
+        },
+        "en": {
+          "action": "Move Keys by Amount",
+          "short": "Move Keys",
+          "note": "Move selected keyframes/sections by specified amount"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "设为自动曲线切线 (Auto)",
+      "note": "1 Auto、2 User、3 Break、4 Linear、5 Constant",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "Auto切线"
+        },
+        "en": {
+          "action": "Auto Tangent (1-5)",
+          "short": "Auto Key",
+          "note": "Set key tangent to Cubic Auto (1-5 for modes)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "设为线性插值 (Linear)",
+      "note": "将选中关键帧设为直线匀速过渡",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "线性插值"
+        },
+        "en": {
+          "action": "Linear Tangent",
+          "short": "Linear",
+          "note": "Set selected key tangent to Linear"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "设为阶梯常量 (Constant)",
+      "note": "将选中关键帧设为无过渡阶梯跳变",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "常量插值"
+        },
+        "en": {
+          "action": "Constant Tangent",
+          "short": "Constant",
+          "note": "Set selected key tangent to Constant"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "在播放头切分片段",
+      "note": "将当前选中的动画/镜头片段在播放头处一分为二",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "切分片段"
+        },
+        "en": {
+          "action": "Split Section",
+          "short": "Split",
+          "note": "Split selected section at playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "向左裁切片段",
+      "note": "将选中片段左边界修剪至播放头（Alt+[ 裁同轨全部）",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "左裁片段"
+        },
+        "en": {
+          "action": "Trim Section Left",
+          "short": "Trim Left",
+          "note": "Trim selected section left side to playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "向右裁切片段",
+      "note": "将选中片段右边界修剪至播放头",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "右裁片段"
+        },
+        "en": {
+          "action": "Trim Section Right",
+          "short": "Trim Rgt",
+          "note": "Trim selected section right side to playhead"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "选中播放头之前全部帧",
+      "note": "选中播放头左侧的所有关键帧与片段（Ctrl+] 右侧）",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "选之前帧"
+        },
+        "en": {
+          "action": "Select Keys Backward",
+          "short": "Sel Back",
+          "note": "Select all keyframes/sections before playhead"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "为变换全属性打帧",
+      "note": "自动创建 Transform 轨并为位置/旋转/缩放同时打帧",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "全变换帧"
+        },
+        "en": {
+          "action": "Key Transform (L/R/S)",
+          "short": "Key Xform",
+          "note": "Keyframe Location, Rotation, and Scale"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "仅为位置 (Location) 打帧",
+      "note": "在 Transform 轨仅对位移属性创建关键帧",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "位置打帧"
+        },
+        "en": {
+          "action": "Key Location Only",
+          "short": "Key Loc",
+          "note": "Keyframe Location property only"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "仅为旋转 (Rotation) 打帧",
+      "note": "在 Transform 轨仅对旋转属性创建关键帧",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "旋转打帧"
+        },
+        "en": {
+          "action": "Key Rotation Only",
+          "short": "Key Rot",
+          "note": "Keyframe Rotation property only"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "仅为缩放 (Scale) 打帧",
+      "note": "在 Transform 轨仅对缩放属性创建关键帧",
+      "category": "片段与变换",
+      "i18n": {
+        "zh": {
+          "short": "缩放打帧"
+        },
+        "en": {
+          "action": "Key Scale Only",
+          "short": "Key Scale",
+          "note": "Keyframe Scale property only"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unreal-engine-sequencer",
+    "appId": "unreal-engine-sequencer",
+    "appVersion": "5.x",
+    "name": "虚幻引擎 5 Sequencer 过场动画",
+    "nameEn": "Unreal Engine 5 Sequencer",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://www.unrealengine.com/",
+    "matchProcesses": [
+      "unrealeditor.exe",
+      "UnrealEditor"
+    ],
+    "aliases": [
+      "UE5 Sequencer",
+      "虚幻过场动画",
+      "Level Sequencer"
+    ],
+    "tags": [
+      "虚幻引擎",
+      "UE5",
+      "Sequencer",
+      "过场动画",
+      "影视制作"
+    ],
+    "tagsEn": [
+      "Unreal Engine",
+      "UE5",
+      "Sequencer",
+      "Cinematics",
+      "Animation"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::ArrowUp",
+      "Ctrl::ArrowLeft",
+      "Ctrl::ArrowRight",
+      "Ctrl+Shift::Period",
+      "Ctrl+Shift::Comma",
+      "Ctrl+Shift::KeyT",
+      "Ctrl::KeyA",
+      "Ctrl::KeyT",
+      "Ctrl::KeyR",
+      "Ctrl::KeyG",
+      "Ctrl::KeyF",
+      "Ctrl::BracketLeft",
+      "Ctrl+Shift::KeyV",
+      "Ctrl::KeyM",
+      "Ctrl::Slash",
+      "Ctrl::Comma",
+      "Ctrl::Period"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Epic Games 官方文档《Sequencer Hotkeys in Unreal Engine》与《Creating Animation Keyframes》全表核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Epic Games 'Sequencer Hotkeys in Unreal Engine'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T02:55:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

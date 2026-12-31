@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "app": "Godot 4 (Animation Editor)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与定位": "#2563eb",
+    "关键帧与标记": "#7c3aed"
+  },
+  "categoryLabels": {
+    "播放与定位": {
+      "zh": "播放与定位",
+      "en": "Play & Seek"
+    },
+    "关键帧与标记": {
+      "zh": "关键帧与标记",
+      "en": "Keys & Marks"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "显隐底部动画停靠栏",
+      "note": "展开或收起底部 AnimationPlayer 面板",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "动画面板"
+        },
+        "en": {
+          "action": "Toggle Animation Dock",
+          "short": "Anim Dock",
+          "note": "bottom_panels/toggle_animation_bottom_panel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "正向播放动画",
+      "note": "从当前位置正向播放（Shift+D 从头播放）",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "正向播放"
+        },
+        "en": {
+          "action": "Play Animation",
+          "short": "Play",
+          "note": "animation_editor/play_animation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "从头开始播放",
+      "note": "跳回起点并正向播放当前动画",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "从头播放"
+        },
+        "en": {
+          "action": "Play from Start",
+          "short": "Play Beg",
+          "note": "animation_editor/play_animation_from_start"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "反向倒放动画",
+      "note": "从当前位置倒放（Shift+A 从末尾倒放）",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "反向倒放"
+        },
+        "en": {
+          "action": "Play Backwards",
+          "short": "Play Rev",
+          "note": "animation_editor/play_animation_backwards"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "从末尾反向倒放",
+      "note": "跳至末尾并反向播放动画",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "末位倒放"
+        },
+        "en": {
+          "action": "Play Back from End",
+          "short": "Rev End",
+          "note": "animation_editor/play_animation_from_end"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "暂停/停止播放",
+      "note": "暂停或停止当前动画预览",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "暂停/停"
+        },
+        "en": {
+          "action": "Pause / Stop Animation",
+          "short": "Pause",
+          "note": "animation_editor/stop_animation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowRight",
+      "action": "前进一个步长",
+      "note": "将时间指针向前步进一个吸附步长",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "下一步长"
+        },
+        "en": {
+          "action": "Go to Next Step",
+          "short": "Next Step",
+          "note": "animation_editor/goto_next_step"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "ArrowLeft",
+      "action": "后退一个步长",
+      "note": "将时间指针向后步进一个吸附步长",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "上一步长"
+        },
+        "en": {
+          "action": "Go to Prev Step",
+          "short": "Prev Step",
+          "note": "animation_editor/goto_prev_step"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "跳至下一关键帧",
+      "note": "定位到轨道上的下一个关键帧",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "下关键帧"
+        },
+        "en": {
+          "action": "Go to Next Keyframe",
+          "short": "Next Key",
+          "note": "animation_editor/go_to_next_keyframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "跳至上一关键帧",
+      "note": "定位到轨道上的上一个关键帧",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "上关键帧"
+        },
+        "en": {
+          "action": "Go to Prev Keyframe",
+          "short": "Prev Key",
+          "note": "animation_editor/go_to_previous_keyframe"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "缩放适配整个动画",
+      "note": "自动调整时间轴缩放以完整显示动画时长",
+      "category": "播放与定位",
+      "i18n": {
+        "zh": {
+          "short": "适配面板"
+        },
+        "en": {
+          "action": "Fit to Panel",
+          "short": "Fit Panel",
+          "note": "animation_editor/auto_fit"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中关键帧",
+      "note": "原地复制当前选中的关键帧",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "复制帧"
+        },
+        "en": {
+          "action": "Duplicate Keys",
+          "short": "Duplicate",
+          "note": "animation_editor/duplicate_selected_keys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "剪切选中关键帧",
+      "note": "剪切关键帧到剪贴板",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "剪切帧"
+        },
+        "en": {
+          "action": "Cut Keys",
+          "short": "Cut",
+          "note": "animation_editor/cut_selected_keys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制关键帧",
+      "note": "复制选中的关键帧数据",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Keys",
+          "short": "Copy",
+          "note": "animation_editor/copy_selected_keys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴关键帧",
+      "note": "将剪贴板中的关键帧粘贴到播放头处",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Keys",
+          "short": "Paste",
+          "note": "animation_editor/paste_keys"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中帧/标记",
+      "note": "删除选中的关键帧或时间轴标记",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selection",
+          "short": "Delete",
+          "note": "animation_editor/delete_selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "首选中帧对齐指针",
+      "note": "将选中关键帧整体平移使首帧对齐播放头",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "首帧对齐"
+        },
+        "en": {
+          "action": "Align First Key to Cursor",
+          "short": "Align 1st",
+          "note": "animation_editor/move_first_selected_key_to_cursor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "末选中帧对齐指针",
+      "note": "将选中关键帧整体平移使末帧对齐播放头",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "末帧对齐"
+        },
+        "en": {
+          "action": "Align Last Key to Cursor",
+          "short": "Align End",
+          "note": "animation_editor/move_last_selected_key_to_cursor"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketLeft",
+      "action": "设置音频起始偏移",
+      "note": "将音频片段的起始偏移量对齐播放头",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "音频起点"
+        },
+        "en": {
+          "action": "Set Audio Start Offset",
+          "short": "Aud Start",
+          "note": "animation_editor/set_start_offset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "BracketRight",
+      "action": "设置音频结束偏移",
+      "note": "将音频片段的结束偏移量对齐播放头",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "音频终点"
+        },
+        "en": {
+          "action": "Set Audio End Offset",
+          "short": "Aud End",
+          "note": "animation_editor/set_end_offset"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "重命名时间标记",
+      "note": "重命名当前选中的动画 Marker 标记",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "改标记名"
+        },
+        "en": {
+          "action": "Rename Marker",
+          "short": "Ren Mark",
+          "note": "animation_marker_edit/rename_marker"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "显示全部标记名称",
+      "note": "在时间轴上方切换显示所有 Marker 标题",
+      "category": "关键帧与标记",
+      "i18n": {
+        "zh": {
+          "short": "显标记名"
+        },
+        "en": {
+          "action": "Show All Marker Names",
+          "short": "Markers",
+          "note": "animation_marker_edit/toggle_marker_names"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "godot-animation-editor",
+    "appId": "godot-animation-editor",
+    "appVersion": "4.3 / 4.4",
+    "name": "Godot 4 动画轨道编辑器",
+    "nameEn": "Godot 4 Animation Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://godotengine.org/",
+    "matchProcesses": [
+      "godot.exe",
+      "Godot"
+    ],
+    "aliases": [
+      "Godot AnimationPlayer",
+      "Godot Animation"
+    ],
+    "tags": [
+      "Godot",
+      "动画",
+      "时间轴",
+      "关键帧",
+      "开源"
+    ],
+    "tagsEn": [
+      "Godot",
+      "Animation",
+      "Timeline",
+      "Keyframes",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::BracketLeft",
+      "Ctrl::BracketRight",
+      "Ctrl::KeyD",
+      "Ctrl::KeyX",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::ArrowRight",
+      "Ctrl::ArrowLeft"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Godot 4 官方源码 (godotengine/godot editor/animation/animation_track_editor.cpp 与 animation_player_editor_plugin.cpp) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against godotengine/godot animation_track_editor.cpp & animation_player_editor_plugin.cpp.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

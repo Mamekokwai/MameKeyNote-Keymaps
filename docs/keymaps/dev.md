@@ -1,6 +1,6 @@
 # 代码编辑器与终端开发工具 (dev)
 
-共收录 **165** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **166** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -55,6 +55,7 @@
 | [GitLab 网页端默认键位](../../keymaps/dev/gitlab-web.json) | 17.x / 18.x | [`keymaps/dev/gitlab-web.json`](../../keymaps/dev/gitlab-web.json) | 官方默认 |
 | [glances 键位](../../keymaps/dev/glances.json) | OSS | [`keymaps/dev/glances.json`](../../keymaps/dev/glances.json) | 官方默认 |
 | [gnome-terminal 键位](../../keymaps/dev/gnome-terminal.json) | OSS | [`keymaps/dev/gnome-terminal.json`](../../keymaps/dev/gnome-terminal.json) | 官方默认 |
+| [Godot 4 脚本编辑器 (GDScript)](../../keymaps/dev/godot-script-editor.json) | 4.3 / 4.4 | [`keymaps/dev/godot-script-editor.json`](../../keymaps/dev/godot-script-editor.json) | 官方默认 |
 | [GoLand 默认键位](../../keymaps/dev/goland.json) | 2024.x / 2025.x | [`keymaps/dev/goland.json`](../../keymaps/dev/goland.json) | 官方默认 |
 | [Helix 编辑器默认键位](../../keymaps/dev/helix.json) | 25.x | [`keymaps/dev/helix.json`](../../keymaps/dev/helix.json) | 官方默认 |
 | [Helix 键位](../../keymaps/dev/helix-editor.json) | 24.07+ | [`keymaps/dev/helix-editor.json`](../../keymaps/dev/helix-editor.json) | 官方默认 |

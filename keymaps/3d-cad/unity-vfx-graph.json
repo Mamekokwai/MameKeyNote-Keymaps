@@ -1,0 +1,669 @@
+{
+  "version": 1,
+  "app": "Unity (VFX Graph)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "调试与编译": "#2563eb",
+    "节点与属性": "#7c3aed",
+    "常用粒子节点": "#0d9488"
+  },
+  "categoryLabels": {
+    "调试与编译": {
+      "zh": "调试与编译",
+      "en": "Debug & Compile"
+    },
+    "节点与属性": {
+      "zh": "节点与属性",
+      "en": "Nodes & Props"
+    },
+    "常用粒子节点": {
+      "zh": "常用粒子节点",
+      "en": "VFX Nodes"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "编译特效图 (Compile)",
+      "note": "立即生成并编译关联的 Compute 与 Fragment 着色器",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "编译图"
+        },
+        "en": {
+          "action": "Compile VFX Graph",
+          "short": "Compile",
+          "note": "Compile graph into compute & fragment shaders"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "开关自动编译",
+      "note": "开启或关闭修改节点后的自动重新编译",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "自动编译"
+        },
+        "en": {
+          "action": "Toggle Auto Compile",
+          "short": "Auto Cmp",
+          "note": "Toggle auto compile on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Space",
+      "action": "重启特效模拟 (Restart)",
+      "note": "停止并从头重新播放当前 VFX 粒子模拟",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "重启模拟"
+        },
+        "en": {
+          "action": "Restart VFX Simulation",
+          "short": "Restart",
+          "note": "Stop and restart VFX Graph simulation"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "显隐黑板 (Blackboard)",
+      "note": "显示或隐藏暴露属性 Blackboard 面板",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "黑板"
+        },
+        "en": {
+          "action": "Toggle Blackboard",
+          "short": "Blackbrd",
+          "note": "Show/hide blackboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "显隐控制面板 (Control)",
+      "note": "显示或隐藏 VFX Control Panel 调试控制条",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "控制面板"
+        },
+        "en": {
+          "action": "Toggle Control Panel",
+          "short": "Control",
+          "note": "Show/hide control panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "显隐性能剖析面板",
+      "note": "显示或隐藏 Profiling Panel 粒子耗时分析",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "性能面板"
+        },
+        "en": {
+          "action": "Toggle Profiling Panel",
+          "short": "Profile",
+          "note": "Show/hide profiling panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit5",
+      "action": "显隐全部调试面板",
+      "note": "一键开关所有 VFX 调试与剖析面板",
+      "category": "调试与编译",
+      "i18n": {
+        "zh": {
+          "short": "全部调试"
+        },
+        "en": {
+          "action": "Toggle All Debug Panels",
+          "short": "All Debug",
+          "note": "Toggle all debug panels"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "打开添加节点菜单",
+      "note": "在光标处呼出上下文兼容节点搜索菜单",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "添加节点"
+        },
+        "en": {
+          "action": "Add Node Menu",
+          "short": "Add Node",
+          "note": "Open context-sensitive Add Node menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中/全部节点",
+      "note": "有选中时聚焦选中节点，无选中时聚焦整张图",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "聚焦视图"
+        },
+        "en": {
+          "action": "Focus Selection / All",
+          "short": "Focus",
+          "note": "Focus selected nodes or entire graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "取消全选节点",
+      "note": "清除当前 VFX 图中的所有选中状态",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "取消全选"
+        },
+        "en": {
+          "action": "Deselect All Nodes",
+          "short": "Deselect",
+          "note": "Deselect all nodes in graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "保留连线复制节点",
+      "note": "复制选中节点并维持与原节点的连接（同 Ctrl+Alt+D）",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "连线复制"
+        },
+        "en": {
+          "action": "Duplicate with Link",
+          "short": "Dup+Link",
+          "note": "Duplicate selected nodes keeping links"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "将选区创建为分组",
+      "note": "用 Group 框组织选中的特效节点",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "创建分组"
+        },
+        "en": {
+          "action": "Group Selection",
+          "short": "Group",
+          "note": "Create a group containing selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "添加便利贴 (Sticky Note)",
+      "note": "在 VFX 图中插入说明便签",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "加便利贴"
+        },
+        "en": {
+          "action": "Add Sticky Note",
+          "short": "Sticky",
+          "note": "Add a sticky note to graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyP",
+      "action": "折叠/展开选中节点",
+      "note": "切换选中节点的紧凑折叠状态",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "折叠节点"
+        },
+        "en": {
+          "action": "Toggle Collapse Selection",
+          "short": "Collapse",
+          "note": "Collapse or expand selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "在连线上插入节点",
+      "note": "在选中的连线中间弹出搜索并插入运算节点",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "线上插点"
+        },
+        "en": {
+          "action": "Insert Node on Link",
+          "short": "Ins Link",
+          "note": "Insert a node on the selected link"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "转为子图算子 (Subgraph)",
+      "note": "将选中的 Operator 封装转换为 Subgraph Operator",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "转子图"
+        },
+        "en": {
+          "action": "Convert to Subgraph",
+          "short": "Subgraph",
+          "note": "Convert selected operators to Subgraph Operator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "属性节点/内联互转",
+      "note": "在 Property 黑板节点与内联算子间一键切换",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "属性/内联"
+        },
+        "en": {
+          "action": "Toggle Property/Inline",
+          "short": "Prop/Inl",
+          "note": "Convert between property node and inline operator"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Backspace",
+      "action": "清理全部未连接算子",
+      "note": "一键删除图中所有孤立未连线的 Operator",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "清未连点"
+        },
+        "en": {
+          "action": "Clean Unlinked Operators",
+          "short": "Clean Up",
+          "note": "Delete all unlinked operators in graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存特效图 / HLSL",
+      "note": "保存 VFX 资产或在 HLSL 编辑器中保存代码",
+      "category": "节点与属性",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save VFX / HLSL",
+          "short": "Save",
+          "note": "Save VFX Graph or HLSL code"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "添加 Add 节点",
+      "note": "Alt+S Subtract / Alt+M Multiply / Alt+D Divide",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "Add节点"
+        },
+        "en": {
+          "action": "Add Node: Add",
+          "short": "Add",
+          "note": "Add an Add node (Alt+S/M/D for Sub/Mul/Div)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "添加 Lerp 插值节点",
+      "note": "快速插入线性插值节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "Lerp插值"
+        },
+        "en": {
+          "action": "Add Node: Lerp",
+          "short": "Lerp",
+          "note": "Add a Lerp node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "添加 VFX Time 节点",
+      "note": "插入粒子系统时间节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "VFX时间"
+        },
+        "en": {
+          "action": "Add Node: VFX Time",
+          "short": "VFX Time",
+          "note": "Add a VFX time node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "添加 Random Number",
+      "note": "插入随机数生成节点（粒子常用）",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "随机数"
+        },
+        "en": {
+          "action": "Add Node: Random Number",
+          "short": "Random",
+          "note": "Add a Random number node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "添加 Sample Curve 曲线",
+      "note": "插入动画曲线采样节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "采样曲线"
+        },
+        "en": {
+          "action": "Add Node: Sample Curve",
+          "short": "Curve",
+          "note": "Add a Sample curve node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "添加 Sample Gradient",
+      "note": "插入颜色渐变采样节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "采样渐变"
+        },
+        "en": {
+          "action": "Add Node: Sample Gradient",
+          "short": "Gradient",
+          "note": "Add a Sample gradient node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "添加 Sample Texture 2D",
+      "note": "插入 2D 贴图采样节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "2D贴图"
+        },
+        "en": {
+          "action": "Add Node: Sample Tex 2D",
+          "short": "Tex 2D",
+          "note": "Add a Sample texture 2D node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "添加 Custom HLSL 节点",
+      "note": "插入自定义 HLSL 着色器代码块节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "自定义HLSL"
+        },
+        "en": {
+          "action": "Add Node: Custom HLSL",
+          "short": "HLSL",
+          "note": "Add a Custom HLSL node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "添加 Minimum 节点",
+      "note": "Alt+N 添加 Maximum 节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "最小值"
+        },
+        "en": {
+          "action": "Add Node: Minimum",
+          "short": "Min",
+          "note": "Add Minimum node (Alt+N Maximum)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "添加 Remap 节点",
+      "note": "插入数值区间重映射节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "Remap"
+        },
+        "en": {
+          "action": "Add Node: Remap",
+          "short": "Remap",
+          "note": "Add a Remap node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyK",
+      "action": "添加 Compare 比较节点",
+      "note": "Alt+Y 添加 Branch 条件分支节点",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "Compare"
+        },
+        "en": {
+          "action": "Add Node: Compare",
+          "short": "Compare",
+          "note": "Add a Compare node (Alt+Y Branch)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "添加 Swizzle 通道重组",
+      "note": "Alt+Z Normalize / Alt+X Cross / Alt+. Dot",
+      "category": "常用粒子节点",
+      "i18n": {
+        "zh": {
+          "short": "Swizzle"
+        },
+        "en": {
+          "action": "Add Node: Swizzle",
+          "short": "Swizzle",
+          "note": "Add a Swizzle node"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unity-vfx-graph",
+    "appId": "unity-vfx-graph",
+    "appVersion": "17.x / Unity 6",
+    "name": "Unity VFX Graph 视觉特效图",
+    "nameEn": "Unity VFX Graph Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video",
+      "dev"
+    ],
+    "homepage": "https://docs.unity3d.com/",
+    "matchProcesses": [
+      "unity.exe",
+      "Unity"
+    ],
+    "aliases": [
+      "Visual Effect Graph",
+      "Unity VFX"
+    ],
+    "tags": [
+      "Unity",
+      "VFX",
+      "粒子特效",
+      "GPU粒子",
+      "节点图"
+    ],
+    "tagsEn": [
+      "Unity",
+      "VFX Graph",
+      "Particles",
+      "Shaders",
+      "Nodes"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyS"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Unity 官方文档《VFX Graph keyboard shortcuts reference》(com.unity.visualeffectgraph 17.2) 全表核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Unity 'VFX Graph keyboard shortcuts reference' (v17.2).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

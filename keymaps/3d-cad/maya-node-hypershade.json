@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "app": "Autodesk Maya (Node & Hypershade)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "显示与构图": "#2563eb",
+    "上下游导航": "#7c3aed",
+    "节点与着色独奏": "#0d9488"
+  },
+  "categoryLabels": {
+    "显示与构图": {
+      "zh": "显示与构图",
+      "en": "View & Graph"
+    },
+    "上下游导航": {
+      "zh": "上下游导航",
+      "en": "Upstream/Down"
+    },
+    "节点与着色独奏": {
+      "zh": "节点与着色独奏",
+      "en": "Node & Solo"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "快速创建节点",
+      "note": "在节点工作区呼出节点名称搜索框创建节点",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "创建节点"
+        },
+        "en": {
+          "action": "Create Node",
+          "short": "Add Node",
+          "note": "Open Tab menu to create node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "简洁视图模式 (Simple)",
+      "note": "仅显示节点标题栏隐藏属性端口（1–4 依次切换详细度）",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "简洁模式"
+        },
+        "en": {
+          "action": "Simple View Mode",
+          "short": "Simple",
+          "note": "Switch node display to Simple mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "仅已连接属性 (Connected)",
+      "note": "仅显示当前有连线的输入输出属性",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "已连属性"
+        },
+        "en": {
+          "action": "Connected View Mode",
+          "short": "Connected",
+          "note": "Show only connected node attributes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "完整常用属性 (Full)",
+      "note": "显示节点的常用完整属性列表",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "完整模式"
+        },
+        "en": {
+          "action": "Full View Mode",
+          "short": "Full View",
+          "note": "Show full standard node attributes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit4",
+      "action": "全部/自定义属性视图",
+      "note": "显示全部属性或用户预设的自定义属性列表",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "全部属性"
+        },
+        "en": {
+          "action": "All / Custom Attributes",
+          "short": "All Attrs",
+          "note": "Show all or custom attributes view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit5",
+      "action": "切换节点标题显示",
+      "note": "在节点名、节点类型名与隐藏标题间循环切换",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "标题模式"
+        },
+        "en": {
+          "action": "Cycle Node Title Display",
+          "short": "Title Mod",
+          "note": "Cycle node name / type / no title"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Equal",
+      "action": "放大节点图 (=)",
+      "note": "拉近节点编辑器视口",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "放大"
+        },
+        "en": {
+          "action": "Zoom In",
+          "short": "Zoom In",
+          "note": "Zoom in graph view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Minus",
+      "action": "缩小节点图 (-)",
+      "note": "拉远节点编辑器视口",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "缩小"
+        },
+        "en": {
+          "action": "Zoom Out",
+          "short": "Zoom Out",
+          "note": "Zoom out graph view"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "从场景删除节点",
+      "note": "彻底从 Maya 场景删除选中节点（同 Backspace）",
+      "category": "显示与构图",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Remove from Scene",
+          "short": "Delete",
+          "note": "Delete selected nodes from scene"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "选中上游输入节点 (,)",
+      "note": "选中所有连接到当前节点输入端的上游节点",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "选上游"
+        },
+        "en": {
+          "action": "Select Upstream Nodes",
+          "short": "Sel Up",
+          "note": "Select connected upstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "选中下游输出节点 (.)",
+      "note": "选中所有连接到当前节点输出端的下游节点",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "选下游"
+        },
+        "en": {
+          "action": "Select Downstream Nodes",
+          "short": "Sel Down",
+          "note": "Select connected downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "同时选中上下游节点 (/)",
+      "note": "选中与当前节点相连的全部上游与下游节点",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "选上下游"
+        },
+        "en": {
+          "action": "Select Up & Downstream",
+          "short": "Sel Both",
+          "note": "Select both upstream and downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyL",
+      "action": "从图中移除选中节点",
+      "note": "仅从当前视口隐藏节点（不删除场景对象）",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "移除选中"
+        },
+        "en": {
+          "action": "Remove Selected from Graph",
+          "short": "Rem Sel",
+          "note": "Remove selected nodes from graph view only"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Slash",
+      "action": "从图中移除未选节点",
+      "note": "仅保留选中节点，清理其余节点视图",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "移除未选"
+        },
+        "en": {
+          "action": "Remove Unselected",
+          "short": "Rem Unsel",
+          "note": "Remove all unselected nodes from graph"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "移除上游节点视图",
+      "note": "从当前图中移出选中节点及其全部上游",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "移除上游"
+        },
+        "en": {
+          "action": "Remove Upstream",
+          "short": "Rem Up",
+          "note": "Remove upstream nodes including selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "移除下游节点视图",
+      "note": "从当前图中移出选中节点及其全部下游",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "移除下游"
+        },
+        "en": {
+          "action": "Remove Downstream",
+          "short": "Rem Down",
+          "note": "Remove downstream nodes including selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "重新展开上游图 (<)",
+      "note": "清空并重新绘制选中节点的上游连接网络",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "重绘上游"
+        },
+        "en": {
+          "action": "Regraph Upstream (<)",
+          "short": "Graph Up",
+          "note": "Regraph upstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "重新展开下游图 (>)",
+      "note": "清空并重新绘制选中节点的下游连接网络",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "重绘下游"
+        },
+        "en": {
+          "action": "Regraph Downstream (>)",
+          "short": "Graph Dn",
+          "note": "Regraph downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Slash",
+      "action": "重绘上下游全图 (?)",
+      "note": "重新展开选中节点的完整上游和下游网络",
+      "category": "上下游导航",
+      "i18n": {
+        "zh": {
+          "short": "重绘全图"
+        },
+        "en": {
+          "action": "Regraph Up & Down (?)",
+          "short": "Graph All",
+          "note": "Regraph both upstream and downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "自动整理节点布局",
+      "note": "Node Editor 专属：按连接拓扑自动重排节点位置",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "自动布局"
+        },
+        "en": {
+          "action": "Layout Graph (Node Ed)",
+          "short": "Layout",
+          "note": "Auto-layout graph in Node Editor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "切换节点内属性搜索",
+      "note": "Node Editor 专属：展开节点内部属性过滤框",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "搜属性"
+        },
+        "en": {
+          "action": "Toggle Attr Search",
+          "short": "Attr Find",
+          "note": "Toggle attribute search field inside node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "同步视口与节点选择",
+      "note": "Node Editor 专属：开启/关闭与 3D 视口联动选择",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "同步选择"
+        },
+        "en": {
+          "action": "Sync Viewport Selection",
+          "short": "Sync Sel",
+          "note": "Sync Node Editor and viewport selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "固定/取消固定节点",
+      "note": "Node Editor 专属：Pin 锁定节点位置不被自动排布",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "固定节点"
+        },
+        "en": {
+          "action": "Toggle Pinning",
+          "short": "Pin Node",
+          "note": "Toggle pinning on selected node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "切换缩略材质球大小",
+      "note": "Node Editor 专属：调整节点预览 Swatch 尺寸",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "切预览球"
+        },
+        "en": {
+          "action": "Toggle Swatch Size",
+          "short": "Swatch",
+          "note": "Toggle selection swatch size"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "独奏选中着色节点 (@)",
+      "note": "Hypershade 专属：Solo 隔离预览当前程序纹理/节点效果",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "独奏节点"
+        },
+        "en": {
+          "action": "Solo Selected Node (@)",
+          "short": "Solo",
+          "note": "Hypershade: solo the selected node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "取消着色独奏 (#)",
+      "note": "Hypershade 专属：退出 Solo 模式恢复完整材质（! 恢复上次独奏）",
+      "category": "节点与着色独奏",
+      "i18n": {
+        "zh": {
+          "short": "取消独奏"
+        },
+        "en": {
+          "action": "Remove Soloing (#)",
+          "short": "Unsolo",
+          "note": "Hypershade: remove soloing (! last soloed)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "maya-node-hypershade",
+    "appId": "maya-node-hypershade",
+    "appVersion": "2025 – 2027",
+    "name": "Maya 节点编辑器与 Hypershade",
+    "nameEn": "Maya Node Editor & Hypershade",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "design"
+    ],
+    "homepage": "https://www.autodesk.com/",
+    "matchProcesses": [
+      "maya.exe",
+      "Maya"
+    ],
+    "aliases": [
+      "Maya Hypershade",
+      "Maya Node Editor"
+    ],
+    "tags": [
+      "Maya",
+      "材质节点",
+      "Hypershade",
+      "Autodesk"
+    ],
+    "tagsEn": [
+      "Maya",
+      "Hypershade",
+      "Node Editor",
+      "Autodesk"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyL",
+      "Ctrl::Slash",
+      "Ctrl::Comma",
+      "Ctrl::Period"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Autodesk Maya 2027 官方帮助文档《Node Editor and Hypershade Hotkeys》完整表格核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Autodesk Maya 2027 Help 'Node Editor and Hypershade Hotkeys'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

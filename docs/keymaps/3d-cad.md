@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **170** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **179** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -76,6 +76,9 @@
 | [gmsh 键位](../../keymaps/3d-cad/gmsh.json) | OSS | [`keymaps/3d-cad/gmsh.json`](../../keymaps/3d-cad/gmsh.json) | 官方默认 |
 | [gmsh-gui 键位](../../keymaps/3d-cad/gmsh-gui.json) | OSS | [`keymaps/3d-cad/gmsh-gui.json`](../../keymaps/3d-cad/gmsh-gui.json) | 官方默认 |
 | [Godot Engine 4 默认键位](../../keymaps/3d-cad/godot.json) | 4.x | [`keymaps/3d-cad/godot.json`](../../keymaps/3d-cad/godot.json) | 官方默认 |
+| [Godot 4 2D 视口编辑器](../../keymaps/3d-cad/godot-2d-editor.json) | 4.3 / 4.4 | [`keymaps/3d-cad/godot-2d-editor.json`](../../keymaps/3d-cad/godot-2d-editor.json) | 官方默认 |
+| [Godot 4 3D 视口编辑器](../../keymaps/3d-cad/godot-3d-editor.json) | 4.3 / 4.4 | [`keymaps/3d-cad/godot-3d-editor.json`](../../keymaps/3d-cad/godot-3d-editor.json) | 官方默认 |
+| [Godot 4 动画轨道编辑器](../../keymaps/3d-cad/godot-animation-editor.json) | 4.3 / 4.4 | [`keymaps/3d-cad/godot-animation-editor.json`](../../keymaps/3d-cad/godot-animation-editor.json) | 官方默认 |
 | [gtkwave 键位](../../keymaps/3d-cad/gtkwave.json) | OSS | [`keymaps/3d-cad/gtkwave.json`](../../keymaps/3d-cad/gtkwave.json) | 官方默认 |
 | [Horizon EDA 键位](../../keymaps/3d-cad/horizon-eda.json) | OSS | [`keymaps/3d-cad/horizon-eda.json`](../../keymaps/3d-cad/horizon-eda.json) | 官方默认 |
 | [SideFX Houdini 默认键位](../../keymaps/3d-cad/houdini.json) | 20.x | [`keymaps/3d-cad/houdini.json`](../../keymaps/3d-cad/houdini.json) | 官方默认 |
@@ -107,6 +110,10 @@
 | [Marmoset Toolbag 默认键位](../../keymaps/3d-cad/marmoset-toolbag.json) | 4 / 5 | [`keymaps/3d-cad/marmoset-toolbag.json`](../../keymaps/3d-cad/marmoset-toolbag.json) | 官方默认 |
 | [Marvelous Designer 默认键位](../../keymaps/3d-cad/marvelous-designer.json) | 2024 / 2025 | [`keymaps/3d-cad/marvelous-designer.json`](../../keymaps/3d-cad/marvelous-designer.json) | 官方默认 |
 | [Autodesk Maya 默认键位](../../keymaps/3d-cad/maya.json) | 2024 / 2025 | [`keymaps/3d-cad/maya.json`](../../keymaps/3d-cad/maya.json) | 官方默认 |
+| [Maya Bifrost 程序化节点图](../../keymaps/3d-cad/maya-bifrost.json) | 2025 – 2027 | [`keymaps/3d-cad/maya-bifrost.json`](../../keymaps/3d-cad/maya-bifrost.json) | 官方默认 |
+| [Maya 曲线图编辑器 (Graph Editor)](../../keymaps/3d-cad/maya-graph-editor.json) | 2025 – 2027 | [`keymaps/3d-cad/maya-graph-editor.json`](../../keymaps/3d-cad/maya-graph-editor.json) | 官方默认 |
+| [Maya 节点编辑器与 Hypershade](../../keymaps/3d-cad/maya-node-hypershade.json) | 2025 – 2027 | [`keymaps/3d-cad/maya-node-hypershade.json`](../../keymaps/3d-cad/maya-node-hypershade.json) | 官方默认 |
+| [Maya UV 编辑器默认键位](../../keymaps/3d-cad/maya-uv-editor.json) | 2025 – 2027 | [`keymaps/3d-cad/maya-uv-editor.json`](../../keymaps/3d-cad/maya-uv-editor.json) | 官方默认 |
 | [MeshLab 三角网格默认键位](../../keymaps/3d-cad/meshlab.json) | 2023+ | [`keymaps/3d-cad/meshlab.json`](../../keymaps/3d-cad/meshlab.json) | 官方默认 |
 | [MoI 3D 键位](../../keymaps/3d-cad/moi3d.json) | 5.x | [`keymaps/3d-cad/moi3d.json`](../../keymaps/3d-cad/moi3d.json) | 官方默认 |
 | [nanoCAD 键位](../../keymaps/3d-cad/nano-cad.json) | 24.x | [`keymaps/3d-cad/nano-cad.json`](../../keymaps/3d-cad/nano-cad.json) | 官方默认 |
@@ -164,6 +171,8 @@
 | [Tinkercad 键位](../../keymaps/3d-cad/tinkercad.json) | Web | [`keymaps/3d-cad/tinkercad.json`](../../keymaps/3d-cad/tinkercad.json) | 官方默认 |
 | [Twinmotion 实时渲染默认键位](../../keymaps/3d-cad/twinmotion.json) | 2024 / 2025 | [`keymaps/3d-cad/twinmotion.json`](../../keymaps/3d-cad/twinmotion.json) | 官方默认 |
 | [Unity Editor 默认键位](../../keymaps/3d-cad/unity.json) | 2022 / Unity 6 | [`keymaps/3d-cad/unity.json`](../../keymaps/3d-cad/unity.json) | 官方默认 |
+| [Unity Shader Graph 着色器图](../../keymaps/3d-cad/unity-shader-graph.json) | 17.x / Unity 6 | [`keymaps/3d-cad/unity-shader-graph.json`](../../keymaps/3d-cad/unity-shader-graph.json) | 官方默认 |
+| [Unity VFX Graph 视觉特效图](../../keymaps/3d-cad/unity-vfx-graph.json) | 17.x / Unity 6 | [`keymaps/3d-cad/unity-vfx-graph.json`](../../keymaps/3d-cad/unity-vfx-graph.json) | 官方默认 |
 | [UEFN (堡垒之夜虚幻编辑器)](../../keymaps/3d-cad/unreal-editor-for-fortnite.json) | UEFN | [`keymaps/3d-cad/unreal-editor-for-fortnite.json`](../../keymaps/3d-cad/unreal-editor-for-fortnite.json) | 官方默认 |
 | [虚幻引擎 4 (UE 4.27) 默认键位](../../keymaps/3d-cad/unreal-engine-4.json) | 4.27 | [`keymaps/3d-cad/unreal-engine-4.json`](../../keymaps/3d-cad/unreal-engine-4.json) | 官方默认 |
 | [Unreal Engine 5 默认键位](../../keymaps/3d-cad/unreal-engine-5.json) | 5.x | [`keymaps/3d-cad/unreal-engine-5.json`](../../keymaps/3d-cad/unreal-engine-5.json) | 官方默认 |

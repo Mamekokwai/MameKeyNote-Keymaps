@@ -1,0 +1,964 @@
+{
+  "version": 1,
+  "app": "Unity (Shader Graph)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "画布与编辑": "#2563eb",
+    "面板与编组": "#7c3aed",
+    "常用数学节点": "#0d9488",
+    "向量与纹理节点": "#059669"
+  },
+  "categoryLabels": {
+    "画布与编辑": {
+      "zh": "画布与编辑",
+      "en": "Graph & Edit"
+    },
+    "面板与编组": {
+      "zh": "面板与编组",
+      "en": "Panels & Group"
+    },
+    "常用数学节点": {
+      "zh": "常用数学节点",
+      "en": "Math Nodes"
+    },
+    "向量与纹理节点": {
+      "zh": "向量与纹理节点",
+      "en": "Vec & Tex Nodes"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "打开创建节点菜单",
+      "note": "在光标位置呼出 Create Node 搜索菜单",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "创建节点"
+        },
+        "en": {
+          "action": "Create Node Menu",
+          "short": "Add Node",
+          "note": "Open Create Node menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "适配查看整张图",
+      "note": "缩放画布完整显示 Shader Graph 全部节点",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "查看全部"
+        },
+        "en": {
+          "action": "Frame All",
+          "short": "Frame All",
+          "note": "Display entire graph in window"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中节点",
+      "note": "居中放大当前选中的节点",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选区"
+        },
+        "en": {
+          "action": "Frame Selection",
+          "short": "Frame Sel",
+          "note": "Display selected nodes in window"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存着色器图",
+      "note": "保存当前 Shader Graph（Ctrl+Shift+S 另存为）",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save Graph",
+          "short": "Save",
+          "note": "Save graph (Ctrl+Shift+S Save As)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制选中节点",
+      "note": "原地复制当前选中的节点",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Duplicate Nodes",
+          "short": "Duplicate",
+          "note": "Duplicate selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制",
+      "note": "复制选中节点到剪贴板（Ctrl+X 剪切，Ctrl+V 粘贴）",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Nodes",
+          "short": "Copy",
+          "note": "Copy selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴",
+      "note": "将剪贴板节点粘贴到当前图",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes",
+          "short": "Paste",
+          "note": "Paste nodes from clipboard"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyZ",
+      "action": "撤销",
+      "note": "撤销上一步操作（Ctrl+Y 重做）",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "撤销"
+        },
+        "en": {
+          "action": "Undo",
+          "short": "Undo",
+          "note": "Undo last action (Ctrl+Y redo)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "打开选中节点文档",
+      "note": "在浏览器中直接打开当前选中节点的官方手册",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "节点文档"
+        },
+        "en": {
+          "action": "Open Node Docs",
+          "short": "Node Docs",
+          "note": "Open documentation for selected node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "F4",
+      "action": "关闭当前标签页",
+      "note": "关闭选中的 Shader Graph 窗口标签",
+      "category": "画布与编辑",
+      "i18n": {
+        "zh": {
+          "short": "关标签"
+        },
+        "en": {
+          "action": "Close Tab",
+          "short": "Close Tab",
+          "note": "Close selected tab"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit1",
+      "action": "显隐黑板 (Blackboard)",
+      "note": "切换左侧属性与关键字 Blackboard 面板",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "黑板面板"
+        },
+        "en": {
+          "action": "Toggle Blackboard",
+          "short": "Blackbrd",
+          "note": "Toggle Blackboard on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit2",
+      "action": "显隐图检查器 (Inspector)",
+      "note": "切换右侧 Graph Inspector 属性面板",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "图检查器"
+        },
+        "en": {
+          "action": "Toggle Graph Inspector",
+          "short": "Inspector",
+          "note": "Toggle Graph Inspector on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit3",
+      "action": "显隐主预览窗 (Preview)",
+      "note": "切换右下角 Main Preview 材质球实时预览",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "主预览窗"
+        },
+        "en": {
+          "action": "Toggle Main Preview",
+          "short": "Preview",
+          "note": "Toggle Main Preview on/off"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Digit4",
+      "action": "循环切换着色模式",
+      "note": "在默认、精度与分类色彩高亮模式间切换",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "色彩模式"
+        },
+        "en": {
+          "action": "Cycle Color Mode",
+          "short": "Color Mod",
+          "note": "Cycle through graph color modes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "将选中节点编组",
+      "note": "创建 Group 框包裹选中节点",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "编组节点"
+        },
+        "en": {
+          "action": "Group Selected Nodes",
+          "short": "Group",
+          "note": "Group selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyU",
+      "action": "取消节点编组",
+      "note": "拆散选中的节点分组",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "取消编组"
+        },
+        "en": {
+          "action": "Ungroup Nodes",
+          "short": "Ungroup",
+          "note": "Ungroup selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "在连线上插入重定向点",
+      "note": "在选中连线上添加 Redirect Node 整理布线",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "重定向点"
+        },
+        "en": {
+          "action": "Insert Redirect Node",
+          "short": "Redirect",
+          "note": "Insert redirect node in selected connection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "折叠/展开选中节点",
+      "note": "收缩选中节点的未连接端口节省空间",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "折叠节点"
+        },
+        "en": {
+          "action": "Toggle Node Collapsed",
+          "short": "Collapse",
+          "note": "Toggle collapsed state of selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "显隐节点缩略预览",
+      "note": "开启或关闭选中节点底部的实时缩略预览图",
+      "category": "面板与编组",
+      "i18n": {
+        "zh": {
+          "short": "节点预览"
+        },
+        "en": {
+          "action": "Toggle Node Previews",
+          "short": "Previews",
+          "note": "Toggle preview on selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "创建 Add 加法节点",
+      "note": "快速放置 Add 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Add节点"
+        },
+        "en": {
+          "action": "Node: Add",
+          "short": "Add",
+          "note": "Create Add node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "创建 Subtract 减法节点",
+      "note": "快速放置 Subtract 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Subtract"
+        },
+        "en": {
+          "action": "Node: Subtract",
+          "short": "Subtract",
+          "note": "Create Subtract node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "创建 Multiply 乘法节点",
+      "note": "快速放置 Multiply 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Multiply"
+        },
+        "en": {
+          "action": "Node: Multiply",
+          "short": "Multiply",
+          "note": "Create Multiply node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "创建 Divide 除法节点",
+      "note": "快速放置 Divide 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Divide"
+        },
+        "en": {
+          "action": "Node: Divide",
+          "short": "Divide",
+          "note": "Create Divide node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyL",
+      "action": "创建 Lerp 线性插值",
+      "note": "快速放置 Lerp 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Lerp插值"
+        },
+        "en": {
+          "action": "Node: Lerp",
+          "short": "Lerp",
+          "note": "Create Lerp node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "创建 Power 幂运算",
+      "note": "快速放置 Power 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Power幂"
+        },
+        "en": {
+          "action": "Node: Power",
+          "short": "Power",
+          "note": "Create Power node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "创建 One Minus (1-x)",
+      "note": "快速放置 One Minus 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "OneMinus"
+        },
+        "en": {
+          "action": "Node: One Minus",
+          "short": "1-X",
+          "note": "Create One Minus node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "创建 Remap 重映射",
+      "note": "快速放置 Remap 区间映射节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Remap"
+        },
+        "en": {
+          "action": "Node: Remap",
+          "short": "Remap",
+          "note": "Create Remap node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyQ",
+      "action": "创建 Saturate (0-1钳制)",
+      "note": "快速放置 Saturate 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Saturate"
+        },
+        "en": {
+          "action": "Node: Saturate",
+          "short": "Saturate",
+          "note": "Create Saturate node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Equal",
+      "action": "创建 Clamp 钳制节点",
+      "note": "快速放置 Clamp 节点（Alt+[ Floor / Alt+] Ceiling）",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Clamp"
+        },
+        "en": {
+          "action": "Node: Clamp",
+          "short": "Clamp",
+          "note": "Create Clamp node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "创建 Step 阶跃节点",
+      "note": "快速放置 Step 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Step"
+        },
+        "en": {
+          "action": "Node: Step",
+          "short": "Step",
+          "note": "Create Step node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyY",
+      "action": "创建 Branch 条件分支",
+      "note": "快速放置 Branch 节点",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Branch"
+        },
+        "en": {
+          "action": "Node: Branch",
+          "short": "Branch",
+          "note": "Create Branch node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Slash",
+      "action": "创建 Fraction 小数部分",
+      "note": "快速放置 Fraction 节点（Alt+\\ Absolute，Alt+- Negate）",
+      "category": "常用数学节点",
+      "i18n": {
+        "zh": {
+          "short": "Fraction"
+        },
+        "en": {
+          "action": "Node: Fraction",
+          "short": "Fraction",
+          "note": "Create Fraction node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Digit1",
+      "action": "创建 Float 标量 (1-4)",
+      "note": "Alt+1 Float / Alt+2 Vec2 / Alt+3 Vec3 / Alt+4 Vec4 / Alt+0 Bool",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "Float(1-4)"
+        },
+        "en": {
+          "action": "Node: Float (1-4)",
+          "short": "Float 1-4",
+          "note": "Alt+1 Float, 2/3/4 Vector2/3/4, 0 Boolean"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "创建 Color 颜色节点",
+      "note": "快速放置 Color 节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "Color"
+        },
+        "en": {
+          "action": "Node: Color",
+          "short": "Color",
+          "note": "Create Color node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyX",
+      "action": "创建 Sample Texture 2D",
+      "note": "快速放置 2D 纹理采样器节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "2D采样"
+        },
+        "en": {
+          "action": "Node: Sample Texture 2D",
+          "short": "Tex 2D",
+          "note": "Create Sample Texture 2D node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyU",
+      "action": "创建 UV 坐标节点",
+      "note": "快速放置 UV 节点（Alt+O Tiling and Offset）",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "UV坐标"
+        },
+        "en": {
+          "action": "Node: UV",
+          "short": "UV",
+          "note": "Create UV node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "创建 Tiling and Offset",
+      "note": "快速放置 UV 平铺与偏移节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "UV平铺"
+        },
+        "en": {
+          "action": "Node: Tiling & Offset",
+          "short": "Tiling",
+          "note": "Create Tiling and Offset node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "创建 Time 时间节点",
+      "note": "快速放置着色器 Time 节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "Time时间"
+        },
+        "en": {
+          "action": "Node: Time",
+          "short": "Time",
+          "note": "Create Time node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "创建 Fresnel 菲涅尔节点",
+      "note": "快速放置 Fresnel Effect 边缘光节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "菲涅尔"
+        },
+        "en": {
+          "action": "Node: Fresnel Effect",
+          "short": "Fresnel",
+          "note": "Create Fresnel Effect node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "创建 Normal Vector 法线",
+      "note": "快速放置法线向量节点（Alt+Z Normalize）",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "法线向量"
+        },
+        "en": {
+          "action": "Node: Normal Vector",
+          "short": "Normal",
+          "note": "Create Normal Vector node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyV",
+      "action": "创建 Position 位置节点",
+      "note": "快速放置顶点/片元位置节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "位置节点"
+        },
+        "en": {
+          "action": "Node: Position",
+          "short": "Position",
+          "note": "Create Position node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "创建 Blend 混合节点",
+      "note": "快速放置颜色混合 Blend 节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "Blend"
+        },
+        "en": {
+          "action": "Node: Blend",
+          "short": "Blend",
+          "note": "Create Blend node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "创建 Gradient 渐变节点",
+      "note": "快速放置颜色渐变 Gradient 节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "渐变节点"
+        },
+        "en": {
+          "action": "Node: Gradient",
+          "short": "Gradient",
+          "note": "Create Gradient node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "创建 Split 通道拆分",
+      "note": "快速放置 Split 节点（Alt+K Combine，Alt+W Swizzle）",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "拆分通道"
+        },
+        "en": {
+          "action": "Node: Split",
+          "short": "Split",
+          "note": "Create Split node (Alt+K Combine, Alt+W Swizzle)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Period",
+      "action": "创建 Dot Product 点积",
+      "note": "快速放置点积节点（Alt+H Cross Product 叉积）",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "点积"
+        },
+        "en": {
+          "action": "Node: Dot Product",
+          "short": "Dot Prod",
+          "note": "Create Dot Product node (Alt+H Cross)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Semicolon",
+      "action": "创建 Custom Function",
+      "note": "快速放置自定义 HLSL 函数节点",
+      "category": "向量与纹理节点",
+      "i18n": {
+        "zh": {
+          "short": "自定义函"
+        },
+        "en": {
+          "action": "Node: Custom Function",
+          "short": "Custom Fn",
+          "note": "Create Custom Function node"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "unity-shader-graph",
+    "appId": "unity-shader-graph",
+    "appVersion": "17.x / Unity 6",
+    "name": "Unity Shader Graph 着色器图",
+    "nameEn": "Unity Shader Graph Default",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "dev",
+      "design"
+    ],
+    "homepage": "https://docs.unity3d.com/",
+    "matchProcesses": [
+      "unity.exe",
+      "Unity"
+    ],
+    "aliases": [
+      "Unity ShaderGraph",
+      "Shader Graph"
+    ],
+    "tags": [
+      "Unity",
+      "着色器",
+      "节点图",
+      "URP",
+      "HDRP"
+    ],
+    "tagsEn": [
+      "Unity",
+      "Shader Graph",
+      "Shaders",
+      "URP",
+      "HDRP"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyD",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyZ",
+      "Ctrl::F4",
+      "Ctrl::KeyG",
+      "Ctrl::KeyR",
+      "Ctrl::KeyS",
+      "Ctrl::KeyP",
+      "Ctrl::KeyT",
+      "Ctrl::KeyU"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Unity 官方文档《Shader Graph keyboard shortcuts reference》(com.unity.shadergraph 17.0) 全表核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Unity 'Shader Graph keyboard shortcuts reference' (v17.0).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

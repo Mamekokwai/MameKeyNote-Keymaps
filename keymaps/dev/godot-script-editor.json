@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "app": "Godot 4 (Script Editor)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与标签": "#2563eb",
+    "代码编辑": "#7c3aed",
+    "查找与跳转": "#0d9488",
+    "断点与书签": "#059669"
+  },
+  "categoryLabels": {
+    "文件与标签": {
+      "zh": "文件与标签",
+      "en": "File & Tabs"
+    },
+    "代码编辑": {
+      "zh": "代码编辑",
+      "en": "Code Edit"
+    },
+    "查找与跳转": {
+      "zh": "查找与跳转",
+      "en": "Find & Go To"
+    },
+    "断点与书签": {
+      "zh": "断点与书签",
+      "en": "Debug & Marks"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建脚本/着色器",
+      "note": "创建新 GDScript/Shader（Ctrl+Shift+N 新建纯文本或 Include）",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "新建脚本"
+        },
+        "en": {
+          "action": "New Script / Shader",
+          "short": "New File",
+          "note": "script_editor/new_script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开着色器文件",
+      "note": "加载外部 Shader 文件（Ctrl+Shift+O 加载 Include）",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "打开文件"
+        },
+        "en": {
+          "action": "Open Shader File",
+          "short": "Open",
+          "note": "script_editor/open_shader"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "保存当前脚本",
+      "note": "保存活动脚本（Alt+Shift+S 保存全部脚本）",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "保存脚本"
+        },
+        "en": {
+          "action": "Save Script",
+          "short": "Save",
+          "note": "script_editor/save"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "保存全部脚本",
+      "note": "一次性保存所有已修改脚本文件",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "全存脚本"
+        },
+        "en": {
+          "action": "Save All Scripts",
+          "short": "Save All",
+          "note": "script_editor/save_all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyW",
+      "action": "关闭当前脚本",
+      "note": "关闭活动脚本标签（Ctrl+Shift+T 恢复关闭脚本）",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "关脚本"
+        },
+        "en": {
+          "action": "Close Script",
+          "short": "Close",
+          "note": "script_editor/close_file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "恢复上次关闭脚本",
+      "note": "重新打开最近关闭的脚本标签",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "恢复脚本"
+        },
+        "en": {
+          "action": "Reopen Closed Script",
+          "short": "Reopen",
+          "note": "script_editor/reopen_closed_script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Period",
+      "action": "下一个脚本",
+      "note": "切换至列表下一个脚本（Ctrl+Shift+, 上一个）",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "下个脚本"
+        },
+        "en": {
+          "action": "Next Script",
+          "short": "Next Scr",
+          "note": "script_editor/next_script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "Comma",
+      "action": "上一个脚本",
+      "note": "切换至列表上一个脚本",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "上个脚本"
+        },
+        "en": {
+          "action": "Previous Script",
+          "short": "Prev Scr",
+          "note": "script_editor/prev_script"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Backslash",
+      "action": "显隐左侧脚本文件栏",
+      "note": "切换脚本列表与方法大纲侧边栏",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "文件侧栏"
+        },
+        "en": {
+          "action": "Toggle Files Panel",
+          "short": "Files Bar",
+          "note": "script_editor/toggle_files_panel"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "运行编辑器脚本",
+      "note": "直接执行继承自 EditorScript 的当前脚本",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "运行脚本"
+        },
+        "en": {
+          "action": "Run EditorScript",
+          "short": "Run Scr",
+          "note": "script_editor/run_file"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "软重载 @tool 脚本",
+      "note": "热重载当前编辑器工具脚本",
+      "category": "文件与标签",
+      "i18n": {
+        "zh": {
+          "short": "热重载"
+        },
+        "en": {
+          "action": "Soft Reload Tool Script",
+          "short": "Reload",
+          "note": "script_editor/reload_script_soft"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowUp",
+      "action": "向上移动代码行",
+      "note": "将当前行或选区上移（Alt+↓ 下移）",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "上移行"
+        },
+        "en": {
+          "action": "Move Line Up",
+          "short": "Line Up",
+          "note": "script_text_editor/move_up"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下移动代码行",
+      "note": "将当前行或选区向下移动一行",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "下移行"
+        },
+        "en": {
+          "action": "Move Line Down",
+          "short": "Line Down",
+          "note": "script_text_editor/move_down"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "删除当前行",
+      "note": "快速删除光标所在整行代码",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "删除行"
+        },
+        "en": {
+          "action": "Delete Line",
+          "short": "Del Line",
+          "note": "script_text_editor/delete_line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyJ",
+      "action": "合并代码行",
+      "note": "将当前行与下一行合并为一行",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "合并行"
+        },
+        "en": {
+          "action": "Join Lines",
+          "short": "Join Line",
+          "note": "script_text_editor/join_lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "ArrowDown",
+      "action": "向下复制当前行",
+      "note": "在下方复制当前代码行（Ctrl+Shift+D 复制选区）",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制行"
+        },
+        "en": {
+          "action": "Duplicate Lines",
+          "short": "Dup Line",
+          "note": "script_text_editor/duplicate_lines"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制当前选区",
+      "note": "原地复制当前高亮选中的代码片段",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "复制选区"
+        },
+        "en": {
+          "action": "Duplicate Selection",
+          "short": "Dup Sel",
+          "note": "script_text_editor/duplicate_selection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "折叠/展开代码块",
+      "note": "切换光标所在函数或代码块折叠状态",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "折叠代码"
+        },
+        "en": {
+          "action": "Fold / Unfold Line",
+          "short": "Fold",
+          "note": "script_text_editor/toggle_fold_line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "创建代码折叠区域",
+      "note": "用 #region ... #endregion 包裹选中代码",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "建代码区"
+        },
+        "en": {
+          "action": "Create Code Region",
+          "short": "Region",
+          "note": "script_text_editor/create_code_region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyZ",
+      "action": "切换自动换行",
+      "note": "开关长代码行视觉折行显示",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动换行"
+        },
+        "en": {
+          "action": "Toggle Word Wrap",
+          "short": "Word Wrap",
+          "note": "script_text_editor/toggle_word_wrap"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyI",
+      "action": "自动缩进代码",
+      "note": "修复当前行或选中区域的缩进（Ctrl+Shift+I/Y 转 Tab/空格）",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "自动缩进"
+        },
+        "en": {
+          "action": "Auto Indent",
+          "short": "Indent",
+          "note": "script_text_editor/auto_indent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyT",
+      "action": "清除行尾空格",
+      "note": "一键移除整个脚本的行尾多余空白字符",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "清尾空格"
+        },
+        "en": {
+          "action": "Trim Trailing Whitespace",
+          "short": "Trim Spc",
+          "note": "script_text_editor/trim_trailing_whitespace"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "计算选中表达式",
+      "note": "对选中的数学表达式即时求值并替换",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "表达式求值"
+        },
+        "en": {
+          "action": "Evaluate Selection",
+          "short": "Eval Sel",
+          "note": "script_text_editor/evaluate_selection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名符号 (Rename)",
+      "note": "跨脚本安全重命名变量、函数或类名",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "重命名符"
+        },
+        "en": {
+          "action": "Rename Symbol",
+          "short": "Rename",
+          "note": "script_text_editor/rename_symbol"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "F4",
+      "action": "转为大写",
+      "note": "Shift+F4 大写 / Shift+F5 小写 / Shift+F6 首字母大写",
+      "category": "代码编辑",
+      "i18n": {
+        "zh": {
+          "short": "转大写"
+        },
+        "en": {
+          "action": "Convert to Uppercase",
+          "short": "Uppercase",
+          "note": "script_text_editor/convert_to_uppercase"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "脚本内查找",
+      "note": "打开查找栏（F3 下一处，Shift+F3 上一处）",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "查找"
+        },
+        "en": {
+          "action": "Find in Script",
+          "short": "Find",
+          "note": "script_text_editor/find"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "脚本内查找替换",
+      "note": "打开查找与替换栏",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "替换"
+        },
+        "en": {
+          "action": "Replace in Script",
+          "short": "Replace",
+          "note": "script_text_editor/replace"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F3",
+      "action": "查找下一处",
+      "note": "跳转至下一个匹配项（Shift+F3 上一处）",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "找下个"
+        },
+        "en": {
+          "action": "Find Next",
+          "short": "Find Next",
+          "note": "script_text_editor/find_next"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "跳转到指定行",
+      "note": "输入行号快速定位光标",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳行号"
+        },
+        "en": {
+          "action": "Go to Line",
+          "short": "Go Line",
+          "note": "script_text_editor/goto_line"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "跳转到函数/方法",
+      "note": "模糊搜索并跳转到当前脚本中的函数定义",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "跳函数"
+        },
+        "en": {
+          "action": "Go to Function",
+          "short": "Go Func",
+          "note": "script_text_editor/goto_function"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "F1",
+      "action": "查看上下文 API 文档",
+      "note": "打开光标处内置类或方法的官方离线文档",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "API文档"
+        },
+        "en": {
+          "action": "Contextual Help",
+          "short": "API Docs",
+          "note": "script_text_editor/contextual_help"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "Slash",
+      "action": "显示参数提示 Tooltip",
+      "note": "手动唤起当前函数调用的参数签名提示",
+      "category": "查找与跳转",
+      "i18n": {
+        "zh": {
+          "short": "参数提示"
+        },
+        "en": {
+          "action": "Show Tooltip",
+          "short": "Tooltip",
+          "note": "script_text_editor/show_tooltip"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F9",
+      "action": "切换调试断点",
+      "note": "在当前行添加或移除断点",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "切断点"
+        },
+        "en": {
+          "action": "Toggle Breakpoint",
+          "short": "Breakpt",
+          "note": "script_text_editor/toggle_breakpoint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "F9",
+      "action": "清除全部断点",
+      "note": "移除当前脚本中的所有调试断点",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "清全断点"
+        },
+        "en": {
+          "action": "Remove All Breakpoints",
+          "short": "Clr BPs",
+          "note": "script_text_editor/remove_all_breakpoints"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "下一调试断点",
+      "note": "跳转至下一处断点（Ctrl+, 上一断点）",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "下个断点"
+        },
+        "en": {
+          "action": "Next Breakpoint",
+          "short": "Next BP",
+          "note": "script_text_editor/goto_next_breakpoint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Comma",
+      "action": "上一调试断点",
+      "note": "跳转至上一处断点",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "上个断点"
+        },
+        "en": {
+          "action": "Previous Breakpoint",
+          "short": "Prev BP",
+          "note": "script_text_editor/goto_previous_breakpoint"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyB",
+      "action": "切换代码书签",
+      "note": "在当前行设置/取消书签",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "切书签"
+        },
+        "en": {
+          "action": "Toggle Bookmark",
+          "short": "Bookmark",
+          "note": "script_text_editor/toggle_bookmark"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "下一代码书签",
+      "note": "跳转至下一个书签（Ctrl+Shift+B 上一个）",
+      "category": "断点与书签",
+      "i18n": {
+        "zh": {
+          "short": "下个书签"
+        },
+        "en": {
+          "action": "Next Bookmark",
+          "short": "Next Bk",
+          "note": "script_text_editor/goto_next_bookmark"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "godot-script-editor",
+    "appId": "godot-script-editor",
+    "appVersion": "4.3 / 4.4",
+    "name": "Godot 4 脚本编辑器 (GDScript)",
+    "nameEn": "Godot 4 Script Editor",
+    "category": "dev",
+    "categoryTags": [
+      "dev",
+      "3d-cad"
+    ],
+    "homepage": "https://godotengine.org/",
+    "matchProcesses": [
+      "godot.exe",
+      "Godot"
+    ],
+    "aliases": [
+      "Godot Script",
+      "GDScript Editor"
+    ],
+    "tags": [
+      "Godot",
+      "GDScript",
+      "代码编辑",
+      "调试",
+      "开源"
+    ],
+    "tagsEn": [
+      "Godot",
+      "GDScript",
+      "Code Editor",
+      "Debug",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyW",
+      "Ctrl+Shift::KeyT",
+      "Ctrl::Backslash",
+      "Ctrl+Alt::KeyS",
+      "Ctrl+Shift::KeyX",
+      "Ctrl+Alt::KeyR",
+      "Ctrl+Shift::Period",
+      "Ctrl+Shift::Comma",
+      "Ctrl+Shift::KeyK",
+      "Ctrl+Shift::KeyJ",
+      "Ctrl+Alt::ArrowDown",
+      "Ctrl+Shift::KeyE",
+      "Ctrl+Alt::KeyT",
+      "Ctrl::KeyI",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl+Alt::KeyB",
+      "Ctrl::KeyB",
+      "Ctrl+Shift::F9"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Godot 4 官方源码 (godotengine/godot editor/script/script_text_editor.cpp 与 script_editor_plugin.cpp) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against godotengine/godot script_text_editor.cpp & script_editor_plugin.cpp.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

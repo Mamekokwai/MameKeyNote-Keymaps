@@ -1,0 +1,616 @@
+{
+  "version": 1,
+  "app": "Autodesk Maya (Bifrost Graph)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "复合节点与导航": "#2563eb",
+    "注释与布局": "#7c3aed",
+    "执行与显示": "#0d9488"
+  },
+  "categoryLabels": {
+    "复合节点与导航": {
+      "zh": "复合节点与导航",
+      "en": "Compounds & Nav"
+    },
+    "注释与布局": {
+      "zh": "注释与布局",
+      "en": "Notes & Layout"
+    },
+    "执行与显示": {
+      "zh": "执行与显示",
+      "en": "Exec & Display"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "打开添加节点菜单",
+      "note": "搜索并回车添加 Bifrost 程序化节点",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "添加节点"
+        },
+        "en": {
+          "action": "Show Tab Menu",
+          "short": "Add Node",
+          "note": "Show Tab menu to add nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "进入复合节点 (Compound)",
+      "note": "钻入选中 Compound 内部子图进行编辑",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "进复合点"
+        },
+        "en": {
+          "action": "Go into Compound",
+          "short": "Dive In",
+          "note": "Display internal subgraph of selected compound"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "退出复合节点",
+      "note": "返回上一级父图视图",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "退复合点"
+        },
+        "en": {
+          "action": "Go out of Compound",
+          "short": "Jump Up",
+          "note": "Display graph at next higher level"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Comma",
+      "action": "选中全部上游节点 (,)",
+      "note": "选中所有直接或间接输入到当前节点的上游",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "选上游"
+        },
+        "en": {
+          "action": "Select All Upstream",
+          "short": "Sel Up",
+          "note": "Select all upstream input nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "选中全部下游节点 (.)",
+      "note": "选中所有直接或间接依赖当前节点的下游",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "选下游"
+        },
+        "en": {
+          "action": "Select All Downstream",
+          "short": "Sel Down",
+          "note": "Select all downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Slash",
+      "action": "选中全部上下游节点 (/)",
+      "note": "同时选中相连的上游与下游节点网络",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "选上下游"
+        },
+        "en": {
+          "action": "Select Up & Downstream",
+          "short": "Sel Both",
+          "note": "Select all upstream and downstream nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选图中节点",
+      "note": "选中当前层级节点图内的所有节点",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All in Graph",
+          "short": "Select All",
+          "note": "Select all nodes in graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyD",
+      "action": "在宿主场景选中图表",
+      "note": "在 Maya 场景中选中当前 Bifrost Graph 对象",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "选场景图"
+        },
+        "en": {
+          "action": "Select Graph in Scene",
+          "short": "Sel Scene",
+          "note": "Select graph node in host Maya scene"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "搜索图中节点",
+      "note": "按名称查找节点并回车定位",
+      "category": "复合节点与导航",
+      "i18n": {
+        "zh": {
+          "short": "查找节点"
+        },
+        "en": {
+          "action": "Find Nodes in Graph",
+          "short": "Find",
+          "note": "Start search for nodes in graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "自动连接选中节点",
+      "note": "按选中顺序自动将前节点首输出连到后节点空闲输入",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "自动连线"
+        },
+        "en": {
+          "action": "Auto-Connect Nodes",
+          "short": "Connect",
+          "note": "Connect first output to first compatible input"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打包为复合节点",
+      "note": "将选中节点合并封装为可复用 Compound",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "建复合点"
+        },
+        "en": {
+          "action": "Make Compound",
+          "short": "Compound",
+          "note": "Make a compound from selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "添加背景框 (Backdrop)",
+      "note": "用 Backdrop 背景注释框分组包裹选中节点",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "背景框"
+        },
+        "en": {
+          "action": "Add Backdrop",
+          "short": "Backdrop",
+          "note": "Add a backdrop around selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "添加便利贴 (Sticky Note)",
+      "note": "在图中插入说明便签注释",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "便利贴"
+        },
+        "en": {
+          "action": "Add Sticky Note",
+          "short": "Sticky",
+          "note": "Add a sticky note to graph"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "添加监视点 (Watchpoint)",
+      "note": "在选中连线上添加调试数据监视点",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "监视点"
+        },
+        "en": {
+          "action": "Add Watchpoint",
+          "short": "Watchpt",
+          "note": "Add watchpoint on selected connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "自动整理节点布局",
+      "note": "按连接关系自动重排选中节点或全图",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "自动布局"
+        },
+        "en": {
+          "action": "Auto-Layout Nodes",
+          "short": "Layout",
+          "note": "Auto-arrange selected or all nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "重命名选中节点",
+      "note": "原地修改当前选中节点或复合节点名称",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Selected Node",
+          "short": "Rename",
+          "note": "Rename selected node"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "发布选中复合节点",
+      "note": "将选中 Compound 发布至库（Ctrl+Shift+P 发布整张图）",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "发布复合"
+        },
+        "en": {
+          "action": "Publish Compound",
+          "short": "Publish",
+          "note": "Publish selected compound (Shift for whole graph)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除选中节点与连线",
+      "note": "移除选中的节点或连接线（同 Backspace）",
+      "category": "注释与布局",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "Delete selected nodes and connections"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "完全折叠节点端口 (1)",
+      "note": "隐藏选中节点的全部独立输入输出端口",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "全折叠"
+        },
+        "en": {
+          "action": "Collapse Ports (1)",
+          "short": "Collapse",
+          "note": "Hide individual input/output ports"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "隐藏未连接端口 (2)",
+      "note": "仅显示有连线的端口，隐藏空闲端口",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "半折叠"
+        },
+        "en": {
+          "action": "Partially Collapse (2)",
+          "short": "Part Fold",
+          "note": "Hide unconnected ports on selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "展开全部端口 (3)",
+      "note": "显示选中节点的所有输入输出端口",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "全展开"
+        },
+        "en": {
+          "action": "Expand All Ports (3)",
+          "short": "Expand",
+          "note": "Show all ports on selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyN",
+      "action": "切换显示节点名称",
+      "note": "在节点上方切换显示名称而非参数值",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "节点名称"
+        },
+        "en": {
+          "action": "Toggle Node Names",
+          "short": "Names",
+          "note": "Toggle display of node names"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "切换显示节点类型",
+      "note": "在节点名称上方显示底层类型标签",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "节点类型"
+        },
+        "en": {
+          "action": "Toggle Node Types",
+          "short": "Types",
+          "note": "Toggle display of node types"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "显隐画布网格",
+      "note": "切换编辑区背景网格显示",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "画布网格"
+        },
+        "en": {
+          "action": "Toggle Grid Display",
+          "short": "Grid",
+          "note": "Toggle grid display in editing pane"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backslash",
+      "action": "开关网格对齐吸附 (\\)",
+      "note": "移动节点时切换是否吸附到背景网格",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "网格吸附"
+        },
+        "en": {
+          "action": "Toggle Grid Snapping",
+          "short": "Snap Grid",
+          "note": "Toggle snapping to grid while moving nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中节点",
+      "note": "居中放大显示当前选中节点",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选区"
+        },
+        "en": {
+          "action": "Frame Selected Nodes",
+          "short": "Frame Sel",
+          "note": "Frame selected nodes"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "适配全部节点",
+      "note": "缩放视图完整显示整张 Bifrost 图",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "适配全图"
+        },
+        "en": {
+          "action": "Frame All Nodes",
+          "short": "Frame All",
+          "note": "Frame all nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "批量执行写出缓存",
+      "note": "自动播放时间范围并执行磁盘缓存输出",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "批量缓存"
+        },
+        "en": {
+          "action": "Batch Execute Cache",
+          "short": "Batch",
+          "note": "Batch execute graph to write cache files"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "Period",
+      "action": "暂停/恢复图表编译执行",
+      "note": "编辑大型复杂图时临时暂停实时编译求值",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "暂停执行"
+        },
+        "en": {
+          "action": "Pause / Resume Graph",
+          "short": "Pause",
+          "note": "Pause or resume graph compilation and execution"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "重置反馈模拟状态",
+      "note": "清空内存中的 Feedback 端口缓存以重算模拟",
+      "category": "执行与显示",
+      "i18n": {
+        "zh": {
+          "short": "重置模拟"
+        },
+        "en": {
+          "action": "Reset Feedback State",
+          "short": "Reset Sim",
+          "note": "Reset cached feedback simulation state"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "maya-bifrost",
+    "appId": "maya-bifrost",
+    "appVersion": "2025 – 2027",
+    "name": "Maya Bifrost 程序化节点图",
+    "nameEn": "Maya Bifrost Graph Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://www.autodesk.com/",
+    "matchProcesses": [
+      "maya.exe",
+      "Maya"
+    ],
+    "aliases": [
+      "Bifrost",
+      "Maya Bifrost"
+    ],
+    "tags": [
+      "Maya",
+      "Bifrost",
+      "程序化建模",
+      "流体特效",
+      "Autodesk"
+    ],
+    "tagsEn": [
+      "Maya",
+      "Bifrost",
+      "Procedural",
+      "VFX",
+      "Autodesk"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyA",
+      "Ctrl::KeyG",
+      "Ctrl::KeyP",
+      "Ctrl::KeyF",
+      "Ctrl::KeyE",
+      "Ctrl::Period",
+      "Ctrl::KeyR"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Autodesk Maya 2027 官方帮助文档《Bifrost Graph Editor hotkeys》完整表格核验整理。",
+    "sourceNoteEn": "Verified verbatim against official Autodesk Maya 2027 Help 'Bifrost Graph Editor hotkeys'.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:20:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

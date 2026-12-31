@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **162** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **163** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -158,6 +158,7 @@
 | [Twinmotion 实时渲染默认键位](../../keymaps/3d-cad/twinmotion.json) | 2024 / 2025 | [`keymaps/3d-cad/twinmotion.json`](../../keymaps/3d-cad/twinmotion.json) | 官方默认 |
 | [Unity Editor 默认键位](../../keymaps/3d-cad/unity.json) | 2022 / Unity 6 | [`keymaps/3d-cad/unity.json`](../../keymaps/3d-cad/unity.json) | 官方默认 |
 | [UEFN (堡垒之夜虚幻编辑器)](../../keymaps/3d-cad/unreal-editor-for-fortnite.json) | UEFN | [`keymaps/3d-cad/unreal-editor-for-fortnite.json`](../../keymaps/3d-cad/unreal-editor-for-fortnite.json) | 官方默认 |
+| [虚幻引擎 4 (UE 4.27) 默认键位](../../keymaps/3d-cad/unreal-engine-4.json) | 4.27 | [`keymaps/3d-cad/unreal-engine-4.json`](../../keymaps/3d-cad/unreal-engine-4.json) | 官方默认 |
 | [Unreal Engine 5 默认键位](../../keymaps/3d-cad/unreal-engine-5.json) | 5.x | [`keymaps/3d-cad/unreal-engine-5.json`](../../keymaps/3d-cad/unreal-engine-5.json) | 官方默认 |
 | [虚幻引擎 5 蓝图编辑器](../../keymaps/3d-cad/unreal-engine-blueprint.json) | 5.x | [`keymaps/3d-cad/unreal-engine-blueprint.json`](../../keymaps/3d-cad/unreal-engine-blueprint.json) | 官方默认 |
 | [虚幻引擎 5 动画曲线编辑器](../../keymaps/3d-cad/unreal-engine-curve-editor.json) | 5.x | [`keymaps/3d-cad/unreal-engine-curve-editor.json`](../../keymaps/3d-cad/unreal-engine-curve-editor.json) | 官方默认 |

@@ -1,6 +1,6 @@
 # 平面设计、UI 与绘画 (design)
 
-共收录 **150** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **151** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -31,6 +31,7 @@
 | [Avocode 键位](../../keymaps/design/avocode.json) | 4.x | [`keymaps/design/avocode.json`](../../keymaps/design/avocode.json) | 官方默认 |
 | [birdfont 键位](../../keymaps/design/birdfont.json) | OSS | [`keymaps/design/birdfont.json`](../../keymaps/design/birdfont.json) | 官方默认 |
 | [Blender Sculpt 键位](../../keymaps/design/blender-sculpt.json) | 4.x | [`keymaps/design/blender-sculpt.json`](../../keymaps/design/blender-sculpt.json) | 官方默认 |
+| [Blender 纹理与权重绘制模式](../../keymaps/design/blender-texture-paint.json) | 4.x / 5.x | [`keymaps/design/blender-texture-paint.json`](../../keymaps/design/blender-texture-paint.json) | 官方默认 |
 | [Boxy SVG 键位](../../keymaps/design/boxy-svg.json) | 4.x | [`keymaps/design/boxy-svg.json`](../../keymaps/design/boxy-svg.json) | 官方默认 |
 | [Canva 可画默认键位](../../keymaps/design/canva.json) | Web / Desktop 2025 | [`keymaps/design/canva.json`](../../keymaps/design/canva.json) | 官方默认 |
 | [Canva Docs 键位](../../keymaps/design/canva-docs.json) | Web | [`keymaps/design/canva-docs.json`](../../keymaps/design/canva-docs.json) | 官方默认 |

@@ -1,0 +1,609 @@
+{
+  "version": 1,
+  "app": "Blender (Dope Sheet & Graph)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "播放与选区": "#2563eb",
+    "关键帧与插值": "#7c3aed",
+    "曲线与对齐": "#0d9488"
+  },
+  "categoryLabels": {
+    "播放与选区": {
+      "zh": "播放与选区",
+      "en": "Play & Select"
+    },
+    "关键帧与插值": {
+      "zh": "关键帧与插值",
+      "en": "Keys & Interp"
+    },
+    "曲线与对齐": {
+      "zh": "曲线与对齐",
+      "en": "Curves & Snap"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "Space",
+      "action": "播放/暂停动画",
+      "note": "启停时间轴动画播放（Shift+Space 反向或工具菜单）",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "播/停"
+        },
+        "en": {
+          "action": "Play / Pause Animation",
+          "short": "Play",
+          "note": "screen.animation_play"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowLeft",
+      "action": "上一帧",
+      "note": "向后步进一帧（Shift+← 跳至起始帧）",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "上一帧"
+        },
+        "en": {
+          "action": "Previous Frame",
+          "short": "Prev Frm",
+          "note": "screen.frame_offset (-1)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowRight",
+      "action": "下一帧",
+      "note": "向前步进一帧（Shift+→ 跳至结束帧）",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "下一帧"
+        },
+        "en": {
+          "action": "Next Frame",
+          "short": "Next Frm",
+          "note": "screen.frame_offset (+1)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "下一关键帧",
+      "note": "跳转至下一个关键帧（↓ 上一关键帧）",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "下关键帧"
+        },
+        "en": {
+          "action": "Next Keyframe",
+          "short": "Next Key",
+          "note": "screen.keyframe_jump (next)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowDown",
+      "action": "上一关键帧",
+      "note": "跳转至前一个关键帧",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "上关键帧"
+        },
+        "en": {
+          "action": "Previous Keyframe",
+          "short": "Prev Key",
+          "note": "screen.keyframe_jump (prev)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "选中播放头左侧全部帧",
+      "note": "选中当前帧之前的所有关键帧",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "选左侧帧"
+        },
+        "en": {
+          "action": "Select Left of Playhead",
+          "short": "Sel Left",
+          "note": "graph.select_leftright (LEFT)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "选中播放头右侧全部帧",
+      "note": "选中当前帧之后的所有关键帧",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "选右侧帧"
+        },
+        "en": {
+          "action": "Select Right of Playhead",
+          "short": "Sel Right",
+          "note": "graph.select_leftright (RIGHT)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "选中整列关键帧",
+      "note": "选中与活动关键帧处于同一帧的所有通道关键帧",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "选整列帧"
+        },
+        "en": {
+          "action": "Select Column",
+          "short": "Sel Col",
+          "note": "graph.select_column"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选中整条曲线关键帧",
+      "note": "选中鼠标悬停曲线上的全部关键帧",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "选整条线"
+        },
+        "en": {
+          "action": "Select Linked Curve",
+          "short": "Sel Curve",
+          "note": "graph.select_linked"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选关键帧",
+      "note": "拖动方框批量框选关键帧（C 刷选）",
+      "category": "播放与选区",
+      "i18n": {
+        "zh": {
+          "short": "框选帧"
+        },
+        "en": {
+          "action": "Box Select",
+          "short": "Box Sel",
+          "note": "graph.select_box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入关键帧",
+      "note": "在当前播放头为选中通道插入关键帧",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "插关键帧"
+        },
+        "en": {
+          "action": "Insert Keyframes",
+          "short": "Add Key",
+          "note": "graph.keyframe_insert"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除关键帧",
+      "note": "删除选中关键帧（同 Delete）",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "删关键帧"
+        },
+        "en": {
+          "action": "Delete Keyframes",
+          "short": "Delete",
+          "note": "GRAPH_MT_delete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制并移动关键帧",
+      "note": "沿时间轴复制当前选中的关键帧",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "复制帧"
+        },
+        "en": {
+          "action": "Duplicate Keyframes",
+          "short": "Duplicate",
+          "note": "graph.duplicate_move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyT",
+      "action": "设置插值模式 (Interpolation)",
+      "note": "选择常量、线性、贝塞尔、弹跳或弹性插值",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "插值模式"
+        },
+        "en": {
+          "action": "Interpolation Mode",
+          "short": "Interp",
+          "note": "graph.interpolation_type"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "设置手柄类型 (Handle)",
+      "note": "切换自由、对齐、矢量、自动平滑等贝塞尔手柄",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "手柄类型"
+        },
+        "en": {
+          "action": "Handle Type",
+          "short": "Handles",
+          "note": "graph.handle_type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "设置缓动类型 (Easing)",
+      "note": "在缓入、缓出、缓入缓出间切换",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "缓动类型"
+        },
+        "en": {
+          "action": "Easing Type",
+          "short": "Easing",
+          "note": "graph.easing_type"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制关键帧",
+      "note": "复制选中的关键帧数据",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Keyframes",
+          "short": "Copy",
+          "note": "graph.copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴关键帧",
+      "note": "粘贴关键帧（Ctrl+Shift+V 镜像翻转粘贴）",
+      "category": "关键帧与插值",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Keyframes",
+          "short": "Paste",
+          "note": "graph.paste"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyO",
+      "action": "平滑关键帧曲线",
+      "note": "对选中曲线关键帧执行平滑降噪",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "平滑曲线"
+        },
+        "en": {
+          "action": "Smooth Keys",
+          "short": "Smooth",
+          "note": "graph.smooth"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyO",
+      "action": "烘焙关键帧 (Bake Keys)",
+      "note": "将选中曲线或修改器逐帧采样烘焙",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "烘焙曲线"
+        },
+        "en": {
+          "action": "Bake Keys",
+          "short": "Bake Keys",
+          "note": "graph.bake_keys"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "关键帧转为采样点",
+      "note": "将常规关键帧转换为紧凑采样曲线",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "转采样点"
+        },
+        "en": {
+          "action": "Keys to Samples",
+          "short": "Samples",
+          "note": "graph.keys_to_samples"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "曲线平滑滑块菜单",
+      "note": "呼出高斯平滑、巴特沃斯滤波等平滑工具",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "滤波平滑"
+        },
+        "en": {
+          "action": "Key Smoothing Menu",
+          "short": "Filter",
+          "note": "GRAPH_MT_key_smoothing"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "曲线混合滑块菜单",
+      "note": "混合至默认值、邻近帧或分解过渡",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "曲线混合"
+        },
+        "en": {
+          "action": "Key Blending Menu",
+          "short": "Blend",
+          "note": "GRAPH_MT_key_blending"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "关键帧吸附饼菜单",
+      "note": "吸附至当前帧、整数帧或 2D 游标值",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "吸附菜单"
+        },
+        "en": {
+          "action": "Snap Keys Pie",
+          "short": "Snap",
+          "note": "GRAPH_MT_snap_pie"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyM",
+      "action": "镜像关键帧",
+      "note": "按当前帧、0 帧或游标镜像反转关键帧",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "镜像帧"
+        },
+        "en": {
+          "action": "Mirror Keyframes",
+          "short": "Mirror",
+          "note": "graph.mirror"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "播放头跳至选中帧",
+      "note": "将时间指针直接对齐到所选关键帧中心",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "跳选中帧"
+        },
+        "en": {
+          "action": "Jump to Selected Frame",
+          "short": "Jump Frm",
+          "note": "graph.frame_jump"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "框选设置预览范围",
+      "note": "拖动设定局部循环播放的预览区间",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "预览范围"
+        },
+        "en": {
+          "action": "Set Preview Range",
+          "short": "Prev Rng",
+          "note": "graph.previewrange_set"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "显示全部曲线",
+      "note": "缩放视图以完整容纳所有关键帧",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "显示全部"
+        },
+        "en": {
+          "action": "View All",
+          "short": "View All",
+          "note": "graph.view_all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加时间轴标记 (Marker)",
+      "note": "在当前帧打上命名标记点",
+      "category": "曲线与对齐",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Timeline Marker",
+          "short": "Marker",
+          "note": "marker.add"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-animation",
+    "appId": "blender-animation",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 动画摄影表与曲线编辑器",
+    "nameEn": "Blender Animation & Graph Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender Graph Editor",
+      "Blender Dope Sheet",
+      "Blender 动画"
+    ],
+    "tags": [
+      "Blender",
+      "动画",
+      "曲线编辑器",
+      "关键帧",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Animation",
+      "Graph Editor",
+      "Dope Sheet",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyG",
+      "Ctrl::KeyM",
+      "Ctrl::KeyE",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Alt::KeyP"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_graph_editor & km_dopesheet) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_graph_editor & km_dopesheet).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **163** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **170** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -24,9 +24,16 @@
 | [Bambu Studio 默认键位](../../keymaps/3d-cad/bambu-studio.json) | 1.x | [`keymaps/3d-cad/bambu-studio.json`](../../keymaps/3d-cad/bambu-studio.json) | 官方默认 |
 | [bambu-studio-cli 键位](../../keymaps/3d-cad/bambu-studio-cli.json) | OSS | [`keymaps/3d-cad/bambu-studio-cli.json`](../../keymaps/3d-cad/bambu-studio-cli.json) | 官方默认 |
 | [Blender 4.x 默认键位](../../keymaps/3d-cad/blender-4.json) | 4.x | [`keymaps/3d-cad/blender-4.json`](../../keymaps/3d-cad/blender-4.json) | 官方默认 |
+| [Blender 动画摄影表与曲线编辑器](../../keymaps/3d-cad/blender-animation.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-animation.json`](../../keymaps/3d-cad/blender-animation.json) | 官方默认 |
 | [Blender Comp 键位](../../keymaps/3d-cad/blender-compositor.json) | 4.x | [`keymaps/3d-cad/blender-compositor.json`](../../keymaps/3d-cad/blender-compositor.json) | 官方默认 |
+| [Blender 网格编辑模式](../../keymaps/3d-cad/blender-edit-mode.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-edit-mode.json`](../../keymaps/3d-cad/blender-edit-mode.json) | 官方默认 |
 | [Geo Nodes 键位](../../keymaps/3d-cad/blender-geometry-nodes.json) | 4.x | [`keymaps/3d-cad/blender-geometry-nodes.json`](../../keymaps/3d-cad/blender-geometry-nodes.json) | 官方默认 |
 | [Grease Pencil 键位](../../keymaps/3d-cad/blender-grease-pencil.json) | 4.x | [`keymaps/3d-cad/blender-grease-pencil.json`](../../keymaps/3d-cad/blender-grease-pencil.json) | 官方默认 |
+| [Blender 行业兼容键位 (Maya/C4D风)](../../keymaps/3d-cad/blender-industry-compatible.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-industry-compatible.json`](../../keymaps/3d-cad/blender-industry-compatible.json) | 官方默认 |
+| [Blender 非线性动画 (NLA)](../../keymaps/3d-cad/blender-nla.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-nla.json`](../../keymaps/3d-cad/blender-nla.json) | 官方默认 |
+| [Blender 大纲视图 (Outliner)](../../keymaps/3d-cad/blender-outliner.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-outliner.json`](../../keymaps/3d-cad/blender-outliner.json) | 官方默认 |
+| [Blender 骨骼绑定与姿态模式](../../keymaps/3d-cad/blender-pose-rigging.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-pose-rigging.json`](../../keymaps/3d-cad/blender-pose-rigging.json) | 官方默认 |
+| [Blender 着色器与节点编辑器](../../keymaps/3d-cad/blender-shader-editor.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-shader-editor.json`](../../keymaps/3d-cad/blender-shader-editor.json) | 官方默认 |
 | [Blender UV 键位](../../keymaps/3d-cad/blender-uv.json) | 4.x | [`keymaps/3d-cad/blender-uv.json`](../../keymaps/3d-cad/blender-uv.json) | 官方默认 |
 | [BricsCAD 默认键位](../../keymaps/3d-cad/bricscad.json) | V24 – V26 | [`keymaps/3d-cad/bricscad.json`](../../keymaps/3d-cad/bricscad.json) | 官方默认 |
 | [BricsCAD 键位](../../keymaps/3d-cad/bricsys-bricscad.json) | 25.x | [`keymaps/3d-cad/bricsys-bricscad.json`](../../keymaps/3d-cad/bricsys-bricscad.json) | 官方默认 |

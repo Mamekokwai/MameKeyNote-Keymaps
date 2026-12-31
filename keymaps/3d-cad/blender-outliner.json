@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "app": "Blender (Outliner)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "层级与导航": "#2563eb",
+    "集合与显隐": "#7c3aed",
+    "动画与筛选": "#0d9488"
+  },
+  "categoryLabels": {
+    "层级与导航": {
+      "zh": "层级与导航",
+      "en": "Hierarchy & Nav"
+    },
+    "集合与显隐": {
+      "zh": "集合与显隐",
+      "en": "Collections & Vis"
+    },
+    "动画与筛选": {
+      "zh": "动画与筛选",
+      "en": "Anim & Filter"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名选中项",
+      "note": "原地修改选中物体或集合名称",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Item",
+          "short": "Rename",
+          "note": "outliner.item_rename"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Period",
+      "action": "定位当前活动物体",
+      "note": "自动展开并滚动到大纲中当前活动项（同小键盘 .）",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "定位活动"
+        },
+        "en": {
+          "action": "Show Active Item",
+          "short": "Show Act",
+          "note": "outliner.show_active"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "折叠并总览顶层层级",
+      "note": "收缩层级以查看场景完整顶层结构",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "总览层级"
+        },
+        "en": {
+          "action": "Show Hierarchy",
+          "short": "Hierarchy",
+          "note": "outliner.show_hierarchy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "全部展开/折叠切换",
+      "note": "一键切换当前光标下或整个大纲树的展开状态",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "全展/折"
+        },
+        "en": {
+          "action": "Toggle Expand All",
+          "short": "Exp All",
+          "note": "outliner.expanded_toggle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选大纲条目",
+      "note": "在大纲列表中拖动框选多个项目",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Box Select",
+          "short": "Box Sel",
+          "note": "outliner.select_box"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "大纲视图饼菜单",
+      "note": "快速切换定位与层级展示",
+      "category": "层级与导航",
+      "i18n": {
+        "zh": {
+          "short": "视图菜单"
+        },
+        "en": {
+          "action": "Outliner View Pie",
+          "short": "View Pie",
+          "note": "OUTLINER_MT_view_pie"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyC",
+      "action": "新建集合 (Collection)",
+      "note": "在当前选中集合下创建新子集合",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "新建集合"
+        },
+        "en": {
+          "action": "New Collection",
+          "short": "New Coll",
+          "note": "outliner.collection_new"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动至集合",
+      "note": "将选中物体移入目标集合（Shift+M 链接至集合）",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "移至集合"
+        },
+        "en": {
+          "action": "Move to Collection",
+          "short": "Move Coll",
+          "note": "OBJECT_MT_move_to_collection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "链接至集合",
+      "note": "让同一物体同时归属于多个集合",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "链至集合"
+        },
+        "en": {
+          "action": "Link to Collection",
+          "short": "Link Coll",
+          "note": "OBJECT_MT_link_to_collection"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "从视图层排除集合",
+      "note": "禁用选中集合的评估与加载（Alt+E 恢复包含）",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "排除集合"
+        },
+        "en": {
+          "action": "Exclude Collection",
+          "short": "Exclude",
+          "note": "outliner.collection_exclude_set"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "取消排除集合",
+      "note": "重新启用被排除的视图层集合",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "恢复集合"
+        },
+        "en": {
+          "action": "Clear Exclude",
+          "short": "Include",
+          "note": "outliner.collection_exclude_clear"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "隐藏选中项",
+      "note": "在大纲中隐藏选中项（Shift+H 隐藏未选中，Alt+H 全显示）",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "隐藏项"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "outliner.hide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyH",
+      "action": "显示全部隐藏项",
+      "note": "一键恢复所有被隐藏物体的可见性",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "显示全部"
+        },
+        "en": {
+          "action": "Unhide All",
+          "short": "Show All",
+          "note": "outliner.unhide_all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除选中项",
+      "note": "删除选中物体或集合（同 Delete）",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete Selected",
+          "short": "Delete",
+          "note": "outliner.delete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制数据块 (ID Copy)",
+      "note": "复制物体或集合数据块（Ctrl+V 粘贴）",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Data-Block",
+          "short": "Copy",
+          "note": "outliner.id_copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴数据块 (ID Paste)",
+      "note": "粘贴剪贴板中的物体或集合",
+      "category": "集合与显隐",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Data-Block",
+          "short": "Paste",
+          "note": "outliner.id_paste"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "开始搜索筛选",
+      "note": "聚焦顶部大纲搜索过滤框（Alt+F 清除筛选）",
+      "category": "动画与筛选",
+      "i18n": {
+        "zh": {
+          "short": "搜索筛选"
+        },
+        "en": {
+          "action": "Start Filter Search",
+          "short": "Filter",
+          "note": "outliner.start_filter"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "清除搜索筛选",
+      "note": "清空大纲搜索关键词恢复完整列表",
+      "category": "动画与筛选",
+      "i18n": {
+        "zh": {
+          "short": "清除筛选"
+        },
+        "en": {
+          "action": "Clear Filter",
+          "short": "Clr Fltr",
+          "note": "outliner.clear_filter"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入关键帧",
+      "note": "对大纲数据 API 选中属性插帧（Alt+I 删除）",
+      "category": "动画与筛选",
+      "i18n": {
+        "zh": {
+          "short": "插关键帧"
+        },
+        "en": {
+          "action": "Insert Keyframe",
+          "short": "Add Key",
+          "note": "anim.keyframe_insert"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "加入插帧集 (Keying Set)",
+      "note": "将选中属性加入活动插帧集（Alt+K 移除）",
+      "category": "动画与筛选",
+      "i18n": {
+        "zh": {
+          "short": "入插帧集"
+        },
+        "en": {
+          "action": "Add to Keying Set",
+          "short": "Key Set",
+          "note": "outliner.keyingset_add_selected"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "添加驱动器 (Driver)",
+      "note": "为选中属性添加驱动器（Ctrl+Alt+D 移除驱动器）",
+      "category": "动画与筛选",
+      "i18n": {
+        "zh": {
+          "short": "加驱动器"
+        },
+        "en": {
+          "action": "Add Drivers",
+          "short": "Driver",
+          "note": "outliner.drivers_add_selected"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-outliner",
+    "appId": "blender-outliner",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 大纲视图 (Outliner)",
+    "nameEn": "Blender Outliner",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender 大纲",
+      "Outliner"
+    ],
+    "tags": [
+      "Blender",
+      "大纲视图",
+      "集合管理",
+      "场景组织",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Outliner",
+      "Collections",
+      "Scene",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyD",
+      "Ctrl::KeyF",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_outliner) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_outliner).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

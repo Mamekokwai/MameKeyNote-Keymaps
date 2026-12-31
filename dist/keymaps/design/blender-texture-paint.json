@@ -1,0 +1,396 @@
+{
+  "version": 1,
+  "app": "Blender (Texture & Weight Paint)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "通用画笔与遮罩": "#2563eb",
+    "纹理绘制": "#7c3aed",
+    "权重绘制": "#0d9488"
+  },
+  "categoryLabels": {
+    "通用画笔与遮罩": {
+      "zh": "通用画笔与遮罩",
+      "en": "Brush & Mask"
+    },
+    "纹理绘制": {
+      "zh": "纹理绘制",
+      "en": "Texture Paint"
+    },
+    "权重绘制": {
+      "zh": "权重绘制",
+      "en": "Weight Paint"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "调整画笔半径",
+      "note": "横向拖动鼠标实时缩放笔刷大小",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "画笔半径"
+        },
+        "en": {
+          "action": "Brush Radius",
+          "short": "Radius",
+          "note": "wm.radial_control (size)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyF",
+      "action": "调整画笔强度",
+      "note": "拖动鼠标实时调整笔刷不透明度/强度",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "画笔强度"
+        },
+        "en": {
+          "action": "Brush Strength",
+          "short": "Strength",
+          "note": "wm.radial_control (strength)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "调整画笔旋转角度",
+      "note": "纹理绘制旋转纹理角度；权重绘制调整权重值",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "笔刷旋转"
+        },
+        "en": {
+          "action": "Brush Angle / Weight",
+          "short": "Angle/Wt",
+          "note": "wm.radial_control (angle/weight)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "步进减小画笔尺寸",
+      "note": "按固定倍率缩小笔刷半径",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "尺寸-"
+        },
+        "en": {
+          "action": "Decrease Brush Size",
+          "short": "Size-",
+          "note": "brush.scale_size (0.9)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "步进增大画笔尺寸",
+      "note": "按固定倍率增大笔刷半径",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "尺寸+"
+        },
+        "en": {
+          "action": "Increase Brush Size",
+          "short": "Size+",
+          "note": "brush.scale_size (1.1)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "切换笔划方式菜单",
+      "note": "在空格、线、曲线、空气刷、锚点等笔划间切换",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "笔划方式"
+        },
+        "en": {
+          "action": "Stroke Method Menu",
+          "short": "Stroke",
+          "note": "wm.context_menu_enum (stroke_method)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyA",
+      "action": "自动遮罩饼菜单",
+      "note": "按拓扑、面组或空腔快速开启自动遮罩",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "自动遮罩"
+        },
+        "en": {
+          "action": "Auto-Masking Pie",
+          "short": "AutoMask",
+          "note": "VIEW3D_MT_mesh_paint_automasking_pie"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "开关平滑笔划 (Stabilize)",
+      "note": "开启延迟跟随防抖，绘制顺滑流畅线条",
+      "category": "通用画笔与遮罩",
+      "i18n": {
+        "zh": {
+          "short": "防抖平滑"
+        },
+        "en": {
+          "action": "Toggle Stabilize Stroke",
+          "short": "Stabilize",
+          "note": "wm.context_toggle (use_smooth_stroke)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "交换前后景色 (纹理绘制)",
+      "note": "在主画笔色与次画笔色间一键互换",
+      "category": "纹理绘制",
+      "i18n": {
+        "zh": {
+          "short": "交换颜色"
+        },
+        "en": {
+          "action": "Flip Brush Colors",
+          "short": "Flip Clr",
+          "note": "paint.brush_colors_flip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "吸取表面颜色 / 克隆源",
+      "note": "吸取模型表面颜色（Ctrl+Shift+X 吸取合并渲染色）",
+      "category": "纹理绘制",
+      "i18n": {
+        "zh": {
+          "short": "吸取颜色"
+        },
+        "en": {
+          "action": "Sample Color",
+          "short": "Sample",
+          "note": "paint.sample_color"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "切换面绘制遮罩",
+      "note": "仅允许在编辑模式选中的面上进行绘制",
+      "category": "纹理绘制",
+      "i18n": {
+        "zh": {
+          "short": "面遮罩"
+        },
+        "en": {
+          "action": "Toggle Paint Mask",
+          "short": "Face Mask",
+          "note": "wm.context_toggle (use_paint_mask)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyX",
+      "action": "吸取顶点组",
+      "note": "点选表面弹出受影响的骨骼顶点组切换列表",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "吸顶点组"
+        },
+        "en": {
+          "action": "Sample Vertex Group",
+          "short": "Samp Grp",
+          "note": "paint.weight_sample_group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "线性权重渐变",
+      "note": "拖拽施加线性渐变权重（Alt+Shift+A 径向渐变）",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "线性渐变"
+        },
+        "en": {
+          "action": "Linear Weight Gradient",
+          "short": "Lin Grad",
+          "note": "paint.weight_gradient (LINEAR)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "径向权重渐变",
+      "note": "以落点为圆心拖拽施加径向衰减权重",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "径向渐变"
+        },
+        "en": {
+          "action": "Radial Weight Gradient",
+          "short": "Rad Grad",
+          "note": "paint.weight_gradient (RADIAL)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "填充设定权重 (Set Weight)",
+      "note": "用当前画笔权重值一键填充全部选中面/顶点",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "填充权重"
+        },
+        "en": {
+          "action": "Set Selected Weight",
+          "short": "Set Wt",
+          "note": "paint.weight_set"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "顶点组锁定饼菜单",
+      "note": "一键锁定、解锁或反选锁定骨骼顶点组",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "锁顶点组"
+        },
+        "en": {
+          "action": "Vertex Group Lock Pie",
+          "short": "Lock Grp",
+          "note": "VIEW3D_MT_wpaint_vgroup_lock_pie"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "切换顶点选择遮罩",
+      "note": "权重绘制中仅对选中顶点生效（1 为面选择遮罩）",
+      "category": "权重绘制",
+      "i18n": {
+        "zh": {
+          "short": "点遮罩"
+        },
+        "en": {
+          "action": "Toggle Vertex Mask",
+          "short": "Vtx Mask",
+          "note": "wm.context_toggle (use_paint_mask_vertex)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-texture-paint",
+    "appId": "blender-texture-paint",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 纹理与权重绘制模式",
+    "nameEn": "Blender Texture & Weight Paint",
+    "category": "design",
+    "categoryTags": [
+      "design",
+      "3d-cad"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender Texture Paint",
+      "Blender Weight Paint",
+      "Blender 绘制"
+    ],
+    "tags": [
+      "Blender",
+      "纹理绘制",
+      "权重绘制",
+      "刷权重",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Texture Paint",
+      "Weight Paint",
+      "Brushes",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyF",
+      "Ctrl::KeyX",
+      "Ctrl+Shift::KeyX"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_image_paint & km_weight_paint) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_image_paint & km_weight_paint).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

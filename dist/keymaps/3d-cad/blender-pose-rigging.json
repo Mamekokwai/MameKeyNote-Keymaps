@@ -1,0 +1,736 @@
+{
+  "version": 1,
+  "app": "Blender (Armature & Pose)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "姿态变换与清除": "#2563eb",
+    "绑定与约束": "#7c3aed",
+    "插值与补间": "#0d9488",
+    "骨骼编辑模式": "#059669"
+  },
+  "categoryLabels": {
+    "姿态变换与清除": {
+      "zh": "姿态变换与清除",
+      "en": "Pose & Clear"
+    },
+    "绑定与约束": {
+      "zh": "绑定与约束",
+      "en": "Rig & Constraints"
+    },
+    "插值与补间": {
+      "zh": "插值与补间",
+      "en": "Breakdown & Push"
+    },
+    "骨骼编辑模式": {
+      "zh": "骨骼编辑模式",
+      "en": "Armature Edit"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "重置骨骼位移",
+      "note": "清除选中骨骼的位置偏移归零",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "重置位移"
+        },
+        "en": {
+          "action": "Clear Pose Location",
+          "short": "Clr Loc",
+          "note": "pose.loc_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "重置骨骼旋转",
+      "note": "姿态模式清除旋转；编辑模式清除骨骼扭转 (Roll)",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "重置旋转"
+        },
+        "en": {
+          "action": "Clear Rotation / Roll",
+          "short": "Clr Rot",
+          "note": "pose.rot_clear / armature.roll_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "重置骨骼缩放",
+      "note": "姿态模式重置缩放；编辑模式调整骨骼封套粗细",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "重置缩放"
+        },
+        "en": {
+          "action": "Clear Pose Scale",
+          "short": "Clr Scale",
+          "note": "pose.scale_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "翻转四元数旋转",
+      "note": "防止四元数插值绕远路自动反转符号",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "翻四元数"
+        },
+        "en": {
+          "action": "Flip Quaternions",
+          "short": "Flip Quat",
+          "note": "pose.quaternions_flip"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "应用当前姿态菜单",
+      "note": "将当前姿态设为静止姿态 (Rest Pose) 或可视化变换",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "应用姿态"
+        },
+        "en": {
+          "action": "Apply Pose Menu",
+          "short": "Apply",
+          "note": "VIEW3D_MT_pose_apply"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制当前姿态",
+      "note": "将选中骨骼姿态复制到内存剪贴板",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "复制姿态"
+        },
+        "en": {
+          "action": "Copy Pose",
+          "short": "Copy Pose",
+          "note": "pose.copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴姿态",
+      "note": "粘贴姿态（Ctrl+Shift+V 左右镜像翻转粘贴）",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "粘贴姿态"
+        },
+        "en": {
+          "action": "Paste Pose",
+          "short": "Paste",
+          "note": "pose.paste"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "镜像翻转粘贴姿态",
+      "note": "将复制的左侧肢体姿态对称粘贴至右侧",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "镜像粘贴"
+        },
+        "en": {
+          "action": "Paste Pose Flipped",
+          "short": "Paste Flp",
+          "note": "pose.paste (flipped=True)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "插入姿态关键帧",
+      "note": "按活动插帧集插帧（Alt+I 删除当前帧，K 选插帧通道）",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "插关键帧"
+        },
+        "en": {
+          "action": "Insert Keyframe",
+          "short": "Add Key",
+          "note": "anim.keyframe_insert"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "插入关键帧通道菜单",
+      "note": "手动选择仅对位移/旋转/缩放插帧（Shift+K 设活动集）",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "插帧菜单"
+        },
+        "en": {
+          "action": "Insert Keyframe Menu",
+          "short": "Key Menu",
+          "note": "anim.keyframe_insert_menu"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "删除当前关键帧",
+      "note": "清除当前播放头选中骨骼的关键帧",
+      "category": "姿态变换与清除",
+      "i18n": {
+        "zh": {
+          "short": "删关键帧"
+        },
+        "en": {
+          "action": "Delete Keyframe",
+          "short": "Del Key",
+          "note": "anim.keyframe_delete_v3d"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "添加反向动力学 (IK)",
+      "note": "为活动骨骼快速添加 Inverse Kinematics 约束",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "添加IK"
+        },
+        "en": {
+          "action": "Add IK Constraint",
+          "short": "Add IK",
+          "note": "pose.ik_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyI",
+      "action": "清除全部 IK 约束",
+      "note": "移除选中骨骼上的 IK 控制器",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "清除IK"
+        },
+        "en": {
+          "action": "Clear IK Constraints",
+          "short": "Clear IK",
+          "note": "pose.ik_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyC",
+      "action": "带目标添加骨骼约束",
+      "note": "以先选骨骼为目标给活动骨骼添加约束",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "添加约束"
+        },
+        "en": {
+          "action": "Add Constraint w/ Target",
+          "short": "Add Cnst",
+          "note": "pose.constraint_add_with_targets"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "清除骨骼约束",
+      "note": "移除选中骨骼的所有约束",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "清除约束"
+        },
+        "en": {
+          "action": "Clear Constraints",
+          "short": "Clr Cnst",
+          "note": "pose.constraints_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "设置父级骨骼/物体",
+      "note": "将选中骨骼设为活动骨骼的子级（Alt+P 清除父级）",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "设父级"
+        },
+        "en": {
+          "action": "Set Parent",
+          "short": "Parent",
+          "note": "object.parent_set / armature.parent_set"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "传递姿态 / 清父级",
+      "note": "姿态模式呼出 Propagate 传递姿态菜单；编辑模式清除父级",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "传姿态/清父"
+        },
+        "en": {
+          "action": "Propagate / Clear Parent",
+          "short": "Propagate",
+          "note": "VIEW3D_MT_pose_propagate / armature.parent_clear"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "移动至骨骼集合",
+      "note": "将选中骨骼移入指定 Bone Collection（Shift+M 追加）",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "骨骼集合"
+        },
+        "en": {
+          "action": "Move to Bone Collection",
+          "short": "Bone Coll",
+          "note": "armature.move_to_collection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyW",
+      "action": "切换骨骼属性选项",
+      "note": "开启/关闭形变、继承旋转等骨骼开关",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "骨骼选项"
+        },
+        "en": {
+          "action": "Toggle Bone Options",
+          "short": "Bone Opts",
+          "note": "VIEW3D_MT_bone_options_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "缩放柔性骨骼 (B-Bone)",
+      "note": "调整 Bendy Bone 显示与形变截面尺寸",
+      "category": "绑定与约束",
+      "i18n": {
+        "zh": {
+          "short": "B-Bone宽"
+        },
+        "en": {
+          "action": "Scale B-Bone",
+          "short": "B-Bone",
+          "note": "transform.bbone_resize"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "姿态分解过渡 (Breakdowner)",
+      "note": "在前后关键帧间滑块精确微调过渡姿态",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "分解补间"
+        },
+        "en": {
+          "action": "Pose Breakdowner",
+          "short": "Breakdown",
+          "note": "pose.breakdown"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "夸张姿态 (Push Pose)",
+      "note": "基于前后帧趋势夸大当前姿态张力",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "夸张姿态"
+        },
+        "en": {
+          "action": "Push Pose",
+          "short": "Push Pose",
+          "note": "pose.push"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "放松姿态 (Relax Pose)",
+      "note": "向前后帧平均值柔和平滑当前姿态",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "放松姿态"
+        },
+        "en": {
+          "action": "Relax Pose",
+          "short": "Relax",
+          "note": "pose.relax"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt",
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "向相邻姿态混合",
+      "note": "将当前骨骼姿态向邻近关键帧靠拢",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "邻帧混合"
+        },
+        "en": {
+          "action": "Blend to Neighbor",
+          "short": "Blend Nbr",
+          "note": "pose.blend_to_neighbor"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "选择父级骨骼",
+      "note": "向上选中层级父骨骼（] 选择子级骨骼）",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "选父骨骼"
+        },
+        "en": {
+          "action": "Select Parent Bone",
+          "short": "Sel Par",
+          "note": "pose.select_hierarchy (PARENT)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketRight",
+      "action": "选择子级骨骼",
+      "note": "向下选中层级子骨骼",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "选子骨骼"
+        },
+        "en": {
+          "action": "Select Child Bone",
+          "short": "Sel Child",
+          "note": "pose.select_hierarchy (CHILD)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "镜像选择对称骨骼",
+      "note": "按 .L/.R 命名规则选中对称侧骨骼",
+      "category": "插值与补间",
+      "i18n": {
+        "zh": {
+          "short": "镜像选择"
+        },
+        "en": {
+          "action": "Select Mirror Bones",
+          "short": "Mirror",
+          "note": "pose.select_mirror"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "挤出新骨骼 (编辑模式)",
+      "note": "从骨骼尾端挤出子骨骼（Shift+E 对称分叉挤出）",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "挤出骨骼"
+        },
+        "en": {
+          "action": "Extrude Bone",
+          "short": "Extrude",
+          "note": "armature.extrude_move"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加基础骨骼",
+      "note": "在 3D 游标处新建单根骨骼",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "添加骨骼"
+        },
+        "en": {
+          "action": "Add Single Bone",
+          "short": "Add Bone",
+          "note": "armature.bone_primitive_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "重新计算骨骼扭转 (Roll)",
+      "note": "按世界轴、游标或视图自动对齐骨骼扭转角",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "计算扭转"
+        },
+        "en": {
+          "action": "Recalculate Bone Roll",
+          "short": "Calc Roll",
+          "note": "armature.calculate_roll"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "交互旋转扭转角 (Roll)",
+      "note": "手动旋转选中骨骼绕自身轴线的扭转角度",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "手动扭转"
+        },
+        "en": {
+          "action": "Rotate Bone Roll",
+          "short": "Set Roll",
+          "note": "transform.transform (BONE_ROLL)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "两点间填充骨骼",
+      "note": "在两个选中的骨骼关节之间连接生成新骨骼",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "填充骨骼"
+        },
+        "en": {
+          "action": "Fill Between Joints",
+          "short": "Fill Bone",
+          "note": "armature.fill"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "融并骨骼 (Dissolve)",
+      "note": "删除中间关节并将前后骨骼无缝合并",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "融并骨骼"
+        },
+        "en": {
+          "action": "Dissolve Bones",
+          "short": "Dissolve",
+          "note": "armature.dissolve"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "分离为独立骨架",
+      "note": "将选中骨骼拆分为新的独立 Armature 物体",
+      "category": "骨骼编辑模式",
+      "i18n": {
+        "zh": {
+          "short": "分离骨架"
+        },
+        "en": {
+          "action": "Separate Bones",
+          "short": "Separate",
+          "note": "armature.separate"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-pose-rigging",
+    "appId": "blender-pose-rigging",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 骨骼绑定与姿态模式",
+    "nameEn": "Blender Armature & Pose Mode",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender Pose Mode",
+      "Blender Rigging",
+      "Blender 骨骼"
+    ],
+    "tags": [
+      "Blender",
+      "骨骼绑定",
+      "姿态模式",
+      "角色动画",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Rigging",
+      "Pose Mode",
+      "Armature",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyP",
+      "Ctrl::KeyA",
+      "Ctrl::KeyR",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl+Shift::KeyV",
+      "Ctrl+Shift::KeyM",
+      "Ctrl+Shift::KeyC",
+      "Ctrl+Alt::KeyC",
+      "Ctrl+Alt::KeyI",
+      "Ctrl::KeyE",
+      "Ctrl::KeyX"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_pose & km_edit_armature) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_pose & km_edit_armature).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "app": "Blender (Mesh Edit Mode)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "挤出与倒角": "#2563eb",
+    "拓扑与连接": "#7c3aed",
+    "选择与法线": "#0d9488",
+    "菜单与顶点组": "#059669"
+  },
+  "categoryLabels": {
+    "挤出与倒角": {
+      "zh": "挤出与倒角",
+      "en": "Extrude & Bevel"
+    },
+    "拓扑与连接": {
+      "zh": "拓扑与连接",
+      "en": "Topology & Fill"
+    },
+    "选择与法线": {
+      "zh": "选择与法线",
+      "en": "Select & Normals"
+    },
+    "菜单与顶点组": {
+      "zh": "菜单与顶点组",
+      "en": "Menus & Groups"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "挤出选区 (Extrude)",
+      "note": "沿法线挤出面/边/顶点（Alt+E 打开挤出方式菜单）",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "挤出"
+        },
+        "en": {
+          "action": "Extrude Region",
+          "short": "Extrude",
+          "note": "view3d.edit_mesh_extrude_move_normal"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "挤出选项菜单",
+      "note": "沿法线挤出、挤出流形或挤出独立面",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "挤出菜单"
+        },
+        "en": {
+          "action": "Extrude Menu",
+          "short": "Ext Menu",
+          "note": "VIEW3D_MT_edit_mesh_extrude"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "内插面 (Inset Faces)",
+      "note": "向内收缩生成环绕缓冲面",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "内插面"
+        },
+        "en": {
+          "action": "Inset Faces",
+          "short": "Inset",
+          "note": "mesh.inset"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "边倒角 (Bevel Edges)",
+      "note": "对选中边倒角（Ctrl+Shift+B 对顶点倒角）",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "边倒角"
+        },
+        "en": {
+          "action": "Bevel Edges",
+          "short": "Bevel",
+          "note": "mesh.bevel (affect=EDGES)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyB",
+      "action": "顶点倒角 (Bevel Vertices)",
+      "note": "对选中顶点执行倒角切分",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "点倒角"
+        },
+        "en": {
+          "action": "Bevel Vertices",
+          "short": "Vtx Bevel",
+          "note": "mesh.bevel (affect=VERTICES)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyR",
+      "action": "环切并滑移 (Loop Cut)",
+      "note": "在网格上添加循环边并滑移定位",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "环切"
+        },
+        "en": {
+          "action": "Loop Cut & Slide",
+          "short": "Loop Cut",
+          "note": "mesh.loopcut_slide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyR",
+      "action": "偏移循环边切分",
+      "note": "在选中边两侧对称偏移生成新循环边",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "偏移环切"
+        },
+        "en": {
+          "action": "Offset Edge Loop Cut",
+          "short": "Off Loop",
+          "note": "mesh.offset_edge_loops_slide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "法向缩放 (Shrink/Fatten)",
+      "note": "沿顶点法线方向整体膨胀或收缩网格",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "法向缩放"
+        },
+        "en": {
+          "action": "Shrink / Fatten",
+          "short": "Fatten",
+          "note": "transform.shrink_fatten"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyE",
+      "action": "边折痕权重 (Edge Crease)",
+      "note": "调整细分曲面修改器的边锐利折痕强度",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "边折痕"
+        },
+        "en": {
+          "action": "Edge Crease",
+          "short": "Crease",
+          "note": "transform.edge_crease"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "蒙皮半径缩放 (Skin Resize)",
+      "note": "配合 Skin 修改器调整选中顶点蒙皮粗细",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "蒙皮缩放"
+        },
+        "en": {
+          "action": "Skin Resize",
+          "short": "Skin Size",
+          "note": "transform.skin_resize"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "旋转扫掠 (Spin)",
+      "note": "绕 3D 游标轴线旋转挤出网格",
+      "category": "挤出与倒角",
+      "i18n": {
+        "zh": {
+          "short": "旋转扫掠"
+        },
+        "en": {
+          "action": "Spin Mesh",
+          "short": "Spin",
+          "note": "mesh.spin"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "切刀工具 (Knife)",
+      "note": "在表面自由切割布线（Shift+K 穿透切）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "切刀"
+        },
+        "en": {
+          "action": "Knife Tool",
+          "short": "Knife",
+          "note": "mesh.knife_tool"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "填充面/连边 (Fill)",
+      "note": "由选中顶点或边创建新面（Alt+F 三角填充，Alt+Shift+F 美化填充）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "填充面"
+        },
+        "en": {
+          "action": "New Edge / Face",
+          "short": "Fill",
+          "note": "mesh.edge_face_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "网格填充 (Grid/Tri Fill)",
+      "note": "用三角面自动填补复杂闭合边界",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "三角填充"
+        },
+        "en": {
+          "action": "Fill Faces",
+          "short": "Tri Fill",
+          "note": "mesh.fill"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "连接顶点路径",
+      "note": "穿过已有面直接切分连接两个顶点",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "连顶点路"
+        },
+        "en": {
+          "action": "Connect Vertex Path",
+          "short": "Join Path",
+          "note": "mesh.vert_connect_path"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "合并顶点菜单 (Merge)",
+      "note": "按中心、游标、距离或首末点合并顶点（Alt+M 拆分菜单）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "合并菜单"
+        },
+        "en": {
+          "action": "Merge Menu",
+          "short": "Merge",
+          "note": "VIEW3D_MT_edit_mesh_merge"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "拆分网格菜单 (Split)",
+      "note": "将选中面按边或顶点拆开",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "拆分菜单"
+        },
+        "en": {
+          "action": "Split Menu",
+          "short": "Split Mnu",
+          "note": "VIEW3D_MT_edit_mesh_split"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "撕裂并移动 (Rip)",
+      "note": "沿选中顶点/边撕开网格（Alt+V 撕裂并填充）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "撕裂"
+        },
+        "en": {
+          "action": "Rip & Move",
+          "short": "Rip",
+          "note": "mesh.rip_move"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyV",
+      "action": "顶点滑移 (Vertex Slide)",
+      "note": "沿相邻边约束滑移选中顶点",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "顶点滑移"
+        },
+        "en": {
+          "action": "Vertex Slide",
+          "short": "Vtx Slide",
+          "note": "transform.vert_slide"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "撕裂延伸边",
+      "note": "从顶点拉出延伸边",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "撕裂延边"
+        },
+        "en": {
+          "action": "Rip Edge & Extend",
+          "short": "Rip Edge",
+          "note": "mesh.rip_edge_move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "拆分选中几何 (Split)",
+      "note": "将选中部分从当前网格拓扑断开但保留在同一物体",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "断开拓扑"
+        },
+        "en": {
+          "action": "Split Selection",
+          "short": "Split",
+          "note": "mesh.split"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "分离为独立物体 (Separate)",
+      "note": "按选中项、材质或松散块分离成新物体",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "分离物体"
+        },
+        "en": {
+          "action": "Separate Mesh",
+          "short": "Separate",
+          "note": "mesh.separate"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "扇形三角化面 (Poke)",
+      "note": "在选中面中心加点并放射状切分",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "扇形切面"
+        },
+        "en": {
+          "action": "Poke Faces",
+          "short": "Poke",
+          "note": "mesh.poke"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyT",
+      "action": "四边面转三角面",
+      "note": "将选中面三角化（Alt+J 三角面转四边面）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "转三角面"
+        },
+        "en": {
+          "action": "Triangulate Faces",
+          "short": "Tris",
+          "note": "mesh.quads_convert_to_tris"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyJ",
+      "action": "三角面转四边面",
+      "note": "合并相邻三角面恢复四边面拓扑",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "转四边面"
+        },
+        "en": {
+          "action": "Tris to Quads",
+          "short": "Quads",
+          "note": "mesh.tris_convert_to_quads"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除元素菜单",
+      "note": "删除顶点/边/面或融并（同 Delete；Ctrl+X 直接融并）",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "删除菜单"
+        },
+        "en": {
+          "action": "Delete Menu",
+          "short": "Delete",
+          "note": "VIEW3D_MT_edit_mesh_delete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "智能融并 (Dissolve)",
+      "note": "删除元素同时保持周围面完整不留破洞",
+      "category": "拓扑与连接",
+      "i18n": {
+        "zh": {
+          "short": "智能融并"
+        },
+        "en": {
+          "action": "Dissolve Mode",
+          "short": "Dissolve",
+          "note": "mesh.dissolve_mode"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "顶点选择模式",
+      "note": "1 顶点 / 2 边 / 3 面选择模式（按住 Shift 多选）",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选顶点"
+        },
+        "en": {
+          "action": "Vertex Select (1-3)",
+          "short": "Vertex",
+          "note": "mesh_select_mode VERT/EDGE/FACE"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit2",
+      "action": "边选择模式",
+      "note": "切换到边 (Edge) 选择层级",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选边"
+        },
+        "en": {
+          "action": "Edge Select Mode",
+          "short": "Edge",
+          "note": "mesh_select_mode EDGE"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit3",
+      "action": "面选择模式",
+      "note": "切换到面 (Face) 选择层级",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选面"
+        },
+        "en": {
+          "action": "Face Select Mode",
+          "short": "Face",
+          "note": "mesh_select_mode FACE"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选择光标下相连网格",
+      "note": "选取悬停的独立相连组件（Ctrl+L 基于当前选区扩展）",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选相连块"
+        },
+        "en": {
+          "action": "Select Linked Pick",
+          "short": "Linked",
+          "note": "mesh.select_linked_pick (Ctrl+L linked)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "选择相似元素",
+      "note": "按法线、面积、边长等属性批量选择相似元素",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选相似"
+        },
+        "en": {
+          "action": "Select Similar",
+          "short": "Similar",
+          "note": "VIEW3D_MT_edit_mesh_select_similar"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "镜像选择",
+      "note": "按对称轴镜像选中网格另一侧元素",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "镜像选择"
+        },
+        "en": {
+          "action": "Select Mirror",
+          "short": "Mirror",
+          "note": "mesh.select_mirror"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift",
+        "Alt"
+      ],
+      "code": "KeyM",
+      "action": "选择非流形元素",
+      "note": "快速排查破洞、内部面等非流形拓扑问题",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "选非流形"
+        },
+        "en": {
+          "action": "Select Non-Manifold",
+          "short": "Non-Mani",
+          "note": "mesh.select_non_manifold"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyN",
+      "action": "重新计算法线朝外",
+      "note": "修复反转法线（Ctrl+Shift+N 计算朝内）",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "法线朝外"
+        },
+        "en": {
+          "action": "Recalculate Normals Out",
+          "short": "Norm Out",
+          "note": "mesh.normals_make_consistent"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyN",
+      "action": "法线编辑菜单",
+      "note": "翻转、平均或自定义拆分法线",
+      "category": "选择与法线",
+      "i18n": {
+        "zh": {
+          "short": "法线菜单"
+        },
+        "en": {
+          "action": "Normals Menu",
+          "short": "Normals",
+          "note": "VIEW3D_MT_edit_mesh_normals"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加网格图元",
+      "note": "在编辑模式下直接添加并合并新基础网格",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "添加网格"
+        },
+        "en": {
+          "action": "Add Mesh Menu",
+          "short": "Add Mesh",
+          "note": "VIEW3D_MT_mesh_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制并移动选区",
+      "note": "原地复制选中网格元素",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "复制选区"
+        },
+        "en": {
+          "action": "Duplicate & Move",
+          "short": "Duplicate",
+          "note": "mesh.duplicate_move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "UV 展开菜单",
+      "note": "快速展开、智能投射或重置 UV 映射",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "UV展开"
+        },
+        "en": {
+          "action": "UV Mapping Menu",
+          "short": "UV Map",
+          "note": "VIEW3D_MT_uv_map"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "顶点专属菜单",
+      "note": "呼出全部顶点编辑命令",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "顶点菜单"
+        },
+        "en": {
+          "action": "Vertices Menu",
+          "short": "Verts Mnu",
+          "note": "VIEW3D_MT_edit_mesh_vertices"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "边专属菜单",
+      "note": "标记缝合边、锐边、桥接循环边等命令",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "边菜单"
+        },
+        "en": {
+          "action": "Edges Menu",
+          "short": "Edges Mnu",
+          "note": "VIEW3D_MT_edit_mesh_edges"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "面专属菜单",
+      "note": "平滑着色、实体化、线框化等面操作",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "面菜单"
+        },
+        "en": {
+          "action": "Faces Menu",
+          "short": "Faces Mnu",
+          "note": "VIEW3D_MT_edit_mesh_faces"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "顶点组菜单",
+      "note": "将选中顶点指定或移出顶点组",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "顶点组"
+        },
+        "en": {
+          "action": "Vertex Groups Menu",
+          "short": "Vtx Grps",
+          "note": "VIEW3D_MT_vertex_group"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "挂钩修改器菜单 (Hook)",
+      "note": "将选中顶点绑定到新空物体或选中物体",
+      "category": "菜单与顶点组",
+      "i18n": {
+        "zh": {
+          "short": "挂钩菜单"
+        },
+        "en": {
+          "action": "Hook Menu",
+          "short": "Hook",
+          "note": "VIEW3D_MT_hook"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-edit-mode",
+    "appId": "blender-edit-mode",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 网格编辑模式",
+    "nameEn": "Blender Mesh Edit Mode",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender Edit Mode",
+      "Blender 建模",
+      "Mesh Edit"
+    ],
+    "tags": [
+      "Blender",
+      "3D建模",
+      "多边形",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "3D Modeling",
+      "Mesh",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyR",
+      "Ctrl+Shift::KeyR",
+      "Ctrl::KeyB",
+      "Ctrl+Shift::KeyB",
+      "Ctrl::KeyA",
+      "Ctrl+Shift::KeyM",
+      "Ctrl::KeyT",
+      "Ctrl::KeyX",
+      "Ctrl::KeyF",
+      "Ctrl::KeyE",
+      "Ctrl::KeyV",
+      "Ctrl::KeyG",
+      "Ctrl::KeyH"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_edit_mesh) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_edit_mesh).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

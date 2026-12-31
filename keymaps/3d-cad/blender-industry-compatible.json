@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "app": "Blender (Industry Compatible)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "文件与视口": "#2563eb",
+    "变换与对象": "#7c3aed",
+    "网格与动画": "#0d9488"
+  },
+  "categoryLabels": {
+    "文件与视口": {
+      "zh": "文件与视口",
+      "en": "File & Viewport"
+    },
+    "变换与对象": {
+      "zh": "变换与对象",
+      "en": "Transform & Obj"
+    },
+    "网格与动画": {
+      "zh": "网格与动画",
+      "en": "Mesh & Anim"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyN",
+      "action": "新建工程",
+      "note": "创建新场景文件",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "新建"
+        },
+        "en": {
+          "action": "New File",
+          "short": "New",
+          "note": "wm.read_homefile"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyO",
+      "action": "打开文件",
+      "note": "打开本地 .blend（Ctrl+Shift+O 最近文件）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "打开"
+        },
+        "en": {
+          "action": "Open File",
+          "short": "Open",
+          "note": "wm.open_mainfile"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyS",
+      "action": "保存文件",
+      "note": "保存当前工程（Ctrl+Shift+S 另存为）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "保存"
+        },
+        "en": {
+          "action": "Save File",
+          "short": "Save",
+          "note": "wm.save_mainfile"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "全局搜索菜单",
+      "note": "行业兼容键位以 Tab 呼出命令/工具搜索（Shift+Tab 收藏菜单）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "命令搜索"
+        },
+        "en": {
+          "action": "Search Menu",
+          "short": "Search",
+          "note": "wm.search_menu"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Enter",
+      "action": "重命名活动项",
+      "note": "快速编辑当前选中物体名称（Alt+Enter 批量重命名）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Active Item",
+          "short": "Rename",
+          "note": "TOPBAR_PT_name (Alt+Enter batch)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "聚焦选中物体",
+      "note": "居中拉近当前选区（同 Maya；Shift+F 聚焦鼠标点）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "聚焦选中"
+        },
+        "en": {
+          "action": "Frame Selected",
+          "short": "Frame Sel",
+          "note": "view3d.view_selected"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyA",
+      "action": "查看全部场景",
+      "note": "缩放以显示场景内全部物体",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "查看全部"
+        },
+        "en": {
+          "action": "Frame All",
+          "short": "Frame All",
+          "note": "view3d.view_all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyV",
+      "action": "视图方向饼菜单",
+      "note": "切换顶/前/右/相机等标准视图",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "视图菜单"
+        },
+        "en": {
+          "action": "View Pie Menu",
+          "short": "View Pie",
+          "note": "VIEW3D_MT_view_pie"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyI",
+      "action": "隔离局部视图",
+      "note": "仅显示选中物体便于专注编辑",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "局部隔离"
+        },
+        "en": {
+          "action": "Toggle Local View",
+          "short": "Isolate",
+          "note": "view3d.localview"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F1",
+      "action": "前视图 (Front)",
+      "note": "F1 前 / F2 侧 / F3 顶 / F4 相机视图（加 Ctrl 为反向）",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "前视图"
+        },
+        "en": {
+          "action": "Front View (F1-F4)",
+          "short": "Front",
+          "note": "F1 Front, F2 Side, F3 Top, F4 Camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F4",
+      "action": "相机视角",
+      "note": "切换至场景活动摄像机视角",
+      "category": "文件与视口",
+      "i18n": {
+        "zh": {
+          "short": "相机视图"
+        },
+        "en": {
+          "action": "Camera View",
+          "short": "Camera",
+          "note": "view3d.view_camera"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyQ",
+      "action": "选择工具",
+      "note": "Maya 风格 QWER：Q 选择 / W 移动 / E 旋转 / R 缩放",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "选择"
+        },
+        "en": {
+          "action": "Select Tool",
+          "short": "Select",
+          "note": "builtin.select"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyW",
+      "action": "移动工具 (Move)",
+      "note": "激活平移坐标轴（Alt+W 清除位置）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "移动"
+        },
+        "en": {
+          "action": "Move Tool",
+          "short": "Move",
+          "note": "builtin.move (Alt+W clear loc)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyE",
+      "action": "旋转工具 (Rotate)",
+      "note": "激活旋转坐标轴（Alt+E 清除旋转）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "旋转"
+        },
+        "en": {
+          "action": "Rotate Tool",
+          "short": "Rotate",
+          "note": "builtin.rotate (Alt+E clear rot)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyR",
+      "action": "缩放工具 (Scale)",
+      "note": "激活缩放坐标轴（Alt+R 清除缩放）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "缩放"
+        },
+        "en": {
+          "action": "Scale Tool",
+          "short": "Scale",
+          "note": "builtin.scale (Alt+R clear scale)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyW",
+      "action": "清除位置",
+      "note": "将选中物体位移归零",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "清位置"
+        },
+        "en": {
+          "action": "Clear Location",
+          "short": "Clr Loc",
+          "note": "object.location_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyE",
+      "action": "清除旋转",
+      "note": "将选中物体旋转归零",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "清旋转"
+        },
+        "en": {
+          "action": "Clear Rotation",
+          "short": "Clr Rot",
+          "note": "object.rotation_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyR",
+      "action": "清除缩放",
+      "note": "将选中物体缩放复位至 1",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "清缩放"
+        },
+        "en": {
+          "action": "Clear Scale",
+          "short": "Clr Scale",
+          "note": "object.scale_clear"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "全选对象",
+      "note": "选中全部（Ctrl+Shift+A 取消全选，Ctrl+I 反选）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "全选"
+        },
+        "en": {
+          "action": "Select All",
+          "short": "Select All",
+          "note": "select_all (Ctrl+Shift+A none, Ctrl+I invert)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyD",
+      "action": "复制并移动",
+      "note": "行业标准 Ctrl+D 复制选中物体或网格",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "复制对象"
+        },
+        "en": {
+          "action": "Duplicate & Move",
+          "short": "Duplicate",
+          "note": "duplicate_move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "设置父级 (Parent)",
+      "note": "将选中项设为活动项子级（Shift+P 清除父级）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "设父级"
+        },
+        "en": {
+          "action": "Set Parent",
+          "short": "Parent",
+          "note": "object.parent_set (Shift+P clear)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "移至集合 (Group)",
+      "note": "移入集合（Ctrl+Shift+G 链接至集合）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "移至集合"
+        },
+        "en": {
+          "action": "Move to Collection",
+          "short": "To Coll",
+          "note": "OBJECT_MT_move_to_collection"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏选中项",
+      "note": "隐藏对象（Shift+H 隐藏未选，Alt+H 显示全部）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "隐藏"
+        },
+        "en": {
+          "action": "Hide Selected",
+          "short": "Hide",
+          "note": "hide_view_set (Alt+H reveal)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Delete",
+      "action": "删除对象/元素",
+      "note": "同 Backspace（Ctrl+Delete 网格融并）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "删除"
+        },
+        "en": {
+          "action": "Delete",
+          "short": "Delete",
+          "note": "delete (Ctrl+Del dissolve)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "ArrowUp",
+      "action": "扩展选区 (Select More)",
+      "note": "向上扩展一级选区（↓ 收缩选区）",
+      "category": "变换与对象",
+      "i18n": {
+        "zh": {
+          "short": "扩展选区"
+        },
+        "en": {
+          "action": "Select More",
+          "short": "Sel More",
+          "note": "select_more (Down select_less)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Digit1",
+      "action": "顶点模式 (1-4)",
+      "note": "1 顶点 / 2 边 / 3 面 / 4 物体模式一键直达",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "顶点模式"
+        },
+        "en": {
+          "action": "Vertex Mode (1-4)",
+          "short": "Vert Mode",
+          "note": "mode_set_with_submode (1-3 mesh, 4 object)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyE",
+      "action": "挤出区域 (Extrude)",
+      "note": "编辑模式激活挤出工具",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "挤出"
+        },
+        "en": {
+          "action": "Extrude Region",
+          "short": "Extrude",
+          "note": "builtin.extrude_region"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyB",
+      "action": "倒角工具 (Bevel)",
+      "note": "编辑模式激活倒角工具",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "倒角"
+        },
+        "en": {
+          "action": "Bevel Tool",
+          "short": "Bevel",
+          "note": "builtin.bevel"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyI",
+      "action": "内插面 (Inset)",
+      "note": "编辑模式激活内插面工具",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "内插面"
+        },
+        "en": {
+          "action": "Inset Faces",
+          "short": "Inset",
+          "note": "builtin.inset_faces"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyK",
+      "action": "切刀工具 (Knife)",
+      "note": "编辑模式激活自由切刀工具",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "切刀"
+        },
+        "en": {
+          "action": "Knife Tool",
+          "short": "Knife",
+          "note": "builtin.knife"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyC",
+      "action": "环切工具 (Loop Cut)",
+      "note": "编辑模式添加循环边切分",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "环切"
+        },
+        "en": {
+          "action": "Loop Cut Tool",
+          "short": "Loop Cut",
+          "note": "builtin.loop_cut"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "开关软选择/衰减编辑",
+      "note": "切换 Proportional Editing（同 Maya 软选择 B）",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "软选择"
+        },
+        "en": {
+          "action": "Toggle Proportional Edit",
+          "short": "Soft Sel",
+          "note": "wm.context_toggle (proportional_edit)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "插入位置/旋转/缩放帧",
+      "note": "同 Maya 按 S 一键打帧（Shift+W/E/R 分别打位/旋/缩；Alt+S 删帧）",
+      "category": "网格与动画",
+      "i18n": {
+        "zh": {
+          "short": "打关键帧"
+        },
+        "en": {
+          "action": "Insert Keyframe (S)",
+          "short": "Add Key",
+          "note": "anim.keyframe_insert_by_name (Alt+S delete)"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-industry-compatible",
+    "appId": "blender-industry-compatible",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 行业兼容键位 (Maya/C4D风)",
+    "nameEn": "Blender Industry Compatible",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Blender Maya Keymap",
+      "Industry Compatible"
+    ],
+    "tags": [
+      "Blender",
+      "行业兼容",
+      "Maya键位",
+      "3D",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Industry Compatible",
+      "Maya Style",
+      "3D",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyN",
+      "Ctrl::KeyO",
+      "Ctrl::KeyS",
+      "Ctrl::KeyA",
+      "Ctrl::KeyD",
+      "Ctrl::KeyG",
+      "Ctrl::KeyH",
+      "Ctrl::KeyB",
+      "Ctrl::KeyE"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方内置行业兼容预设源码 (blender/blender scripts/presets/keyconfig/keymap_data/industry_compatible_data.py) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender industry_compatible_data.py.",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

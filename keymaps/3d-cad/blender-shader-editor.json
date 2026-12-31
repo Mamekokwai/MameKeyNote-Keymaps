@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "app": "Blender (Shader / Node Editor)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "添加与连接": "#2563eb",
+    "节点组与框": "#7c3aed",
+    "编辑与查看": "#0d9488"
+  },
+  "categoryLabels": {
+    "添加与连接": {
+      "zh": "添加与连接",
+      "en": "Add & Link"
+    },
+    "节点组与框": {
+      "zh": "节点组与框",
+      "en": "Groups & Frames"
+    },
+    "编辑与查看": {
+      "zh": "编辑与查看",
+      "en": "Edit & View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加节点菜单",
+      "note": "打开节点分类与搜索菜单插入新节点",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "添加节点"
+        },
+        "en": {
+          "action": "Add Node Menu",
+          "short": "Add Node",
+          "note": "NODE_MT_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "替换节点菜单 (Swap)",
+      "note": "原地将当前节点替换为另一类型节点",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "替换节点"
+        },
+        "en": {
+          "action": "Swap Node Menu",
+          "short": "Swap Node",
+          "note": "NODE_MT_swap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyF",
+      "action": "智能连接选中节点",
+      "note": "自动连接两个选中节点的匹配插口",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "自动连接"
+        },
+        "en": {
+          "action": "Make Link (Auto)",
+          "short": "Auto Link",
+          "note": "node.join_named / link_make"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyJ",
+      "action": "建立连线 (Link Make)",
+      "note": "将选中节点首尾插口连接（Shift+J 强制替换连线）",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "连线"
+        },
+        "en": {
+          "action": "Make Link",
+          "short": "Link",
+          "note": "node.link_make"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "复制并移动节点",
+      "note": "原地复制节点（Ctrl+Shift+D 复制并保留输入连线）",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "复制节点"
+        },
+        "en": {
+          "action": "Duplicate Nodes",
+          "short": "Duplicate",
+          "note": "node.duplicate_move"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "保留输入连线复制",
+      "note": "复制节点同时维持原上游连线不断开",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "保线复制"
+        },
+        "en": {
+          "action": "Duplicate Keep Inputs",
+          "short": "Dup+Link",
+          "note": "node.duplicate_move_keep_inputs"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "关联复制节点组",
+      "note": "创建共享同一节点树数据的关联副本",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "关联复制"
+        },
+        "en": {
+          "action": "Duplicate Linked",
+          "short": "Dup Link",
+          "note": "node.duplicate_move_linked"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "屏蔽/启用节点 (Mute)",
+      "note": "临时跳过当前选中节点直通信号",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "屏蔽节点"
+        },
+        "en": {
+          "action": "Toggle Mute Node",
+          "short": "Mute",
+          "note": "node.mute_toggle"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "折叠/展开节点",
+      "note": "将节点折叠为紧凑胶囊形态",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "折叠节点"
+        },
+        "en": {
+          "action": "Toggle Collapse Node",
+          "short": "Collapse",
+          "note": "node.hide_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyH",
+      "action": "隐藏未连接插口",
+      "note": "精简节点面板仅保留已连接的插口",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "隐空插口"
+        },
+        "en": {
+          "action": "Hide Unused Sockets",
+          "short": "Hide Sock",
+          "note": "node.hide_socket_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyH",
+      "action": "切换节点预览图",
+      "note": "显示或隐藏材质/合成节点的缩略预览",
+      "category": "添加与连接",
+      "i18n": {
+        "zh": {
+          "short": "节点预览"
+        },
+        "en": {
+          "action": "Toggle Node Preview",
+          "short": "Preview",
+          "note": "node.preview_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyJ",
+      "action": "框入 Frame 注释框",
+      "note": "将选中的多个节点打包进同一 Frame 注释框",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "打包Frame"
+        },
+        "en": {
+          "action": "Join into Frame",
+          "short": "Add Frame",
+          "note": "node.join_nodes"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyP",
+      "action": "设父级 Frame",
+      "note": "将节点挂载到活动 Frame 内",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "入Frame"
+        },
+        "en": {
+          "action": "Parent to Frame",
+          "short": "To Frame",
+          "note": "node.parent_set"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "移出 Frame 注释框",
+      "note": "将选中节点从所属 Frame 中分离出来",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "移出Frame"
+        },
+        "en": {
+          "action": "Detach from Frame",
+          "short": "Detach",
+          "note": "node.detach"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打包为节点组 (Group)",
+      "note": "将选中节点封装为可复用 Node Group",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "打节点组"
+        },
+        "en": {
+          "action": "Make Node Group",
+          "short": "Group",
+          "note": "node.group_make"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "解包节点组 (Ungroup)",
+      "note": "拆散节点组还原为普通节点",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "解节点组"
+        },
+        "en": {
+          "action": "Ungroup Nodes",
+          "short": "Ungroup",
+          "note": "node.group_ungroup"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Tab",
+      "action": "进入/退出节点组编辑",
+      "note": "在节点组内部视图与外层视图间切换（同 Ctrl+Tab）",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "进/出组"
+        },
+        "en": {
+          "action": "Edit Node Group",
+          "short": "Edit Grp",
+          "note": "node.group_edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyP",
+      "action": "从节点组分离节点",
+      "note": "在组内编辑时将选中节点提取到外层",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "组内分离"
+        },
+        "en": {
+          "action": "Separate from Group",
+          "short": "Separate",
+          "note": "node.group_separate"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "F2",
+      "action": "重命名节点/标签",
+      "note": "编辑节点自定义标签或注释（同 Enter）",
+      "category": "节点组与框",
+      "i18n": {
+        "zh": {
+          "short": "重命名"
+        },
+        "en": {
+          "action": "Rename Node / Label",
+          "short": "Rename",
+          "note": "node.comment_edit"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "移动节点",
+      "note": "抓取移动节点（R 旋转，S 缩放排列）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "移动节点"
+        },
+        "en": {
+          "action": "Move Node",
+          "short": "Move",
+          "note": "node.translate_attach"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除选中节点",
+      "note": "删除节点（同 Delete；Ctrl+X / Shift+X 删除并自动重连）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "删除节点"
+        },
+        "en": {
+          "action": "Delete Nodes",
+          "short": "Delete",
+          "note": "node.delete"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyX",
+      "action": "删节点并保持连线",
+      "note": "移除节点并自动将上游直连下游（同 Shift+X）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "删并重连"
+        },
+        "en": {
+          "action": "Delete & Reconnect",
+          "short": "Del+Conn",
+          "note": "node.delete_copy_reconnect"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyF",
+      "action": "查找节点",
+      "note": "按名称模糊搜索并聚焦到节点树中目标节点",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "查找节点"
+        },
+        "en": {
+          "action": "Find Node",
+          "short": "Find",
+          "note": "node.find_node"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyL",
+      "action": "选择上游相连节点",
+      "note": "选中输入端上游全部节点（Shift+L 选择下游节点）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "选上游"
+        },
+        "en": {
+          "action": "Select Linked From",
+          "short": "Sel Up",
+          "note": "node.select_linked_from"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyL",
+      "action": "选择下游相连节点",
+      "note": "选中输出端下游全部相连节点",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "选下游"
+        },
+        "en": {
+          "action": "Select Linked To",
+          "short": "Sel Down",
+          "note": "node.select_linked_to"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyG",
+      "action": "按属性分组选择",
+      "note": "按类型、颜色或前缀批量选中同类节点",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "分组选择"
+        },
+        "en": {
+          "action": "Select Grouped",
+          "short": "Sel Grp",
+          "note": "node.select_grouped"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "查看全部节点",
+      "note": "缩放适配显示整个节点树",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "查看全部"
+        },
+        "en": {
+          "action": "View All Nodes",
+          "short": "View All",
+          "note": "node.view_all"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Backquote",
+      "action": "节点视图饼菜单",
+      "note": "呼出快速导航与对齐饼菜单",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "视图菜单"
+        },
+        "en": {
+          "action": "Node View Pie",
+          "short": "View Pie",
+          "note": "NODE_MT_view_pie"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "Tab",
+      "action": "开关节点网格吸附",
+      "note": "切换节点移动时的网格对齐吸附",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "网格吸附"
+        },
+        "en": {
+          "action": "Toggle Node Snap",
+          "short": "Snap",
+          "note": "wm.context_toggle (use_snap)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyB",
+      "action": "框选节点",
+      "note": "拉框批量选择节点（C 刷选）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "框选"
+        },
+        "en": {
+          "action": "Box Select",
+          "short": "Box Sel",
+          "note": "node.select_box"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyC",
+      "action": "复制节点",
+      "note": "复制选中节点（Ctrl+V 粘贴，可跨材质）",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "复制"
+        },
+        "en": {
+          "action": "Copy Nodes",
+          "short": "Copy",
+          "note": "node.clipboard_copy"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyV",
+      "action": "粘贴节点",
+      "note": "粘贴剪贴板节点到当前节点树",
+      "category": "编辑与查看",
+      "i18n": {
+        "zh": {
+          "short": "粘贴"
+        },
+        "en": {
+          "action": "Paste Nodes",
+          "short": "Paste",
+          "note": "node.clipboard_paste"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-shader-editor",
+    "appId": "blender-shader-editor",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 着色器与节点编辑器",
+    "nameEn": "Blender Shader & Node Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "design"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "Shader Editor",
+      "Node Editor",
+      "Blender 材质节点"
+    ],
+    "tags": [
+      "Blender",
+      "着色器",
+      "节点",
+      "PBR材质",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "Shader",
+      "Nodes",
+      "Materials",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyJ",
+      "Ctrl+Shift::KeyD",
+      "Ctrl::KeyP",
+      "Ctrl::KeyH",
+      "Ctrl::KeyF",
+      "Ctrl::KeyG",
+      "Ctrl+Alt::KeyG",
+      "Ctrl::KeyC",
+      "Ctrl::KeyV",
+      "Ctrl::KeyX"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_node_editor) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_node_editor).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

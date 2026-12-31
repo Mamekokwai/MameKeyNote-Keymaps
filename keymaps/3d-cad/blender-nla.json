@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "app": "Blender (NLA Editor)",
+  "layout": "ansi-87",
+  "defaultLocale": "zh",
+  "categoryColors": {
+    "片段添加与管理": "#2563eb",
+    "剪辑与视图": "#7c3aed"
+  },
+  "categoryLabels": {
+    "片段添加与管理": {
+      "zh": "片段添加与管理",
+      "en": "Strips & Meta"
+    },
+    "剪辑与视图": {
+      "zh": "剪辑与视图",
+      "en": "Edit & View"
+    }
+  },
+  "bindings": [
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyA",
+      "action": "添加动作片段 (Action Strip)",
+      "note": "在当前轨道与帧位置插入已有 Action 动作",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "加动作段"
+        },
+        "en": {
+          "action": "Add Action Strip",
+          "short": "Add Act",
+          "note": "nla.actionclip_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyT",
+      "action": "添加过渡片段 (Transition)",
+      "note": "在两个相邻动作片段之间自动生成平滑过渡",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "加过渡段"
+        },
+        "en": {
+          "action": "Add Transition Strip",
+          "short": "Transit",
+          "note": "nla.transition_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyK",
+      "action": "添加音频控制片段",
+      "note": "为扬声器轨道添加 Sound Clip 触发片段",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "加音频段"
+        },
+        "en": {
+          "action": "Add Sound Clip",
+          "short": "Sound",
+          "note": "nla.soundclip_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyG",
+      "action": "打包为元片段 (Meta Strip)",
+      "note": "将多个选中动作片段合并为整体 Meta 片段",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "打元片段"
+        },
+        "en": {
+          "action": "Add Meta-Strips",
+          "short": "Meta Grp",
+          "note": "nla.meta_add"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyG",
+      "action": "拆散元片段",
+      "note": "解开 Meta Strip 恢复内部独立动作片段",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "拆元片段"
+        },
+        "en": {
+          "action": "Remove Meta-Strips",
+          "short": "Unmeta",
+          "note": "nla.meta_remove"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyD",
+      "action": "关联复制片段",
+      "note": "创建共享同一 Action 数据的关联片段副本",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "关联复制"
+        },
+        "en": {
+          "action": "Duplicate Linked",
+          "short": "Dup Link",
+          "note": "nla.duplicate_linked_move"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyD",
+      "action": "独立复制片段",
+      "note": "创建带独立 Action 数据的片段副本",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "独立复制"
+        },
+        "en": {
+          "action": "Duplicate Strip",
+          "short": "Duplicate",
+          "note": "nla.duplicate_move"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyU",
+      "action": "转为单用户独立动作",
+      "note": "断开动作关联以便独立修改关键帧",
+      "category": "片段添加与管理",
+      "i18n": {
+        "zh": {
+          "short": "转独立动"
+        },
+        "en": {
+          "action": "Make Single User",
+          "short": "Single",
+          "note": "nla.make_single_user"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyY",
+      "action": "在播放头切分片段",
+      "note": "将选中动作片段按当前帧一分为二",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "切分片段"
+        },
+        "en": {
+          "action": "Split Strips",
+          "short": "Split",
+          "note": "nla.split"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyH",
+      "action": "静音/启用片段 (Mute)",
+      "note": "临时跳过当前动作片段的动画贡献",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "静音片段"
+        },
+        "en": {
+          "action": "Toggle Mute Strip",
+          "short": "Mute",
+          "note": "nla.mute_toggle"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyF",
+      "action": "交换两个片段位置",
+      "note": "快速对调两个选中动作片段的时间顺序",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "交换片段"
+        },
+        "en": {
+          "action": "Swap Strips",
+          "short": "Swap",
+          "note": "nla.swap"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageUp",
+      "action": "片段上移一轨",
+      "note": "将选中动作片段移至上方轨道（PageDown 下移）",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "上移一轨"
+        },
+        "en": {
+          "action": "Move Strip Up",
+          "short": "Track Up",
+          "note": "nla.move_up"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "PageDown",
+      "action": "片段下移一轨",
+      "note": "将选中动作片段移至下方轨道",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "下移一轨"
+        },
+        "en": {
+          "action": "Move Strip Down",
+          "short": "Track Dn",
+          "note": "nla.move_down"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyG",
+      "action": "移动片段",
+      "note": "沿时间轴拖动调整片段起止帧",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "移动片段"
+        },
+        "en": {
+          "action": "Move Strips",
+          "short": "Move",
+          "note": "transform.transform (TIME_TRANSLATE)"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyS",
+      "action": "缩放片段时长",
+      "note": "拉伸或压缩动作片段的播放速度",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "缩放时长"
+        },
+        "en": {
+          "action": "Scale Strip Speed",
+          "short": "Scale",
+          "note": "transform.transform (TIME_SCALE)"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl"
+      ],
+      "code": "KeyA",
+      "action": "应用片段缩放",
+      "note": "将时间缩放烘焙到动作关键帧（Alt+S 清除缩放）",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "应用缩放"
+        },
+        "en": {
+          "action": "Apply Scale",
+          "short": "Apply Scl",
+          "note": "nla.apply_scale"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Alt"
+      ],
+      "code": "KeyS",
+      "action": "清除片段缩放",
+      "note": "恢复片段为 1.0x 原始动画时长",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "清除缩放"
+        },
+        "en": {
+          "action": "Clear Scale",
+          "short": "Clr Scale",
+          "note": "nla.clear_scale"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Shift"
+      ],
+      "code": "KeyS",
+      "action": "吸附片段饼菜单",
+      "note": "将片段吸附至当前帧或整数帧",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "吸附菜单"
+        },
+        "en": {
+          "action": "Snap Strips Pie",
+          "short": "Snap",
+          "note": "NLA_MT_snap_pie"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Shift"
+      ],
+      "code": "KeyM",
+      "action": "添加 F-Curve 修改器",
+      "note": "为选中片段叠加上噪波、循环等曲线修改器",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "加修改器"
+        },
+        "en": {
+          "action": "Add F-Modifier",
+          "short": "Modifier",
+          "note": "nla.fmodifier_add"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyX",
+      "action": "删除选中片段",
+      "note": "移除选中的 NLA 片段（同 Delete）",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "删除片段"
+        },
+        "en": {
+          "action": "Delete Strips",
+          "short": "Delete",
+          "note": "nla.delete"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "BracketLeft",
+      "action": "选播放头左侧片段",
+      "note": "批量选中左侧片段（] 选右侧片段）",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "选左侧段"
+        },
+        "en": {
+          "action": "Select Left of Playhead",
+          "short": "Sel Left",
+          "note": "nla.select_leftright"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "Home",
+      "action": "查看全部片段",
+      "note": "自动缩放显示全部动画轨道（Numpad . 聚焦选中）",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "查看全部"
+        },
+        "en": {
+          "action": "View All",
+          "short": "View All",
+          "note": "nla.view_all"
+        }
+      }
+    },
+    {
+      "mods": [
+        "Ctrl",
+        "Alt"
+      ],
+      "code": "KeyP",
+      "action": "框选预览播放区间",
+      "note": "设置局部循环预览范围",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "预览区间"
+        },
+        "en": {
+          "action": "Set Preview Range",
+          "short": "Prev Rng",
+          "note": "nla.previewrange_set"
+        }
+      }
+    },
+    {
+      "mods": [],
+      "code": "KeyM",
+      "action": "添加时间标记",
+      "note": "在当前播放头位置添加命名 Marker",
+      "category": "剪辑与视图",
+      "i18n": {
+        "zh": {
+          "short": "加标记"
+        },
+        "en": {
+          "action": "Add Marker",
+          "short": "Marker",
+          "note": "marker.add"
+        }
+      }
+    }
+  ],
+  "meta": {
+    "schemaVersion": "1.0",
+    "id": "blender-nla",
+    "appId": "blender-nla",
+    "appVersion": "4.x / 5.x",
+    "name": "Blender 非线性动画 (NLA)",
+    "nameEn": "Blender NLA Editor",
+    "category": "3d-cad",
+    "categoryTags": [
+      "3d-cad",
+      "video"
+    ],
+    "homepage": "https://www.blender.org/",
+    "matchProcesses": [
+      "blender.exe",
+      "Blender"
+    ],
+    "aliases": [
+      "NLA Editor",
+      "Nonlinear Animation"
+    ],
+    "tags": [
+      "Blender",
+      "NLA",
+      "非线性动画",
+      "动作混合",
+      "开源"
+    ],
+    "tagsEn": [
+      "Blender",
+      "NLA",
+      "Animation",
+      "Action Strips",
+      "Open Source"
+    ],
+    "platforms": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "basePlatform": "win",
+    "macEquivalents": [
+      "Ctrl::KeyG",
+      "Ctrl+Alt::KeyG",
+      "Ctrl::KeyA",
+      "Ctrl+Shift::KeyM",
+      "Ctrl+Alt::KeyP"
+    ],
+    "presetType": "official_default",
+    "sourceType": "official_docs",
+    "maintainerType": "maintainer",
+    "sourceNote": "依据 Blender 官方仓库源码 (blender/blender blender_default.py km_nla_editor) 逐条核验整理。",
+    "sourceNoteEn": "Verified verbatim against official blender/blender blender_default.py (km_nla_editor).",
+    "author": "Mamekokwai",
+    "revision": 1,
+    "updatedAt": "2026-12-31T12:05:00Z",
+    "keyboardLayoutNote": "US ANSI",
+    "license": "CC-BY-4.0"
+  }
+}

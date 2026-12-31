@@ -1,6 +1,6 @@
 # 三维建模与工业 CAD (3d-cad)
 
-共收录 **179** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
+共收录 **183** 款软件快捷键配置（由 `node scripts/build-index.mjs` 自动同步，请勿手改）。
 
 [← 返回 README](../../README.md)
 
@@ -23,7 +23,11 @@
 | [AutoCAD LT 键位](../../keymaps/3d-cad/autocad-lt.json) | 2025 | [`keymaps/3d-cad/autocad-lt.json`](../../keymaps/3d-cad/autocad-lt.json) | 官方默认 |
 | [Bambu Studio 默认键位](../../keymaps/3d-cad/bambu-studio.json) | 1.x | [`keymaps/3d-cad/bambu-studio.json`](../../keymaps/3d-cad/bambu-studio.json) | 官方默认 |
 | [bambu-studio-cli 键位](../../keymaps/3d-cad/bambu-studio-cli.json) | OSS | [`keymaps/3d-cad/bambu-studio-cli.json`](../../keymaps/3d-cad/bambu-studio-cli.json) | 官方默认 |
+| [Blender 2.79 / 2.7x 经典键位](../../keymaps/3d-cad/blender-2-79.json) | 2.79b | [`keymaps/3d-cad/blender-2-79.json`](../../keymaps/3d-cad/blender-2-79.json) | 官方默认 |
+| [Blender 2.8 / 2.93 LTS 默认键位](../../keymaps/3d-cad/blender-2-93.json) | 2.83 / 2.93 LTS | [`keymaps/3d-cad/blender-2-93.json`](../../keymaps/3d-cad/blender-2-93.json) | 官方默认 |
+| [Blender 3.0 – 3.6 LTS 默认键位](../../keymaps/3d-cad/blender-3-6.json) | 3.6 LTS | [`keymaps/3d-cad/blender-3-6.json`](../../keymaps/3d-cad/blender-3-6.json) | 官方默认 |
 | [Blender 4.x 默认键位](../../keymaps/3d-cad/blender-4.json) | 4.x | [`keymaps/3d-cad/blender-4.json`](../../keymaps/3d-cad/blender-4.json) | 官方默认 |
+| [Blender 5.0 默认键位](../../keymaps/3d-cad/blender-5.json) | 5.0 | [`keymaps/3d-cad/blender-5.json`](../../keymaps/3d-cad/blender-5.json) | 官方默认 |
 | [Blender 动画摄影表与曲线编辑器](../../keymaps/3d-cad/blender-animation.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-animation.json`](../../keymaps/3d-cad/blender-animation.json) | 官方默认 |
 | [Blender Comp 键位](../../keymaps/3d-cad/blender-compositor.json) | 4.x | [`keymaps/3d-cad/blender-compositor.json`](../../keymaps/3d-cad/blender-compositor.json) | 官方默认 |
 | [Blender 网格编辑模式](../../keymaps/3d-cad/blender-edit-mode.json) | 4.x / 5.x | [`keymaps/3d-cad/blender-edit-mode.json`](../../keymaps/3d-cad/blender-edit-mode.json) | 官方默认 |
